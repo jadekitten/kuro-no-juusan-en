@@ -1,0 +1,3675 @@
+#seqrev room 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fo
+#pic ON0005.BS
+#g_fi
+#wait 120
+#g_fo
+#pic ON0010.BS
+#sevabon \ON\SND\01010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+When I came to, I was sleeping in 
+the kitchen
+It still seemed to be the middle of 
+the night, and only the faint 
+outline of the kitchen sink was 
+visible
+Right by my ear, I could hear the 
+hum of the refrigerator motor
+　
+$
+I was sure I had laid out my futon
+properly in the bedroom and gone to 
+sleep there, yet somehow I had ended
+up in the kitchen, futon and all.
+Had I dragged myself in here while
+half-asleep
+　
+#g_fo
+#pic ON0030.BS
+#g_fi
+$
+At any rate, I tried to go back to
+the bedroom, but for some reason I
+had no strength in my body and could
+not get up.
+　
+$
+I could not even turn my neck
+I was frozen solid, facing the
+kitchen sink.
+Before long, my surroundings
+gradually began to come into focus.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic ON0050.BS
+#g_fi
+$
+Someone was right in front of the 
+kitchen sink.
+It was a very small figure, with a
+hunched back.
+Kneeling neatly in seiza.
+Judging by the build, it looked very
+much like an old woman.
+　
+#g_fo
+#pic ON0060.BS
+#g_fi
+$
+The old woman was turned steadily 
+toward me
+I could not make out her features,
+though she was muttering something
+under her breath.
+But... this was my boarding house
+There was no way anyone else could
+be here
+　
+$
+I tried to ask who was there, but 
+without any strength in my stomach
+muscles, I could not even force out 
+a breath.
+My mouth just opened and closed 
+soundlessly
+Then, after a moment...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON0080.BS
+#seqrev studioB 5
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#g_fi
+$
+The futon grew leaden and heavy
+It seemed I had fallen into sleep 
+paralysis
+　
+$
+I had heard that in times like this,
+all you can do is wait for it to
+pass on its own
+Still, with some eerie, 
+unidentifiable old woman right in 
+front of me, there was no way I 
+could just lie there.
+　
+#g_fo
+#pic ON0060.BS
+#g_fi
+$
+Besides, though I did not know why, 
+I had the creeping suspicion that 
+this paralysis was the old woman's
+doing
+　
+#g_fo
+#pic ON0080.BS
+#g_fi
+$
+Along with her low muttering, the 
+futon grew heavier and heavier, 
+until it felt as though it would
+crush me.
+Struggling desperately against it, I
+summoned every last ounce of
+willpower and finally screamed.
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Stop it!
+　
+#g_fo
+#pic ON0120.BS
+#sevabon \ON\SND\02010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+...The sound of my own voice woke me
+up.
+I was lying on top of my futon.
+Breathing hard, drenched in sweat
+Draped over me was not a heavy
+quilt, just a thin towel blanket.
+　
+#keyoff 0 0 60
+#g_fo
+#pic ON0130.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+I lay there dazed for a while, and
+when I finally came to my senses and
+looked around, I was in the bedroom
+It was already completely bright
+outside
+　
+$
+Managing to sit up at last, I wiped 
+the sweat away with the towel 
+blanket
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic ON0145.BS
+#g_fi
+$
+I peered into the kitchen
+Naturally, there was no one there
+An involuntary sigh escaped my lips
+"Again...
+　
+#seqrev room 5
+#vabon \ON\SND\SE\KK010
+#seqon \ON\SND\SE\KK010.SEQ;1
+$
+I had only moved into this boarding 
+house about a month ago, yet I had
+already had the same nightmare over 
+and over.
+Not every single night, perhaps, but
+this nightmare was the only one I 
+ever remembered
+　
+#g_fo
+#pic ON0160.BS
+#g_fi
+$
+Every time, I would wake up sleeping
+in the kitchen, with that old woman 
+sitting there
+And then came the crushing weight,
+making it hard to breathe
+　
+$
+Whenever I woke up, I felt
+completely drained.
+Partly because the kitchen in the 
+nightmare felt so vivid and real, I 
+never felt like I had actually
+slept, which only left me more
+exhausted
+It was the same as getting no sleep 
+at all.
+　
+$
+Maybe it was because of the heat.
+　
+#g_fo
+#pic ON0180.BS
+#g_fi
+$
+This year seemed to be a scorching
+summer; the moment July arrived,
+sweltering tropical nights followed 
+one after another
+Even leaving the screen door open 
+only let stagnant hot air drift in, 
+making it impossible to fall asleep
+　
+$
+And the moment I finally drifted
+off, I would have this nightmare.
+More than frightened, by now I was
+simply sick of it
+　
+#g_fo
+#pic ON0200.BS
+#g_fi
+$
+Still, I had no money to install an 
+air conditioner
+I had been wanting to get out of the
+student dormitory for a long time,
+but places with rent I could
+actually afford were hard to come 
+by, until I finally found this dirt-
+cheap boarding house.
+The moving expenses had wiped out 
+　
+$
+the rest of my savings, too
+　
+$
+Besides, I felt reluctant to drill a
+hole through the wall of this old 
+house just to run air-conditioning
+pipes
+It would feel unfair to the 
+landlady.
+　
+#g_fo
+#pic ON0220.BS
+#sevabon \ON\SND\03010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+It was already time for class to
+start
+Drenched in sweat like this first 
+thing in the morning, there was no
+way I could go out.
+Since the bathroom had no shower, I 
+poured lukewarm water over my head
+and changed my clothes.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0230.BS
+#seqrev studioB 5
+#vabon \ON\SND\ON010
+#seqon \ON\SND\ON010.SEQ;1
+#g_fi
+$
+Stepping out of the house, the
+morning air was already stiflingly
+hot, thick with a sharp, green
+scent
+It was the smell rising from the
+plants and trees in the yard.
+　
+#g_fo
+#pic ON0240.BS
+#g_fi
+$
+The boarding house I was renting was
+a standalone house.
+It stood in one corner of the 
+spacious yard of a large private
+residence
+You might call it American-style--
+its exterior walls were built of
+overlapping horizontal clapboards 
+finished in white paint, looking
+　
+$
+rather stylish.
+　
+$
+Of course, it was undeniably old; 
+weathered by wind and rain, the 
+paint had dulled and peeled, and
+green moss was creeping up from 
+where the walls met the ground.
+　
+$
+From what I heard, it had originally
+been built as a separate cottage
+when the landlady's mother retired
+years ago, so it came equipped with 
+all the essentials of a real home--a
+kitchen, a toilet, and a bath
+　
+$
+Even the age of its construction
+gave it a certain quiet dignity, and
+I actually liked it quite a bit
+On top of that, it was far cheaper
+than any ordinary studio apartment.
+For someone like me living on a 
+meager allowance from home, that was
+a major draw.
+　
+#g_fo
+#pic ON0280.BS
+#g_fi
+$
+As for the mother, she was
+apparently ill now and bedridden in 
+the main house.
+I had never met her once, yet I 
+never sensed the gloom you might
+expect in a house with a sick person
+inside.
+Perhaps her illness was not all that
+serious
+　
+$
+Looking over toward the main house, 
+I saw the landlady by the veranda,
+moving potted morning glories into
+the shade
+With sunlight this fierce even in 
+the morning, it must be hard on the 
+plants.
+　
+#g_fo
+#pic ON0300.BS
+#g_fi
+$
+"Good morning."
+When I called out to her, she turned
+a gentle smile my way
+"Oh, good morning. Heading off to 
+university?
+"Yes. I have a first-period class 
+today."
+I answered while stifling a yawn.
+　
+$
+The landlady was a refined middle-
+aged woman.
+She might not even be fifty yet
+Friendly and kind, she even brings
+me meals from time to time.
+　
+$
+Since she lives alone with her sick 
+mother, she says, "It's reassuring
+having a man around the house."
+　
+$
+Even so, she rarely meddles in my 
+business, which I'm grateful for.
+I'm not really the type who likes 
+socializing
+　
+#g_fo
+#pic ON0340.BS
+#g_fi
+$
+That's partly why I wanted to leave 
+the dormitory
+After all, it was a four-person 
+room, and constantly being face-to- 
+face with someone felt suffocating.
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0350.BS
+#sevabon \ON\SND\05010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Even after reaching the university, 
+my head remained in a fog
+The large Western-style campus
+building stayed fairly cool even in 
+this season
+That comfort got the best of me, and
+I fell fast asleep during class
+　
+#ov_lap BLACK.BS
+#keyon 0 1 62 128 128
+#ov_lap ON0360.BS
+$
+The bell woke me up
+Class had long since ended, and I 
+was the only one left in the
+classroom
+It felt as though everyone else in
+the world had vanished.
+　
+#keyoff 0 1 62
+#g_fo
+#pic ON0370.BS
+#g_fi
+$
+Even when lunch break came, I was 
+still sleepy.
+Too bothered to even eat, I 
+stretched out on the courtyard lawn
+　
+#g_fo
+#pic ON0230.BS
+#g_fi
+$
+The summer sunlight was so fierce 
+that even with my eyelids shut, 
+everything glowed red
+　
+#g_fo
+#pic ON0385.BS
+#g_fi
+$
+Suddenly, a shadow fell over me
+I opened my eyes to look.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic ON0390.BS
+#seqrev room 5
+#vabon \ON\ON006
+#seqon \ON\ON006.SEQ;1
+#g_fi
+$
+"What are you lazing around for?"
+A girl from my class was looking
+down at me.
+　
+$
+"Mm..."
+Too lazy to even answer properly, I 
+let out a vague grunt
+I meant it as a hint for her to go
+away, but she wouldn't leave me 
+alone
+　
+$
+"Pull yourself together. It's a 
+gorgeous day out.
+Even if I ignored her, she probably 
+wouldn't shut up.
+Reluctantly, I got to my feet
+　
+#g_fo
+#pic ON0420.BS
+#g_fi
+$
+I'm uncomfortable around her.
+No--in fact, I just can't bring 
+myself to like girls at all
+　
+$
+By nature, I find it tedious when 
+people fuss over me, and I hate it
+from girls most of all.
+Just having one step near me sets 
+off a kind of warning bell, and I 
+grow restless
+　
+$
+Maybe they sense it too, because the
+other girls keep their distance--yet
+she alone insists on bothering with 
+me.
+It's a nuisance, though for some
+reason I could never bring myself to
+tell her that
+　
+$
+Seemingly oblivious to how I felt,
+she spoke in a commanding tone.
+"Come along with me."
+"What for?"
+"Don't ask, just come on.
+　
+#wipe1 ON0460.BS
+#sevabon \ON\SND\06010.VAB;1
+#keyon 0 0 60 128 128
+$
+Looking ready to yank me by the 
+sleeve if she had to, she dragged me
+into the student cafeteria.
+With a heavy thud, she set a bowl of
+katsudon down in front of me.
+　
+$
+"You blew through your allowance
+again and skipped breakfast, didn't 
+you? You look pale. It's on me, so
+eat up.
+She talked just like a mother
+I bristled.
+　
+$
+"I'm just short on sleep.
+"Playing mahjong?
+"No. I've been having bad dreams.
+"Dreams? What kind?
+She seemed intrigued.
+　
+#g_fo
+#pic ON0490.BS
+#g_fi
+$
+I didn't think talking about it 
+would accomplish anything, but since
+she clearly wasn't going to let me
+off the hook otherwise, I told her
+about the dreams.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#seqrev room 5
+#vabon \ON\SND\ON009
+#seqon \ON\SND\ON009.SEQ;1
+#sevabon \ON\SND\06010.VAB;1
+#keyon 0 0 60 128 128
+$
+"...Hmm."
+She gave a deep nod
+"What do you make of it? I don't
+think I've done anything to get 
+cursed.
+　
+#g_fo
+#pic ON0510.BS
+#g_fi
+$
+"Let's see... Maybe a memory buried 
+in your unconscious. Or maybe a 
+shared image that old houses bring
+to mind--like a zashiki-warashi."
+　
+$
+"I don't really get it.
+I answered, still feeling hazy.
+"Besides, a zashiki-warashi is
+supposed to protect the people
+living in the house, right? Whatever
+this is, it's tormenting me."
+　
+$
+"Then maybe it's some kind of 
+warning."
+"Warning about what?"
+"Who knows. Still, one thing's
+clear..
+...
+She said.
+　
+$
+"That you need to see a doctor. 
+You're only having nightmares like
+that because you're exhausted."
+　
+#g_fo
+#pic ON0460.BS
+#g_fi
+$
+Now that she mentioned it, that did 
+sound reasonable.
+And besides, it was at least a
+practical step to take.
+　
+#keyoff 0 0 60
+#sevabclose
+*0010
+*女嫌い　分岐１
+#pic ON0460.BS
+#bunki #3 #2 #1-1
+$
+1. So I went to the general 
+   hospital.
+2. Still, I didn't go see a doctor. 
+3. So on the way home, I stopped by 
+   an internal medicine clinic. 
+　
+#1-1
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON0560.BS
+#seqrev studioA 5
+#vabon \ON\SND\ON010
+#seqon \ON\SND\ON010.SEQ;1
+#sevabon \ON\SND\10010.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+$start
+So on the way home from the 
+university, I stopped by a nearby 
+internal medicine clinic.
+　
+$
+I rarely even catch a cold, so it 
+was my first time inside, and it was
+as clean as a newly built office, 
+nicely air-conditioned.
+The cool air alone put me at ease
+　
+#keyoff 0 0 60
+#g_fo
+#kyupi
+#pic ON0590.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+The examination room was bright as
+well.
+The doctor felt less like a 'doctor'
+and more like a young businessman
+"What brings you in?"
+At his question, I explained what 
+had been happening.
+　
+#keyoff 0 1 62
+#sevabclose
+$
+"Is there something wrong with me?"
+"Not necessarily. It's easy to lose 
+sleep this time of year. Let's check
+your blood pressure."
+Having me rest my arm on the desk,
+the doctor wrapped a cuff around it 
+--one of those cushion-like bands
+　
+$
+The soft, swelling pressure of the
+cuff reminded me of sleep paralysis,
+leaving me with an unpleasant 
+sensation
+"A little on the low side. You're 
+slightly anemic. Let's run a blood
+test.
+　
+$
+"You're going to... use a needle?
+"Scared?"
+"Yes... a little.
+I gave a vague reply.
+The doctor let out a wry smile.
+"Don't worry, I'll make sure it 
+doesn't hurt.
+　
+#g_fo
+#pic ON0630.BS
+#g_fi
+$
+With practiced ease, the doctor sank
+the needle into my arm.
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0640.BS
+#g_fi
+$
+True enough, it barely hurt, yet as 
+dark red blood was drawn up into the
+syringe, I felt as though a piece of
+myself were being drained away.
+　
+#g_fo
+#pic ON0650.BS
+#g_fi
+$
+"I'll prescribe a week's worth of 
+sleeping medication for now, so take
+that and see how you do. The test 
+results will be back a bit sooner,
+so just stop by whenever it's 
+convenient.
+"Thank you very much.
+　
+$
+He was rather businesslike, though I
+liked that he didn't say anything 
+unnecessary
+Still, I could have done without the
+shot.
+　
+#g_fo
+#pic ON0670.BS
+#seqrev studioA 5
+#vabon \ON\ON004
+#seqon \ON\ON004.SEQ;1
+#sevabon \ON\SND\04010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Once I picked up my sleeping
+medication and left the hospital, 
+the midsummer evening heat hit me
+Having just come from an air- 
+conditioned room, the muggy air felt
+all the more stifling
+　
+#g_fo
+#pic ON0680.BS
+#g_fi
+$
+Across the street stood a red-brick 
+apartment building.
+Rising up from behind it was a
+towering thunderhead straight out of
+a painting.
+　
+#keyoff 0 0 60
+#key1 0 2 64 110 110
+#key2 0 1 62 128 128
+$
+Set against the deep blue sky, the
+sharp, vivid clouds held me 
+transfixed.
+%1Then, thunder rumbled in the
+distance.
+--A downpour is coming.
+%2Snapping back to my senses, I 
+hurried toward the boarding house
+　
+#keyoff 0 1 62
+#keyoff 0 2 64
+#sevabclose
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0700.BS
+#seqrev studioA 5
+#vabon \ON\SND\ON009
+#seqon \ON\SND\ON009.SEQ;1
+#sevabon \ON\SND\03010.VAB;1
+#g_fi
+#key1 0 1 62 128 128
+$
+Once I got back and settled down, I 
+realized I was hungry
+Cooking for myself is too much
+trouble, so I hardly ever do it
+%1Opening the refrigerator, I found 
+some canned food and canned beer.
+In heat like this, knocking back a
+cold beer wouldn't be bad at all.
+　
+#keyoff 0 1 62
+#key1 0 2 64 128 128
+$
+Then again, since I went to all the 
+trouble of seeing the doctor, maybe 
+I should just take my sleeping
+medication and turn in early.
+%1I lit a cigarette and mulled it 
+over...
+　
+#keyoff 0 2 64
+#sevabclose
+*0020
+*女嫌い　分岐２
+#pic ON0700.BS
+#bunki #1-2 #6 #5
+$
+1. I decided to have a beer for now.
+2. I thought back over how the day
+   had gone.
+3. I took the sleeping medication.
+　
+#1-2
+#seqrev studioA 5
+#vabon \ON\SND\ON009
+#seqon \ON\SND\ON009.SEQ;1
+#g_fo
+#pic ON0730.BS
+#g_fi
+$start
+I decided to have a beer for now.
+It was still early to start 
+drinking, but getting a buzz would
+probably help me sleep, and going to
+bed on an empty stomach might wake
+me up in the middle of the night.
+　
+$
+Picking at canned food and drinking 
+beer all alone--to other people it
+might look pathetic, perhaps, but it
+didn't bother me.
+That's just the kind of person I am
+　
+#g_fo
+#pic ON0750.BS
+#g_fi
+$
+No rain came; instead, the setting
+sun slanted through the kitchen 
+window, and the frosted glass began 
+to glow orange.
+The still-clamorous chorus of 
+cicadas only deepened the quiet 
+atmosphere.
+　
+$
+Back when I lived in the dormitory, 
+I could never savor a peaceful mood 
+like this
+It really was the right call to 
+move, I reflected quietly
+Maybe tonight I'd actually be able
+to sleep.
+Just then..
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0770.BS
+#sevabon \ON\SND\03010.VAB;1
+#g_fi
+#keyon 0 3 65 128 128
+$
+Someone pounded violently on the
+door.
+I flinched, spilling beer across my 
+knees
+　
+#keyoff 0 3 65
+#key1 0 4 67 128 128
+$
+"What the hell, seriously..."
+%1Muttering under my breath, I opened 
+the door.
+Standing there...
+　
+#keyoff 0 4 67
+#sevabclose
+#g_fo
+*#pic ON0790.BS
+#pic BLACK.BS
+#vabon \ON\ON006
+#seqon \ON\ON006.SEQ;1
+#sevabon \ON\SND\06010.VAB;1
+#g_fi
+$
+Were about five people from my
+class
+And she was among them, too
+I clicked my tongue inwardly.
+Why did they have to barge in like
+this?
+　
+#key1 0 1 62 128 128
+$
+"What's going on, showing up out of 
+nowhere?"
+I asked, and someone answered,
+"Can't you see this?"
+%1One of them held up a bag with
+bottles of liquor inside.
+"Oh, come on...
+And here I was, soaking in a quiet
+evening
+　
+#keyoff 0 1 62
+$
+Besides, this was on the landlady's 
+property.
+I didn't want them making a racket.
+That was why I had never invited
+anyone over to my place until now
+Still, I couldn't very well turn
+them away at the door
+Reluctantly, I let everyone inside.
+　
+#g_fo
+#pic ON0830.BS
+#g_fi
+$
+"Whoa, it's pretty spacious in
+here.
+"Run-down as hell, though. Covered
+in stains."
+"Man, there's some kind of weird
+smell in here."
+They just rattled off whatever they 
+felt like saying.
+　
+$
+"I mean, sure, it smells a little 
+musty..."
+"No, not like that--it smells like a
+shriveled-up frog or something.
+This is exactly why I hate having 
+people over
+　
+#g_fo
+#pic ON0850.BS
+#g_fi
+#keyon 0 2 64 128 128
+$
+Looking over, I saw her standing in 
+the kitchen, slicing up some ham
+they'd bought
+I felt a sudden jolt of panic
+　
+#keyoff 0 2 64
+#g_fo
+#pic ON0860.BS
+#g_fi
+$
+"Hey, don't just go using my kitchen
+without asking.
+"What's the big deal? It's not like 
+you have anything to hide in here,
+right?"
+"I just hate having my things messed
+up.
+　
+$
+The truth was, I simply didn't want 
+anyone setting foot in the kitchen.
+Letting someone else see my kitchen 
+felt like being spied on while
+naked
+More than anything, I didn't want a 
+girl intruding there.
+"I'll clean up afterward. Still,
+though...
+　
+#g_fo
+#pic ON0880.BS
+#g_fi
+$
+She stared down at the kitchen
+knife. "You keep this razor-sharp.
+It looks brand new.
+"I hate cooking. Taking care of the 
+knife, though--I like doing that.
+"How weird.
+　
+#sevabclose
+$
+It was the truth, so there wasn't 
+much else to say.
+For some reason, I had a strange
+fondness for kitchenware.
+　
+#g_fo
+#pic ON0900.BS
+#g_fi
+$
+"More importantly--
+I glanced back toward the room.
+"Were you the one who invited them?
+　
+$
+"Pretty much. We were chatting
+outside the co-op when someone
+suggested drinking at somebody's
+place, and yours was the only one we
+hadn't raided yet."
+"...Give me a break..."
+　
+#g_fo
+#pic ON0910.BS
+#g_fi
+$
+"Don't complain. Maybe you're having
+strange dreams because you shut 
+yourself up alone in a house like 
+this. Wouldn't a little distraction 
+do you some good?
+I wanted to tell her to mind her own
+business, but somehow she always
+manages to steamroll right over me.
+　
+$
+There was no helping it
+If it had come to this, I might as
+well drink myself senseless and 
+forget how much of a bother it all
+was
+I steeled myself and made up my 
+mind.
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0930.BS
+#seqrev studioB 5
+#vabon \ON\SND\ON010
+#seqon \ON\SND\ON010.SEQ;1
+#g_fi
+$
+The drinking went on all through the
+night, and before I knew it, I was
+feeling pretty good
+　
+$
+The big bottles of whiskey and
+shochu were soon empty.
+"I still haven't had enough to
+drink."
+Someone said.
+"Oh, I'll go grab some more."
+I got to my feet.
+　
+$
+Since they'd brought over the booze 
+and snacks, returning the favor a 
+little was just common courtesy
+Uncharacteristically, that was what 
+I thought
+　
+#g_fo
+#pic ON0960.BS
+#g_fi
+$
+The neighborhood liquor store had 
+already pulled down its shutters, 
+but the vending machine out front 
+was still running
+I fed in a thousand-yen bill and was
+peering into the display to decide
+what to buy, when..
+I froze in shock.
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0970.BS
+#sevabon \ON\SND\08010.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Faintly reflected in the glass of 
+the display was the face of an old
+woman
+%1Behind me, just a face hovered
+there, small and solitary
+Its two eyes glowed a dull yellow
+　
+#keyoff 0 0 60
+#sevabclose
+$
+There was something vaguely familiar
+about the features, yet more than 
+anything, it looked like a spirit 
+photograph--utterly eerie beyond
+words
+Tentatively, filled with dread, I 
+turned around
+There was..
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+　
+#g_fo
+#pic ON0990.BS
+#sevabon \ON\SND\02020.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+No one there.
+Fighting down the sickening chill, I
+turned back to face the display
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic ON1000.BS
+#seqrev room 5
+#vabon \ON\SND\SE\KT009
+#seqon \ON\SND\SE\KT009.SEQ;1
+#g_fi
+$
+The old woman's face was gone
+Had it been a ghost
+No--just then, I realized what it 
+was
+　
+$
+What had looked like two eyes were
+just streetlights reflected in the
+glass
+Because I'd mistaken them for eyes, 
+my mind must have tricked me into 
+seeing a face
+I really am drunk, aren't I..
+I gave a wry laugh.
+　
+$
+Still, the whole thing left me
+unsettled, so I hurriedly bought
+canned beer and whiskey and headed
+back to the boarding house without
+looking back.
+　
+#g_fo
+#pic ON1030.BS
+#g_fi
+$
+I don't remember much of what 
+happened after that
+I do have the faintest memory of
+flying into a rage, screaming 
+something, and everyone holding me
+down, though...
+　
+#seq_fo 1
+#seqclose
+#ov_lap WHITE.BS
+#wait 30
+#ov_lap ON1040.BS
+#sevabon \ON\SND\02010.VAB;1
+#keyon 0 0 60 128 128
+$
+When I came to, it was morning.
+I was sprawled out on the floor,
+still in the same clothes
+I couldn't even remember if I'd had 
+a dream or not.
+Every joint in my body ached, 
+probably from the hangover.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic ON1050.BS
+#seqrev studioA 5
+#vabon \ON\SND\ON010
+#seqon \ON\SND\ON010.SEQ;1
+#g_fi
+$
+"Awake now?
+It was her voice.
+Looking around, I saw the room had
+been tidied up completely, and she
+was sitting there all by herself.
+The thought that she had watched me 
+sleeping filled me with an intense, 
+unpleasant disgust.
+　
+$
+"...Where is everyone?"
+"They left while it was still dark. 
+By the time I finished cleaning up, 
+it was already this late.
+"You should've gone home with them. 
+You could've just left me alone."
+My voice must have come out sharp 
+and irritable
+　
+#g_fo
+#pic ON1070.BS
+#g_fi
+$
+"Well, you see,
+she said with a smile
+"you kept telling us over and over
+to get out.
+　
+$
+"I did?
+I couldn't really remember.
+"Yeah. Over and over, all angry 
+like, 'Women, get out.' So I stuck
+around to see what you'd say in the 
+morning."
+　
+#g_fo
+#pic ON1095.BS
+#sevabon \ON\SND\06020.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Even for me, that sounded bad
+No matter how uncomfortable I am
+around women, there are still basic 
+manners
+"Sorry about that. I mean..."
+%1As I sat up, a sharp throb shot 
+through my head
+　
+#keyoff 0 0 60
+$
+"I don't mind. It was just the
+alcohol talking. Still, something 
+bothered me a little, so I stayed.
+--Hey. Did you have a dream last
+night?"
+"...I don't remember.
+　
+#g_fo
+#pic ON1070.BS
+#g_fi
+$
+"I see. You were doing some strange 
+sleep-talking, though."
+"Like what?
+"Well, I couldn't quite make out
+what you were saying. You kept going
+on and on, so I recorded it."
+"...Recorded it?"
+　
+#g_fo
+#pic ON1130.BS
+#g_fi
+$
+She pulled out a small cassette 
+recorder.
+"I always use it to record
+lectures.
+"Pretty studious, huh."
+"I don't want to miss anything
+important. ...Anyway, here it is.
+　
+#seq_fo 5
+#seqclose
+#keyon 0 1 62 128 128
+$
+She pressed play on the recorder.
+Something like a voice drifted from 
+the speaker
+"I can barely hear it."
+"Right?
+She turned the volume all the way 
+up.
+　
+#keyoff 0 1 62
+#g_fo
+#pic ON1160.BS
+#g_fi
+#seqrev studioA 5
+#vabon \ON\SND\SE\KK013
+#seqon \ON\SND\SE\KK013.SEQ;1
+#keyon 0 2 64 128 128
+$
+Along with a rushing hiss of static,
+a bizarre voice blared out at full
+volume.
+　
+$
+It was raspy and hoarse--not a man's
+voice at all.
+It sounded just like... an old
+woman's
+It sounded as if it were chanting a 
+Buddhist sutra, though the words
+were unintelligible
+"Is that... really me?"
+　
+#g_fo
+#pic ON1070.BS
+#g_fi
+$
+"It is. I thought it was weird too.
+It sounds nothing like your normal
+voice
+That's why I saved it."
+　
+#keyoff 0 2 64
+#g_fo
+#pic ON1160.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+Then, as if the batteries had died, 
+the cassette tape slowed down, the
+voice suddenly deepened, and it 
+stopped
+A chill ran down my spine
+　
+#keyoff 0 3 65
+$
+"What on earth is that...
+"It's just sleep-talking, after all.
+It probably doesn't mean anything,
+right?"
+Still, knowing you've been muttering
+gibberish without realizing it is 
+hardly a pleasant thought
+　
+#g_fo
+#pic ON1050.BS
+#g_fi
+$
+"Well, I don't think there's
+anything to worry about--
+Even as she said that, her
+expression darkened slightly.
+　
+#g_fo
+#pic ON0130.BS
+#g_fi
+$
+Even after she went home, the voice 
+on the tape lingered in my ears for 
+a long time
+To think that was my voice... It
+felt like being confronted with 
+another self I didn't even know
+　
+$
+Or rather, it was almost as if the
+old woman had borrowed my mouth to
+speak
+What in the world was going on?
+　
+#keyon 0 0 60 128 128
+$
+Thinking too hard about it made my
+hungover head throb
+Suddenly, a wave of nausea surged 
+up.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#seqrev room 6
+#vabon \ON\SND\SE\KT009
+#seqon \ON\SND\SE\KT009.SEQ;1
+#sevabon \ON\SND\06020.VAB;1
+#g_fi
+#keyon 0 4 67 128 128
+$
+I dashed into the bathroom and threw
+up.
+Once I finally managed to settle
+down, I noticed something out of
+place
+　
+#keyoff 0 4 67
+#sevabclose
+#g_fo
+#pic ON1250.BS
+#g_fi
+$
+Several long strands of hair were 
+clinging to the tiled bathroom
+floor
+They weren't mine
+Out of everyone who came over last
+night, she was the only one with
+long hair
+　
+$
+Maybe because of the hangover, it 
+struck me as terribly filthy.
+This is why I hate having women 
+over.
+But..
+　
+#g_fo
+#pic ON1270.BS
+#g_fi
+$
+Looking closer, I saw a single white
+hair mixed in among them.
+I didn't think she had any white
+hairs, though..
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#seqrev room 6
+#vabon \ON\SND\SE\RN004
+#seqon \ON\SND\SE\RN004.SEQ;1
+#sevabon \ON\SND\08010.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+Just then..
+Something brushed lightly against my
+face.
+I swiped it away with my fingers, 
+looked down at what fell, and froze 
+in shock.
+　
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#pic ON1290.BS
+#g_fi
+$
+It was a thin, white strand of hair
+And if it had fallen onto my face,
+that meant...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON0160.BS
+#seqrev room 6
+#vabon \ON\SND\SE\KK013
+#seqon \ON\SND\SE\KK013.SEQ;1
+#g_fi
+$
+Letting out a yelp, I bolted out of 
+the bathroom.
+Keeping one hand on the doorknob so 
+I could slam it shut at any second, 
+I cautiously peered back in and 
+looked up
+On the bathroom ceiling..
+　
+#g_fo
+#pic ON1310.BS
+#g_fi
+$
+There was a spiderweb stretched 
+across it
+What had fallen on me wasn't a hair 
+--it was a strand of spider silk.
+"What, is that all...
+All the tension drained out of my 
+body.
+　
+#g_fo
+#pic ON1320.BS
+#g_fi
+$
+Yet across the plaster ceiling, 
+faint stains traced out a pattern
+To me, I couldn't help seeing it as 
+a human face.
+The face of an old woman.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON1330.BS
+#seqrev room 6
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fi
+$
+Exhausted from the hangover, I slept
+soundly that night without dreaming 
+at all.
+But as soon as I started feeling
+better, I had that nightmare again.
+What's more..
+　
+#pic ON1340.BS
+#sevabon \ON\SND\KKS030.VAB;1
+#keyon 0 1 60 128 128
+$
+The silhouette resembling the old 
+woman had drawn even closer to me as
+I lay on my futon
+　
+#keyoff 0 1 60
+#sevabclose
+$
+Her muttering voice had grown 
+louder, too
+With that lone lucid sliver of my 
+mind, I realized something.
+Isn't this voice identical to my
+sleep-talking recorded on that
+cassette?
+　
+#g_fo
+#pic ON1360.BS
+#g_fi
+$
+The instant that thought struck me, 
+the futon grew as heavy as iron.
+Unable to move a muscle, I watched
+the figure glide smoothly toward me,
+still kneeling in seiza, and peer 
+down at me.
+I saw its face clearly.
+I gasped.
+　
+#seq_fo 2
+#seqclose
+#ov_lap ON1370.BS
+$
+"Do you remember now?
+The old woman grinned
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+...Right then, I woke up.
+　
+#g_fo
+#pic ON1040.BS
+#g_fi
+$
+Breathing hard and utterly
+exhausted, I was gripped by sheer 
+terror.
+That old woman had the exact same 
+face I saw reflected in the vending 
+machine
+And the stain on the bathroom 
+ceiling had looked just like that 
+face, too
+　
+#g_fo
+#pic ON1040.BS
+#seqrev room 6
+#vabon \ON\SND\SE\RN004
+#seqon \ON\SND\SE\RN004.SEQ;1
+#g_fi
+$
+Could I have been possessed by that 
+old woman
+And that wasn't all
+　
+$
+Even before all this, I had met that
+old woman somewhere
+Nothing was clear, yet I was certain
+I recognized her.
+An indefinable dread swept over me.
+What was I supposed to do..
+　
+*0030
+*女嫌い　分岐３
+#pic ON1040.BS
+#bunki #8 #1-3 #9
+$
+1. It must be a delusion. I'll go 
+   see a doctor.
+2. Let me try to remember carefully.
+3. At this point, I have no choice
+   but to get an exorcism.
+　
+#1-3
+#seqrev room 6
+#vabon \ON\SND\SE\RN004
+#seqon \ON\SND\SE\RN004.SEQ;1
+#g_fo
+#pic ON1040.BS
+#g_fi
+$start
+Let me try to remember carefully.
+When and where on earth had I met 
+that old woman?
+　
+$
+Trying to calm my nerves, I reached 
+for my pack of cigarettes, only to
+find I was out.
+Once you're out, the craving hits 
+twice as hard
+Unsteady on my feet, I stepped
+outside
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON1430.BS
+#sevabon \ON\SND\08020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+They don't stock my favorite brand
+in the vending machine.
+I headed to the neighborhood tobacco
+shop.
+The glass on the front door glinted 
+in the morning sun.
+　
+$
+When I got closer, the inside was 
+pitch-black
+"Excuse me.
+When I called out, what emerged from
+the darkness was...
+　
+#keyoff 0 0 60
+*0001
+#g_fo
+#pic ON1440.BS
+#seqrev room 6
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#g_fi
+#key1 0 1 62 128 128
+$
+The old woman with that face.
+"What can I get for you?"
+%1Letting out a shriek, I turned and
+ran
+　
+#keyoff 0 1 62
+#g_fo
+#pic ON1450.BS
+#g_fi
+$
+The one usually behind the counter
+is just an ordinary old lady.
+Why was that old woman there...
+Could this whole town already be
+under that old woman's control?
+　
+$
+Inside my hazy mind, that thought 
+began to swell.
+--I have no choice but to run
+Right now
+I'll get on a bus
+Go somewhere far away
+I hurried to the bus stop
+　
+#g_fo
+#pic ON1470.BS
+#g_fi
+$
+At the bus stop, two high school
+girls stood waiting, likely on their
+way to school
+As I approached to line up behind 
+them, the high school girls turned
+around.
+　
+#g_fo
+#pic ON1480.BS
+#g_fi
+#key1 0 2 64 128 128
+$
+Their two faces were completely 
+identical
+They belonged to that old woman
+%1I let out a scream and ran.
+　
+#g_fo
+#pic ON1490.BS
+#keyoff 0 2 64
+#g_fi
+$
+I had no idea where I could run
+I came to a halt, and before me 
+stretched the open sky.
+　
+#sevabclose
+#ov_lap ON1500.BS
+#sevabon \ON\SND\12010.VAB;1
+$
+Towering cumulus clouds rose into 
+the clear blue morning sky.
+Gradually, they began to take the 
+shape of something.
+--It was a colossal face.
+The old woman's
+　
+$
+The eyes carved into the clouds 
+seemed to stare down at me, and I 
+froze as if struck by sleep 
+paralysis, unable to move a muscle.
+　
+#g_fo
+#pic ON1515.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+From behind me, an ambulance siren
+drew near
+　
+#keyoff 0 0 60
+#g_fo
+#pic ON1520.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+As it raced past, the Doppler effect
+warped its pitch.
+It shifted into the old woman's 
+voice from my nightmares.
+"Have you remembered?
+I made out the words clearly.
+　
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#pic ON1500.BS
+#g_fi
+$
+From the sky above, the old woman's 
+face bore down upon me.
+　
+#g_fo
+#pic ON0340.BS
+#sevabon \ON\SND\12013.VAB;1
+#g_fi
+#key1 0 1 64 128 128
+$
+I realized then that I could no 
+longer leave this town.
+No--could it be that there was
+nowhere left to run at all?
+%1On trembling legs, I returned to the
+boarding house.
+　
+#seq_fo 2
+#keyoff 0 1 64
+#sevabclose
+#seqclose
+#g_fo
+#pic ON0700.BS
+#seqrev room 6
+#vabon \ON\SND\SE\KT009
+#seqon \ON\SND\SE\KT009.SEQ;1
+#g_fi
+$
+Since I couldn't go anywhere, my
+only option was to barricade myself 
+inside.
+Even if I stay here, I'll just have 
+that nightmare again.
+　
+$
+In my nightmares, the old woman 
+attacks me.
+She might crush me to death
+What am I supposed to do?
+　
+$
+I decided not to sleep.
+　
+#g_fo
+#pic ON1095.BS
+#g_fi
+$
+For three days, I stayed shut up
+inside the house.
+Each time I started to doze off, I
+would jolt back awake
+I drank coffee, paced around the
+room, and sang at the top of my 
+lungs, doing anything I could to
+escape sleep.
+　
+$
+Still, no one can stay awake
+forever
+I was nearing my limit.
+Just as I was about to give up and
+resign myself to falling asleep, on 
+the evening of the third day...
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON0770.BS
+#sevabon \ON\SND\03010.VAB;1
+#g_fi
+#keyon 0 3 65 128 128
+#key1 0 4 67 128 128
+$
+Someone knocked on the door
+%1I was terrified, yet I braced myself
+and opened it
+And there..
+　
+#keyoff 0 3 65
+#keyoff 0 4 67
+#sevabclose
+#g_fo
+#pic ON1600.BS
+#seqrev studioB 3
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fi
+$
+She was standing there.
+"Get inside, quick!
+I hurriedly pulled her inside
+If I left the door open too long, I 
+felt like that old woman might come
+　
+#g_fo
+#pic ON1070.BS
+#g_fi
+$
+"What's wrong?"
+Seeing me, her expression turned
+anxious
+I must have looked terrible
+"What brings you here, though?"
+　
+$
+"You've never missed a single class 
+before, and now you've skipped
+university for three days straight. 
+What happened?"
+　
+#g_fo
+#pic ON1630.BS
+#g_fi
+$
+I could tell from her face that she 
+was genuinely worried about me.
+Could she be the only one left who
+could help me now
+My usual aversion to her had
+vanished somewhere.
+And so, I..
+　
+$
+I told her everything I had seen.
+Praying that she, at least, would 
+believe me.
+　
+$
+Just as I had hoped, she gave a deep
+nod
+"Yeah, I believe you. I noticed 
+something strange myself.
+"...What is it?
+　
+#g_fo
+#pic ON1660.BS
+#g_fi
+$
+"Remember how I once said it might
+be a zashiki-warashi spirit or
+something?"
+"Well, I thought there might be 
+something about this house, so I
+looked into it. And when I did...
+Her expression grew grave
+　
+$
+"The student housing office said
+they don't list this place. I went
+around to the local real estate 
+agents too, and none of them have 
+ever heard of it.
+"Tell me, how on earth did you even 
+find this place?"
+　
+$
+I racked my brain desperately
+"...It's no use. I can't remember.
+After I left the dormitory, the next
+thing I knew, I was here.
+"That's not right. There's
+definitely something wrong with this
+house."
+　
+#g_fo
+#pic ON1690.BS
+#g_fi
+$
+She spoke firmly.
+"Hey, let's go ask the landlady."
+"I'm sure she knows something."
+　
+#g_fo
+#pic ON1700.BS
+#g_fi
+$
+Come to think of it, I had never
+once set foot inside the main house
+It had never even occurred to me to 
+consult the landlady.
+I hadn't thought anything of it at
+the time, though.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON1710.BS
+#g_fi
+$
+Half-supported by her, I stepped
+outside
+The entryway to the main house stood
+open.
+I called out.
+"Landlady? Do you have a moment?"
+　
+$
+"...Come in."
+The landlady's voice came from deep 
+inside the house.
+We stepped up into the entryway
+　
+#g_fo
+#pic ON1730.BS
+#seqrev studioB 5
+#vabon \ON\SND\SE\KT009
+#seqon \ON\SND\SE\KT009.SEQ;1
+#sevabon \ON\SND\08020.VAB;1
+#g_fi
+#keyon 0 3 65 128 128
+$
+I walked down the hallway lined with
+fusuma doors.
+She asked me suspiciously
+"You know where she is?
+"...Somehow."
+　
+$
+As if controlled by someone else, my
+feet moved on their own
+Completely independent of my will
+　
+#keyoff 0 3 65
+#sevabclose
+#g_fo
+#pic ON1750.BS
+#g_fi
+$
+In front of a certain room, my feet 
+came to a halt.
+"Please. Do come in."
+　
+$
+It was the landlady's gentle voice.
+I slid open the fusuma.
+　
+#seq_fo 2
+#seqclose
+#ov_lap ON1765.BS
+$
+And the instant I peered inside, my 
+blood ran cold.
+　
+#g_fo
+#pic ON1770.BS
+#g_fi
+$
+In the dimly lit tatami room, a 
+futon had been laid out
+And lying upon it was..
+　
+#g_fo
+#pic ON1780.BS
+#seqrev studioB 5
+#vabon \ON\ON008
+#seqon \ON\ON008.SEQ;1
+#g_fi
+$
+That old woman.
+The sick mother confined to bed--it 
+had to be her
+And yet..
+　
+#g_fo
+#pic ON1785.BS
+#g_fi
+$
+"You've finally come to me.
+The old woman spoke in the
+landlady's voice.
+　
+$
+"...What is the meaning of this
+Just who are you...?"
+The old woman's face flickered into 
+the landlady's, then shifted back 
+again
+The landlady was that old woman
+　
+#g_fo
+#pic ON1800.BS
+#g_fi
+$
+"Have you remembered? Who I am, and 
+what you are? You took so long to 
+remember that I've grown this old 
+waiting."
+　
+$
+By the end of her words, the voice
+had become that of the old woman.
+　
+#g_fo
+#pic ON1815.BS
+#g_fi
+$
+"What are you planning to do to 
+him?!
+She cried out
+　
+#g_fo
+#pic ON1800.BS
+#g_fi
+$
+"Do to him? Nothing at all. This
+child has always belonged to me.
+He's simply come home at last."
+　
+#g_fo
+#pic ON1825.BS
+#g_fi
+$
+"No! I won't let you have him!"
+She stepped between the old woman 
+and me.
+　
+#g_fo
+#pic ON1830.BS
+#g_fi
+$
+I stood there rooted to the spot, 
+dazed
+Inside my head, memories were 
+gradually sharpening into focus
+That's right... I..
+　
+#g_fo
+#pic ON1840.BS
+#g_fi
+$
+The old woman began to sit up
+She spun back toward me
+"I'll hold her off--run!"
+"No, you're coming with me!
+　
+#g_fo
+#pic ON1845.BS
+#sevabon \ON\SND\12013.VAB;1
+#g_fi
+#keyon 0 1 65 128 128
+$
+As she stood her ground, I seized 
+her hand and bolted from the room
+The old woman did not come after us
+　
+#g_fo
+#pic ON1850.BS
+#g_fi
+$
+She and I burst into the entryway of
+my boarding house
+"Lock the door, hurry!"
+She screamed.
+　
+#keyoff 0 1 65
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON1860.BS
+#g_fi
+#keyon 0 2 67 128 128
+$
+I didn't need to be told--I locked
+the door tightly from the inside.
+She let out a sigh.
+　
+#keyoff 0 2 67
+#sevabclose
+#g_fo
+*0001
+#pic ON1690.BS
+#seqrev studioB 5
+#vabon \ON\SND\SE\KK013
+#seqon \ON\SND\SE\KK013.SEQ;1
+#g_fi
+$
+"It was you she was after from the
+very beginning.
+I don't know why, but she must have 
+singled you out and lured you in. 
+That old woman... I don't think 
+she's human. I'm sure of it."
+　
+$
+I nodded as she spoke in a
+breathless rush
+"It's okay. I won't let her lay a 
+finger on you."
+Her voice rang with determination
+　
+$
+"Why would you do that for me?"
+"Because...
+She faltered for a moment, then..
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON1900.BS
+#seqrev studioA 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fi
+$
+"I love you. Ever since the first 
+time we met. I couldn't bring myself
+to say it until now, but you mean 
+everything to me. I want to stay by 
+your side."
+Those were the exact words I had
+longed to hear.
+　
+$
+"Thank you.
+I smiled.
+"I love you too. I only just
+realized it
+Thanks to that person."
+"This is hardly the time to be
+saying things like that, though."
+　
+$
+She smiled back at me. "Still, I'm
+glad. Let's fight this together, so 
+a monster like that can't have its
+way with us."
+　
+*0040
+*女嫌い　分岐４
+#pic ON1900.BS
+#bunki #1-4 #12 #11
+$
+1. I shook my head. 
+2. I knew I had to protect her. 
+3. No. We had no choice but to run. 
+　
+#1-4
+#seqrev studioA 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fo
+#pic ON1940.BS
+#g_fi
+$start
+I shook my head
+"We aren't going to fight."
+"What? Then what are we going to do?
+She's going to come here!
+"No, she isn't.
+　
+$
+My own voice sounded strangely
+gentle.
+"She's already here. Look."
+Following my gaze, she gasped
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON1960.BS
+#seqrev studioA 5
+#vabon \ON\ON008
+#seqon \ON\ON008.SEQ;1
+#g_fi
+$
+The stains across the walls and 
+ceiling darkened before our eyes, 
+coalescing into a massive human 
+face.
+Filling the entire room, that old 
+woman's face loomed out of the
+surface
+　
+$
+"This place is a part of that 
+person.
+I said.
+"What do you mean?"
+　
+#gakusta
+#sevabon \ON\SND\12015.VAB;1
+#keyon 0 0 60 128 128
+$
+The entire room began to shudder
+violently
+　
+#gakuend
+#g_fo
+#pic ON1980.BS
+#g_fi
+#gakusta
+$
+She backed away toward the wall
+　
+#gakuend
+#g_fo
+#pic ON1985.BS
+#g_fi
+#gakusta
+#keyon 0 1 62 100 100
+$
+Just then, cracks shot through the
+plaster wall, and it crumbled apart 
+in chunks
+She let out a shriek.
+　
+#gakuend
+#g_fo
+#pic ON1990.BS
+#g_fi
+$
+Plastered inside the walls were 
+numerous sets of bleached bones
+No... this house had devoured them.
+After all, this place was inside the
+old woman
+At our feet, bleached bones 
+collapsed with a dry clatter.
+　
+$
+Putting an arm around her shoulders 
+as she trembled in terror, I spoke
+to her gently
+"There's nothing to be afraid of. 
+It'll be over soon.
+"Over? What will?
+　
+$
+"I remembered. Why I'm here. Just as
+that person said, I belonged to that
+person from the very beginning.
+　
+#g_fo
+#pic ON2020.BS
+#g_fi
+$
+"What are you talking about?"
+"That person made me.
+A look of sheer bewilderment crossed
+her face.
+"Snap out of it! You've lost your 
+mind!
+　
+#g_fo
+#pic ON1960.BS
+#g_fi
+$
+"No. I've finally come back to my 
+senses. Until now, I had just 
+forgotten
+I've been here from the very
+beginning."
+　
+$
+"But you moved here, didn't you..."
+"Did you ever check? Whether I was
+really in the dormitory, or what
+became of my allowance from home? 
+Those were all false memories."
+　
+$
+"So... that thing was trying to make
+you remember?
+"That's right."
+I nodded.
+　
+#g_fo
+#pic ON2055.BS
+#g_fi
+$
+"So that I would fulfill my role.
+　
+$
+"...Your role?"
+"That person has lived for a very,
+very long time. Longer than you 
+could ever imagine.
+I said.
+　
+$
+"Because of that, that person gained
+uncanny powers too. Yet the flesh 
+still ages.
+To keep living, it's necessary to 
+devour people. These bleached 
+bones..."
+　
+#g_fo
+#pic ON1990.BS
+#g_fi
+$
+"Are the prey that person devoured.
+"Why did things end up like this? 
+What does that person even want,
+living for so long?
+"I don't know either. I just fulfill
+my role."
+　
+#g_fo
+#pic ON2110.BS
+#g_fi
+$
+"No! At the very least, right now 
+you're a living human being. I won't
+let that thing have you!"
+"...You've got it wrong."
+　
+$
+"Huh?
+A dubious look came over her face
+"My role isn't to become prey. It's 
+to gather the prey.
+She seemed to finally realize
+"No way..."
+　
+#keyoff 0 0 60
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2055.BS
+#seqrev studioA 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#sevabon \ON\SND\12015.VAB;1
+#keyon 0 1 62 100 100
+#g_fi
+$
+"The requirements for the prey are
+quite particular.
+I smiled without a word
+　
+$
+"It has to be someone full of life--
+a girl who'd fall for someone like
+me, the kind who'd come throwing
+herself right in on her own. That's 
+why I became a misogynist, you see. 
+So just anyone wouldn't get caught.
+　
+#g_fo
+#pic ON2150.BS
+#g_fi
+$
+She tried to bolt out of the house.
+　
+#g_fo
+#pic ON2155.BS
+#g_fi
+$
+But before she could get the lock 
+open, I caught hold of her.
+　
+#g_fo
+#pic ON2055.BS
+#g_fi
+$
+"It's true, I'm a living human... or
+rather, I was."
+As she shrank back in my arms, I
+spoke to her gently
+　
+$
+"That's why, unconsciously dreading 
+what would happen, I tried to push
+girls away and force myself to hate 
+them. Even when I got drunk and told
+you to 'go home,' that must have
+been the living human me slipping 
+out."
+　
+$
+"But that me isn't here anymore.
+You'll be mine, won't you? I like 
+you too, you know. You're the finest
+prey of all."
+　
+#keyoff 0 1 62
+#seq_fo 2
+#seqclose
+#keyon 0 1 62 100 100
+#g_fo
+#pic ON2185.BS
+#g_fi
+$
+She shook her head desperately.
+　
+#g_fo
+#pic ON2190.BS
+#keyoff 0 1 62
+#seqrev studioA 5
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#keyon 0 1 62 100 100
+#g_fi
+#key1 0 2 64 128 128
+$
+Behind her, a dark, red light shone 
+from the hole in the wall
+%1From within it flowed a lukewarm
+draft, like a living breath
+It was that person's mouth.
+　
+#keyoff 0 2 64
+#g_fo
+#pic ON2200.BS
+#g_fi
+$
+Holding her tight as she stood
+frozen, I slowly pushed her toward
+it, inch by inch.
+And then...
+　
+#keyoff 0 1 62
+#seq_fo 2
+#seqclose
+#keyon 0 1 62 100 100
+#g_fo
+#pic ON2205.BS
+#g_fi
+#key1 0 3 66 128 128
+$
+"Goodbye.
+%1Smiling, I shoved her in.
+　
+#keyoff 0 3 66
+#g_fo
+#pic ON2210.BS
+#g_fi
+#keyon 0 2 76 128 128
+$
+A look of disbelief still frozen on 
+her face, she vanished into the 
+hole.
+　
+#keyoff 0 2 76
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The mouth closed.
+　
+#seq_fo 5
+#seqclose
+#g_fo
+#pic ON1960.BS
+#g_fi
+#gakugaku 90
+#ov_lap ON1965.BS
+$
+The house trembled as if in delight,
+then gradually grew still
+A deep sense of satisfaction washed 
+over me
+For I had finally fulfilled my role
+　
+#g_fo
+#pic ON2230.BS
+#g_fi
+$
+I went to the kitchen, laid out my
+futon, and drifted into a peaceful
+sleep
+Nowhere felt as calming as the
+kitchen
+This was the place where I was born
+To that person, I was just another
+tool, no different from a kitchen 
+knife
+　
+#ov_lap WHITE.BS 80
+#ov_lap ON2240.BS 80
+#sevabon \ON\SND\11010.VAB;1
+#keyon 0 0 60 128 128
+$
+...Morning came
+　
+#keyoff 0 0 60
+#seqrev studioA 5
+#vabon \ON\SND\ON010
+#seqon \ON\SND\ON010.SEQ;1
+#keyon 0 0 60 128 128
+$
+I woke up
+I slept deeply last night, I
+thought
+Somehow, it felt like I hadn't been 
+able to sleep for a very long time.
+Had something happened?
+　
+$
+I couldn't quite remember, yet it 
+seemed I had gone a long time 
+without sleep
+For the first time in ages, I felt
+completely refreshed.
+I felt like I'd had a pleasant
+dream
+　
+#g_fo
+#pic ON2055.BS
+#g_fi
+$
+The kitchen really was nice and 
+cool.
+It was the perfect spot to sleep.
+Though perhaps because I'd been 
+exhausted, I had fallen asleep still
+in my everyday clothes.
+　
+$
+I was sweating from the heat.
+As I went to change, I suddenly 
+noticed something
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic ON2280.BS
+#g_fi
+$
+A single strand of hair was tangled 
+around my palm.
+It was too long to be mine.
+Where could I have picked it up
+Oh well, it didn't matter
+Without giving it a second thought, 
+I brushed it off.
+　
+#g_fo
+#pic ON2290.BS
+#g_fi
+$
+When I stepped outside, the summer
+morning was once again crystal clear
+and bright.
+And when I turned around...
+　
+#g_fo
+#pic ON2300.BS
+#g_fi
+$
+My boarding house gleams bright and 
+clean today as well
+Pristine white walls, looking as
+though it had just been built
+What a lovely house, I thought to 
+myself once again
+　
+#g_fo
+#pic ON2310.BS
+#g_fi
+$
+In front of the main house, the 
+landlady was sweeping the yard.
+"Good morning."
+When I greeted her, she turned a
+youthful smile my way
+　
+$
+"Off to university already?
+"Yes. I have a morning class.
+"I see. Have a good day
+By the way--"
+　
+#g_fo
+#pic ON0300.BS
+#g_fi
+$
+The landlady asked.
+"Don't you have a girlfriend?
+"No. Not yet. I've just never been
+very good around girls...
+　
+$
+"Oh my. Whatever are you talking
+about?"
+The landlady laughed.
+"Once you get a girlfriend, bring 
+her by.
+Young girls are always more than
+welcome here.
+"Sure. One of these days.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON0340.BS
+#seqrev studioA 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fi
+$
+Walking down the road to the
+university, I found myself wanting a
+girlfriend sooner rather than later
+　
+$
+I wanted to make the landlady happy
+I was sure she would be delighted
+I didn't know why, yet I felt oddly 
+certain of it
+It felt as though it were something 
+I had to do for her
+　
+$
+It seemed my aversion to women had
+been cured.
+　
+#g_fo
+#pic ONNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 5
+#seqclose
+#pic ONEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+#2
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioA 5
+#vabon \ON\SND\SE\KK013
+#seqon \ON\SND\SE\KK013.SEQ;1
+#sevabon \ON\SND\03010.VAB;1
+#pic ON0340.BS
+#g_fi
+#keyon 0 6 71 128 128
+$start
+Still, I didn't go to see a doctor.
+I've hated doctors for as long as I 
+can remember.
+I especially can't stand getting
+injections.
+　
+$
+I'm probably just still unsettled 
+because I haven't gotten used to the
+new house yet
+That's why I keep having that 
+nightmare
+Sooner or later, it's bound to stop
+Or so I told myself
+And so, I did nothing
+　
+#keyoff 0 6 71
+#g_fo
+#pic ON2400.BS
+#g_fi
+$
+Yet the same nightmare kept coming
+back.
+Little by little, exhaustion wore me
+down, until going to the university 
+--or doing anything at all--became
+too much of a bother.
+Dazed and terrified of the
+nightmares, I shut myself inside the
+house
+　
+#g_fo
+#pic ON0770.BS
+#g_fi
+#keyon 0 5 69 128 128
+$
+One day, there was a knock at the 
+door.
+　
+#keyoff 0 5 69
+#g_fo
+#pic ON2415.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+When I opened it, the landlady and
+my girlfriend were standing there 
+with worried looks on their faces
+"You haven't stepped out of the 
+house for days, so we came to check 
+on you.
+　
+#keyoff 0 4 67
+$
+"You haven't been showing up to 
+university either. What's wrong?"
+As the two of them spoke over each
+other, their faces...
+　
+$
+To me, they began to look like the
+old woman from my nightmares.
+　
+#sevabclose
+#g_fo
+#pic ON2435.BS
+#g_fi
+$
+"Damn it...
+So she's crept into the waking world
+now, too.
+I've had enough
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2440.BS
+#sevabon \ON\SND\12020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+I bolted into the kitchen and 
+snatched up a kitchen knife
+　
+#keyoff 0 0 60
+#g_fo
+#pic ON2450.BS
+#g_fi
+#keyon 0 1 62 128 128
+#key2 0 2 64 128 128
+$
+I plunged the knife into the stunned
+landlady's chest.
+%2My girlfriend let out a scream and
+fled.
+　
+#keyon 0 4 60 128 128
+#keyoff 0 2 64
+#keyoff 0 1 62
+#g_fo
+#pic ON2460.BS
+#keyoff 0 4 60
+#seqrev studioA 5
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#g_fi
+$
+Looking down at the fallen landlady,
+I laughed
+"I did it. I finally put an end to
+her."
+　
+#keyon 0 3 65 128 128
+$
+As I went on laughing, the distant
+wail of an ambulance siren began to 
+reach my ears
+　
+#keyoff 0 3 65
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END01.STR;1 150
+#end
+#3
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2480.BS
+#seqrev studioA 5
+#vabon \ON\SND\ON010
+#seqon \ON\SND\ON010.SEQ;1
+#g_fi
+$start
+I went to the general hospital.
+I figured if I was going to get 
+examined, a larger facility would be
+better.
+　
+$
+After I described my symptoms at the
+reception desk, I was referred to 
+the neurology department.
+After testing my brainwaves, the
+doctor told me:
+　
+#g_fo
+#pic ON2500.BS
+#g_fi
+$
+"We've been seeing more cases like
+this lately. Stress keeps you from
+sleeping deeply, and that's what
+causes it. Let's try a new sleeping 
+medication. It'll put a stop to 
+those strange dreams.
+　
+#g_fo
+#pic ON0130.BS
+#g_fi
+$
+I took the sleeping medication I was
+given and kept up with the doses.
+The effect was remarkable
+Without any nightmares, I could 
+finally sleep soundly through the 
+night
+However..
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2520.BS
+#seqrev studioA 5
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#g_fi
+$
+Late one night, I went into the 
+kitchen and found the old woman 
+sitting right there
+The presence from my nightmares had 
+begun appearing before me even while
+I was awake
+Even the doctor could only tilt his 
+head in bewilderment.
+　
+$
+He suggested it might be a side 
+effect of the sleeping medication,
+though apparently it would take a 
+long time to know for sure.
+　
+#g_fo
+#pic ON2530.BS
+#g_fi
+$
+Taking the plunge, I moved out into 
+an ordinary apartment, yet the old
+woman kept appearing there as well.
+Day and night
+　
+#g_fo
+#pic ON2540.BS
+#g_fi
+$
+For now, the old woman hasn't done
+anything to me.
+She just sits there
+Still, she shows no sign of 
+vanishing
+　
+$
+Helpless to do anything about it, I 
+now live alongside the old woman.
+Trying to convince myself she's only
+a delusion.
+Living in dread that she might
+strike at any moment.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END06.STR;1 150
+#end
+#5
+#g_fo
+#seqrev studioA 5
+#vabon \ON\SND\ON009
+#seqon \ON\SND\ON009.SEQ;1
+#pic ON2560.BS
+#g_fi
+$start
+I took the sleeping medication.
+Going to the hospital was worth it
+after all. That night, I didn't have
+any strange dreams and slept deeply
+I breathed a sigh of relief
+My physical condition improved, too
+　
+#g_fo
+#pic ON0010.BS
+#g_fi
+$
+Yet whenever I carelessly ran out of
+the sleeping medication, that 
+nightmare would return and leave me 
+exhausted
+　
+#g_fo
+#pic ON0560.BS
+#g_fi
+$
+I kept going back to the hospital
+Without a word, the doctor continued
+prescribing the sleeping medication 
+for me.
+　
+$
+However..
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2590.BS
+#seqrev studioC 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fi
+$
+Gradually, the sleeping medication
+stopped working
+I asked him to increase the dosage.
+Before long, I grew too anxious to
+sleep without the sleeping
+medication.
+And then one day...
+　
+#g_fo
+#pic ON2600.BS
+#g_fi
+$
+I heard that the doctor had been
+arrested.
+Apparently, that sleeping medication
+was a kind of highly addictive
+narcotic.
+But by the time I found out, it was 
+already too late--without the 
+sleeping medication, I had even 
+begun suffering withdrawal symptoms
+　
+#g_fo
+#pic ON2610.BS
+#g_fi
+$
+Now, I am in a narcotics treatment
+facility.
+I have no idea when I will be 
+discharged.
+I continue to endure severe 
+withdrawal symptoms and the agony of
+sleeplessness, day after day.
+　
+$
+This too must surely be the curse of
+that old woman from my nightmares..
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END05.STR;1 75
+#end
+#6
+#g_fo
+#pic ON0130.BS
+#seqrev studioA 5
+#vabon \ON\SND\ON009
+#seqon \ON\SND\ON009.SEQ;1
+#g_fi
+$start
+I thought back over everything that 
+had happened today.
+Going to see the doctor was the 
+right decision, I think
+My mind felt clear.
+Since it was thanks to her advice,
+perhaps I shouldn't detest her quite
+so much
+　
+$
+Tomorrow, when I see her at the 
+university, I'll thank her.
+As I was thinking that...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON0770.BS
+#sevabon \ON\SND\03010.VAB;1
+#g_fi
+#keyon 0 5 69 128 128
+$
+There was a knock at the door
+　
+#keyoff 0 5 69
+#sevabclose
+#g_fo
+#pic ON2655.BS
+#seqrev room 5
+#vabon \ON\ON006
+#seqon \ON\ON006.SEQ;1
+#sevabon \ON\SND\06020.VAB;1
+#g_fi
+#keyon 0 5 69 128 128
+$
+When I opened it, there she stood
+In her hands, she was carrying
+grocery bags from the supermarket 
+and a large bag
+　
+#keyoff 0 5 69
+#sevabclose
+#g_fo
+#pic ON1600.BS
+#g_fi
+$
+"...What's going on?"
+"Never mind that, just let me in.
+Paying no attention to me standing
+there dumbfounded, she walked right 
+into the house.
+　
+#g_fo
+#pic ON1050.BS
+#g_fi
+$
+"I've been thinking, you know--I
+think the reason you can't sleep is 
+because of your irregular lifestyle.
+If you eat proper meals and get some
+exercise, you'll be able to sleep
+I'll look after you."
+　
+$
+I tried to tell her it was a bother,
+yet overwhelmed by her forcefulness,
+I could not bring myself to refuse
+in the end.
+　
+#g_fo
+#pic ON0850.BS
+#g_fi
+$
+She cooked three meals a day for me 
+and made me exercise.
+She even forced me to quit smoking.
+　
+#g_fo
+#pic ON2695.BS
+#g_fi
+$
+Certainly, my health improved
+I stopped having that nightmare,
+too
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2700.BS
+#seqrev room 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fi
+$
+Yet she meddled in every single tiny
+detail of my daily life
+And no matter what, I could not defy
+her
+　
+$
+I had been freed from the old woman 
+of my nightmares, only to fall under
+her complete control instead.
+　
+$
+At this rate, I don't even know why 
+I left the dormitory. All I wanted
+was to be alone..
+That's why I hate women
+　
+#g_fo
+#pic ON2730.BS
+#g_fi
+$
+She is still here in the house.
+All I ever think about is how to get
+her to leave.
+　
+$
+Yet I also wonder if, at this rate, 
+I might never be able to stand up to
+her for the rest of my life
+My life is a bleak gray..
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END16.STR;1 28
+#end
+#8
+#g_fo
+#pic ON0560.BS
+#seqrev room 6
+#vabon \ON\SND\SE\RN004
+#seqon \ON\SND\SE\RN004.SEQ;1
+#g_fi
+$start
+It has to be a delusion
+I'll go to a doctor
+I waited for the hospital to open 
+and rushed straight inside.
+　
+#g_fo
+#pic ON2500.BS
+#g_fi
+$
+Listening as I described how
+terrible the nightmares were, the 
+doctor spoke calmly
+"You certainly seem exhausted.
+Looking at your blood test results, 
+your liver is in pretty bad shape.
+It's stress-induced acute hepatitis.
+You'd better be admitted right
+away.
+　
+$
+All I could do was nod.
+At this rate, I felt like I might 
+drop dead from exhaustion
+　
+#g_fo
+#pic ON2610.BS
+#g_fi
+$
+My hospital stay dragged on for a 
+long time
+Amid the monotonous routine, the
+nightmares gradually faded away
+So it really had just been caused by
+physical exhaustion after all... I
+convinced myself.
+However, one day...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2790.BS
+#g_fi
+$
+When I saw the face of the nurse who
+came on rounds, I let out a shriek.
+　
+#g_fo
+#seqrev studioB 4
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#pic ON2795.BS
+#g_fi
+$
+Her face was that of the old woman.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+In that instant, something inside me
+snapped
+I went berserk and was pinned down
+by the male nurses.
+　
+#g_fo
+#pic ON2810.BS
+#g_fi
+$
+Now, I am kept isolated in a
+different hospital.
+Yet I feel wonderfully happy.
+The nurses who make the rounds are
+all men
+And nobody from the outside ever
+sets foot in this room where I am 
+completely alone.
+　
+$
+I never have to worry about a woman 
+coming near me ever again
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END19.STR;1 77
+#end
+#9
+#seqrev room 6
+#vabon \ON\SND\SE\RN004
+#seqon \ON\SND\SE\RN004.SEQ;1
+$start
+If it has come to this, there's 
+nothing left to do but get an 
+exorcism.
+　
+#g_fo
+#pic ON0490.BS
+#g_fi
+$
+I asked her to track down a spirit
+medium for me
+As it happened, a friend of hers
+knew a medium with strong spiritual 
+power
+I asked for their help and arranged 
+a visit
+　
+$
+She lent me the money for the fee
+I suppose I ought to be grateful to 
+her
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2860.BS
+#sevabon \ON\SND\02010.VAB;1
+#g_fi
+#keyon 0 2 64 128 128
+$
+On the appointed day, as I waited in
+front of the gate, a taxi pulled up
+　
+#keyoff 0 2 64
+#sevabclose
+#g_fo
+#seqrev studioB 4
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#pic ON2865.BS
+#g_fi
+$
+The person who stepped out was a man
+of around fifty
+Dressed in a suit, he looked like an
+ordinary office worker.
+　
+$
+"Thank you for coming."
+I gave a slight bow
+　
+#g_fo
+#pic ON2875.BS
+#g_fi
+$
+The spirit medium looked at the 
+gate.
+His gaze hardened
+"...This is the place."
+　
+$
+"The house is inside here."
+　
+#g_fo
+#pic ON2885.BS
+#g_fi
+$
+I spoke, yet the spirit medium did
+not seem to be listening.
+He stared fixedly at the gate, until
+at last he spoke.
+　
+#g_fo
+#pic ON2875.BS
+*#sevabon \ON\SND\11010.VAB;1
+#g_fi
+$
+"I do not wish to enter this house.
+The spirit medium said, his voice 
+trembling with fear
+"...There's something in there, 
+isn't there?"
+I asked timidly
+　
+#g_fo
+#pic ON2885.BS
+#g_fi
+$
+But the spirit medium only shook his
+head without answering.
+"There is nothing I can do about
+this. Please ask someone with 
+greater power."
+"No, you can't--!
+　
+#g_fo
+#pic ON2905.BS
+#g_fi
+*#keyon 0 1 62 128 128
+$
+I protested, but the spirit medium
+simply got into a taxi and left
+　
+*#keyoff 0 1 62
+*#sevabclose
+#g_fo
+#pic ON0010.BS
+#g_fi
+$
+There was nothing left to do but
+give up
+Yet I didn't have the money to move
+Tormented by nightmares, I kept 
+living at the boarding house.
+And then, one night..
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2920.BS
+#seqrev studioA 5
+#vabon \ON\SND\SE\ON012
+#seqon \ON\SND\SE\ON012.SEQ;1
+#sevabon \ON\SND\12025.VAB;1
+#g_fi
+$
+In my nightmare, the old woman drew 
+close, peered into my face, and 
+spoke
+"I warned you so many times, yet you
+never remembered. Poor thing. 
+Goodbye."
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+"Huh?" The instant the thought
+crossed my mind, a heavy crash
+jolted me awake
+　
+#g_fo
+#pic ON2935.BS
+#g_fi
+#gakusta
+$
+The old house was collapsing, its 
+pillars and ceiling bearing down on 
+top of me
+　
+$
+It felt just like sleep paralysis
+Only far heavier, steadily crushing 
+my body
+So this was what it meant..
+By the time I realized it, it was 
+already too late, and my
+consciousness began to fade..
+　
+#keyoff 0 0 60
+#sevabclose
+#gakuend
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END07.STR;1 135
+#end
+#11
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON1900.BS
+#seqrev studioC 5
+#vabon \ON\SND\SE\KT009
+#seqon \ON\SND\SE\KT009.SEQ;1
+#g_fi
+$start
+No.
+There's only one thing to do--run
+At this rate, the old woman will
+haunt me to death
+　
+#g_fo
+#pic ON1940.BS
+#g_fi
+$
+"Let's get out of here.
+"But what if she comes after us 
+again...?
+"Then we'll run, as far as we have
+to. As long as I'm with you, I know 
+we can do it.
+She looked at my face for a moment, 
+then nodded
+　
+$
+"All right. Let's run."
+Steeling ourselves, we started to 
+run for the door.
+But at that very moment..
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON2990.BS
+#seqrev studioC 5
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#sevabon \ON\SND\08030.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+A sickly warm wind blew from behind 
+us.
+I spun around and let out a gasp.
+A gaping hole had opened up in the
+wall.
+Inside, it glistened dark red, just 
+like a human mouth.
+The wind was its breath
+　
+$
+The house had opened its mouth, 
+trying to swallow us whole.
+　
+#g_fo
+#pic ON3010.BS
+#g_fi
+$
+The wind shifted direction and grew 
+fierce.
+We were nearly sucked inside.
+"What do we do... Wait, I know!
+Fighting the pull with all my 
+strength, I made it to the kitchen, 
+grabbed a kitchen knife, and hurled 
+it straight into the mouth.
+　
+#g_fo
+#pic ON3020.BS
+#g_fi
+#gakusta
+#keyon 0 2 64 128 128
+$
+With an ear-splitting shriek, the 
+house shook violently, and the front
+door...
+　
+#keyoff 0 0 60
+#g_fo
+#pic ON3025.BS
+#g_fi
+#key1 0 1 62 128 128
+#key2 0 3 65 128 128
+$
+%1...flew open with a bang!
+%2Without wasting a second, we bolted 
+outside
+　
+#gakuend
+#keyoff 0 1 62
+#seq_fo 2
+#g_fo
+#pic ON3030.BS
+#g_fi
+$
+Looking back, both the boarding 
+house and the main house crumbled 
+before our eyes..
+　
+#keyoff 0 3 65
+#keyoff 0 2 64
+#sevabclose
+#seqclose
+#g_fo
+#pic ON0230.BS
+#seqrev studioC 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+#g_fi
+$
+...and before long, vanished
+completely.
+She and I stood rooted to the spot
+in shock.
+　
+#g_fo
+#pic ON3040.BS
+#g_fi
+$
+After a moment, I murmured,
+"...It's over, isn't it?"
+"Yes, it is."
+I wouldn't have any more nightmares
+Along with the house, the old woman 
+had perished.
+　
+$
+"Still,
+I said, letting out a sigh of 
+relief.
+"Now I've got nowhere to stay."
+"Well then--do you want to come to
+my place?
+I flinched and looked at her face
+　
+#g_fo
+#pic ON3060.BS
+#g_fi
+$
+She didn't seem to have any ulterior
+motive.
+No--in all likelihood, she really 
+didn't.
+Yet in my current state, I couldn't 
+take her words at face value.
+It felt as though this time, she was
+the one trying to trap me
+　
+#g_fo
+#pic ON3040.BS
+#g_fi
+$
+"Thanks for the offer, but I'll 
+pass.
+I said, avoiding her eyes
+　
+#g_fo
+#pic ON3080.BS
+#g_fi
+$
+I was afraid to see what expression 
+would cross her face.
+I was truly, genuinely terrified.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END12.STR;1 80
+#end
+#12
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON1900.BS
+#seqrev studioA 5
+#vabon \ON\SND\SE\KY004
+#seqon \ON\SND\SE\KY004.SEQ;1
+#g_fi
+$start
+I knew I had to protect her
+She had told me she loved me.
+Knowing that filled me with 
+happiness
+For her sake, I had to fight.
+　
+#g_fo
+#pic ON2150.BS
+#sevabon \ON\SND\12020.VAB;1
+#g_fi
+#key1 0 4 64 128 128
+$
+"Let's get out! We have to get out
+of here!"
+%1Wrapping an arm around her to 
+support her, I bolted for the 
+entrance.
+　
+#keyoff 0 4 64
+#g_fo
+#sevabclose
+#pic ON3110.BS
+#sevabon \ON\SND\12025.VAB;1
+#g_fi
+#keyon 0 1 71 128 128
+$
+But no matter how hard I tried, the 
+key wouldn't turn
+As I rattled it frantically, she let
+out a scream right beside my ear.
+　
+#g_fo
+#pic ON3120.BS
+#g_fi
+#keyon 0 2 72 128 128
+$
+I turned around to see the old
+woman's face stretched across the 
+entire room, her mouth gaping wide.
+She was about to swallow us whole
+　
+#keyoff 0 2 72
+#g_fo
+#pic ON3110.BS
+#g_fi
+$
+No matter what I did, the door
+wouldn't open
+I had no choice but to resign myself
+to our fate
+　
+#keyoff 0 1 71
+#seq_fo 2
+#seqclose
+#g_fo
+#pic ON1940.BS
+#g_fi
+$
+"I'm sorry. Because of me--
+"No, it's okay.
+Pale as she was, she gave me a
+smile
+　
+#seqrev studioA 5
+#vabon \ON\SND\SE\ON011
+#seqon \ON\SND\SE\ON011.SEQ;1
+$
+"I'm just glad you know how I feel.
+Ah, and I had only just realized
+that I loved her too-- 
+　
+#g_fo
+#pic ON3150.BS
+#g_fi
+#keyon 0 3 74 128 128
+$
+Grateful only that our feelings had 
+finally reached each other at the 
+very end, we held each other tight
+and were swallowed by the old woman
+Into eternal darkness..
+　
+#keyoff 0 3 74
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END27.STR;1 118
+#end
+

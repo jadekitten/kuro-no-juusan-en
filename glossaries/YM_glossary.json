@@ -1,0 +1,161 @@
+{
+  "glossary": [
+    {
+      "en": "I (Yamahashi)",
+      "jp": "俺 (山橋)",
+      "note": "First-person protagonist; shares the surname Yamahashi with his younger sister Miho, while his given name is unstated in the excerpts."
+    },
+    {
+      "en": "Takeda",
+      "jp": "武田",
+      "note": "False surname (alias) used by the protagonist when asked his name by Kajino."
+    },
+    {
+      "en": "Miho Yamahashi (Miho)",
+      "jp": "山橋美帆 (美帆)",
+      "note": "Protagonist's younger sister whose apparent suicide two weeks earlier drives his quest for vengeance."
+    },
+    {
+      "en": "Kajino",
+      "jp": "梶野",
+      "note": "Male bus survivor who asks the protagonist's name, questions Rie Sasaki, and urges the survivors to flee."
+    },
+    {
+      "en": "Rie Sasaki (Sasaki / Rie)",
+      "jp": "佐々木理絵 (佐々木 / 理絵)",
+      "note": "Female bus survivor who pleads for no one to be put in danger, tries to run back to Kizawa, and is linked to a child with him."
+    },
+    {
+      "en": "Murata",
+      "jp": "村田",
+      "note": "Male survivor who ignores Rie's plea and climbs the rocks."
+    },
+    {
+      "en": "Kizawa",
+      "jp": "木沢",
+      "note": "Male passenger whom Rie tries to run back to; named as the father of her child."
+    },
+    {
+      "en": "Kawamae",
+      "jp": "川前",
+      "note": "Male survivor who stops the protagonist from jumping down, reveals Miho's final phone call, and can be kicked into the valley in a choice branch."
+    },
+    {
+      "en": "The Driver",
+      "jp": "運転手",
+      "note": "Unnamed bus driver featured during the cliffside crash sequence."
+    },
+    {
+      "en": "\"It\"",
+      "jp": "《奴》",
+      "note": "Monstrous four-legged creature covered in black fur that tracks survivors by scent, is blinded by a knife in its eye, and kills with long fangs."
+    },
+    {
+      "en": "The Bus",
+      "jp": "バス",
+      "note": "Primary initial setting traveling through the snowy night before crashing over the guardrail and later catching fire."
+    },
+    {
+      "en": "Guardrail",
+      "jp": "ガードレール",
+      "note": "Broken roadside barrier scraping against the bus at the edge of the cliff."
+    },
+    {
+      "en": "The Cliff",
+      "jp": "断崖 (崖)",
+      "note": "Sheer precipice beyond the broken guardrail over which the bus hangs and plunges."
+    },
+    {
+      "en": "The Void",
+      "jp": "虚空",
+      "note": "Recurring term for the empty abyss beyond the cliff edge."
+    },
+    {
+      "en": "The Forest",
+      "jp": "森",
+      "note": "Dark woods down the left slope, entered via a dark opening, where survivors flee from \"It.\""
+    },
+    {
+      "en": "The Valley",
+      "jp": "谷",
+      "note": "Deep ravine behind the characters into which Kawamae is thrown in a choice branch."
+    },
+    {
+      "en": "Apartment Building (Balcony / Parking Lot)",
+      "jp": "マンション (ベランダ / 駐車場)",
+      "note": "Site of Miho's fatal jump from her eighth-floor balcony onto the snow-covered asphalt parking lot."
+    },
+    {
+      "en": "Snow in Darkness",
+      "jp": "闇に舞う雪は",
+      "note": "Story title, echoed by the opening motif of pale snow drifting through cold darkness."
+    },
+    {
+      "en": "Vengeance",
+      "jp": "復讐",
+      "note": "The protagonist's motive for targeting someone aboard the bus."
+    },
+    {
+      "en": "Suicide",
+      "jp": "自殺",
+      "note": "Official police ruling on Miho's death."
+    },
+    {
+      "en": "Suicide Note",
+      "jp": "遺書",
+      "note": "Folded single sheet of stationery left atop packed boxes in Miho's room."
+    },
+    {
+      "en": "Snow",
+      "jp": "雪",
+      "note": "Recurring atmospheric motif: glowing blue-white in darkness, soaking up Miho's blood, and reflecting orange flames from the burning bus."
+    },
+    {
+      "en": "Blood",
+      "jp": "血",
+      "note": "Recurring horror motif appearing in the snow, on faces, with the flying severed head, and in the omen of the blood-red moon."
+    },
+    {
+      "en": "The Moon",
+      "jp": "月",
+      "note": "Recurring ominous symbol, half-hidden in clouds, expected to turn blood-red before everyone is killed."
+    },
+    {
+      "en": "Rockfall",
+      "jp": "落石 (落石群)",
+      "note": "Deadly falling boulders blocking escape paths and crushing the protagonist."
+    },
+    {
+      "en": "Severed Head",
+      "jp": "生首",
+      "note": "Decapitated head flying through the air while spraying blood."
+    },
+    {
+      "en": "Roar",
+      "jp": "咆哮",
+      "note": "Fierce bellowing roar of \"It\" echoing from behind the survivors."
+    },
+    {
+      "en": "Fangs",
+      "jp": "牙",
+      "note": "Long fangs of \"It\" driven deep into the protagonist's neck."
+    },
+    {
+      "en": "Blind",
+      "jp": "盲目",
+      "note": "State of \"It\" after a knife is stabbed into its eye, though it still captures the protagonist accurately."
+    },
+    {
+      "en": "\"Luck\"",
+      "jp": "《運》",
+      "note": "Stylized in guillemets to mark capricious fate in dodging the rockfall."
+    },
+    {
+      "en": "\"Child\"",
+      "jp": "《子供》",
+      "note": "Stylized in guillemets when referring to the child between Rie Sasaki and Kizawa."
+    }
+  ],
+  "narration_style": "First-person (\"ore\" / \"I\"), including all narrative prose and \"[CHOICE]\" prompts; no third-person narration appears in the excerpts.",
+  "synopsis": "Narrated in the first person (\"ore\" / \"I\"), the story is set on a snowy night aboard a bus that plunges over a cliffside guardrail, trapping its surviving passengers between deadly rockfalls, a dark forest, and a towering, four-legged monster referred to as \"It.\" The protagonist, a man sharing the surname Yamahashi who gives the false name Takeda, boards the bus seeking vengeance for the apparent suicide of his younger sister Miho two weeks earlier."
+}

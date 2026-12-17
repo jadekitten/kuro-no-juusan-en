@@ -1,0 +1,3851 @@
+#seqrev studioC 6
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#g_fo
+#pic KK0005.BS
+#g_fi
+#wait 120
+#g_fo
+#pic KK0010.BS
+#g_fi
+$start
+At the foot of Mt. Onikobe--written 
+with the characters for "Demon's
+Head" and read as "Onikobe"--lies a 
+wide basin.
+There lay a small village lined with
+farmhouses.
+...Onikobe Village.
+　
+#g_fo
+#pic KK0020.BS
+#g_fi
+$
+Grandpa Rokusuke lives alone in a 
+solitary house on the outskirts of
+the village
+He knows all sorts of fascinating 
+old tales, and whenever I go over to
+visit, he tells me a new one.
+　
+$
+On that day, with only one week left
+of the long summer vacation, I
+visited Grandpa Rokusuke's house
+together with Niwa.
+　
+#g_fo
+#pic KK0040.BS
+#g_fi
+$
+Niwa wasn't a boy from the village.
+From what I heard, he was only
+staying with relatives in the 
+village for the summer.
+He was about my age, and had a
+delicate, pretty face like a girl's
+　
+$
+The two of us had played together 
+every day for the past two weeks.
+The thought of having to say goodbye
+so soon made me sad, so as a special
+treat I decided to introduce Niwa to
+Grandpa Rokusuke...
+　
+#g_fo
+#pic KK0060.BS
+#sevabon \KK\SND\KKS010.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+"Is this Grandpa Rokusuke's house?"
+Niwa asked in a clear voice, just as
+pretty as his face.
+　
+#g_fo
+#pic KK0070.BS
+#g_fi
+$
+Grandpa Rokusuke's house was an old-
+fashioned thatched-roof place of a
+kind you rarely saw even in the 
+village anymore, and it even had a
+well in the yard.
+To a city kid like Niwa, it must
+have seemed quite a curiosity
+　
+#keyoff 0 0 60
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KK0080.BS
+#keyon 0 0 60 128 128
+#g_fi
+$
+As usual, Grandpa Rokusuke was out
+on the veranda, basking in the sun.
+When he noticed us peeking into the 
+yard over the hedge, he gave a wave 
+with the round fan in his right 
+hand.
+　
+$
+"Oh, it's you! Don't just stand 
+around out there--come on in.
+　
+#g_fo
+#pic KK0100.BS
+#g_fi
+$
+"And who's that with you? Can't say 
+I've seen his face before."
+Grandpa Rokusuke said to Niwa
+"I'm Shirao Niwa.
+Niwa replied.
+　
+$
+"Niwa... Shirao?"
+"Yes. It's Shirao, written with the 
+characters for 'good' and 
+'ambition.'
+Niwa looked a little shy as he
+explained
+"It's a strange name, isn't it?
+　
+#g_fo
+#pic KK0120.BS
+#g_fi
+$
+"Not at all, not at all
+Shirao, as in 'good ambition,' is 
+it?
+That's a fine name, if you ask me."
+　
+$
+Grandpa Rokusuke beamed warmly.
+　
+#g_fo
+#pic KK0135.BS
+#g_fi
+$
+"Niwa's visiting the village for
+summer vacation. We became friends!
+　
+$
+I chimed in from beside him
+　
+#g_fo
+#pic KK0145.BS
+#g_fi
+$
+Grandpa Rokusuke looked from one of 
+us to the other and narrowed his
+eyes.
+　
+$
+"Just what you'd expect from a city 
+boy--Niwa here has quite the fine 
+face.
+Please be good friends with this
+kid, won't you?
+For a boy his age, he spends so much
+time hanging around an old man's
+place that I was starting to worry
+he didn't have any friends.
+　
+#keyon 0 1 60 128 128
+$
+He gave my head a light tap with the
+fan in his right hand
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KK0165.BS
+#seqrev studioB 4
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#g_fi
+$
+At Grandpa Rokusuke's words, the
+corners of Niwa's mouth curved into 
+a faint smile
+Every now and then, Niwa's well-
+featured face would take on an
+indescribable expression like that.
+　
+$
+Mature beyond his years, almost as
+if he had seen through everything..
+It was an expression someone like me
+could never possibly imitate.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KK0180.BS
+#g_fi
+$
+Once he invited us inside and we'd
+chatted about nothing in particular 
+for a while, I brought up what I'd
+come for.
+"Grandpa Rokusuke, won't you tell us
+another story?"
+　
+$
+"What kind of story? I've already 
+told you just about all the ones I
+know.
+"Let's see... since it's summer, do 
+you have a scary one? I went to all 
+the trouble of bringing Niwa along, 
+so tell us your very best!"
+　
+#g_fo
+#pic KK0200.BS
+#g_fi
+$
+Smiling at my persistent begging, 
+Grandpa Rokusuke seemed to make up
+his mind and spoke.
+"Well then, shall I tell you one
+I've been keeping in reserve?
+　
+#seqrev studioC 6
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+$
+"Is it scary?
+"Oh, it's scary, alright. After all,
+it's a story that really happened."
+Grandpa Rokusuke answered, lowering 
+his voice just a touch.
+　
+#g_fo
+#pic KK0220.BS
+#g_fi
+$
+"Awesome!
+Somehow, a thrill of excitement ran 
+through me.
+Niwa's eyes were sparkling brightly 
+too
+　
+#g_fo
+#pic KK0200.BS
+#g_fi
+$
+Though Grandpa Rokusuke had looked a
+little hesitant even after offering,
+he seemed drawn in by our eagerness 
+and began to speak.
+　
+#seq_fo 2
+#seqclose
+#wipe8 KKBLACK.BS
+$
+"This happened back when I was still
+just a boy, about your age...
+　
+#g_fo
+#pic KK0250.BS
+#seqrev room 5
+#vabon \KK\KK001
+#seqon \KK\KK001.SEQ;1
+#sevabon \KK\SND\KKS010.VAB;1
+#g_fi
+$
+At the foot of Mt. Onikobe--written 
+with the characters for "Demon's
+Head" and read as "Onikobe"--lies a 
+wide basin.
+There lay a small village dotted
+with antiquated houses.
+...Onikobe Village.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0260.BS 20
+$
+Rokusuke lived with his parents in a
+solitary house on the outskirts of
+the village
+Rokusuke's father was the headman of
+Onikobe Village
+Not necessarily because of that,
+perhaps, Rokusuke's house was larger
+and stood out more than any other in
+the village
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0270.BS 20
+#keyon 0 2 60 128 128
+$
+One muggy midsummer night
+Waiting until his parents were fast 
+asleep, Rokusuke slipped quietly out
+of the house.
+Holding his breath so as not to make
+a sound, he crept toward the shed in
+the corner of the yard.
+　
+#keyoff 0 2 60
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0280.BS 20
+#keyon 0 3 60 128 128
+#keyon 0 2 60 80 80
+$
+In a dark corner of the shed, he had
+hidden away the axe his father used 
+for splitting firewood, along with a
+dusty old sleeping bag.
+Taking them in hand, Rokusuke 
+strained his ears
+　
+#keyoff 0 2 60
+#keyoff 0 3 60
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0290.BS 20
+#keyon 0 2 60 128 128
+$
+...Not a sound could be heard
+All clear
+Bathed in the pale glow of a full 
+moon, Rokusuke stole toward Mt. 
+Onikobe
+　
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0300.BS 20
+$
+Where the village houses gave out,
+at the mouth of the narrow trail
+leading up Mt. Onikobe, a lone
+wooden signpost stood
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0310.BS 20
+$
+Beware of wild boars.
+Children forbidden from climbing the
+mountain.
+　
+#ov_lap KKBLACK.BS 20
+#seqrev studioA 7
+#vabon \KK\SND\SE\KM008
+#seqon \KK\SND\SE\KM008.SEQ;1
+#ov_lap KKBLACK.BS 20
+$
+Beside the signpost stood three 
+shadowy figures
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0325.BS 20
+$
+...Shinnosuke, a full head taller 
+than Rokusuke, with a lanky, bean-
+sprout build.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0330.BS 20
+$
+...Santa, around the same height as 
+Rokusuke, but plump and round
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0340.BS 20
+$
+...Sakichi, shorter even than 
+Rokusuke.
+All three were Rokusuke's friends
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0350.BS 20
+$
+"Rokusuke, you're late!
+Though kept low, Santa's carrying 
+voice cut clearly through the night 
+air
+　
+$
+All three of his friends had
+sleeping bags just like Rokusuke's
+tucked under their arms
+Rokusuke was the only one carrying
+an axe.
+　
+$
+"My old man took forever to fall
+asleep...
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0325.BS 20
+$
+"Well, never mind that.
+Shinnosuke's sharp voice cut off
+Rokusuke's excuse
+　
+$
+"All right then, let's go. To the 
+Demon's Shrine...
+...
+At the tension in Shinnosuke's
+voice, the rest of them nodded with 
+stiff expressions
+　
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#seqrev studioB 4
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#sevabon \KK\SND\KKS020.VAB;1
+#ov_lap KK0290.BS 20
+#keyon 0 0 60 100 100
+$
+With Rokusuke leading the way, axe
+slung over his shoulder, the four 
+began climbing Mt. Onikobe.
+There was scarcely anything you 
+could call a path--only the faint 
+trace of an animal trail--but it was
+still better than nothing
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0400.BS 20
+$
+Blocked by the dense, overgrown 
+trees, even the light of the full 
+moon barely filtered through.
+Through the dim, uncertain gloom, 
+the four pressed onward in silence.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0410.BS 20
+$
+Before long, Sakichi, bringing up 
+the rear, "...Think any wild
+boars'll come out?"
+he murmured anxiously
+　
+$
+Shinnosuke answered without breaking
+stride.
+"What's the matter, Sakichi? If 
+you're scared, go home by yourself.
+His tone was mean-spirited.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0430.BS 20
+#keyon 0 1 60 100 100
+$
+Trampling through the weeds 
+blanketing the ground, the four kept
+walking relentlessly... with the
+"Demon's Shrine
+as their goal
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0410.BS 20
+$
+"Come on, Sakichi... If you're
+scared of wild boars... how're you
+gonna sleep at the Demon's Shrine?
+You know... Onido comes... out
+there."
+Plump and lacking stamina, Santa was
+already out of breath
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0450.BS 20
+$
+It was said that in the "Demon's
+Shrine" halfway up Mt. Onikobe, a 
+child-shaped monster called "Onido" 
+--the Demon Child--would appear..
+　
+$
+Not that any of them had actually 
+seen the shrine before.
+Even so, all four knew of its 
+existence from the stories the
+adults told
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0460.BS 20
+$
+"...At the Demon's Shrine, Onido
+comes out
+A scaaary Onido, you know."
+"...Rokusuke, you mustn't climb Mt. 
+Onikobe. That's no place for
+children to go.
+"...Do you want to get eaten by 
+Onido, Rokusuke?"
+　
+$
+Rokusuke recalled the adults' 
+intimidating warnings
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0480.BS 20
+$
+What would happen if his father ever
+found out about this?
+Would he be forced to kneel upright 
+on the bare floorboards again...?
+Rokusuke walked at the head of the
+group, mulling over such thoughts
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+#ov_lap KK0490.BS 20
+$
+Gradually, their eyes adjusted to 
+the darkness.
+The four of them pressed on in
+stubborn silence.
+That ragged, heavy breathing--was 
+that Santa?
+　
+$
+They walked, and walked, and
+walked...
+Just as Rokusuke's legs were
+beginning to ache, a shout rang out 
+from behind
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#seqrev studioA 7
+#vabon \KK\SND\SE\KM008
+#seqon \KK\SND\SE\KM008.SEQ;1
+#ov_lap KK0505.BS 20
+$
+"...Wait up!"
+It was Santa.
+　
+$
+"Hey... wait up, you guys! Waaait 
+for me...!"
+Santa had fallen quite a ways 
+behind.
+Wheezing heavily, he stumbled along 
+on unsteady feet, desperately trying
+to catch up with the others
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0520.BS 20
+$
+"Good grief, look at him.
+Tall Shinnosuke shrugged.
+Rokusuke and Sakichi let out short
+laughs as well.
+　
+#seq_fo 2
+#seqclose
+*0001
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0525.BS 20
+$
+Just then
+Santa, about ten meters behind them,
+cried out again
+"Hey... I hear something!
+　
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS010.VAB;1
+#ov_lap KK0530.BS 20
+#keyon 0 2 60 128 128
+$
+At Santa's words, Rokusuke and the
+others strained their ears.
+...They didn't hear a thing
+"I don't hear anything.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0540.BS 20
+$
+Rokusuke's voice was drowned out by 
+Santa's shriek.
+"S-Something's coming this way!
+　
+#ov_lap KKBLACK.BS 20
+$
+I still don't hear anything... Just 
+as Rokusuke was about to say so 
+again--
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0555.BS 20
+$
+"...You're right. I definitely hear 
+something."
+Shinnosuke furrowed his brow.
+　
+#keyoff 0 2 60
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#sevabon \KK\SND\KKS020.VAB;1
+#ov_lap KK0430.BS 20
+#keyon 0 2 60 60 60
+$
+Was it the wind
+An eerie rustling sweeping across 
+the sea of weeds...
+...
+　
+#keyoff 0 2 60
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0340.BS 20
+$
+"Could it be a wild boar...?"
+Sakichi muttered uneasily
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0575.BS 20
+$
+Without even realizing it, Rokusuke 
+tightened his grip on the handle of 
+his axe
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0530.BS 20
+#key1 0 2 60 90 90
+#key2 0 2 60 90 90
+$
+%1(Rustle, rustle... rustle,
+rustle...
+The wind? Was it really just the
+wind?
+%2(Rustle-rustle-rustle... rustle-
+rustle-rustle... rustle-rustle- 
+rustle...
+　
+#keyoff 0 2 60
+#keyoff 0 2 60
+#keyon 0 2 60 128 128
+$
+The sound was growing faster... and 
+closer!
+　
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0001
+#ov_lap KKBLACK.BS 20
+#vabon \KK\KK006
+#seqon \KK\KK006.SEQ;1
+#sevabon \KK\SND\KKS030.VAB;1
+#ov_lap KK0595.BS 20
+#keyon 0 0 60 128 128
+$
+"Run for it!"
+Santa shrieked, his voice on the
+verge of tears.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0600.BS 20
+$
+Along the animal trail hemmed in by 
+deepening darkness, the four boys 
+bolted as if startled into flight
+As Rokusuke and the others ran
+frantically, that eerie sound chased
+right after them!
+　
+#keyoff 0 0 60
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0610.BS 20
+#keyon 0 1 60 128 128
+$
+"...There it is!"
+Someone shouted
+Suddenly the trees opened up, and 
+pale, washed-out moonlight poured 
+down.
+In that small clearing stood a
+weathered wooden building
+　
+#keyoff 0 1 60
+#sevabclose
+$
+It was the "Demon's Shrine.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0625.BS 20
+#sevabon \KK\SND\KKS031.VAB;1
+#keyon 0 2 60 128 128
+$
+Just then, perhaps caught by a gust 
+of wind, the shrine's double doors
+suddenly swung open
+The shrine yawned wide open like a
+gaping maw... and inside lay utter
+darkness.
+　
+#keyoff 0 2 60
+#ov_lap KK0630.BS
+#key1 0 3 60 128 128
+$
+Still, they had nowhere else to go.
+Tumbling headlong into the shrine,
+the four slammed the doors shut from
+the inside.
+%1
+　
+#ov_lap KKBLACK.BS 20
+#keyoff 0 3 60
+#sevabclose
+$
+"There's a door bar!"
+　
+#sevabon \KK\SND\KKS032.VAB;1
+#key1 0 4 60 128 128
+$
+Letting out a cry of joy, Sakichi 
+slid the door bar home, the wood
+groaning and creaking
+%1
+　
+#keyoff 0 4 60
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0650.BS 20
+#keyon 0 5 60 128 128
+$
+There wasn't a single window inside 
+the Demon's Shrine.
+Darkness closed in around the four
+of them
+　
+#keyoff 0 5 60
+#sevabclose
+$
+He strained his ears to listen.
+All he could hear was the ragged
+breathing of his companions
+The "sound" that had chased the four
+of them was gone.
+　
+#ov_lap KKBLACK.BS 20
+$
+Nobody said a word.
+The air was taut enough to slice
+their skin.
+Any second now, would the door be 
+smashed to pieces... and "something"
+come bursting into the Demon's
+Shrine...
+　
+#ov_lap KKBLACK.BS 2
+#seqrev room 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#ov_lap KK0680.BS 20
+$
+"Something"... what could it be
+Darkness and terror enveloped the 
+four boys
+"What do you think that sound was?"
+Just as their eyes were finally 
+beginning to adjust to the dark..
+Sakichi, who had slumped down with
+his back against the door, spoke up 
+timidly
+　
+$
+"Maybe a wild boar.
+Rokusuke, sitting cross-legged with 
+his axe set down, answered in a 
+whisper
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0700.BS 20
+$
+"...What if it was Onido?
+Shinnosuke said it in a startlingly 
+sharp voice, then flashed a grin
+when he saw Rokusuke and Sakichi
+exchange an involuntary glance.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0710.BS 20
+$
+As for Santa, he was sprawled out 
+flat on the wooden floorboards, his 
+shoulders heaving as he caught his
+breath.
+"I can't move another inch... 
+Heading back sounds like too much 
+trouble anyway. Maybe I'll just move
+in and live right here.
+　
+$
+He tried to play it off as a joke,
+though Santa clearly looked worn
+out
+Honestly, forcing Santa to hike back
+down the mountain right now might 
+have been asking too much of him.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0700.BS 20
+$
+"...Onido will eat you alive, you 
+know.
+At Santa's remark, Shinnosuke put on
+that ominous voice again.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0650.BS 20
+$
+It might have worked on timid 
+Sakichi, but the threat was lost on 
+easygoing Santa
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0710.BS 20
+$
+"What are you talking about? That 
+stuff's all a bunch of made-up
+nonsense.
+He shot back without a second 
+thought
+　
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#seqrev studioA 7
+#vabon \KK\SND\SE\KM008
+#seqon \KK\SND\SE\KM008.SEQ;1
+#ov_lap KK0610.BS 20
+$
+A world without light
+A world without sound
+A world without adults.
+The boys were thoroughly enjoying 
+their little summer-night adventure
+　
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS010.VAB;1
+#ov_lap KK0525.BS 20
+#keyon 0 2 60 128 128
+$
+They had slipped out of their homes 
+in the dead of night and climbed the
+forbidden mountain.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0680.BS 20
+$
+And now, here they were, huddled
+face-to-face with their friends 
+inside the cramped, dark Demon's
+Shrine...
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0530.BS 20
+$
+The mountain at night was endlessly 
+quiet, as if the four of them were
+the only people left in the entire
+world
+...It sent a thrill down his spine.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0780.BS 20
+$
+Inside that secret Demon's Shrine 
+where no one could disturb them, the
+four boys talked to their hearts' 
+content
+One topic spilled out after another 
+without end
+　
+$
+They took turns telling stories
+Heroic tales of "bravely" standing
+up to teachers or nagging parents,
+talk about girls...
+(Some of it might have been made up,
+though.
+...And, saved for last, their best
+scary stories
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0800.BS 20
+$
+Before long, all four had crawled 
+into their sleeping bags and
+stretched out on the dusty floor of 
+the Demon's Shrine.
+A warm drowsiness, gentle as a
+slight fever, slowly wrapped around 
+Rokusuke and the others..
+　
+#ov_lap KK0810.BS 30
+$
+Bit by bit, the four of them sank 
+into the depths of sleep.
+　
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 1
+#ov_lap KKBLACK.BS 80
+#seqclose
+#sevabon \KK\SND\KKS040.VAB;1
+#ov_lap KK0820.BS 30
+#keyon 0 0 60 128 128
+$
+...Eventually, morning came
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0830.BS 20
+$
+A shriek shattered the still, crisp 
+early-morning air
+...That was Santa's voice
+What on earth could have happened
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0840.BS 20
+$
+He slowly forced open his heavy 
+eyelids
+From the dim light inside the 
+Demon's Shrine, Rokusuke could tell 
+morning had arrived
+Last night... right, he had meant to
+stay up all night
+Yet he had ended up falling asleep
+after all
+　
+$
+Rokusuke rustled his way out of his 
+sleeping bag.
+Right beside him, Shinnosuke was
+just sitting up too
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0860.BS 20
+$
+Rubbing his eyes, Rokusuke looked 
+around.
+Faint rays of morning sun were
+slipping through the cracks around
+the door.
+That was where the dim light was
+coming from
+　
+#keyoff 0 0 60
+#sevabclose
+$
+The moment they saw the "thing" 
+slumped against the door of the 
+Demon's Shrine in that faint
+light..
+Rokusuke and Shinnosuke almost
+simultaneously let out a scream loud
+enough to burst their lungs..
+　
+#ov_lap KKBLACK.BS 20
+#seqrev hall 6
+#vabon \KK\KK003
+#seqon \KK\KK003.SEQ;1
+#ov_lap KK0890.BS 20
+$
+It was Sakichi.
+Sakichi wasn't alive.
+He was dead... no
+To put it more accurately, he had 
+been murdered
+　
+$
+Sakichi's eyelids were pulled wide
+open, bulging eyes staring out from 
+beneath them.
+Thick, cloudy white drool dribbled
+from his gaping mouth
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0900.BS 20
+$
+Buried deep in his thin chest was 
+the axe Rokusuke had brought along, 
+with blood splattered everywhere
+around him.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0820.BS 20
+$
+It felt as though time itself had 
+frozen solid...
+As if bewitched by the dead boy,
+Rokusuke, Shinnosuke, and Santa 
+stood unable to tear their eyes from
+the horrific sight of their friend.
+　
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS040.VAB;1
+#ov_lap KK0920.BS 20
+#keyon 0 1 60 128 128
+$
+After a long moment, it was 
+Shinnosuke, as usual, who moved 
+first
+He walked over to Sakichi's corpse
+and tried to drag it aside.
+　
+#keyoff 0 1 60
+$
+Thin and lacking physical strength, 
+though, Shinnosuke found the limp 
+corpse too heavy to handle.
+Sakichi's body didn't budge an inch
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0940.BS 20
+#keyon 0 2 60 128 128
+$
+Seeing that, Santa stepped up next.
+With Santa's boasted strength behind
+it, the corpse shifted--slowly, but 
+surely.
+Santa carefully laid Sakichi down on
+the floor beside the door
+　
+#keyoff 0 2 60
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0950.BS 20
+$
+Only Rokusuke couldn't move
+Unable to look away from Sakichi
+lying there in that gruesome state, 
+Rokusuke forced out a trembling 
+voice
+　
+$
+"Is he... dead?
+Santa gave a silent nod
+　
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS050.VAB;1
+#keyon 0 0 60 128 128
+$
+All of a sudden, Shinnosuke sprang
+to his feet, unfastened the door
+bar, and shoved the door open
+　
+#keyoff 0 0 60
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0970.BS 20
+$
+Dazzling sunlight poured into the 
+Demon's Shrine alongside the fresh
+morning air, throwing Sakichi's 
+corpse into stark relief.
+"Aaaaaah!
+　
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0980.BS 20
+$
+A shriek tore from Shinnosuke's 
+lips.
+　
+#ov_lap KKBLACK.BS 20
+#seqrev hall 6
+#vabon \KK\KK006
+#seqon \KK\KK006.SEQ;1
+#sevabon \KK\SND\KKS050.VAB;1
+#ov_lap KK0985.BS 20
+#keyon 0 1 60 128 128
+$
+Bursting straight out of the Demon's
+Shrine, Shinnosuke bolted headlong
+down the animal trail
+　
+#keyoff 0 1 60
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0990.BS 20
+#keyon 0 2 60 128 128
+$
+Shinnosuke's lanky back shrank
+rapidly as he fled toward the foot
+of the mountain
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0995.BS 20
+$
+Rokusuke exchanged a look with
+Santa, then started running after 
+Shinnosuke.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1000.BS 20
+$
+...Onido.
+As Rokusuke sprinted down the 
+mountain path, gasping for air, that
+name flashed across his mind.
+Maybe Sakichi really had been killed
+by Onido...
+　
+#keyoff 0 2 60
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1010.BS 20
+$
+The peaceful chirping of mountain 
+birds, no different from any other
+morning, sounded strangely distant.
+It felt as though the two of them 
+alone had been severed from reality
+　
+$
+Morning mist blanketed the mountain,
+leaving the grass and trees damp
+with dew.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK0995.BS 20
+$
+Side by side, Rokusuke and Santa
+raced down the early-morning animal 
+trail
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1030.BS 20
+$
+...Why had Sakichi been killed?
+Sakichi, who had been so full of
+life just yesterday..
+Sakichi, a little timid as always,
+talking with them just like any 
+other day..
+Sakichi was dead!
+　
+$
+Whether because of the downhill 
+slope or because his mind was 
+consumed with thoughts of Sakichi,
+the trek to the foot of the mountain
+felt over in an instant to
+Rokusuke...
+　
+#seq_fo 2
+#seqclose
+#wipe10 KK0240.BS
+$
+Having spoken that far, Grandpa 
+Rokusuke let out a slow sigh.
+　
+#g_fo
+#sevabon \KK\SND\KKS010.VAB;1
+#pic KK1060.BS
+#keyon 0 0 60 128 128
+#g_fi
+$
+For a while, I could not even open
+my mouth.
+I had heard a story I never should
+have heard...
+...That was the feeling weighing on 
+me.
+　
+$
+Born and raised in this village, I
+had never once heard that a murder
+had taken place on Mt. Onikobe.
+More than that, even names like the 
+"Demon's Shrine" and "Onido
+were completely new to me
+　
+#g_fo
+#pic KK1080.BS
+#g_fi
+$
+...Most likely, because of what 
+happened to Sakichi, the story had
+become a kind of taboo in the 
+village
+And I had just listened to that 
+forbidden tale...
+　
+$
+I could not believe Grandpa Rokusuke
+was making it all up, yet I could 
+not help asking
+　
+$
+"I mean, it seems hard to believe,
+but... did that really, truly happen
+here in this village?
+　
+#g_fo
+#pic KK0145.BS
+#g_fi
+$
+Grandpa Rokusuke gave a stiff nod,
+his expression rigid.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KK1110.BS
+#seqrev hall 6
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#g_fi
+$
+"And then what happened to Sakichi?
+Niwa chimed in.
+Even his clear voice had grown
+slightly tense.
+　
+#g_fo
+#pic KK1120.BS
+#g_fi_change 120 120 120
+$
+Grandpa Rokusuke folded his arms and
+slowly closed his eyes.
+"Mmm... truth be told, this story 
+isn't over yet.
+And then he began speaking once 
+more...
+　
+#seq_fo 2
+#seqclose
+#wipe8 KK1130.BS
+$
+When they made it down the mountain,
+the village was thankfully still
+fast asleep
+Rokusuke slipped back home and
+crawled into his futon, but what he 
+had just witnessed refused to leave 
+his mind; sleep was out of the
+question.
+　
+#ov_lap KKBLACK.BS 20
+#seqrev hall 6
+#vabon \KK\KK003
+#seqon \KK\KK003.SEQ;1
+#ov_lap KK1140.BS 20
+$
+...Whenever he closed his eyes,
+that sight of Sakichi floated up
+before him.
+The sight of Sakichi as a gruesome
+corpse, with an axe buried in his 
+chest
+　
+#ov_lap KKBLACK.BS 20
+$
+An axe...
+At that moment, a terrible
+realization struck Rokusuke
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1155.BS 20
+$
+The axe... and their sleeping bags
+too
+They had left all their gear behind
+　
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#seqrev studioB 4
+#vabon \KK\KK006
+#seqon \KK\KK006.SEQ;1
+#ov_lap KK1160.BS 20
+$
+The axe driven into Sakichi's chest 
+belonged to Rokusuke's father
+Rokusuke had brought it along as a
+precaution for spending the night at
+the Demon's Shrine.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1170.BS 20
+$
+And it wasn't just Rokusuke-- 
+Shinnosuke and Santa had left their 
+sleeping bags behind as well.
+Naturally, they had been far too
+panicked at the time to think of
+anything else
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1180.BS 20
+$
+His father always chopped firewood
+in the evening, after finishing the 
+day's farmwork.
+No matter what, he had to get that
+axe back before then.
+　
+$
+And the sleeping bags, too.
+Once they retrieved those, there
+would be no proof that Rokusuke and 
+the others had been up there last 
+night
+　
+$
+Returning to the scene terrified
+him, yet leaving everything as it 
+was meant suspicion would fall on 
+them.
+That thought was even worse
+At that moment, Rokusuke could think
+of nothing except saving his own
+skin...
+　
+#seq_fo 2
+#seqclose
+#ov_lap KKWHITE.BS 30
+$
+And it was the exact same for 
+Shinnosuke and Santa.
+　
+#ov_lap KKWHITE.BS 2
+#seqrev hall 6
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#ov_lap KK1215.BS 20
+$
+Just as Rokusuke finished picking 
+distractedly through his breakfast, 
+the two of them turned up at his
+door, faces pale as ghosts.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1180.BS 20
+$
+"Rokusuke, if you've got time to
+fool around, lend a hand!
+With his father's grumbling trailing
+behind them as he headed out to the 
+fields, the three boys exchanged a
+silent nod and set off for Mt.
+Onikobe once more
+　
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS060.VAB;1
+#ov_lap KK1230.BS 20
+#keyon 0 0 60 128 128
+$
+The path up Mt. Onikobe lay on the
+outskirts of the village, a stretch 
+rarely traveled even in broad 
+daylight.
+Thanks to that, the three managed to
+slip onto the mountain without
+anyone questioning them
+　
+#keyoff 0 0 60
+#sevabclose
+*1111
+#sevabon \KK\SND\KKS070.VAB;1
+#keyon 0 0 60 128 128
+$
+They trudged side by side, shoulders
+slumped, climbing the very same 
+trail they had raced down in a panic
+at dawn
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1250.BS 20
+$
+"Sakichi... do you think he was 
+really dead?"
+Shinnosuke's voice was
+uncharacteristically faint.
+　
+$
+"Why would this happen? I... I just 
+can't believe it...
+Santa let out a miserable murmur
+too
+Rokusuke stayed silent the entire 
+way
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1270.BS 20
+$
+With every step up the mountain,
+reality pressed down on the three 
+boys with an inescapable weight
+...What were they supposed to do
+about Sakichi's corpse? Surely they 
+couldn't just leave him lying there 
+like that
+　
+$
+...And then there were the adults
+There was no way they could keep
+quiet about this forever.
+All three of them looked ready to 
+burst into tears.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1290.BS 20
+$
+Climbing the mountain two days in a 
+row was taking a heavy toll on
+Santa, who had little stamina
+He wheezed miserably the whole way, 
+barely keeping his trembling legs 
+from giving out with each step.
+　
+$
+Yet even drenched in sweat, Santa 
+did not utter a single complaint.
+The three kept climbing in
+silence..
+And then...
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#seqrev room 6
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#ov_lap KK1305.BS 20
+$
+The Demon's Shrine loomed before
+them once again
+　
+$
+The shrine that had seemed shrouded 
+in an inviolable, solemn aura the 
+night before looked like nothing
+more than a dilapidated shack in the
+harsh light of midday
+　
+#seq_fo 2
+#seqclose
+*0003
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS080.VAB;1
+#ov_lap KK0830.BS 20
+#keyon 0 0 60 128 128
+$
+Just as on the night before, each 
+gust of strong wind sent the double 
+doors banging open and shut..
+...The doors are swinging open and
+shut?
+　
+#keyoff 0 0 60
+#sevabclose
+$
+That could mean only one thing.
+Namely... that nothing was blocking 
+the doors
+That was impossible
+　
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS090.VAB;1
+#ov_lap KK1335.BS 20
+#keyon 0 0 60 128 128
+$
+Sakichi's corpse was supposed to be 
+lying right beside those doors!
+　
+#keyoff 0 0 60
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS100.VAB;1
+#keyon 0 0 60 128 128
+$
+Sensing at once that something was
+wrong, the three of them rushed 
+frantically up to the shrine.
+　
+#keyoff 0 0 60
+#sevabclose
+#seqrev room 6
+#ov_lap KKBLACK.BS 20
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#sevabon \KK\SND\KKS090.VAB;1
+#ov_lap KKBLACK.BS 20
+#keyon 0 0 60 128 128
+$
+Inside the shrine... there was
+nothing
+Not only was Sakichi's corpse gone, 
+but the axe and all four sleeping 
+bags... everything was gone
+All that remained on the dusty
+wooden floorboards was a puddle of
+blood from Sakichi's body
+　
+#keyoff 0 0 60
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1360.BS 20
+$
+"What the hell is this?!"
+Shinnosuke let out a hysterical cry
+Santa stood there with his mouth
+hanging open.
+None of them could make any sense of
+what had happened
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1370.BS 20
+$
+...Onido.
+That name alone kept flickering in
+and out of Rokusuke's mind.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1380.BS 20
+$
+As much as they longed to flee that 
+cursed place at once, they had to 
+let Santa rest for at least a little
+while
+　
+$
+After the grueling trek up and down 
+the mountain, Santa was completely
+worn out.
+Santa had never possessed the 
+stamina for a round trip between the
+foot of the mountain and the shrine 
+in the first place.
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1400.BS 20
+$
+A little later, the three of them 
+trudged down the mountain with their
+eyes fixed on the ground, parted
+with barely a word, and each spent
+the rest of the day in gloom.
+　
+#seq_fo 2
+#seqclose
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS010.VAB;1
+#keyon 0 0 60 128 128
+#ov_lap KK1410.BS 20
+$
+Rokusuke spent the day dozing 
+restlessly on the veranda
+　
+#ov_lap KKBLACK.BS 20
+$
+Plagued by one awful dream after
+another, he finally woke to find the
+night already far gone.
+　
+#keyoff 0 0 60
+#sevabclose
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1155.BS 20
+$
+Come to think of it..
+He still hadn't gotten his axe
+back...
+Panicking, Rokusuke scrambled down
+off the veranda
+　
+#ov_lap KKBLACK.BS 20
+#seqrev room 6
+#vabon \KK\KK001
+#seqon \KK\KK001.SEQ;1
+#ov_lap KK1430.BS 20
+$
+Yet... perhaps it was fortunate--if 
+one could call it that.
+The village had far bigger things to
+worry about
+While Rokusuke had been lazing
+about, word had spread that Sakichi 
+was missing, throwing the whole 
+village into an uproar.
+　
+$
+Despite a frantic search, however,
+Sakichi remained nowhere to be
+found; all they discovered was the
+pool of blood in the Demon's Shrine
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1450.BS 20
+$
+The matter was settled with that... 
+or so the grown-ups seemed to think
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1455.BS 20
+$
+"Sakichi got himself eaten by Onido,
+see."
+　
+$
+That was how his father explained it
+to Rokusuke. And he didn't forget to
+add one final warning: 
+"If you don't want to get eaten too,
+don't you ever set foot on Mt.
+Onikobe..."
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1470.BS 20
+$
+Of course, the adults didn't truly
+believe that.
+"Poor boy. Sakichi must have been 
+attacked by some wild beast on the
+mountain.
+Among the grown-ups, that became the
+accepted explanation.
+　
+$
+Yet the truth remained a mystery...
+　
+#seq_fo 2
+#seqclose
+#wipe10 KK1490.BS
+#sevabon \KK\SND\KKS010.VAB;1
+#keyon 0 0 60 128 128
+$
+It was a dark, suffocating tale
+Finishing his story, Grandpa
+Rokusuke let out a deep sigh.
+　
+$
+As if speaking to himself, he 
+murmured, "Everyone else may have 
+forgotten, but I haven't... That
+mystery still hasn't been solved. 
+Why was Sakichi killed, and by whom?
+Until I know that, I won't be able
+to rest in peace.
+　
+#g_fo
+#pic KK0120.BS
+#g_fi
+$
+Grandpa Rokusuke's expression 
+softened slightly as he looked back 
+and forth between Niwa and me
+"What do you boys make of this
+mystery?"
+　
+#g_fo
+#pic KK0780.BS
+#keyoff 0 0 60
+#seqrev room 6
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+The shrine had no windows, and its
+only entrance was the set of double 
+doors
+And those doors had been secured
+with the door bar
+Which meant..
+　
+#keyoff 0 0 60
+#sevabclose
+*0010
+*今昔　分岐１
+#pic KK0780.BS
+#bunki #2 #1-1 #3
+$
+1. Sakichi was killed by Onido. 
+2. Sakichi was killed by a human. 
+3. Sakichi was killed by a beast. 
+　
+#1-1
+#seqrev room 6
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#sevabon \KK\SND\KKS010.VAB;1
+#keyon 0 0 60 128 128
+$start
+Since the door bar was set across 
+the shrine doors, the wild beast
+theory was out of the question.
+As for something like Onido... maybe
+back in Grandpa Rokusuke's day, but 
+living in the modern world, I simply
+couldn't bring myself to believe in 
+it.
+　
+#g_fo
+#pic KK0020.BS
+#g_fi
+$
+"I still think the culprit has to be
+human."
+Even so, that was as far as my
+reasoning could go.
+　
+$
+After all, this wasn't an incident
+from yesterday or today
+Almost everyone involved had already
+passed away, and even the Demon's 
+Shrine no longer stood.
+Even if we wanted to investigate, it
+was impossible.
+　
+#g_fo
+#pic KK1570.BS
+#g_fi
+$
+When I pointed that out, Grandpa
+Rokusuke gave a vague grunt
+"Truth be told, back then I thought 
+the very same thing. So... I even 
+tried my hand at playing detective.
+　
+$
+And with that, he began to tell us
+about the accounts from that time..
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#wipe8 KK1590.BS
+#seqrev room 6
+#vabon \KK\KK004
+#seqon \KK\KK004.SEQ;1
+$
+One day, about a week after the 
+incident, Rokusuke gathered 
+Shinnosuke and Santa together and 
+pressed them on whether they
+remembered anything else from that
+night
+When the three of them compared 
+their memories, this was what 
+emerged
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1600.BS 20
+#sevabon \KK\SND\KKS030.VAB;1
+#keyon 0 1 60 128 128
+$
+
+
+
+"Rokusuke's Account
+　
+#keyoff 0 1 60
+#sevabclose
+$
+Just as everyone was starting to
+doze off, Rokusuke saw Sakichi walk 
+out of the shrine
+And right after that, Shinnosuke
+also left the shrine, as though 
+following after him
+　
+$
+He found it faintly strange, but he 
+was too sleepy to call out to them.
+He fell asleep after that, so he
+didn't clearly remember what
+happened next
+　
+$
+...Only that when he happened to
+wake up in the middle of the night, 
+he saw Sakichi sliding the door bar 
+into place and lying down
+The next time he woke up was when 
+Santa discovered Sakichi's corpse 
+and let out a shriek...
+　
+#ov_lap KKBLACK.BS 20
+#ov_lap KK1640.BS 20
+#sevabon \KK\SND\KKS030.VAB;1
+#keyon 0 1 60 128 128
+$
+
+
+
+"Shinnosuke's Account
+　
+#keyoff 0 1 60
+#sevabclose
+$
+Just as everyone was starting to
+doze off, Shinnosuke saw Sakichi
+walk out of the shrine.
+Troubled by Sakichi's vacant look,
+as if he were being controlled by 
+something, Shinnosuke followed after
+him
+　
+$
+However, Sakichi was nowhere to be
+seen outside the shrine
+Shinnosuke walked all the way around
+the shrine once, but he was too 
+frightened to push into the pitch-
+black trees to search for Sakichi,
+so he quickly went back inside.
+　
+$
+Thinking of Sakichi, he decided not 
+to put the door bar in place.
+Climbing into his sleeping bag, 
+Shinnosuke fell asleep right away
+The next time he woke up was when 
+Santa discovered Sakichi's corpse 
+and let out a shriek...
+　
+#ov_lap KKBLACK.BS 20
+#sevabon \KK\SND\KKS030.VAB;1
+#ov_lap KK1680.BS 20
+#keyon 0 1 60 128 128
+$
+
+
+
+"Santa's Account"
+　
+#keyoff 0 1 60
+#sevabclose
+$
+Just as everyone was starting to
+doze off, Santa saw Sakichi walk out
+of the shrine
+Figuring Sakichi had probably just
+gone out for some night air..
+...Santa thought nothing of it and
+didn't bother calling out
+　
+$
+Right after that, he saw Shinnosuke 
+leave the shrine as well, as if 
+following behind him.
+Santa remained awake like that for a
+while, drifting half-asleep and 
+half-awake.
+Rokusuke already seemed to be 
+asleep.
+　
+$
+Before long, Shinnosuke came back 
+alone
+When Santa asked about Sakichi, 
+Shinnosuke answered curtly, "Who
+knows," and lay down without setting
+the door bar.
+Santa closed his eyes as well and 
+decided to go to sleep.
+　
+$
+When he woke up, Sakichi's corpse 
+was right in front of him
+Before he even realized it, he was
+letting out a scream that felt as if
+it would tear his throat apart...
+　
+#seq_fo 2
+#seqclose
+*0002
+#wipe10 KK1730.BS
+#sevabon \KK\SND\KKS110.VAB;1
+#keyon 0 4 60 128 128
+$
+Once Grandpa Rokusuke finished his
+tale and caught his breath, I 
+borrowed some paper and a pencil
+from him and began drawing up a 
+chart
+　
+#keyoff 0 4 60
+#sevabclose
+#sevabon \KK\SND\KKS010.VAB;1
+#keyon 0 0 60 128 128
+$
+Trying to think through the three 
+boys' accounts separately was 
+confusing, with events jumping out
+of order.
+So I decided to organize everything 
+in chronological order.
+　
+$
+Together, Niwa and I reconstructed
+Grandpa Rokusuke's story step by
+step.
+Before long, the chart was complete
+　
+#keyoff 0 0 60
+#g_fo
+#sevabclose
+#seqrev hall 7
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#pic KK1760.BS
+#g_fi
+$
+Events on the Night of the Incident:
+1. Sakichi leaves the Demon's 
+Shrine.
+(Confirmed by Rokusuke, Shinnosuke, 
+and Santa
+2. Shinnosuke leaves the Demon's
+Shrine.
+(Confirmed by Rokusuke and Santa)
+　
+$
+3. Rokusuke falls asleep.
+(Confirmed by Santa?)
+4. Shinnosuke returns to the Demon's
+Shrine.
+Does not set the door bar
+(Confirmed by Santa
+　
+$
+5. Shinnosuke and Santa fall asleep
+6. Rokusuke wakes up.
+7. Sakichi returns to the Demon's 
+Shrine.
+Sets the door bar
+(Confirmed by Rokusuke)
+　
+$
+8. Rokusuke falls asleep again.
+9. Santa discovers the corpse
+　
+#g_fo
+#pic KK1790.BS
+#g_fi
+$
+"Rokusuke, could you describe the 
+state of Sakichi's corpse in detail 
+for us?
+Niwa asked in a polite tone
+　
+#g_fo
+#pic KK1800.BS
+#g_fi
+$
+Grandpa Rokusuke nodded and closed
+his eyes.
+He must have been trying to recall
+how things were back then
+After a moment, Grandpa Rokusuke
+slowly began to speak
+　
+$
+"Sakichi was... yes, he'd collapsed 
+as if leaning against the Demon's 
+Shrine door. With an axe buried in
+his chest, the floor nearby and his 
+sleeping bag... everything right
+around there was drenched in blood.
+　
+#g_fo
+#pic KK0220.BS
+#g_fi
+$
+"Didn't any blood get on you or the 
+other boys, Rokusuke?" Niwa asked
+　
+#g_fo
+#pic KK1825.BS
+#g_fi
+$
+"Mm... I remember that part clearly
+Our clothes, our sleeping bags, and 
+outside the Demon's Shrine--there 
+wasn't a single trace of blood
+anywhere.
+　
+#g_fo
+#pic KK1830.BS
+#g_fi
+$
+? ? ?
+You don't often come across a 
+mystery quite this airtight
+At this point, you could call it a
+full-blown mystery... and not the 
+detective-novel kind, either, but 
+the supernatural kind
+　
+$
+Still, supposing for a moment that
+Sakichi was killed by a human... why
+on earth was he killed?
+What reason could the culprit have
+had for killing Sakichi
+Could it be that...
+　
+*0020
+*今昔　分岐２
+#pic KK1830.BS
+#bunki #6 #5 #1-2
+$
+1. Maybe Sakichi really was killed
+   by Onido after all.
+2. Maybe Sakichi was killed for no
+   reason at all. 
+3. Maybe there was some hidden
+   reason we don't know.
+　
+#1-2
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK1860.BS
+#seqrev hall 7
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#seqvol 100 100
+#g_fi
+$start
+"About the culprit's reason for 
+killing Sakichi..."
+　
+#g_fo
+#pic KK1865.BS
+#g_fi
+$
+"There may not have been a reason at
+all
+It might have been the work of some 
+lunatic wandering around those
+parts."
+　
+$
+Grandpa Rokusuke spoke up, cutting
+me off.
+Had the painful memories grown too
+much for him to bear?
+　
+#g_fo
+#pic KK0180.BS
+#g_fi
+$
+"No, that can't be it."
+I ventured a rebuttal
+　
+$
+"Because there wasn't any trace of
+blood outside the Demon's Shrine, 
+right
+If someone wandered into the Demon's
+Shrine for no reason and killed 
+Sakichi on a whim, the culprit would
+have been splattered with blood
+They drove an axe into him straight 
+from the front, after all."
+　
+#g_fo
+#pic KK1790.BS
+#g_fi
+$
+Beside me, Niwa nodded.
+"Yet the blood was only on the
+surrounding floor and Sakichi's 
+sleeping bag.
+Which means the culprit used
+Sakichi's sleeping bag as a shield
+to block the blood spray.
+　
+$
+"Someone acting on a whim wouldn't
+think that fast on the spot. The
+culprit had a reason to kill
+Sakichi."
+　
+#g_fo
+#pic KK0240.BS
+#g_fi
+$
+"I see...
+Grandpa Rokusuke let out those words
+along with a dry sigh
+　
+$
+"Certainly, it may have been a
+murder planned out in advance
+But... if that's true, I have even
+less of an idea who the culprit 
+could be.
+Who on earth could have had a reason
+to kill Sakichi..."
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK1940.BS
+#seqrev hall 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#g_fi
+$
+"There is another question, too."
+Niwa drew our attention back in his 
+cool, clear voice
+"When was Sakichi killed? Rokusuke, 
+didn't you hear Sakichi's scream?
+　
+#g_fo
+#pic KK1950.BS
+#g_fi
+$
+"Yes, that's just it.
+Grandpa Rokusuke slapped his knee
+"It wasn't just me.
+Neither Shinnosuke nor Santa heard a
+scream from Sakichi, either."
+　
+#g_fo
+#pic KK1790.BS
+#g_fi
+$
+"That's strange, isn't it?" Niwa
+said.
+"Especially when the Demon's Shrine 
+was a locked room at the time of the
+murder.
+　
+#g_fo
+#pic KK0220.BS
+#g_fi
+$
+"'Locked room'?
+"It means a completely sealed room.
+Niwa explained to me.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+A completely sealed room... Indeed, 
+the Demon's Shrine had no windows,
+and the door bar was set across the 
+door.
+　
+$
+In a place sealed up like that, if
+there had been a scream or any
+strange noise, someone surely would 
+have woken up
+　
+*0030
+*今昔　分岐３
+#pic BLACK.BS
+#bunki #1-3 #9 #8
+$
+1. Sakichi must have been killed
+   inside the locked Demon's Shrine.
+2. Sakichi must have been killed
+   outside the Demon's Shrine.
+3. The shrine wasn't a locked room
+   when Sakichi was killed. 
+　
+#1-3
+#g_fo
+#seqrev hall 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#pic KK1790.BS
+#seqvol 100 100
+#g_fi
+$start
+"Grandpa Rokusuke, you saw Sakichi
+come back and fasten the door bar,
+didn't you?
+Niwa asked Grandpa Rokusuke in a
+tone of careful confirmation.
+　
+#g_fo
+#pic KK0120.BS
+#g_fi
+$
+"Yes, that's right.
+Grandpa Rokusuke replied.
+　
+#g_fo
+#pic KK2020.BS
+#g_fi
+$
+"In that case, Sakichi was still
+alive when the shrine became a
+locked room. And later, Sakichi's 
+corpse was slumped against the
+door.
+　
+#g_fo
+#pic KK1940.BS
+#g_fi
+$
+"Which means nobody could have left 
+the shrine after Sakichi died...
+Therefore, Sakichi must have been 
+killed inside the locked room after 
+all."
+　
+$
+Niwa laid it out with crisp,
+unshakeable logic
+But... if that's true, then the 
+culprit..
+　
+#g_fo
+#pic KK1030.BS
+#g_fi
+$
+Sakichi had been murdered inside a
+locked room
+　
+#g_fo
+#pic KK2055.BS
+#g_fi
+$
+And inside that locked room, besides
+Sakichi, there were three people.
+...No--there were "only" three other
+people inside
+　
+$
+Which meant..
+　
+#seq_fo 2
+#seqclose
+*0040
+*今昔　分岐４
+#pic KK2055.BS
+#bunki #11 #12 #1-4
+$
+1. "The culprit is someone other
+   than the three inside."
+2. "The culprit is Onido."
+3. "The culprit is Grandpa Rokusuke,
+   Shinnosuke, or Santa." 
+　
+#1-4
+#g_fo
+#pic KK1865.BS
+#seqrev hall 7
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#g_fi
+$start
+When I said that, Grandpa Rokusuke
+let out a flustered cry
+"Hey now, are you making a suspect
+out of me, too?
+I thought for a moment, then shook
+my head
+　
+#g_fo
+#pic KK1080.BS
+#g_fi
+$
+"No... If you'd done it, Grandpa
+Rokusuke, you'd never have gone out 
+of your way to tell us this story
+The culprit is either Shinnosuke or 
+Santa."
+　
+#g_fo
+#pic KK0145.BS
+#g_fi
+$
+Grandpa Rokusuke looked visibly 
+relieved.
+　
+#g_fo
+#pic KK2100.BS
+#g_fi
+$
+Either Shinnosuke or Santa must have
+had some reason to kill Sakichi
+Taking advantage of everyone else 
+being asleep, the culprit had killed
+Sakichi with the axe Grandpa
+Rokusuke had brought along.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK0650.BS
+#seqrev hall 7
+#vabon \KK\KK003
+#seqon \KK\KK003.SEQ;1
+#g_fi
+$
+Inside that tiny, decrepit shrine 
+shrouded in darkness.
+　
+#g_fo
+#pic KK2115.BS
+#sevabon \KK\SND\KKS120.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+A honed axe comes crashing down upon
+a boy sleeping peacefully,
+suspecting nothing.
+　
+#g_col_change 200 120 120
+$
+Crimson blood splatters all 
+around...
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KK0135.BS
+#g_fi
+#sevabon \KK\SND\KKS010.VAB;1
+#keyon 0 0 60 128 128
+$
+It was a horrific, sickening scene
+even to imagine
+A heavy silence fell over us, and 
+for a while none of us could bring
+ourselves to speak.
+　
+$
+I couldn't bear thinking about this 
+incident any longer
+Niwa must have felt the same way.
+　
+#g_fo
+#pic KK0220.BS
+#g_fi
+$
+A boy not much older than us had
+committed murder decades ago... and 
+not just any murder--he had killed
+his own friend.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2150.BS
+#seqrev hall 7
+#vabon \KK\KK005
+#seqon \KK\KK005.SEQ;1
+#g_fi
+$
+"...To tell the truth,"
+After a pause, Grandpa Rokusuke 
+broke the silence in a pained voice
+"Back then, I thought about it
+too..."
+　
+#g_fo
+#pic KK2160.BS
+#g_fi
+$
+Grandpa Rokusuke's face was rigid 
+and grim.
+It was an expression I had never
+seen on him before.
+　
+#g_fo
+#pic KK2170.BS
+#g_fi
+$
+"Well, isn't it obvious? Sakichi was
+killed inside a shut-up shrine.
+Since I sure didn't do it, the
+culprit couldn't be anyone other
+than Shinnosuke or Santa...
+　
+$
+There was a heart-wrenching weight
+in Grandpa Rokusuke's voice
+One of your own friends murdering 
+another... It must have been
+unbearably sorrowful, and utterly 
+abhorrent
+　
+#g_fo
+#pic KK2190.BS
+#g_fi
+$
+Me... killing Niwa with my own
+hands
+Or Niwa... killing me
+I didn't even want to think about 
+it.
+　
+#g_fo
+#pic KK2200.BS
+#g_fi
+$
+"I turned over every possibility I
+could think of, but I could never 
+figure out which of the two killed
+Sakichi."
+Grandpa Rokusuke said this and let
+out a deep sigh
+　
+#g_fo
+#pic KK0070.BS
+#g_fi
+$
+"Maybe Sakichi really was attacked
+by Onido after all. Thinking of it
+that way might offer a little 
+solace... for everyone involved."
+　
+$
+If one of your friends had committed
+murder, and the victim was another
+friend... blaming it on Onido really
+would be easier to live with than 
+that.
+I felt like I could understand how
+Grandpa Rokusuke felt
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2100.BS
+#seqrev hall 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#g_fi
+$
+Still... in truth, which one of them
+is the culprit--Shinnosuke or Santa
+I was already slipping back into
+that line of thought.
+There was no doubt that one of the
+two had done it
+　
+#g_fo
+#pic KK2240.BS
+#g_fi
+$
+Let's think it through one more 
+time.
+For instance... when Grandpa
+Rokusuke and the others returned to 
+the shrine, Sakichi's corpse had
+vanished.
+Doesn't that tell us something?
+　
+$
+The one who moved Sakichi's corpse
+is the culprit.
+If it were the work of a wild beast,
+there would be traces left behind-- 
+and besides, an animal wouldn't 
+carry off the sleeping bag too.
+　
+$
+And I can't imagine it was anyone 
+other than the culprit, either.
+　
+#g_fo
+#pic KK2270.BS
+#g_fi_change 100 100 100
+$
+Someone "casually" heading up to the
+shrine earlier in the morning than
+Grandpa Rokusuke and the others..
+"Happening" to stumble across 
+Sakichi's corpse...
+"For some reason" hiding the corpse 
+somewhere..
+　
+$
+And keeping quiet about it on top of
+all that--it's just too unnatural
+　
+#g_fo
+#pic KK2290.BS
+#g_fi
+$
+The culprit--meaning either 
+Shinnosuke or Santa--moved Sakichi's
+corpse.
+　
+$
+Which means... the culprit pulled it
+off sometime between finding the
+corpse and fleeing down to the foot 
+of the mountain, and the three of 
+them heading back up to the shrine
+the next morning.
+　
+#g_fo
+#pic KK1830.BS
+#g_fi
+$
+I turned the possibilities over in
+my head this way and that
+The culprit is...
+　
+*0050
+*今昔　分岐５
+#pic KK1830.BS
+#bunki #1-5 #15 #14
+$
+1. I can't tell from this alone.
+2. It's Santa!
+3. It's Shinnosuke! 
+　
+#1-5
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2330.BS
+#seqrev hall 7
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#g_fi
+$start
+Come to think of it, neither
+Shinnosuke nor Santa could have 
+pulled this off
+　
+$
+Shinnosuke... didn't have the 
+strength to move a corpse
+Santa... didn't have the stamina to 
+make the round trip from the
+mountain's base to the shrine 
+without resting
+　
+$
+Neither Shinnosuke nor Santa could
+have committed this murder on their 
+own
+But..
+What if the two of them worked
+together...
+　
+#g_fo
+#pic KK2290.BS
+#g_fi
+$
+No, that's impossible
+After all, "only" Shinnosuke could
+make the round trip to the shrine,
+and "only" Santa could move the 
+corpse.
+One of the two... there's no doubt
+only one of them is the culprit
+　
+#g_fo
+#pic KK1830.BS
+#g_fi
+$
+Is that... really true?
+Isn't there still some other
+possibility left?
+　
+*0060
+*今昔　分岐６
+#pic KK1830.BS
+#bunki #18 #1-6 #17
+$
+The culprit is... 
+1. Impossible, unless it was Onido. 
+2. Maybe it was someone we never
+   even suspected.
+3. Could Shinnosuke and Santa have
+   been accomplices?
+　
+#1-6
+#seqrev hall 7
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+$start
+As I was turning these thoughts over
+in my mind...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK1940.BS
+#g_fi
+$
+Niwa announced in a cool, unruffled 
+voice
+"I've figured out the culprit who 
+killed Sakichi.
+　
+#g_fo
+#pic KK2400.BS
+#seqrev studioB 4
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#g_fi
+$
+"Is that true, Niwa?"
+Grandpa Rokusuke asked breathlessly
+　
+#g_fo
+#pic KK2405.BS
+#g_fi
+$
+Niwa glanced at Grandpa Rokusuke, 
+shifted his gaze briefly to me--
+standing there wide-eyed--and then
+fixed his eyes squarely back on 
+Grandpa Rokusuke...
+　
+#g_fo
+#pic KK1940.BS
+#g_fi
+$
+And then he spoke, flatly and 
+decisively.
+"It's you, Rokusuke
+You're the culprit.
+It was a terribly cold, emotionless 
+voice
+　
+#g_fo
+#pic KK1080.BS
+#sevabon \KK\SND\KKS120.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+"That's a lie! That's a lie!"
+I found myself shouting frantically,
+beside myself
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK0145.BS
+#seqrev hall 7
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#g_fi
+$
+"What are you talking about, Niwa?"
+Grandpa Rokusuke barely managed to
+choke out those words, looking
+terribly pained
+Beads of greasy sweat stood out on
+his deeply wrinkled forehead.
+　
+#g_fo
+#pic KK2440.BS
+#g_fi
+$
+Ignoring both me and Grandpa
+Rokusuke, Niwa calmly began to
+explain
+　
+$
+"From the circumstances, it's clear 
+that no beast or outsider moved 
+Sakichi's corpse.
+Furthermore, Shinnosuke lacked the
+strength and Santa lacked the 
+stamina, so neither of them could 
+have hidden the corpse either."
+　
+$
+I understood that much.
+After all, I had been thinking the
+exact same thing.
+And yet..
+　
+#g_fo
+#pic KK2055.BS
+#g_fi
+$
+"That night, inside the locked room 
+of the Demon's Shrine, there were 
+three people besides Sakichi.
+Two of them are not the culprit
+　
+#g_fo
+#pic KK2475.BS
+#g_fi
+$
+...Three minus two equals one
+Logically speaking, there is no one 
+the culprit could possibly be except
+you, Rokusuke."
+　
+#g_fo
+#pic KK2480.BS
+#g_fi
+$
+Niwa stated it flatly, without a
+shred of hesitation
+To tell the truth, the thought had
+crossed my mind for a brief moment, 
+too
+Three minus two equals one.
+It was sound reasoning.
+　
+$
+But... knowing the "man" Grandpa
+Rokusuke was,
+I couldn't dismiss it all with such 
+simple subtraction.
+　
+$
+Grandpa Rokusuke, who played with me
+when I couldn't fit in with kids my 
+own age..
+Grandpa Rokusuke, who taught me so
+many things..
+To think that kind, talkative 
+Grandpa Rokusuke could have once
+murdered someone...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2510.BS
+#seqrev studioA 3
+#vabon \KK\KK006
+#seqon \KK\KK006.SEQ;1
+#seqvol 100 100
+#g_fi
+$
+"It wasn't me! I didn't kill him!
+His usually gentle face twisted into
+an ugly grimace, Grandpa Rokusuke 
+frantically denied it
+　
+$
+"After I came down the mountain, I
+stayed at home the whole time until 
+Shinnosuke and the others came to 
+get me!
+Besides... I had no reason to do
+something like that! Sakichi was my 
+friend!
+　
+#g_fo
+#pic KK2020.BS
+#g_fi
+$
+"There's no way to prove it now, so 
+how can you claim you aren't lying
+about staying at home? The same goes
+for your motive
+After all, you have decades of time 
+on your side.
+　
+$
+Grandpa Rokusuke's shrill, cracking 
+scream shocked me, of course, yet 
+something in Niwa's blunt, merciless
+retort made me instinctively shrink 
+back as well.
+　
+#g_fo
+#pic KK2550.BS
+#g_fi
+$
+Truly, you can never really know a
+person's true nature.
+...Perhaps it was my imagination, 
+but Grandpa Rokusuke's gentle face
+started to seem like a disguise 
+hiding the true visage of a wicked
+man
+　
+$
+Was this what they called paranoia, 
+born of suspicion
+Or was it...?
+　
+#g_fo
+#pic KK2570.BS
+#g_fi
+$
+The same went for Niwa, too
+I had always thought he had a 
+delicate, refined face... yet when
+his lips curved faintly like this,
+it looked as if he were wearing a 
+mocking smile, looking down on
+everyone, terribly cold
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+No...
+It wasn't my imagination.
+　
+#g_fo
+#pic KK2570.BS
+#seqrev hall 7
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#g_fi
+$
+A real "laugh" was slipping past
+Niwa's lips
+And a horribly vulgar laugh at that 
+--one that utterly mocked us.
+　
+#g_fo
+#pic KK2590.BS
+#g_fi
+$
+Before the two of us, frozen in 
+stunned silence, Niwa laughed to his
+heart's content, wiped a tear from
+the corner of his eye, and spoke.
+"Rokusuke isn't the culprit."
+　
+#seq_fo 2
+#seqclose
+#seqrev hall 7
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+$
+What on earth was Niwa thinking
+First he accuses Grandpa Rokusuke of
+being the culprit, only to take it
+right back--and in a way like 
+this...
+　
+$
+"I was just messing with you a
+little.
+That single sentence was all the
+explanation Niwa offered.
+He said it in a tone that 
+practically begged for a "moron"
+tacked onto the end
+　
+#g_fo
+#pic KK1940.BS
+#g_fi
+$
+"Want to know why? Because I'm the
+culprit."
+　
+#g_fo
+#pic KK2630.BS
+#g_fi
+$
+Yet what came out of Niwa's mouth 
+next made even less sense
+　
+#g_fo
+#pic KK2640.BS
+#g_fi
+$
+"What are you talking about, boy?
+Grandpa Rokusuke said, sounding 
+dumbfounded
+And no wonder
+This incident happened back when
+Grandpa Rokusuke was a boy about our
+age
+There was no way Niwa could have
+done it
+　
+#g_fo
+#pic KK1830.BS
+#g_fi
+$
+...Wait a second.
+Could it be..
+No way...
+I prayed I was just overthinking
+it...
+　
+#g_fo
+#pic KK1940.BS
+#g_fi
+$
+As if to betray that very prayer, 
+Niwa began to speak
+　
+$
+"Old man. The Sakichi you saw come
+back and set the door bar on the
+Demon's Shrine--that was me
+I had taken Sakichi's shape
+The real Sakichi was already long 
+dead by then.
+　
+#g_fo
+#pic KK2665.BS
+#g_fi
+$
+His lips twisted into a mocking 
+sneer
+　
+#g_fo
+#pic KK2670.BS
+#g_fi
+$
+"...No. It can't be... You're..."
+Grandpa Rokusuke's face had turned
+deathly pale.
+"That's right."
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2680.BS
+#sevabon \KK\SND\KKS120.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+"I am Onido."
+　
+#g_fo
+#pic KK2690.BS
+#keyoff 0 1 60
+#sevabclose
+#seqrev studioB 6
+#vabon \KK\KK003
+#seqon \KK\KK003.SEQ;1
+#g_fi
+$
+"It's a lie!"
+Before I could even think, I was
+shouting.
+"It's a lie! That has to be a lie!"
+　
+#g_fo
+#pic KK2700.BS
+#g_fi
+$
+Niwa was my friend.
+My very first... my only friend..
+And that friend... had been 
+deceiving me all along!
+And in a way as cruel as this
+　
+#g_fo
+#pic KK2710.BS
+#g_fi
+$
+"'Cruel'? Now that makes me sound 
+awful."
+Niwa sneered, as if seeing right
+through my thoughts
+　
+$
+"I revealed who I really was right
+in front of you
+You were just too much of an idiot
+to notice. Try remembering my name.
+　
+#g_fo
+#pic KK2730.BS
+#g_fi
+$
+His name?
+Niwa Shirao... Ni-wa-shi-ra-o
+Ni-wa-shi-ra-o... No, it can't be
+　
+#seq_fo 2
+#seqclose
+#seqrev studioB 4
+#vabon \KK\SND\KK008
+#seqon \KK\SND\KK008.SEQ;1
+#sevabon \KK\SND\KKS120.VAB;1
+#keyon 0 1 60 128 128
+$
+... "O-ni-wa-ra-shi"... "Onido"
+　
+#g_fo
+#pic KK2750.BS
+#g_fi
+$
+Why hadn't I noticed?
+Come to think of it, I had never
+once gone to visit Niwa's relatives'
+house
+For that matter, even though I knew 
+everyone in the village, I had never
+been told who those "relatives" even
+were.
+　
+#g_fo
+#pic KK2760.BS
+#g_fi
+$
+In truth, I hadn't known a single 
+thing about "Niwa"...
+　
+#g_fo
+#pic KK2770.BS
+#g_fi
+$
+"You recognize this, don't you?
+Before I knew it, an axe was gripped
+in "Niwa's" hand.
+　
+#g_fo
+#pic KK2780.BS
+#g_fi
+$
+A heavy-looking axe, mottled all
+over with rust...
+...The very axe that had taken
+Sakichi's life, "Niwa" held 
+effortlessly in one hand.
+So Niwa really was...
+　
+#g_fo
+#pic KK2980.BS
+#g_fi
+$
+"Here, I'll give it back to you!"
+Onido shouted
+　
+#keyoff 0 1 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+His slender right arm whipped 
+forward
+Leaving Onido's hand, the axe flew
+straight through the air...
+　
+#pic KK2795.BS
+#keyon 0 0 60 128 128
+$
+And buried itself deep in Grandpa 
+Rokusuke's chest!
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2800.BS
+#g_fi
+$
+There wasn't even time for him to 
+cry out
+Grandpa Rokusuke slowly pitched 
+forward and collapsed
+"Grandpa Rokusuke!"
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+As I rushed to Grandpa Rokusuke's 
+side, I glanced back... I couldn't
+stop myself from looking back
+　
+#g_fo
+#pic KK2900.BS
+#sevabclose
+#seqrev studioB 4
+#vabon \KK\KK003
+#sevabon \KK\SND\KKS130.VAB;1
+#seqon \KK\KK003.SEQ;1
+#g_fi
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+$
+My eyes met the unbearably cold gaze
+of Niwa--no, of Onido
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#keyon 0 2 64 128 128
+$
+A low, sinister chuckle escaped 
+Onido's lips.
+"You two certainly kept me
+entertained..."
+　
+#keyon 0 2 64 128 128
+#ov_lap KK2835.BS
+$
+In that quiet voice, a trace of Niwa
+--the Niwa who had been my friend 
+for one brief summer--unmistakably
+remained.
+　
+#g_fo
+#pic KK2840.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+When Onido burst into shrill
+laughter, a sudden whirlwind kicked 
+up out of nowhere, swept right past 
+me, and blew straight out the 
+window.
+　
+#g_fo
+#pic KK2845.BS
+#g_fi
+$
+Toward Mt. Onikobe...
+　
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2850.BS
+#seqrev studioB 4
+#vabon \KK\KK005
+#seqon \KK\KK005.SEQ;1
+#g_fi
+$
+When I turned my eyes back, Grandpa 
+Rokusuke was already motionless
+　
+#g_fo
+#pic KK2860.BS
+#g_fi
+$
+I heard the cawing of crows
+As if mourning Sakichi, who was 
+dead, Grandpa Rokusuke, and...
+"Niwa."
+The mournful cries of the crows..
+　
+$
+Echoed on and on... without end..
+　
+#g_fo
+#pic KKNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KKEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+#2
+#g_fo
+#pic BLACK.BS
+#seqrev room 6
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#g_fi
+$start
+The shrine's only entrance had been 
+bolted shut with the door bar
+Then where had the culprit who
+killed Sakichi entered the shrine 
+from?
+　
+$
+Neither human nor beast can pass
+through the walls of a locked room.
+Which meant Sakichi had been killed 
+by Onido.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2900.BS
+#seqrev room 6
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#sevabon \KK\SND\KKS140.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+A hideous-visaged Onido driving an
+axe into the chest of an innocently 
+sleeping boy...
+%1Thwack!
+　
+#keyoff 0 0 60
+#g_fo
+#pic KK2905.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+Bright crimson blood pours forth...
+%1Gush!
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK1080.BS
+#g_fi
+$
+Picturing that gruesome scene, I
+couldn't stop a shudder from running
+down my spine..
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END06.STR;1 150
+#end
+#3
+#g_fo
+#pic KK0400.BS
+#seqrev room 6
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#g_fi
+$start
+Deep in the mountains where no one
+ever set foot, and in the dead of 
+night at that, it was unthinkable 
+that some passerby happened to be 
+out there
+And Onido was out of the question..
+Which meant Sakichi had been killed 
+by a wild beast
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+No, wait a second..
+The door bar was set across the 
+shrine door
+There was no way an animal could
+have lifted the door bar, and 
+Sakichi, who had been terrified of
+wild boars, certainly wouldn't have 
+opened the door himself to let a
+beast inside.
+　
+#g_fo
+#pic KK0575.BS
+#g_fi
+$
+Besides
+Could a beast really kill someone 
+with an axe...?
+Countless unanswered questions kept 
+spinning round and round inside my
+head.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END02.STR;1 95
+#end
+#5
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev room 6
+#vabon \KK\SND\SE\KK009
+#seqon \KK\SND\SE\KK009.SEQ;1
+#pic KK1830.BS
+#g_fi
+$start
+That there was no particular reason 
+at all--no matter how I thought 
+about it, I just couldn't accept
+that.
+Could someone really commit murder
+on such a flimsy whim
+　
+$
+...Even after mulling it over,
+though, I couldn't come up with any 
+more convincing theory.
+　
+#g_fo
+#pic KK1080.BS
+#g_fi
+$
+At last, I spoke up to Grandpa
+Rokusuke.
+　
+$
+"I give up. I just can't figure it
+out."
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END22.STR;1 78
+#end
+#6
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev hall 7
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#pic KK2900.BS
+#g_fi
+$start
+Onido..
+It was a sickening thing to imagine
+　
+$
+What kind of form did this Onido
+take, I wondered?
+...Did it wear the most terrifying
+face imaginable
+　
+$
+...Did it have horns growing from 
+its head?
+...Did it really devour human 
+children?
+　
+$
+Onido... For years afterward, it
+lingered in the back of my mind as a
+mystery that could never be solved.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END05.STR;1 75
+#end
+#8
+#g_fo
+#pic KK0610.BS
+#seqrev hall 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#g_fi
+$start
+Was the Demon's Shrine truly a
+locked room
+　
+$
+If it had been, then there was
+absolutely no way the culprit could 
+have gotten inside.
+　
+#g_fo
+#pic KK3035.BS
+#g_fi
+$
+Yet given the undeniable fact that
+Sakichi had been murdered, that 
+simply couldn't be.
+　
+#g_fo
+#pic KK3040.BS
+#g_fi
+$
+Only one possibility remained...
+that the shrine hadn't actually been
+a locked room at all.
+Could someone have gone out to
+relieve themselves after Sakichi
+came back, and forgotten to put the 
+door bar back in place...
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+No, that doesn't hold up either
+By morning, the door bar was
+definitely in place
+After all, Shinnosuke had to lift 
+the door bar to flee outside...
+　
+$
+My deduction hit a dead end right 
+there
+Was it really a human who killed
+Sakichi
+　
+#g_fo
+#pic KK2900.BS
+#g_fi
+$
+Could it be..
+That Onido...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END23.STR;1 78
+#end
+#9
+#g_fo
+#pic KK3035.BS
+#seqrev hall 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#g_fi
+$start
+Grandpa Rokusuke, Shinnosuke, and 
+Santa all said they had no idea when
+Sakichi was killed.
+　
+$
+Still, it's strange that someone
+right next to them could be murdered
+without anyone noticing a single
+sign of it.
+　
+#g_fo
+#pic KK0610.BS
+#g_fi
+$
+Which would mean... Sakichi really
+was killed outside the Demon's
+Shrine after all, except the
+bloodstains don't fit that logic.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Not a drop of blood was left outside
+the shrine.
+Instead, it was splattered inside 
+the shrine.
+　
+$
+What is going on...
+I couldn't make sense of it at all.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END19.STR;1 77
+#end
+#11
+#g_fo
+#pic KK1830.BS
+#seqrev hall 7
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#g_fi
+$start
+Even so, when I try to figure out 
+who actually killed him... my head
+is completely scrambled
+　
+#g_fo
+#pic KK0650.BS
+#g_fi
+$
+For example... it was pitch-dark
+inside the shrine
+What if someone besides the four of 
+them had been hiding in there...?
+　
+$
+No, it was inside a small shrine.
+It wasn't some vast hall; it's hard 
+to believe they wouldn't notice a 
+hidden person's presence at all
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+First of all, when the corpse was 
+discovered, the Demon's Shrine was
+still a locked room
+That way, the culprit wouldn't have 
+been able to escape
+　
+$
+In the end, that theory hit a dead
+end too
+I don't know... I really don't.
+Who is the culprit...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END20.STR;1 80
+#end
+#12
+#g_fo
+#pic KK2900.BS
+#seqrev hall 7
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#g_fi
+$start
+I've thought it over every which
+way, and unless Onido is the
+culprit, this crime is impossible
+There are simply too many things
+that defy common sense.
+　
+#g_fo
+#pic KK0530.BS
+#g_fi
+$
+The "sound" that chased the four of 
+them was actually Onido..
+　
+#g_fo
+#pic KK0610.BS
+#sevabon \KK\SND\KKS150.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Slipping silently into the Demon's
+Shrine without being noticed.
+Or passing right through the
+shrine's walls to get inside.
+For Onido, that would be effortless
+　
+#keyoff 0 0 60
+#sevabclose
+$
+And the same goes for getting back
+out
+Making the corpse vanish would be 
+nothing at all for Onido, too
+For Onido... yes, anything is 
+possible.
+　
+#g_fo
+#pic KK3200.BS
+#g_fi
+$
+No, stop.
+This isn't a deduction.
+Not that I can come up with a clever
+deduction, either
+　
+$
+My thoughts have run completely into
+a blind alley
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END28.STR;1 65
+#end
+#14
+#g_fo
+#pic KK1640.BS
+#seqrev hall 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#g_fi
+$start
+Shinnosuke followed right after 
+Sakichi left the Demon's Shrine
+That's when he killed Sakichi 
+outside the shrine!
+　
+#ov_lap KK3230.BS
+#sevabon \KK\SND\KKS090.VAB;1
+#keyon 0 0 60 128 128
+$
+...Really
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#seqrev hall 5
+#vabon \KK\SND\KK007
+#seqon \KK\SND\KK007.SEQ;1
+$
+First, Grandpa Rokusuke saw Sakichi 
+come back inside the shrine
+Second, there were no bloodstains 
+outside the shrine.
+　
+$
+And above all... Shinnosuke didn't
+have the physical strength to move
+Sakichi's corpse.
+　
+#g_fo
+#pic KK1680.BS
+#g_fi
+$
+Which means... there's only one 
+answer left
+The culprit is Santa!
+　
+$
+No, wait a second
+Santa said he was completely worn 
+out back then
+With stamina like that, there's no
+way he could make a round trip to 
+the foot of the mountain.
+　
+$
+Then who on earth is the culprit...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END25.STR;1 40
+#end
+#15
+#g_fo
+#pic KK1680.BS
+#seqrev hall 7
+#vabon \KK\KK002
+#seqon \KK\KK002.SEQ;1
+#g_fi
+$start
+It was Santa who "discovered"
+Sakichi's corpse.
+　
+$
+That moment might actually have been
+his chance.
+Once morning came, Santa quickly
+killed Sakichi and pretended to be
+the one who found him
+　
+#ov_lap KK3290.BS
+#sevabon \KK\SND\KKS090.VAB;1
+#keyon 0 0 60 128 128
+$
+...Really
+　
+#keyoff 0 0 60
+#sevabclose
+$
+But... Santa couldn't have hidden 
+Sakichi's corpse.
+With Santa's stamina, he couldn't 
+have gone from the foot of the
+mountain to the Demon's Shrine and
+back in such a short time
+　
+#g_fo
+#pic KK1640.BS
+#g_fi
+$
+Which means... there's only one 
+answer left
+The culprit is Shinnosuke
+　
+$
+No, wait a second
+With skinny Shinnosuke's strength 
+alone, there's no way he could have 
+moved a corpse so easily.
+　
+$
+Then who on earth is the culprit...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END18.STR;1 120
+#end
+#17
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2290.BS
+#seqrev hall 5
+#vabon \KK\SND\SE\KK011
+#seqon \KK\SND\SE\KK011.SEQ;1
+#g_fi
+$start
+Otherwise, could the two of them
+have been accomplices
+For instance...
+Shinnosuke could have carried Santa 
+up the mountain on his back, and
+then Santa moved the corpse, or 
+something..
+　
+#g_fo
+#pic KK2330.BS
+#g_fi
+$
+Still, I immediately dismissed that 
+theory.
+If Shinnosuke couldn't even move
+Sakichi's corpse, how could he
+possibly carry Santa, who's much
+heavier, on his back!
+　
+$
+Something's wrong with me
+Thinking too hard must be making me 
+lose my mind.
+　
+#g_fo
+#pic KK3350.BS
+#g_fi
+$
+Something like that is impossible
+Then... what could the truth
+possibly be
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END11.STR;1 96
+#end
+#18
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KK2900.BS
+#seqrev hall 5
+#vabon \KK\SND\SE\KK012
+#seqon \KK\SND\SE\KK012.SEQ;1
+#g_fi
+$start
+That's right.
+I should stop looking away from it.
+There's no other explanation.
+No one besides Onido could have 
+killed Sakichi.
+　
+$
+Yes... wearing a cruel grin across
+lips split from ear to ear, Onido 
+lays a hand on the handle of the axe
+right before Sakichi's terror-frozen
+eyes.
+　
+$
+Its fingernails are overgrown, honed
+to sharp points
+Horns sprout from Onido's forehead, 
+and in its mouth, of course, are
+fangs..
+　
+#seq_fo 2
+#seqclose
+$
+"I'm going to devour you...
+Onido says in a low, raspy voice.
+Sakichi can no longer even let out a
+scream.
+　
+#g_fo
+#pic KK2115.BS
+#sevabon \KK\SND\KKS120.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Onido licks its lips... and with
+terrifying superhuman strength, 
+drives the axe into the boy's chest
+%1
+　
+#g_col_change 250 0 0
+$
+"Aaaaargh...!
+Sakichi's soundless death cry
+Beside that still-warm corpse, his
+three friends sleep on, completely
+unaware
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KK0800.BS
+#g_fi_change 250 0 0
+$
+The children sleep on, unaware of 
+the fate awaiting them the next 
+morning..
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END21.STR;1 150
+#end
+

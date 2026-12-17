@@ -1,0 +1,3759 @@
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU008
+#seqon \AU\SND\SE\AU008.SEQ;1
+#g_fo
+#pic AU0005.BS
+#g_fi
+#wait 120
+*0010
+#g_fo
+#pic AU0010.BS
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 80 80
+#g_fi
+$start
+When I parted the doorway curtain 
+and stepped out of the tavern, night
+rain was falling.
+Fine droplets, almost a drizzle,
+brushed coolly against my flushed 
+face.
+In the tepid June air, it felt good
+　
+*0020
+#key1 0 0 60 128 128
+$
+Mist drifted in, blurring the neon
+signs across the street
+The town had a somehow mysterious 
+air tonight
+Probably because the mist cut down
+our visibility.
+%1
+　
+#keyoff 0 0 60
+*0030
+#g_fo
+#pic AU0030.BS
+#g_fi
+$
+Mayuko came out a moment later and
+opened her umbrella
+"Hey, come under.
+"Huh...
+Well past twenty, and sharing an
+umbrella?
+　
+*0040
+$
+Normally I would have felt
+embarrassed, but the drinks had gone
+to my head.
+Once in a while, something like that
+wouldn't hurt
+　
+*0050
+$
+Besides, come to think of it, there 
+wasn't much to be embarrassed about
+We had already been going out for 
+two years
+Mayuko stayed over at my apartment.
+We were that close.
+　
+*0060
+#g_fo
+#pic AU0060.BS
+#g_fi
+$
+Drawing my shoulder against hers, I 
+ducked under the umbrella
+"Well then... what should we do 
+now?"
+"Aren't you going to let me stay
+over?
+Mayuko looked up at me with coaxing 
+eyes.
+　
+*0070
+$
+I could never resist those eyes
+Even now, my heart still raced just 
+like the first time we met.
+　
+*0080
+$
+"Isn't it still a bit early?"
+"But... being alone together is the 
+best part, you know."
+Well, I couldn't argue with that.
+　
+*0095
+#g_fo
+#pic AU0095.BS
+#g_fi
+$
+We turned our steps toward my 
+apartment
+Damp from the rain, Mayuko's long 
+hair gave off a lovely scent.
+　
+#seq_fo 2
+#keyoff 0 3 60
+#sevabclose
+#seqclose
+*0100
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU007
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 80 80
+#ov_lap AU0100.BS
+#seqon \AU\SND\SE\AU007.SEQ;1
+$
+Once we left the busy district and
+started down the hill, our
+surroundings grew suddenly dark
+There were mostly walled houses 
+here, and the streetlights were 
+sparse.
+Tonight, between the rain and the 
+mist, I could barely see where I was
+stepping.
+　
+*0110
+#g_fo
+#pic AU0110.BS
+#key1 0 1 60 128 128
+#g_fi
+$
+We walked carefully
+Even so, every now and then we
+stepped straight into a puddle.
+Since I had come straight from home,
+I was wearing sandals over bare 
+feet.
+%1With a splash, my feet soaked into
+the water
+　
+#keyoff 0 1 60
+*0120
+$
+Still, tonight was warm enough that 
+it actually felt pleasant
+We turned off the street into a 
+narrow alley.
+　
+*0130
+#g_fo
+#pic AU0130.BS
+#g_fi
+$
+The alley ended in a tall concrete
+wall with a single small wooden 
+gate, so low you would have to stoop
+to pass through
+It was probably the service entrance
+to a large estate
+　
+*0140
+$
+Turning left there, my apartment lay
+at the far end of the lane.
+　
+*0150
+#g_fo
+#pic AU0150.BS
+#g_fi
+$
+The streetlight that had been on
+when I left home was out, maybe 
+burned out.
+Only a vending machine by the 
+roadside glowed white, casting just 
+enough light to make out the dim
+shapes around us.
+　
+*0160
+$
+That was how thick the mist was
+Still, I felt relieved.
+　
+*0170
+#g_fo
+#pic AU0170.BS
+#g_fi
+$
+Mayuko was right.
+Home really was the most relaxing 
+place of all.
+Nothing could replace that sense of 
+security when heading back.
+Especially with Mayuko beside me.
+　
+*0180
+#g_fo
+#pic AU0180.BS
+#g_fi
+$
+"Let's take a bath when we get
+back.
+I put my arm around Mayuko's
+shoulders as we started through the 
+alley
+Just then..
+　
+#seq_fo 2
+*0190
+#g_fo
+#pic AU0190.BS
+#keyon 0 2 54 128 128
+#g_fi
+$
+"Whoa!"
+I let out an involuntary cry.
+The tips of my toes, jutting out of 
+my sandals, had stepped on
+something
+At the soft, lukewarm squish beneath
+my foot, I jumped back in panic
+　
+#keyoff 0 2 54
+*0200
+#g_fo
+#pic AU0200.BS
+#g_fi
+$
+"What happened?
+Mayuko asked, startled.
+"I think I stepped on something
+A kitten or something."
+"Oh no, poor thing.
+"I feel terrible about it."
+　
+*0210
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+As I spoke, I strained my eyes
+toward the ground at my feet.
+　
+*0220
+#keyoff 0 3 60
+#sevabclose
+#seqclose
+#g_fo
+#pic AU0220.BS
+#seqrev studioB 4
+#vabon \AU\AU005
+#seqon \AU\AU005.SEQ;1
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 80 80
+#g_fi
+$
+Something slightly larger than a rat
+lay in a shallow puddle
+Its body quivered violently, as if
+it were thrashing in pain
+Was it suffering because I had
+stepped on it
+　
+*0230
+$
+Just then, the mist thinned, and the
+creature's form came clearly into 
+view.
+I froze in shock.
+　
+*0240
+#g_fo
+#pic AU0240.BS
+#g_fi
+$
+...It had no eyes, no mouth, no 
+limbs
+It was shaped like an elongated 
+oval, almost like a leaf-shaped 
+fishcake, smooth and pallid
+　
+*0250
+$
+Strange as it was at a time like
+this, it reminded me of Mayuko's
+body.
+It looked just like a woman's skin.
+Wet with rain, its contours gleamed 
+faintly
+I had never seen a creature like
+this.
+　
+*0260
+#g_fo
+#pic AU0200.BS
+#g_fi
+$
+"Hey, what is it?
+Noticing my gaze, Mayuko looked 
+down.
+She let out a small shriek.
+　
+*0270
+#g_fo
+#pic AU0240.BS
+#g_fi
+$
+"What... is that?!"
+"I don't know..."
+I shook my head
+　
+*0280
+$
+It was eerie, I thought
+Yet I wanted to know what this thing
+was
+Not knowing what it really is only
+makes it all the more frightening
+　
+*0290
+$
+Besides, watching the creature
+writhe like that, I somehow began to
+feel sorry for it
+The way it moved was enough to stir 
+that feeling.
+　
+*0300
+#g_fo
+#pic AU0070.BS
+#g_fi
+$
+"...What should we do?"
+"What do you mean, what should we 
+do?
+"Should we really just leave it here
+like this?"
+"I wonder..."
+Mayuko seemed to have taken an
+interest in the creature as well.
+　
+*0310
+$
+One thing I really like about Mayuko
+is that she doesn't get squeamish 
+for no reason
+　
+*0320
+#g_fo
+#pic AU0240.BS
+#g_fi
+*雨　分岐１
+#pic AU0240.BS
+#bunki #1-1 #3 #2
+$
+After thinking it over... 
+1. I tried to catch the creature. 
+2. Too scared, I tried to run away. 
+3. I tried to stomp on the creature.
+　
+*0330
+#1-1
+#keyoff 0 3 60
+#sevabclose
+#g_fo
+#seqrev studioB 4
+#vabon \AU\AU005
+#seqon \AU\AU005.SEQ;1
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 80 80
+#pic AU0330.BS
+#g_fi
+$start
+I tried to catch the creature
+As I reached out, Mayuko stopped me
+"Stop it. It might be dangerous."
+　
+*0340
+#g_fo
+#pic AU0300.BS
+#g_fi
+$
+"It's fine. Besides, if you look
+closely, isn't it kind of cute?
+"How is that cute?!
+Just then, though..
+　
+#seq_fo 2
+#keyoff 0 3 60
+#seqclose
+*0350
+#g_fo
+#pic AU0350.BS
+#seqrev studioB 4
+#vabon \AU\AU003
+#seqon \AU\AU003.SEQ;1
+#sevabon \AU\SND\AUS015.VAB;1
+#keyon 0 1 60 80 80
+#keyon 0 0 60 128 128
+#g_fi
+$
+It let out a high, plaintive whine.
+It was a strangely friendly,
+endearing sound
+It seemed completely at odds with 
+the creature's eerie appearance
+　
+#keyoff 0 0 60 128 128
+*0360
+#g_fo
+#pic AU0200.BS
+#g_fi
+$
+"It sounds like a puppy."
+It seemed to win Mayuko's sympathy, 
+too
+Come to think of it, she had told me
+once that she'd had a dog as a
+child, and how she cried when it
+grew old and died
+　
+*0370
+$
+"It'd be a shame if it's hurt
+Why don't you at least take a look?
+"Yeah."
+　
+*0380
+#g_fo
+#pic AU0380.BS
+#g_fi
+$
+I pulled out my handkerchief and
+scooped the creature up in my hands
+It was supple, with a moist texture 
+that seemed to cling slightly to my 
+skin.
+It really did feel like fine-grained
+human skin.
+　
+*0390
+$
+The creature offered no resistance
+as I wrapped it in the handkerchief
+I tied a knot in the cloth and
+carried it dangling from my hand.
+"Well, shall we go?
+　
+#seq_fo 2
+#keyoff 0 1 60
+#seqclose
+#keyon 0 1 60 80 80
+*0400
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+At that moment, though, something 
+startled me, and I looked back.
+　
+*0410
+#g_fo
+#pic AU0200.BS
+#g_fi
+$
+"What's wrong?"
+Mayuko flinched and clung to my arm
+"No, it's nothing."
+I answered.
+And yet..
+　
+*0420
+#g_fo
+#pic AU0400.BS
+#g_fi
+$
+I was certain I had felt it
+Someone's eyes, staring steadily at 
+us from out of the darkness..
+Perhaps it was only because I was 
+drunk that I didn't go back to
+check
+　
+#keyoff 0 1 60
+*0430
+#seqrev studioB 4
+#vabon \AU\SND\SE\AU007
+#ov_lap AU0430.BS
+#seqon \AU\SND\SE\AU007.SEQ;1
+#keyon 0 1 60 60 60
+$
+Turning onto the street at the end
+of the alley, we reached my 
+apartment building.
+It was a newly built two-story
+building.
+I lived on the ground floor
+　
+*0440
+#g_fo
+#pic AU0440.BS
+#g_fi
+$
+Just past the entryway were the 
+kitchen and unit bath, and beyond 
+that lay a single six-tatami-mat
+room.
+Stepping inside the door, I stopped 
+to figure out what to do with the 
+thing dangling from my hand
+　
+*0450
+#g_fo
+#pic AU0450.BS
+#g_fi
+$
+The main room was practically filled
+by my bed and a kotatsu serving as a
+table, so there was nowhere to put
+it there.
+The bath was out too, since I used
+it every day.
+A corner of the kitchen would have
+to do
+　
+*0460
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic AU0460.BS
+#sevabon \AU\SND\AUS020.VAB;1
+#g_fi
+#keyon 0 3 60 60 60
+$
+Spotting a plastic bucket nearby, I 
+untied the handkerchief and dropped 
+the creature inside
+　
+*0465
+#ov_lap AU0465.BS 30
+#key1 0 0 60 128 128
+$
+To keep it from escaping, I set a 
+large pot lid over the top.
+%1"There, that ought to do it."
+　
+#keyoff 0 0 60
+*0470
+#g_fo
+#pic AU0470.BS
+#g_fi
+$
+"I am definitely never using that 
+lid again!"
+Mayuko called out from the room,
+laughing.
+　
+*0480
+#g_fo
+#pic AU0480.BS
+#g_fi
+$
+Glancing over at her, I noticed I 
+had left the curtains wide open
+Beyond the window lay a tiny patch
+of yard
+　
+*0490
+$
+It was pitch-black outside and
+nothing was visible, yet I had the
+uneasy feeling someone was watching 
+us, so I pulled the curtains shut
+　
+*0495
+#g_fo
+#pic BLACK.BS
+*右から左へワイプ
+#keyon 0 1 60 128 128
+#g_fi
+$
+The curtain slid shut along the rail
+with a sharp rasp
+　
+#keyoff 0 1 60
+*0500
+#g_fo
+#pic AU0500.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+...From inside the bucket came a
+soft whine.
+I went back to the kitchen and slid 
+the lid aside to peek in.
+　
+#keyoff 0 2 60
+*0510
+#g_fo
+#pic AU0510.BS
+#g_fi
+$
+Maybe it was my imagination, but it 
+seemed listless
+"Well? Is it hurt after all?"
+Mayuko got up as well, came over, 
+and peered into the bucket.
+　
+*0520
+$
+"Doesn't look like it
+Maybe it's hungry."
+"Maybe it wants water? We did find
+it somewhere wet, after all."
+That made sense
+　
+*0530
+#keyoff 0 3 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#sevabon \AU\SND\AUS022.VAB;1
+#g_fi
+#keyon 0 1 60 60 60
+#keyon 0 0 60 128 128
+$
+I poured in just enough tap water to
+cover it.
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+*0540
+#g_fo
+#pic AU0540.BS
+#sevabon \AU\SND\AUS023.VAB;1
+#g_fi
+#keyon 0 1 60 60 60
+#keyon 0 0 60 128 128
+$
+I worried the chlorine might poison 
+it, yet it splashed around happily
+in the water.
+　
+#keyoff 0 0 60
+*0550
+$
+Mayuko had hit the mark
+Watching it splash like that, it
+wasn't just cute--it had a strange
+allure.
+　
+#keyoff 0 1 60
+#seq_fo 2
+#seqclose
+#keyon 0 1 60 60 60
+*0560
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+As I stood watching it for a while, 
+I suddenly felt an odd sensation
+welling up inside my chest.
+　
+*0565
+#g_fo
+#pic AU0540.BS
+#g_fi
+$
+"What's wrong?"
+Mayuko seemed to have noticed the 
+look on my face
+　
+*0570
+$
+"Well..."
+"What is it?"
+"Looking at this thing...
+　
+*0580
+#g_fo
+#keyoff 0 1 60
+#pic AU0510.BS
+#seqrev studioB 4
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#keyon 0 1 60 60 60
+#g_fi
+$
+I said, hesitating over the words
+"It makes me want to eat it."
+"Eat THIS?!
+　
+*0590
+$
+"Sounds crazy, right? But it's true.
+I want to try eating it."
+"What are you saying!
+Mayuko cried out, then clapped a
+hand over her mouth
+"Ah..."
+　
+*0600
+$
+"You understand?"
+"Yeah. Somehow, it looks... really
+delicious. I'm starting to feel that
+way too."
+"Right?
+I didn't know why
+　
+*0610
+$
+Yet the longer I stared at it, the
+more appetizing it looked
+　
+*0620
+#keyon 0 2 60 128 128
+$
+The creature writhed.
+It looked almost as if it were
+saying, 'Eat me.'
+...The urge was becoming unbearable
+　
+#keyoff 0 2 60
+*0630
+*雨　分岐２
+#pic AU0510.BS
+#bunki #5 #1-2 #4
+$
+At that moment, I...
+1. Creeped out, I decided to throw
+   it away. 
+2. I wanted to eat it, but held 
+   back.
+3. I ended up eating the creature.
+　
+*0640
+#1-2
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#seqrev studioB 4
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#sevabon \AU\SND\AUS015.VAB;1
+#pic AU0510.BS
+#keyon 0 1 60 60 60
+#g_fi
+$start
+I wanted to eat it, but I held back
+Wanting to eat something like this--
+I had to be losing my mind.
+　
+*0650
+$
+"I must just be hungry.
+I said it aloud, as if trying to
+convince myself
+Otherwise, the impulse would have 
+been impossible to contain.
+　
+*0660
+#g_fo
+#pic AU0660.BS
+#g_fi
+$
+"That's why I'm having such weird 
+thoughts.
+That's got to be it. Let's get
+something to eat.
+　
+*0665
+$
+Unfortunately, the refrigerator was 
+completely empty.
+"I'll run out and grab something.
+　
+*0670
+#g_fo
+#pic AU0500.BS
+#g_fi
+$
+Mayuko was still staring into the 
+bucket.
+　
+*0680
+#keyoff 0 1 60
+#sevabon \AU\SND\AUS025.VAB;1
+#keyon 0 3 55 60 60
+#keyon 0 0 60 128 128
+$
+"Don't look at it anymore until I 
+get back.
+I put the lid on the bucket
+"Okay."
+Mayuko looked a little uneasy, but
+she quietly went back into the main 
+room and sat down
+"Come back soon, okay?"
+　
+#keyoff 0 0 60
+#keyoff 0 3 55
+*0690
+#g_fo
+#pic AU0690.BS
+#keyon 0 3 60 80 80
+#g_fi
+$
+"I will."
+I hurried out the front door.
+　
+#keyoff 0 3 60
+*0700
+#g_fo
+#pic AU0700.BS
+#g_fi
+#keyon 0 3 60 30 30
+$
+At the nearby convenience store, I
+grabbed canned goods and cup noodles
+at random and tossed them into my 
+basket.
+Anything ready to eat would do.
+　
+*0710
+$
+Yet even as I shopped, a restless 
+agitation kept gnawing at me.
+I want to eat that thing...
+　
+*0720
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Suddenly, a worry struck me
+What about Mayuko
+　
+#keyoff 0 3 60
+#seq_fo 2
+#seqclose
+*0725
+#g_fo
+#pic AU0725.BS
+#keyon 0 3 60 80 80
+#keyon 0 1 60 128 128
+#g_fi
+$
+Growing anxious, I rushed back to my
+apartment
+When I stepped inside..
+　
+#keyoff 0 1 60
+#keyoff 0 3 60
+*0730
+#g_fo
+#seqrev studioB 4
+#vabon \AU\AU003
+#seqon \AU\AU003.SEQ;1
+#pic AU0730.BS
+#keyon 0 3 60 60 60
+#g_fi
+$
+Mayuko threw herself at me.
+"What's wrong? Are you okay?"
+"I was scared! Don't leave me alone 
+again! Stay with me the whole time!
+"Did something happen?"
+"No, nothing happened
+　
+*0740
+$
+It's just..."
+Mayuko said, hesitating
+　
+*0750
+#g_fo
+#pic AU0465.BS
+#g_fi
+$
+"When I'm with that thing,
+somehow..
+I feel like I'm going to forget all 
+about you."
+No way...
+"Maybe I really should go throw it
+out."
+"No!"
+What she was saying made no sense
+　
+*0765
+#g_fo
+#pic AU0765.BS
+#g_fi
+$
+Yet Mayuko looked as though being 
+separated from that thing would kill
+her
+　
+*0770
+#g_fo
+#pic AU0465.BS
+#g_fi
+$
+Besides, I couldn't quite bring 
+myself to throw it away either.
+Somehow, I felt like I wanted to
+keep it close by forever.
+　
+*0780
+$
+There was something wrong with me 
+for thinking that
+Trying to shake off my unease, I
+spoke up cheerfully
+"Anyway, let's eat.
+　
+*0790
+#g_fo
+#pic AU0790.BS
+#g_fi
+$
+I opened the cans, boiled water, and
+made the cup noodles.
+Ramen always hits the spot when 
+sobering up, but tonight my appetite
+was so fierce that I ended up eating
+three whole cups.
+I polished off the canned food too.
+　
+*0800
+#g_fo
+#pic AU0800.BS
+#g_fi
+$
+Mayuko barely touched hers.
+"Are you feeling sick?"
+"Just watching you eat was enough to
+fill me up.
+Mayuko smiled
+　
+*0810
+#g_fo
+#pic AU0765.BS
+#g_fi
+$
+Looking at that smile, I remembered 
+something I had forgotten until just
+a moment ago.
+　
+*0820
+#g_fo
+#pic AU0800.BS
+#g_fi
+$
+That Mayuko was here.
+Here in my apartment.
+That was the happiest thing in the
+world
+I had no business fussing over some 
+bizarre creature.
+Tomorrow, I'd definitely throw it 
+away.
+　
+*0830
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Should we... turn in for the 
+night?"
+"Yes, let's."
+　
+*0835
+#g_fo
+#pic AU0835.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+We climbed into bed
+Neither of us felt like holding the 
+other, though; we just lay still
+side by side.
+　
+#keyoff 0 2 60
+*0840
+$
+I murmured.
+"Still, what on earth is that 
+thing?"
+Mayuko didn't answer.
+　
+*0845
+#g_fo
+#pic AU0845.BS
+#g_fi
+$
+When I looked over, she was 
+breathing softly in her sleep
+I still couldn't fall asleep.
+　
+*0850
+#g_fo
+#keyoff 0 3 60
+#sevabclose
+#pic AU0500.BS
+#sevabon \AU\SND\AUS026.VAB;1
+#keyon 0 0 60 60 60
+#keyon 0 1 60 128 128
+#g_fi
+$
+Every now and then, a faint splash
+came from the kitchen as the
+creature moved.
+It didn't make me feel particularly 
+uneasy.
+　
+#keyoff 0 1 60
+*0855
+#g_fo
+#pic AU0855.BS
+#g_fi
+$
+Even so, the whole time I couldn't
+shake the feeling that someone was
+watching me
+From beyond the drawn curtains...
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0860
+#g_fo
+#pic BLACK.BS
+#sevabon \AU\SND\AUS027.VAB;1
+#g_fi
+#keyon 0 0 60 100 100
+$
+...I jolted awake to the sound of my
+alarm
+Sunlight was streaming through the
+curtains.
+　
+#keyoff 0 0 60
+#sevabclose
+*0865
+#g_fo
+#pic AU0865.BS
+#sevabon \AU\SND\AUS028.VAB;1
+#keyon 0 0 54 128 128
+#g_fi
+$
+When I opened the window, the sky 
+was clear and bright.
+　
+#keyoff 0 0 54
+#sevabclose
+#g_fo
+#pic AU0867.BS
+#g_fi
+*0870
+$
+Mayuko was already gone
+One look at the clock told me I was 
+going to be late.
+I threw on my clothes in a hurry and
+headed to work.
+　
+*0875
+#g_fo
+#seqrev studioB 4
+#vabon \AU\SND\SE\AU007
+#seqon \AU\SND\SE\AU007.SEQ;1
+#pic AU0875.BS
+#g_fi
+$
+I was swamped all day, and even 
+after overtime ended and I got home,
+I sat in a daze for a while
+　
+*0880
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+It wasn't until the middle of the 
+night that I finally remembered the 
+creature.
+I went to the kitchen and lifted the
+lid
+　
+*0890
+#g_fo
+#pic AU0890.BS
+#sevabon \AU\SND\AUS028.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+The creature raised its head a
+little and let out a soft, plaintive
+whine
+Hearing that cry, I somehow felt I
+couldn't just throw it away
+　
+#keyoff 0 1 60
+#sevabclose
+*0900
+#sevabon \AU\SND\AUS022.VAB;1
+#keyon 0 0 60 128 128
+$
+The water had gone down, so I poured
+some more in.
+It looked so happy, it was actually 
+cute.
+"Oh, yeah? Feels good, does it?
+I found myself smiling.
+　
+#keyoff 0 0 60
+#sevabclose
+*0910
+#g_fo
+#pic AU0865.BS
+#g_fi
+$
+For the next several days, there was
+a clear break in the rainy season
+I was buried in work and didn't even
+have time to see Mayuko
+　
+*0920
+$
+With the weather finally so nice, I 
+would have liked to go on at least
+one date, but there was nothing I 
+could do about it
+　
+*0930
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Besides, Mayuko hadn't reached out
+to me either.
+She'd said she was stuck working
+overtime for the fiscal closing, so 
+I didn't call her
+...To be honest, I had simply 
+forgotten to call
+　
+*0940
+#g_fo
+#pic AU0940.BS
+#g_fi
+$
+All I ever did was watch the
+creature.
+　
+*0950
+#sevabon \AU\SND\AUS030.VAB;1
+#key1 0 0 60 128 128
+$
+I was starting to learn all sorts of
+things about it
+It seemed to hate light--whenever 
+sunbeams fell through the window, it
+would lose its energy and shrink
+back.
+%1Once I darkened the room and gave it
+fresh water, it would immediately 
+splash around with delight.
+　
+#keyoff 0 0 60
+#sevabclose
+*0960
+$
+It looked just like a slug, yet 
+there was nothing repulsive about 
+it.
+If anything, I was growing fond of
+it.
+　
+*0970
+#g_fo
+#pic AU0500.BS
+#g_fi
+$
+Before I knew it, coming home to see
+it had become the one thing I looked
+forward to.
+With the room kept dark
+　
+*0980
+$
+So much so that I even forgot to
+call Mayuko..
+And that didn't even bother me
+anymore
+　
+#seq_fo 2
+#seqclose
+*0990
+#g_fo
+#seqrev studioB 4
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#pic BLACK.BS
+#g_fi
+$
+Still, there was one strange thing.
+In the middle of the night, I kept
+waking up to the sense of someone's 
+presence.
+That had never happened before.
+It felt as though someone had been
+standing right beside my pillow
+　
+*1000
+#g_fo
+#pic AU0690.BS
+#g_fi
+$
+Thinking it might actually be true, 
+one day I stuck strands of hair to
+the door and window
+　
+*1010
+$
+When I checked in the morning, the
+hair I had stuck to the door had
+fallen off.
+Someone really had been slipping
+into my apartment without me
+knowing
+　
+*1020
+$
+Yet nothing in the apartment looked 
+disturbed
+What could they be after?
+　
+*1025
+#g_fo
+#pic AU0890.BS
+#g_fi
+$
+"Is it because of you?"
+I asked the creature.
+Of course, it couldn't answer
+　
+*1030
+#sevabon \AU\SND\AUS040.VAB;1
+#keyon 0 0 60 128 128
+$
+It looked completely innocent,
+lively as ever inside the bucket.
+Watching it put me at ease, yet a 
+vague uneasiness lingered in the
+back of my mind
+And so, about a week passed..
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*1050
+#ov_lap AU1050.BS
+#keyon 0 1 60 128 128
+$
+Then came a night when heavy rain 
+fell for the first time in days
+Back from work, I sat staring at the
+creature again.
+Just doing that was enough to make
+me happy.
+　
+*1060
+$
+The thought I'd first had of eating 
+it felt like a distant lie now.
+Just then..
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*1070
+#g_fo
+#pic AU0690.BS
+#sevabon \AU\SND\AUS050.VAB;1
+#keyon 0 1 60 60 60
+#keyon 0 0 60 128 128
+#g_fi
+$
+Someone knocked on the door
+I was so absorbed in watching it
+that answering felt like a chore...
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#sevabclose
+*1075
+*雨　分岐３
+#pic AU0690.BS
+#bunki #6 #1-3 #7
+$
+1. So I stayed quiet. 
+2. "It's open," I called out. 
+3. Still, I went to answer it.
+　
+*1080
+#1-3
+#sevabon \AU\SND\AUS050.VAB;1
+#keyon 0 1 60 60 60
+$start
+"It's open," I said
+But there was no reply.
+Unsettled by the strange silence, I 
+opened the door
+　
+*1085
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+And there..
+　
+*1090
+#g_fo
+#pic AU1090.BS
+#keyoff 0 1 60
+#seqrev studioC 8
+#vabon \AU\AU005
+#seqon \AU\AU005.SEQ;1
+#keyon 0 1 60 60 60
+#g_fi
+$
+A man was standing there.
+He wore something like a tattered 
+black cloak pulled over his head. I 
+couldn't quite make out his 
+expression, but the eyes peering
+from beneath it looked somehow
+sorrowful
+　
+*1100
+#g_fo
+#pic AU1100.BS
+#g_fi
+$
+"Is it doing well?"
+That was what the man asked
+　
+*1110
+$
+"...What are you talking about?
+I tried playing dumb, though I
+already knew.
+What this man had come here for
+"Please give it back.
+It is not something you need.
+　
+*1120
+#g_fo
+#pic AU1120.BS
+#g_fi
+$
+"No."
+I answered flatly
+It had to be this man who had been
+watching me all along
+Still, I could no longer bring
+myself to part with that thing.
+　
+*1130
+#g_fo
+#pic AU1090.BS
+#g_fi
+$
+Besides, if it belonged to him, why 
+hadn't he taken it back from the
+very start?
+It was too late to bring that up
+now
+　
+*1140
+#g_fo
+#pic AU1140.BS
+#g_fi
+$
+I glared right back at him.
+The man let out a sigh.
+Then, slowly and haltingly, he began
+to speak.
+　
+*1150
+$
+"To be honest, I never wanted to
+meet you.
+We prefer to avoid all contact with 
+humans.
+However, it seems you have fallen 
+under that thing's spell.
+　
+*1160
+$
+I cannot simply leave you be.
+Please, will you not return it
+quietly
+　
+#seq_fo 2
+#keyoff 0 1 60
+#sevabclose
+#seqclose
+*1165
+#g_fo
+#pic AU1100.BS
+#sevabon \AU\SND\AUS060.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+If you do not... you are going to 
+die."
+　
+#keyoff 0 0 60
+#sevabclose
+*1170
+#g_fo
+#pic AU1050.BS
+#sevabon \AU\SND\AUS065.VAB;1
+#keyon 0 0 60 70 70
+#g_fi
+$
+Amid the drumming of the pouring
+rain, the man's quiet voice sounded 
+like the whisper of death
+　
+*1180
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#vabon \AU\AU003
+#seqon \AU\AU003.SEQ;1
+#sevabon \AU\SND\AUS065.VAB;1
+#keyon 0 0 60 70 70
+#pic AU1120.BS
+#g_fi
+$
+Even so, I could not accept it.
+"Look, you can't just drop something
+like that on me out of nowhere with 
+no explanation.
+I'm the one who found it, so it's 
+mine.
+　
+*1190
+#g_fo
+#pic AU1090.BS
+#g_fi
+$
+"That is not the case
+I cannot tell you the reason why.
+But someone's life is at stake here.
+Please. Give it back.
+　
+*1200
+$
+His tone was gentle, yet I could
+sense the desperation behind his
+words
+My resolve wavered slightly
+　
+*1210
+$
+"If you want it that badly, then
+explain things properly. What is
+this thing, and why do you need it? 
+Otherwise, I'm not handing it over.
+The man fell silent for a long
+moment.
+　
+*1220
+#g_fo
+#pic AU1100.BS
+#g_fi
+$
+At last, he opened his mouth to 
+speak
+"If you learn the truth... it will
+only bring you misery."
+"What's that supposed to mean?"
+There was no answer
+　
+*1230
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+His cryptic attitude got on my
+nerves.
+"If you're not going to answer me,
+then leave.
+　
+#g_fo
+#pic AU1230.BS
+#g_fi
+$
+As I spoke, I reached behind me and 
+opened the cabinet door beneath the 
+sink.
+If he attacked, I intended to fight 
+back with a kitchen knife
+　
+*1240
+#g_fo
+#pic AU0465.BS
+#g_fi
+$
+That was how attached I had already 
+grown to the creature
+I refused to let anyone take it from
+me.
+　
+*1245
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+He must have sensed my readiness to 
+fight
+The man slowly shook his head
+　
+*1250
+#g_fo
+#pic AU1090.BS
+#g_fi
+$
+"Very well, if there is no other
+way. Then come with me. And bring 
+that with you."
+He did not seem hostile
+　
+#keyoff 0 0 60
+*1260
+#g_fo
+#pic AU1260.BS
+#keyon 0 0 60 80 80
+#g_fi
+$
+"...Fine.
+I put the creature into a 
+convenience store plastic bag and 
+stepped out the front door.
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*1270
+#ov_lap AU1050.BS
+#keyon 0 0 60 100 100
+$
+The moment I left the hallway, heavy
+rain lashed down on us.
+Still, I did not go back inside for 
+an umbrella
+All I cared about was seeing
+whatever this man intended to show
+me.
+　
+*1280
+#g_fo
+#pic AU0150.BS
+#g_fi
+$
+We turned a corner and arrived at 
+the high wall
+It was the exact spot where I had 
+first found the creature.
+The fluorescent light of a vending
+machine was flickering.
+Something about it gave me an uneasy
+feeling
+　
+*1290
+#g_fo
+#pic AU1290.BS
+#g_fi
+$
+The man opened a small wooden gate
+set into the wall
+Did he live in this estate?
+"...After you."
+Holding out a hand, the man gestured
+for me to go in first
+　
+*1300
+*雨　分岐４
+#pic AU1290.BS
+#bunki #8 #9 #1-4
+$
+I hesitated...
+1. I thought about running! 
+2. "You go in first," I said. 
+3. Still, I stepped through the 
+   wooden gate. 
+　
+*1310
+#1-4
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#sevabon \AU\SND\AUS065.VAB;1
+#keyon 0 0 60 40 40
+#pic BLACK.BS
+#g_fi
+$start
+Still, I stepped through the wooden 
+gate.
+What lay on the other side was not
+the grand estate I had pictured
+　
+#keyoff 0 0 60
+#sevabclose
+#sevabon \AU\SND\AUS070.VAB;1
+#key1 0 0 60 128 128
+$
+It was pitch black; I could not see 
+a thing
+%1The man lit an old-fashioned lamp
+　
+*1315
+#ov_lap AU1315.BS
+#keyoff 0 0 60
+$
+A dim glow spread faintly around us
+　
+*1320
+#g_fo
+#pic AU1320.BS
+#g_fi
+#keyon 0 1 60 80 80
+$
+It was a low-ceilinged stairwell, 
+much like the entrance to a subway
+station
+Only it seemed to be built from 
+rough, natural stone.
+Down and down it went, endlessly
+descending into the bowels of the 
+earth
+　
+*1330
+#keyon 0 1 60 100 100
+$
+A roaring gust of wind echoed up
+from below.
+　
+*1340
+#keyon 0 2 60 90 90
+$
+"Watch your step.
+Following behind the man, I made my 
+way down the long staircase
+　
+*1345
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+We must have descended hundreds of
+steps
+Before long..
+　
+#keyoff 0 1 60
+#keyoff 0 1 60
+#keyoff 0 2 60
+#key1 0 2 60 128 128
+#keyon 0 3 60 60 60
+*1350
+$
+The sound of rushing water, like a
+river, reached my ears.
+The man came to a halt.
+"The ground levels out from here.
+%1I stepped forward cautiously.
+Suddenly, the space opened up before
+me.
+　
+*1360
+#g_fo
+#pic AU1360.BS
+#g_fi
+$
+Emerging in the lamplight was an
+enormous tunnel
+The staircase had led directly into 
+its side.
+Its walls were laid with stones 
+fitted together like bricks
+The ceiling soared high above us.
+　
+*1370
+#g_fo
+#pic AU1370.BS
+#keyon 0 3 60 128 128
+#g_fi
+$
+Down the center of the tunnel ran a 
+waterway.
+A dark current surged past with a 
+deafening roar.
+There appeared to be a great volume 
+of water.
+"Where are we...?
+"An underground drainage tunnel."
+　
+*1380
+$
+The man answered.
+"It was built over a hundred years
+ago. Now, even its existence has
+been forgotten.
+　
+*1390
+$
+We made our way along the walkway,
+deeper into the tunnel.
+　
+*1395
+#g_fo
+#keyoff 0 2 60
+#pic BLACK.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+Suddenly, something tapped lightly
+against my foot
+A chill ran down my spine
+　
+#keyoff 0 4 60
+#keyoff 0 3 60
+#keyoff 0 3 60
+*1400
+#sevabclose
+#g_fo
+#pic AU1400.BS
+#seqrev studioB 4
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#g_fi
+$
+Large animal bones of some kind were
+scattered across the floor.
+　
+*1405
+#g_fo
+#pic AU1405.BS
+#sevabon \AU\SND\AUS070.VAB;1
+#g_fi
+$
+Before I knew it, I noticed figures 
+huddled here and there along the
+tunnel walls.
+　
+*1410
+#keyon 0 5 60 128 128
+$
+They did not so much as glance at us
+as we passed.
+Draped in rags with hunched backs,
+they were chewing wetly on
+something
+The sound made my stomach turn.
+　
+*1420
+#g_fo
+#pic AU1400.BS
+#g_fi
+$
+Were these bones the remains of 
+whatever they were eating
+"What in the world...
+I started to speak, but the man 
+stopped me.
+　
+*1425
+#g_fo
+#pic AU1425.BS
+#g_fi
+$
+"Don't make a sound. They'll notice 
+us.
+　
+#keyoff 0 5 60
+#sevabclose
+*1430
+$
+Still bewildered, I kept my mouth 
+shut and followed behind the man.
+　
+*1440
+#g_fo
+#pic AU1440.BS
+#g_fi
+$
+After walking for a while, we came
+upon a side passage in the tunnel 
+wall.
+I followed the man inside
+　
+#seq_fo 2
+#seqclose
+*1450
+#g_fo
+#pic AU1450.BS
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU007
+#seqon \AU\SND\SE\AU007.SEQ;1
+#g_fi
+$
+It opened into a wide chamber, much 
+like a cellar
+In the center sat an old man.
+He too was draped in a cloth-like 
+garment, yet there was a quiet
+dignity about him
+　
+*1460
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+"Why have you brought someone from
+the surface here?
+The old man spoke sternly to the
+man
+　
+*1470
+#g_fo
+#pic AU1470.BS
+#g_fi
+$
+"Because he said he wanted to know
+the reason.
+Those words alone seemed enough for 
+him to understand
+The old man nodded and turned his 
+face toward me.
+　
+*1480
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+"We have no desire for conflict
+If you will hand that over to us, I 
+will tell you everything.
+Though it will do you no good to
+know.
+　
+*1485
+#g_fo
+#pic AU1485.BS
+#g_fi
+$
+"Then explain it to me. What is this
+thing?"
+　
+*1490
+$
+I held up the bag with the creature 
+inside.
+"That is...
+　
+*1500
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+"It is called 'dragon flesh.'
+The old man replied
+"Is it... an animal?"
+"One might call it that
+However, it is not of this earth.
+"What do you mean by that?"
+　
+*1510
+$
+"It falls from the heavens along
+with the rain."
+The old man spoke in a quiet, 
+matter-of-fact tone
+　
+#seq_fo 2
+#seqclose
+*1520
+#g_fo
+#pic AU1520.BS
+#seqrev studioC 8
+#vabon \AU\AU001
+#seqon \AU\AU001.SEQ;1
+#g_fi
+$
+"Food bestowed upon us by the 
+heavens--that is dragon flesh. No 
+matter how much you eat, it never 
+diminishes.
+It absorbs moisture and restores
+itself on its own
+　
+*1530
+$
+That is the kind of creature it is.
+So that's why I felt that urge to 
+eat it...
+　
+*1540
+#g_fo
+#pic AU1540.BS
+#g_fi
+$
+"Long ago, for certain reasons, we
+grew weary of life on the surface 
+and fled down here.
+At first we subsisted on rats and 
+such, but gradually our food ran
+out
+It was right around then.
+　
+*1550
+#g_fo
+#pic AU1550.BS
+#g_fi
+$
+Carried in by the rainwater, dragon 
+flesh washed down to us. We fought
+one another to eat it
+We ate and ate, yet it never ran
+out
+It truly seemed a blessing from the 
+heavens
+And yet..."
+　
+*1560
+#g_fo
+#pic AU1560.BS
+#g_fi
+$
+"Over time, as this went on, our
+bodies ceased to accept any other 
+food.
+Even if we eat anything else, we
+still starve to death."
+　
+*1565
+#g_fo
+#pic AU1485.BS
+#g_fi
+$
+I peered inside the bag
+The dragon flesh was wriggling about
+as innocently as ever
+Now, however, it struck me as deeply
+eerie
+　
+*1580
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+"Our numbers are slowly growing. To 
+keep them fed, we have no choice but
+to find more dragon flesh
+It is exceedingly rare, and almost
+never washes down here. And so...
+　
+*1590
+#g_fo
+#pic AU1590.BS
+#g_fi
+$
+"Whenever it rains, we go up to the 
+surface to search for dragon flesh.
+Unfortunately, you found it before
+we did.
+　
+*1600
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+We held back because we wanted no 
+conflict, but we can no longer
+afford to wait.
+Someone here is dying
+　
+*1610
+$
+Please, hand the dragon flesh over
+to us."
+　
+*1615
+#g_fo
+#pic AU1615.BS
+#g_fi
+$
+The old man held out his hand
+　
+*1620
+#g_fo
+#pic AU1620.BS
+#g_fi
+$
+I took a step back.
+"Wait--that doesn't make sense.
+I voiced the question nagging at me
+"Even if your numbers grow, as long 
+as newcomers never eat dragon flesh 
+in the first place, they'd be fine, 
+wouldn't they
+　
+*1630
+$
+Besides, if it never shrinks no 
+matter how much you eat, why can't
+you just share it among yourselves?
+One piece ought to be enough.
+　
+*1640
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+"...You are an astute man. Which
+makes this all the more 
+unfortunate..."
+The old man shook his head as if
+resigned.
+"A single piece of dragon flesh can 
+only ever be eaten by one human
+　
+*1650
+$
+It belongs solely to the first human
+who eats of it.
+That is why we must have your dragon
+flesh."
+　
+#seq_fo 2
+#seqclose
+*1660
+#g_fo
+#pic AU1660.BS
+#g_fi
+$
+Then if I had eaten it back then... 
+wait a minute
+"Are you saying some other human has
+already eaten this one?
+　
+*1670
+#g_fo
+#pic AU1450.BS
+#g_fi
+$
+At that, the old man slowly turned
+around.
+　
+*1675
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Then I noticed.
+In the shadows, a figure was
+crouched with its back turned to me
+There was no mistaking her.
+　
+*1680
+$
+"...Mayuko!
+　
+*1690
+#g_fo
+#pic AU1690.BS
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU008
+#seqon \AU\SND\SE\AU008.SEQ;1
+#g_fi
+$
+Mayuko turned toward me
+She was terribly gaunt, wasted away
+"It was for her sake that we needed 
+that dragon flesh."
+The old man said.
+　
+*1700
+$
+"I'm sorry. I... I ate that thing."
+Mayuko said in a hoarse voice
+　
+*1710
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"After you left, I kept staring at
+it, and the urge to eat it became so
+unbearable that I put a piece in my 
+mouth
+　
+*1715
+#g_fo
+#pic AU1715.BS
+#g_fi
+$
+...It was delicious
+So delicious I wondered if anything 
+else like it existed in this world.
+　
+*1720
+$
+I got scared and stopped after one
+bite.
+But it was already too late
+Even after I went home, I couldn't
+bring myself to eat any other food.
+And besides..."
+　
+*1730
+#g_fo
+#pic AU1730.BS
+#g_fi
+$
+"I couldn't eat anything anymore.
+Anything else just makes me throw 
+up.
+So... I kept sneaking into your 
+apartment to eat it."
+So it was Mayuko who had slipped in 
+during the middle of the night...
+　
+*1740
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+"She must have had a constitution 
+that took to it quickly."
+The old man said, his voice tinged
+with pity
+"Once someone has eaten from it, it 
+has no effect on anyone else.
+That is why you were only drawn to
+it, nothing more.
+　
+*1750
+$
+...This is how our numbers grow
+Anyone who eats dragon flesh has no 
+choice but to come here."
+　
+*1760
+#g_fo
+#pic AU1690.BS
+#g_fi
+$
+I didn't want... to even think about
+that.
+That Mayuko would become one of 
+those figures huddled in the tunnel
+　
+*1765
+#g_fo
+#pic AU1620.BS
+#g_fi
+$
+"Mayuko, let's go home!
+I shouted
+"You can't stay in a place like 
+this.
+We're going back to our world!"
+　
+*1770
+#g_fo
+#pic AU1770.BS
+#g_fi
+$
+But Mayuko only looked down 
+sorrowfully
+　
+*1780
+#g_fo
+#pic AU1460.BS
+#g_fi
+$
+"She can never go back from here.
+The old man said quietly.
+"Once someone has eaten dragon
+flesh, the light of the sun will
+burn them to death.
+　
+*1790
+$
+And unless they keep eating dragon
+flesh, they will starve to death.
+　
+*1800
+$
+"If you truly wish to stay with her,
+you must abandon your life above
+ground and live down here. Eating 
+dragon flesh. There is no other 
+way."
+"No..."
+　
+*1810
+#g_fo
+#pic AU1620.BS
+#g_fi
+$
+I didn't want to accept it.
+Yet I knew the old man was speaking 
+the truth
+　
+*1820
+#g_fo
+#pic AU1770.BS
+#g_fi
+$
+I refused to spend the rest of my 
+life in a place like this
+Yet I didn't want to part with
+Mayuko.
+　
+*1830
+*雨　分岐５
+#pic AU1770.BS
+#bunki #1-5 #11 #10
+$
+I wavered, and then...
+1. I thought I had no choice but to 
+   give up. 
+2. I decided to take Mayuko and run.
+3. I knew I could not abandon 
+   Mayuko.
+　
+*1840
+#1-5
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU008
+#seqon \AU\SND\SE\AU008.SEQ;1
+$start
+I thought I had no choice but to
+give up
+Even so, I couldn't just leave like 
+this.
+I called out to her
+"...Mayuko.
+Mayuko raised her face.
+　
+*1850
+#g_fo
+#pic AU1690.BS
+#g_fi
+$
+She looked at me with pleading eyes
+It was more than I could bear
+But just then..
+　
+#seq_fo 2
+#seqclose
+*1855
+#g_fo
+#pic AU1485.BS
+#g_fi
+#sevabon \AU\SND\AUS015.VAB;1
+#keyon 0 0 60 128 128
+$
+Inside the bag, the dragon flesh
+cried out
+　
+#keyoff 0 0 60
+#sevabclose
+*1860
+#g_fo
+#pic AU1860.BS
+#seqrev studioC 8
+#vabon \AU\SND\SE\TK007
+#seqon \AU\SND\SE\TK007.SEQ;1
+#g_fi
+$
+The instant she heard that cry, the 
+look in Mayuko's eyes changed
+The eyes of a starving beast.
+　
+*1865
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Mayuko sprang up and swiftly
+snatched the bag from my hands.
+　
+*1870
+#g_fo
+#pic AU1870.BS
+#sevabon \AU\SND\AUS090.VAB;1
+#keyon 0 0 60 128 128
+#key1 0 1 60 128 128
+#g_fi
+$
+She ran back into the depths of the 
+chamber and, watching me warily as
+if afraid I might take it back, 
+pulled out the dragon flesh and sank
+her teeth into it
+%1
+　
+#keyoff 0 0 60
+*1880
+#g_fo
+#pic AU1690.BS
+#keyoff 0 1 60
+#sevabclose
+#g_fi
+$
+Gradually, a look of satisfaction 
+spread across her face.
+There was something horribly obscene
+about that expression
+Mayuko wasn't human anymore..
+She had turned into some other
+creature altogether
+　
+*1890
+#g_fo
+#pic AU1620.BS
+#g_fi
+$
+Seized by terror, I stepped 
+backward.
+　
+#seq_fo 2
+#seqclose
+*1900
+#g_fo
+#pic BLACK.BS
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU007
+#seqon \AU\SND\SE\AU007.SEQ;1
+#g_fi
+$
+She must have sensed what I was 
+feeling
+A lonely look crossed Mayuko's face
+She spoke, barely above a whisper
+　
+*1905
+#g_fo
+#pic AU1690.BS
+#g_fi
+$
+"...Farewell.
+　
+*1910
+$
+For that single instant, it seemed
+as though she had reclaimed her 
+human heart
+　
+*1915
+#g_fo
+#pic AU1870.BS
+#sevabon \AU\SND\AUS090.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+Yet that lasted only a fleeting 
+moment before Mayuko tore into the
+dragon flesh once more.
+　
+*1920
+$
+She kept eating, devouring it 
+greedily.
+I knew then that nothing could be 
+done.
+　
+#keyoff 0 1 60
+*1930
+$
+"...Goodbye."
+Though I said it, she never looked
+back, crouching there as she chewed 
+wetly on the dragon flesh
+To me, it sounded like my own soul
+being ground between her teeth.
+　
+*1940
+#g_fo
+#pic BLACK.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+Guided once more by the cloaked old 
+man, I walked back through the
+tunnel and climbed the stairs
+Our footsteps echoed hollowly
+　
+#keyoff 0 2 60
+*1950
+#g_fo
+#pic AU0130.BS
+#keyon 0 3 60 100 100
+#g_fi
+$
+When we stepped through the wooden
+gate, the rain was still pouring
+down relentlessly
+　
+*1955
+#g_fo
+#pic AU1955.BS
+#g_fi
+$
+"We will likely never meet again.
+The old man said in a gentle voice.
+　
+*1960
+$
+"Please, forget about us now. Forget
+about her, too.
+I hung my head.
+And yet..
+　
+*1970
+#g_fo
+#pic AU1970.BS
+#g_fi
+$
+Seeing the man turn to walk back, 
+regret seized me all over again
+Once he shut that wooden gate, I
+would never see Mayuko again--not 
+ever.
+"Wait!"
+I grabbed the man's cloak
+　
+*1980
+$
+"Take me with you after all
+No matter what happens, I have to 
+stay with Mayuko.
+At that, the man's eyes glinted 
+angrily from deep within his cloak.
+　
+*1990
+$
+"Do you still not understand?
+The man spoke in a low, restrained
+voice
+　
+*2000
+#g_fo
+#pic AU1955.BS
+#g_fi
+$
+"We are no longer human. The elder
+is the only one who has kept his
+sanity to that age.
+Everyone else gradually loses even
+the awareness that they are alive
+　
+*2010
+$
+Soon, I will end up the same way.
+Do you really think she wants the 
+man she loves to see her in such a
+wretched state?
+　
+*2020
+#g_fo
+#pic AU2020.BS
+#g_fi
+$
+"Even so, I don't care. Then let me 
+stop being human too.
+"That's not it!
+The man let out a cry almost like a 
+shriek.
+"Did you notice them? All those 
+bones scattered around?
+　
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2030
+#g_fo
+#seqrev studioB 4
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#pic AU2030.BS
+#sevabon \AU\SND\AUS090.VAB;1
+#keyon 0 3 60 80 80
+#g_fi
+$
+No... It couldn't be...
+　
+*2040
+#g_fo
+#pic AU1955.BS
+#g_fi
+$
+"The elder didn't tell you. Out of
+pity for you.
+"...Tell me what?
+"Even dragon flesh has a lifespan
+Eventually, it runs out
+Yet the hunger never stops.
+　
+*2050
+$
+At the end, there is only one thing 
+our bodies will accept. ...Human
+flesh."
+　
+#keyoff 0 3 60
+#sevabclose
+*2055
+#sevabon \AU\SND\AUS100.VAB;1
+#keyon 0 0 60 128 128
+$
+A chill froze down my spine
+　
+#keyoff 0 0 60
+#sevabclose
+*2060
+#g_fo
+#sevabon \AU\SND\AUS090.VAB;1
+#pic AU2020.BS
+#keyon 0 3 60 80 80
+#g_fi
+$
+"Are you saying they start eating 
+each other?
+You mean Mayuko will become like
+that too?!"
+　
+*2065
+#g_fo
+#pic AU1990.BS
+#g_fi
+$
+"I am truly sorry."
+The man lowered his gaze.
+"Eventually, there is no choice but 
+to kill them.
+So the others aren't eaten.
+　
+*2070
+#g_fo
+#pic AU0130.BS
+#g_fi
+$
+I was struck speechless
+　
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2080
+#g_fo
+#seqrev studioC 8
+#vabon \AU\AU003
+#seqon \AU\AU003.SEQ;1
+#pic AU1955.BS
+#sevabon \AU\SND\AUS065.VAB;1
+#keyon 0 0 60 80 80
+#g_fi
+$
+"Our fate was sealed the moment we
+ate the dragon flesh.
+The only mercy is that, in time, we 
+forget even that.
+　
+*2085
+$
+So... please, forget as well.
+That is the only thing left you can 
+do for her.
+　
+*2090
+#g_fo
+#pic AU1970.BS
+#g_fi
+$
+Before me as I stood rooted to the
+spot, the man gave a slight bow and 
+slipped through the wooden gate
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#sevabon \AU\SND\AUS110.VAB;1
+#keyon 0 1 60 80 80
+#keyon 0 0 60 128 128
+*2100
+#pic AU2100.BS
+#g_fi
+$
+With a low creak, the wooden gate 
+shut.
+The rain was coming down like a 
+waterfall now, streaming down my
+face.
+Whether it was rain or tears, I 
+could no longer tell.
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+*2110
+#g_fo
+#pic AU1050.BS
+#keyon 0 1 60 60 60
+#g_fi
+$
+I made my way back to my apartment.
+　
+*2115
+#g_fo
+#pic AU2115.BS
+#g_fi
+$
+In the corner of the kitchen, an
+empty bucket sat all alone.
+That dragon flesh had ever lived
+inside it already felt like 
+something from the distant past
+And Mayuko...
+　
+*2120
+$
+There was nothing left in this
+apartment now
+　
+*2130
+#g_fo
+#pic AU2130.BS
+#g_fi
+$
+All at once, a violent wave of
+regret crashed over me.
+Why had I ever picked up that dragon
+flesh back then
+No--I should have eaten it first.
+　
+*2140
+$
+If I had, Mayuko would never have 
+ended up like this.
+"Mayuko!"
+　
+*2150
+#g_fo
+#pic AU2150.BS
+#g_fi
+$
+My knees gave out, and I sank 
+heavily onto the floor.
+All the days I had spent with Mayuko
+raced through my mind, one after
+another
+My chest felt as though it were 
+being crushed, and I pounded my fist
+against the floor
+I kept pounding, over and over.
+　
+*2160
+$
+But then, at that moment...
+　
+#seq_fo 2
+#keyoff 0 1 60
+#seqclose
+#keyon 0 1 60 80 80
+*2170
+#g_fo
+#pic AU2170.BS
+#g_fi
+$
+I froze in true terror.
+Even as I thought of Mayuko, some 
+corner of my mind still found itself
+drawn to the dragon flesh
+　
+*2175
+*2180
+#g_fo
+#pic AU2150.BS
+#g_fi
+$
+...When I came to myself, I was 
+crouched on the floor, still in my
+soaked clothes, staring blankly into
+space
+Just like the people down in the
+tunnel.
+Like something that was no longer 
+human
+　
+*2190
+#g_fo
+#pic AU1050.BS
+#g_fi
+$
+Without the will to do anything,
+unable even to think, I shut myself 
+inside my apartment day after day
+　
+*2195
+#keyoff 0 1 60
+#sevabclose
+#ov_lap AU2195.BS
+$
+...Several days passed, and the 
+rainy season came to an end
+　
+*2200
+#g_fo
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU008
+#seqon \AU\SND\SE\AU008.SEQ;1
+#pic AU0860.BS
+#g_fi
+$
+Brought back to my senses at last by
+the sunlight glowing against the
+curtains, I stepped outside
+I wandered aimlessly down to the
+alley
+　
+*2210
+#g_fo
+#pic AU2210.BS
+#g_fi
+$
+The wooden gate was gone.
+Only a continuous concrete wall 
+stood there
+Not as if it had been plastered over
+--it looked as though it had always 
+been that way from the very 
+beginning
+　
+*2220
+$
+They must have moved the entrance
+Probably... so that I could never go
+back down below
+Maybe Mayuko was the one who asked
+them to do it
+　
+*2230
+$
+Even without that, I wouldn't have
+gone back there anyway...
+A hollow smile formed on my lips.
+　
+*2240
+#ov_lap AU2240.BS
+$
+Whenever a rainy night comes, I 
+leave the curtains of my apartment
+open.
+And then, now and then, a pale face 
+floats faintly into view in the dark
+windowpane.
+...Mayuko has come to visit
+　
+*2250
+$
+What runs down that face is not 
+rain.
+It is tears
+Mayuko was crying
+All I could do was cry, too
+There is nothing else I can do.
+　
+*2260
+$
+Even so, I leave the window open.
+So that I can keep crying
+Still, I know the truth
+　
+*2270
+$
+I am not crying out of sorrow for 
+Mayuko.
+It is because I want to be sure that
+I am still human...
+　
+#g_fo
+#pic AUNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#pic AUEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+*2290
+#2
+#keyoff 0 3 60
+#sevabclose
+#g_fo
+#seqrev studioB 4
+#vabon \AU\AU005
+#seqon \AU\AU005.SEQ;1
+#pic AU0190.BS
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 80 80
+#g_fi
+$start
+I tried to crush the creature 
+underfoot
+I raised my sandaled foot
+"Don't do that.
+Mayuko tried to stop me, yet I hated
+myself for being drawn to such a
+bizarre thing
+　
+*2310
+#g_fo
+#pic AU0240.BS
+#g_fi
+$
+Just then, the smooth, featureless
+creature snapped its red mouth wide 
+open.
+　
+*2315
+#g_fo
+#pic AU2315.BS
+#g_fi_change 200 100 100
+$
+It bit me
+I frantically shook it off, but it
+had left a wound on my foot
+　
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2320
+#g_fo
+#pic AU0440.BS
+#seqrev studioB 4
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 60 60
+#g_fi
+$
+I hurried straight home and tended
+to the wound.
+But it was too late
+　
+*2325
+#g_fo
+#pic AU2325.BS
+#g_fi
+$
+The poison spread throughout my 
+body, beyond any doctor's power to
+cure.
+To think my ordinary yet happy life 
+would end like this..
+　
+*2330
+$
+Just before I drew my last breath, I
+spoke to Mayuko
+"If you ever find something strange,
+you must never touch it, Mayuko
+You, at least, have to live a happy 
+life.
+　
+*2340
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Stay with me!"
+Mayuko's voice grew fainter and 
+fainter, and I sank into eternal
+sleep
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END03.STR;1 45
+#end
+*2350
+#3
+#keyoff 0 3 60
+#sevabclose
+#g_fo
+#seqrev studioB 4
+#vabon \AU\AU005
+#seqon \AU\AU005.SEQ;1
+#pic AU0110.BS
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 80 80
+#g_fi
+$start
+Terrified, I tried to run away.
+"Let's go, Mayuko!"
+"I can't, my legs won't move!
+Half-dragging the trembling Mayuko
+along, I fled the scene
+　
+*2360
+#g_fo
+#pic AU2360.BS
+#g_fi
+$
+When I looked back, that "thing" was
+still twitching in the darkness
+　
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2370
+#seqrev studioB 4
+#vabon \AU\SND\SE\KK007
+#ov_lap AU2370.BS
+#seqon \AU\SND\SE\KK007.SEQ;1
+$
+Some time later, a small article in 
+the newspaper caught my eye
+It stated that a new experimental 
+breed of guinea pig had escaped from
+a pharmaceutical company's lab on 
+the outskirts of town, though it
+posed no harm--or something to that 
+effect.
+　
+*2380
+#g_fo
+#pic AU2380.BS
+#g_fi
+$
+Perhaps that was what we had seen
+But it was no guinea pig.
+There was no mistaking what I saw
+That grotesque form
+　
+*2390
+$
+Just what kind of research were they
+conducting there...
+　
+*2400
+#g_fo
+#pic BLACK.BS
+#sevabon \AU\SND\AUS130.VAB;1
+#g_fi
+$
+It was the very first specimen of a 
+new species born of mutation.
+　
+*2405
+#g_fo
+#pic AU2405.BS
+#keyon 0 0 60 128 128
+#g_fi
+$
+Possessing terrifying vitality and
+reproductive power, it marked the 
+beginning of what would eventually
+wipe out all of humanity...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END02.STR;1 95
+#end
+*2410
+#4
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#seqrev studioC 8
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#sevabon \AU\SND\AUS140.VAB;1
+#key1  0 0 60 128 128
+#g_fi
+$start
+%1I ended up eating the creature.
+　
+#keyoff 0 0 60
+*2415
+#g_fo
+#pic AU2415.BS
+#g_fi
+$
+Driven by impulse, I snatched it up 
+and sank my teeth into it
+From beneath its supple skin, a 
+juice-like liquid gushed out and
+filled my mouth
+Sweet yet faintly bitter, it had an 
+irresistibly seductive flavor
+　
+#sevabclose
+*2420
+#g_fo
+#pic AU2420.BS
+#g_fi
+$
+"Hey, give me some too!
+Practically snatching it from my
+hands, Mayuko bit into it as well
+　
+*2425
+#g_fo
+#pic AU2425.BS
+#g_fi
+$
+An enraptured look came over her
+face.
+Once we took a bite, there was no 
+stopping.
+　
+*2430
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+We fought over it, devouring bite 
+after bite, until at last nothing of
+it remained
+At that very moment..
+　
+*2440
+#g_fo
+#pic AU2440.BS
+#g_fi
+$
+Numbness seized our bodies, and we
+collapsed
+All sensation drained from our
+bodies, and consciousness began to
+fade.
+A languid death swept over us
+　
+*2450
+#g_fo
+#pic AU2450.BS
+#g_fi
+$
+The last thing I saw was the face of
+an unfamiliar man pressed against 
+the outside of the window
+The man looked as though he were
+mocking our stupidity
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END15.STR;1 40
+#end
+*2470
+#5
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#seqrev studioC 8
+#vabon \AU\SND\SE\KK007
+#seqon \AU\SND\SE\KK007.SEQ;1
+#sevabon \AU\AUS010.VAB;1
+#keyon 0 3 60 80 80
+#pic AU0620.BS
+#g_fi
+$start
+Disgusted by it, I decided to throw 
+it away
+"Let's leave it back where we found 
+it.
+"Why?
+"No real reason."
+　
+*2480
+#g_fo
+#pic AU0110.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+I carried the creature, bucket and
+all, back to the spot where we had
+found it and dumped it onto the 
+street.
+Feeling oddly relieved, I started to
+head back, then happened to glance
+behind me
+　
+#keyoff 0 1 60
+*2490
+#g_fo
+#pic AU2490.BS
+#g_fi
+$
+A black shadow crouched in the
+street, scooped the creature up in
+its hands, and darted away.
+Was it only my imagination that the 
+figure did not look human...?
+　
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2500
+#seqrev studioC 8
+#vabon \AU\AU003
+#ov_lap BLACK.BS
+#seqon \AU\AU003.SEQ;1
+$
+At times, I would think back and
+wonder what that thing could have 
+been.
+　
+*2505
+#g_fo
+#pic AU0430.BS
+#g_fi
+$
+For a while, going out on rainy days
+frightened me, though even that fear
+faded with time
+　
+*2510
+$
+Surely, there are things in this
+world that one is never meant to
+know.
+The wisest way to live is simply to 
+leave them untouched.
+At least, that is what I have chosen
+to believe.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END06.STR;1 150
+#end
+*2530
+#6
+#g_fo
+#pic AU0690.BS
+#seqrev studioC 8
+#vabon \AU\AU005
+#seqon \AU\AU005.SEQ;1
+#sevabon \AU\SND\AUS150.VAB;1
+#g_fi
+$start
+So I kept silent.
+　
+*2535
+#g_fo
+#pic AU2535.BS
+#keyon 0 0 60 128 128
+#g_fi
+$
+Then the lock turned on its own
+　
+#keyoff 0 0 60
+*2537
+#g_fo
+#pic AU2537.BS
+#g_fi
+$
+The person who walked in was Mayuko
+"What's wrong with you? You didn't
+even call."
+"Yeah..."
+I answered absently
+　
+*2540
+$
+Standing right in front of me,
+Mayuko felt like a complete 
+stranger.
+　
+#sevabclose
+*2550
+#g_fo
+#pic AU2550.BS
+#g_fi
+$
+Sensing this, Mayuko stepped closer
+"It's because of this thing, isn't
+it! You're not yourself! This thing 
+has possessed you!"
+　
+*2555
+#g_fo
+#pic BLACK.BS
+#sevabon \AU\SND\AUS150.VAB;1
+#g_fi
+#key1 0 1 60 128 128
+$
+Mayuko plunged her hand into the
+bucket, grabbed the creature, and 
+slammed it onto the floor
+%1
+　
+#keyoff 0 1 60
+#seq_fo 2
+#seqclose
+*2560
+#g_fo
+#pic AU2560.BS
+#g_fi
+$
+Convulsing in spasmodic twitches, 
+the creature stopped moving
+　
+*2570
+#g_col_change 190 150 150
+$
+"What are you doing?!
+I snapped in sudden fury.
+Blood rushed to my head, and I lost 
+all sense of reason
+　
+*2575
+#g_fo
+#pic AU2575.BS
+#g_fi
+$
+...When I came to, Mayuko was lying 
+limp on the floor right in front of 
+me.
+　
+*2580
+#g_fo
+#seqrev studioC 8
+#vabon \AU\SND\SE\KK012
+#seqon \AU\SND\SE\KK012.SEQ;1
+#pic AU2580.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+Then the creature I thought was dead
+hopped on the floor
+Almost joyfully
+As if to say that from now on, it 
+would just be the two of us..
+　
+#keyoff 0 2 60
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END04.STR;1 45
+#end
+*2590
+#7
+#g_fo
+#pic AU2590.BS
+#seqrev studioC 8
+#vabon \AU\AU005
+#seqon \AU\AU005.SEQ;1
+#g_fi
+$start
+Even so, I went to answer the door.
+"Hello. Are you interested in 
+religion?
+She was a smiling woman, though her 
+eyes were not smiling
+　
+*2600
+#sevabon \AU\SND\AUS160.VAB;1
+#key1 0 0 60 128 128
+$
+I tried to send her away, but she 
+kept rattling off her lines of
+religious solicitation.
+I was growing irritated
+%1...Then came a sharp crash.
+　
+#keyoff 0 0 60
+*2610
+#g_fo
+#pic AU2610.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+Spinning around in shock, I saw the 
+window smashed open, and beyond it, 
+the dark silhouette of a man running
+away.
+　
+*2615
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic AU2115.BS
+#g_fi
+$
+When I looked again, the bucket was 
+completely empty.
+The creature had been taken away.
+　
+#seq_fo 2
+#seqclose
+*2620
+#g_fo
+#pic AU0430.BS
+#seqrev studioC 8
+#vabon \AU\AU003
+#seqon \AU\AU003.SEQ;1
+#sevabon \AU\SND\AUS015.VAB;1
+#g_fi
+#keyon 0 1 60 80 80
+$
+After that, nothing else happened
+Yet for some reason, I felt terribly
+hollow inside
+I could not stop thinking about that
+thing
+　
+*2630
+#g_fo
+#pic AU2630.BS
+#g_fi
+$
+Even when I saw Mayuko, somewhere in
+the back of my mind I was still 
+thinking about that thing
+Perhaps sensing it, things between
+Mayuko and me gradually grew cold
+　
+*2640
+#g_fo
+#pic AU0110.BS
+#g_fi
+$
+Without either of us saying the word
+first, we broke up.
+I suppose I will go looking for that
+thing again
+Maybe I will keep searching for it
+my entire life.
+That is the feeling I have.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END19.STR;1 77
+#end
+*2650
+#8
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#seqrev studioC 8
+#vabon \AU\AU004
+#seqon \AU\AU004.SEQ;1
+#sevabon \AU\SND\AUS015.VAB;1
+#g_fi
+#keyon 0 1 60 80 80
+$start
+I thought, I have to run!
+I shoved the man aside and bolted
+I sprinted through the alley, trying
+to reach the main street.
+　
+*2660
+#g_fo
+#pic AU2660.BS
+#g_fi
+$
+But one after another, cloaked men
+appeared ahead of me, blocking my 
+path.
+I was captured.
+　
+*2670
+#g_fo
+#pic AU2670.BS
+#g_fi
+$
+One of the men checked that thing 
+inside the bag and nodded
+"If you had cooperated quietly, I 
+meant to let you go home, but now it
+cannot be helped.
+　
+*2680
+#g_fo
+#pic AU1955.BS
+#g_fi
+$
+The man who had visited me first
+spoke with a sorrowful look
+"If we leave you be, there is no
+telling what you might do..."
+　
+*2690
+#g_fo
+#pic AU0110.BS
+#g_fi
+$
+"What are you going to do to me!"
+I tried screaming, but my voice was 
+drowned out by the sound of the rain
+and never reached the surrounding 
+houses.
+　
+*2695
+#g_fo
+#pic AU2695.BS
+#g_fi
+$
+Dragged along by the men, I was 
+hauled through the wooden gate.
+And there, death was waiting...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#keyoff 0 1 60
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END28.STR;1 65
+#end
+*2710
+#9
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic AU1290.BS
+#seqrev studioC 8
+#vabon \AU\AU004
+#sevabon \AU\SND\AUS015.VAB;1
+#g_fi
+#keyon 0 1 60 80 80
+$start
+"You go in first," I said
+The man obediently stepped through
+the wooden gate
+Seeing that nothing happened, I 
+followed after him.
+　
+*2715
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+On the other side lay a spacious
+garden.
+　
+*2720
+$
+In the distance, I could see the
+silhouette of a large mansion
+But at that moment...
+　
+*2725
+#g_fo
+#pic AU2725.BS
+#seqon \AU\AU004.SEQ;1
+#g_fi
+$
+Both of my arms were seized in a
+vice-like grip.
+Heavily built men surrounded me
+　
+*2730
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I was dragged inside the mansion.
+　
+*2735
+#g_fo
+#pic AU2735.BS
+#g_fi
+$
+Inside was equipment like a research
+laboratory, and an old man in a 
+white coat stared at me with strange
+eyes.
+　
+*2740
+$
+"That was close. That thing is a new
+life form I have been researching.
+Now that you have seen our secret, I
+cannot let you live."
+　
+*2750
+#g_fo
+#keyoff 0 1 60
+#sevabclose
+#pic BLACK.BS
+#sevabon \AU\SND\AUS170.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+I felt a searing pain in my back and
+collapsed on the spot
+　
+#keyoff 0 0 60
+#sevabclose
+*2755
+#g_fo
+#pic AU2575.BS
+#g_fi
+$
+I had been stabbed with a blade
+　
+*2760
+#g_fo
+#pic AU2760.BS
+#g_fi
+$
+"Mayuko..."
+Now, I had no way left to even make 
+sure she was safe
+And so, consumed by despair, I died
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END20.STR;1 80
+#end
+*2770
+#10
+#g_fo
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU008
+#seqon \AU\SND\SE\AU008.SEQ;1
+#pic AU1770.BS
+#g_fi
+$start
+I realized I could not abandon
+Mayuko.
+"All right. I'll stay with you.
+"I'm sorry.
+　
+*2780
+#g_fo
+#pic AU1690.BS
+#g_fi
+$
+Mayuko said it, though she could not
+hide her joy.
+This is how it should be, I told
+myself.
+　
+*2790
+#g_fo
+#pic AU2415.BS
+#g_fi
+$
+I handed the dragon flesh to Mayuko
+She ate the dragon flesh with 
+relish.
+　
+*2795
+#g_fo
+#pic AU1470.BS
+#g_fi
+$
+A little while later, the cloaked 
+old man found a share of dragon 
+flesh for me too.
+　
+*2800
+#g_fo
+#pic AU1440.BS
+#g_fi
+$
+Ever since then, we have lived
+inside this dark hole
+At first, there were times I wished 
+to return to the surface, but as I
+kept eating the dragon flesh, I 
+forgot even that.
+　
+*2810
+#g_fo
+#pic AU2810.BS
+#g_fi
+$
+It dulls my mind until my 
+consciousness slips away, as though 
+drunk on strong liquor.
+Before long, I suppose I will lose
+all sense of anything at all.
+　
+*2820
+#g_fo
+#pic AU0110.BS
+#g_fi
+$
+So let me tell you this while I 
+still can
+Even if you find something strange
+on a rainy day, you must never take 
+it home with you.
+Not if you want to avoid ending up
+like us
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END16.STR;1 28
+#end
+*2830
+#11
+#seq_fo 2
+#seqclose
+#g_fo
+#pic AU2830.BS
+#seqrev studioC 8
+#vabon \AU\AU004
+#seqon \AU\AU004.SEQ;1
+#g_fi
+$start
+I resolved to take Mayuko and 
+escape.
+"Come on! We can't stay here!
+I tossed the dragon flesh aside,
+grabbed Mayuko's hand while her 
+attention was drawn to it, and
+dragged her away by force
+　
+*2840
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+No one came after us.
+　
+#seq_fo 2
+#seqclose
+*2850
+#g_fo
+#pic AU0440.BS
+#seqrev studioC 8
+#vabon \AU\SND\SE\AU008
+#seqon \AU\SND\SE\AU008.SEQ;1
+#g_fi
+$
+We made it back to the surface.
+However, Mayuko never recovered
+　
+*2855
+#g_fo
+#pic AU1730.BS
+#g_fi
+$
+Her body rejected every kind of 
+food, vomiting it all back up
+Even IV drips did nothing
+Not even the doctors could figure 
+out the cause
+　
+*2860
+$
+All I could do was watch helplessly 
+as Mayuko wasted away in her bed.
+　
+*2870
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+...One month later, Mayuko died
+From malnutrition
+Having lost everything, I drifted 
+through the rest of my life like an 
+empty shell
+　
+*2880
+#g_fo
+#pic AU0010.BS
+#g_fi
+$
+Regretting, all the while, that I 
+had ever crossed paths with dragon
+flesh that day...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END12.STR;1 80
+#end
+

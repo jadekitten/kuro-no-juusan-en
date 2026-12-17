@@ -1,0 +1,3566 @@
+#g_fo
+#pic KM0005.BS
+#g_fi
+#wait 120
+#g_fo
+*0010
+#pic KM0010.BS
+#sevabon \KM\SND\KMS010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+"Yuki! How much longer are you going
+to play that game?"
+It was Mom's voice.
+Letting out a sigh, I reached for 
+the power switch on the PlayStation
+　
+*0020
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \KM\KM002
+#seqon \KM\KM002.SEQ;1
+#pat_anim KM0021.BS KM0022.BS KM0023.BS ON 3 4
+#sevabon \KM\SND\KMS010.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+The screen that had been displaying 
+my game moments before snapped to a 
+stark, hissing gray
+　
+*0030
+#keyon 0 2 60 128 128
+$
+I was just getting to the good part,
+too..
+While I dragged my feet on purpose
+putting the console away, Mom poked 
+her head out from the kitchen
+　
+*0035
+#g_fo
+#pat_anim_end
+#keyoff 0 1 60
+#keyoff 0 2 60
+#pic KM0035.BS
+#g_fi
+$
+"Yuki! Get to bed right now!"
+　
+*0040
+#g_fo
+#pic KM0040.BS
+#g_fi
+#keyon 0 3 60 128 128
+#wait 40
+#keyoff 0 30 60
+$
+Just then
+The wall clock began to chime,
+startlingly loud.
+...It was 11:00 PM.
+　
+#sevabclose
+*0050
+#g_fo
+#pic KM0050.BS
+#g_fi
+$
+"My goodness, is it that late 
+already?"
+Mom said in an exaggerated voice.
+Then, with a hint of mischief, she
+added, "If you stay up late, don't
+blame me when the Mask Person 
+spirits you away.
+　
+*0060
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+#pic BLACK.BS
+#g_fi
+$
+The Mask Person..
+How many years had it been since I
+last heard that word?
+　
+*0070
+$
+Maybe back when I was in
+kindergarten.
+I used to have a picture book
+I've already forgotten the book's 
+title and the finer details of the
+story
+Still, there is one thing I remember
+clearly
+　
+*0080
+#ov_lap KM0080.BS
+$
+The Mask Person
+　
+*0090
+$
+The Mask Person has no face
+All of them wear the same eerie 
+silver mask..
+That mask is the Mask Person's face
+The Mask Person never shows itself
+during the day.
+After everyone has gone to sleep, 
+from midnight on, it is their time.
+　
+*0100
+$
+If you ever happen to see them...
+You will be spirited away by the
+Mask Person, and never come back
+again
+　
+*0110
+$
+A mask with blurred contours, as if 
+carelessly scribbled with a silver
+crayon... an expressionless mask as 
+cold as ice..
+Even to a child's mind, that
+illustration was unsettling and 
+impossible to forget.
+　
+*0120
+$
+I'm ten years old now
+Still, a fear ingrained in you when 
+you were little isn't something that
+goes away so easily
+　
+*0130
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \KM\KM002
+#seqon \KM\KM002.SEQ;1
+#pic KM0130.BS
+#g_fi_change 120 120 120
+$
+Even so, it stung to be treated like
+a little kid, so I put on a brave 
+front
+"What are you talking about? That 
+stuff only happens in picture 
+books."
+　
+*0140
+$
+"Even though you used to cry and be 
+terrified of it when you were 
+little.
+Dad chimed in, teasing me
+　
+*0145
+#g_fo
+#pic KM0050.BS
+#g_fi
+$
+"I wonder if you should really be 
+saying things like that."
+Mom was grinning too.
+They really were making fun of me
+　
+*0150
+#g_fo
+#pic KM0130.BS
+#g_fi_change 120 120 120
+$
+For some reason, it started making
+me mad.
+"I'm going to bed now. Good night!"
+I snapped those words out and 
+stormed out of the living room.
+　
+*0160
+#g_fo
+#seq_fo 2
+#seqclose
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#pic KM0160.BS
+#g_fi
+$
+By the time I brushed my teeth, 
+changed into my pajamas, and crawled
+into bed, it was already 11:30.
+　
+*0165
+#g_fo
+#pic KM0165.BS
+#sevabon \KM\SND\KMS020.VAB;1
+#g_fi
+#keyon 0 1 60 80 80
+$
+I could faintly hear the single 
+chime of the wall clock from the
+living room
+　
+#keyoff 0 1 60
+*0170
+$
+Tonight of all nights, for some 
+reason, I wasn't sleepy at all.
+I rolled over and faced the window.
+　
+*0175
+#g_fo
+#pic KM0175.BS
+#g_fi
+$
+Since we lived on the eighth floor
+of an apartment building, I barely
+had to worry about anyone looking in
+from outside even without drawing 
+the curtains.
+　
+*0180
+$
+A darkness closer to deep blue than 
+black seeped through the windowpane,
+filling the entire room
+　
+*0190
+#g_fo
+#pic KM0165.BS
+#g_fi
+$
+There wasn't a single sound
+It was as if the blue darkness of 
+night had swallowed up every noise.
+The whole house was eerily still.
+Had Dad and Mom gone to bed already
+　
+*0200
+#g_fo
+#pic KM0200.BS
+#g_fi
+$
+...I couldn't sleep
+I had gotten into bed at 11:30.
+How much time had passed since then
+　
+*0210
+#keyon 0 2 60 128 128
+$
+How many minutes were left until
+midnight?
+What if... what if midnight actually
+came?
+And what if I was still awake when
+it did?
+　
+*0215
+#ov_lap KM0210.BS
+$
+The Mask Person would..
+　
+#keyoff 0 2 60
+#sevabclose
+*0220
+#ov_lap KM0200.BS
+$
+Ridiculous! There's no way something
+like that could happen.
+If I ever told Shotaro about this,
+he'd laugh it off in a second
+"Kogure, man, you're such a scaredy-
+cat. How old are you anyway?"
+　
+*0230
+$
+Still... what if.
+I wasn't even a little bit sleepy 
+yet
+Staying awake until midnight would
+be easy enough.
+But..
+　
+*0250
+*仮面　分岐１
+#pic KM0200.BS
+#bunki #3 #2 #1-1
+$
+I decided to... 
+1. Think about the Mask Person. 
+2. Try to get to sleep somehow. 
+3. Stay awake until midnight. 
+　
+#1-1
+$start
+I decided to stay awake until 
+midnight.
+　
+*0260
+#g_fo
+#pic KM0160.BS
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#sevabon \KM\SND\KMS030.VAB;1
+#keyon 0 0 60 80 80
+#g_fi
+$start
+It had to be almost midnight.
+What if the Mask Person really comes
+to spirit me away...?
+No, there's no way such a thing 
+exists...
+The pendulum in my mind swung 
+violently back and forth.
+　
+*0270
+$
+What time was it now?
+How many minutes were left until
+midnight?
+I was unbearably afraid to look at
+the clock
+　
+*0280
+#g_fo
+#pic KM0200.BS
+#g_fi
+$
+Fear and curiosity... Now the 
+pendulum swung ceaselessly back and 
+forth between the two
+　
+*0290
+$
+How long did I stay like that
+At last I made up my mind and 
+reached for the alarm clock by my 
+pillow.
+　
+*0300
+#g_fo
+#pic KM0300.BS
+#g_fi
+$
+Right before my eyes, the two glow- 
+in-the-dark hands aligned
+...Midnight
+　
+*0310
+#g_fo
+#keyoff 0 0 60
+#seq_fo 3
+#seqclose
+#pic KM0165.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+Almost at the same instant, I heard 
+the wall clock in the living room 
+strike midnight
+　
+*0320
+#g_fo
+#keyoff 0 1 60
+#pic KM0320.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+I pulled the covers up over my nose,
+curled up tight like a caterpillar, 
+and strained my ears.
+Was someone (the Mask Person...)
+really going to come?
+Straight to me (a bad kid staying up
+late...
+...right here
+　
+*0330
+$
+Listen.
+Were those faint footsteps in the 
+hallway...?
+　
+*0340
+#g_fo
+#keyoff 0 2 60
+#pic BLACK.BS
+#g_fi
+$
+...
+...
+...
+I couldn't hear anything.
+Nobody was coming
+　
+*0350
+#sevabclose
+#seqrev studioB 6
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+$
+Huh. Nothing.
+I knew it. There's no such thing as 
+the Mask Person
+Of course not
+Obviously
+After all, that was just a story
+from a picture book
+　
+*0360
+$
+That's right.
+I'm a fourth grader now--what was I 
+even afraid of?
+　
+*0370
+#g_fo
+#pic KM0200.BS
+#g_fi
+$
+The moment I felt relieved, I 
+noticed a strange sensation
+A restless tingling just below my 
+belly button--that all-too-familiar 
+feeling
+Uh-oh
+Did I drink too much juice earlier
+while playing my game
+　
+*0380
+$
+I have to go to the bathroom.
+The instant that thought crossed my 
+mind, the fear I had just chased
+away surged back up
+　
+*0390
+#g_fo
+#pic KM0165.BS
+#g_fi
+$
+Safe and warm inside my covers.
+To go to the bathroom, I'd have to
+climb out of here and walk down the 
+cold hallway.
+How could I be sure it was just as
+safe out there as it was in here?
+　
+*0400
+#g_fo
+#pic KM0340.BS
+#g_fi
+$
+Just because the Mask Person didn't 
+come to my room didn't mean they
+weren't real.
+For all I knew, a whole crowd of
+Mask People could be gathered right 
+on the other side of the door
+　
+*0410
+$
+Going to the bathroom might be
+playing straight into their hands
+　
+*0420
+#g_fo
+#pic KM0200.BS
+#g_fi
+$
+The urge to go to the bathroom kept 
+getting stronger and stronger
+It was getting so bad I could barely
+lie still
+Thinking I couldn't go only made me 
+have to go even worse
+What should I do?
+　
+*0430
+$
+The only thing I knew for sure was
+that if I stayed like this, I was 
+going to have an accident
+Being spirited away by the Mask 
+Person was scary, sure, but the 
+thought of wetting myself... was
+even scarier.
+　
+*0440
+$
+"At ten years old!" Mom would yell
+at me
+And Shotaro would laugh at me too
+　
+*0450
+$
+Aaargh...! I can't hold it anymore.
+Thinking about it won't help.
+It's just a trip to the bathroom, 
+right
+Besides, hadn't I just reached the
+conclusion 
+that "the Mask Person isn't real"
+　
+*0460
+$
+Nothing could be more embarrassing
+than getting scared of that and 
+wetting myself.
+　
+*0470
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KM0340.BS
+#sevabon \KM\SND\KMS030.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+Okay, that settles it
+I'm going to the bathroom
+　
+*0480
+#g_fo
+#keyoff 0 3 60
+#pic BLACK.BS
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#keyon 0 4 60 128 128
+#g_fi
+$
+I sat up and slowly cracked the door
+open.
+　
+#keyoff 0 4 60
+#sevabclose
+#ov_lap KM0480.BS
+$
+Beyond the door, the straight 
+hallway was painted over in darkness
+too
+Still, my eyes had adjusted to the
+dark, so there was no risk of 
+bumping into the walls.
+　
+*0490
+$
+I slipped quietly out of my room.
+　
+*0500
+#g_fo
+#pic KM0500.BS
+#g_fi
+$
+The whole house was dead silent
+Everywhere I looked was plunged into
+pure blue darkness.
+Even the kitchen light, which was 
+always supposed to be left on, was
+out
+　
+*0510
+*仮面　分岐２
+#pic KM0500.BS
+#bunki #1-2 #4 #5
+$
+I...
+1. Peeked into my parents' bedroom. 
+2. Went straight to the bathroom. 
+3. Decided not to go to the 
+   bathroom.
+　
+*0520
+#1-2
+$start
+#g_fo
+#pic KM0520.BS
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#sevabon \KM\SND\KMS030.VAB;1
+#keyon 0 5 60 128 128
+#g_fi
+$start
+"Mom... are you awake?"
+I opened the bedroom door a crack 
+and called out softly
+The light inside was off.
+"Mom? Dad?"
+There was no answer
+　
+*0530
+$
+"Dad! Mom!"
+For some reason, I felt like crying
+"What is it, at this hour?" or "Go
+back to sleep right now"--either one
+would do.
+I just wanted to hear normal words
+like that and feel relieved
+　
+*0540
+$
+But... there was no answer.
+　
+*0550
+#g_fo
+#keyoff 0 5 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic KM0560.BS
+#sevabon \KM\SND\KMS035.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Finally, I stepped inside the 
+bedroom
+　
+#keyoff 0 0 60
+*0555
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+"Mom, come on!"
+Crying out, I brought both hands
+down hard on the futon, only to feel
+nothing underneath.
+Frantically, I threw back the 
+covers.
+　
+#keyoff 0 1 60
+#sevabclose
+*0560
+#g_fo
+#pic KM0550.BS
+#seqrev studioC 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+#g_fi
+$
+There was nobody there.
+The futon was cold--it didn't feel
+like they had just stepped out for a
+moment.
+Mom... Dad...
+What on earth happened to them?
+Where could they have gone?
+　
+*0570
+#g_fo
+#pic KM0500.BS
+#sevabon \KM\SND\KMS035.VAB;1
+#g_fi
+$
+Even though I knew they couldn't
+possibly be there in the pitch dark,
+I hurried to check the living room
+and the kitchen
+...They weren't there
+　
+*0575
+#g_fo
+#pic KM0575.BS
+#g_fi
+$
+Hoping against hope, I went back to 
+my own room to check.
+　
+*0580
+$
+...Just as I feared, they weren't 
+there either.
+　
+*0590
+#g_fo
+#pic KM0200.BS
+#g_fi
+$
+Now I really felt like crying
+What on earth was going on?
+No way... could it be the Mask
+Person?
+Had it spirited Dad and Mom away in 
+my place?
+　
+*0600
+$
+There's no way... or so I tried to
+believe
+Still, Mask Person or not, the fact 
+remained that Dad and Mom were
+nowhere to be seen.
+I had to go look for them
+　
+*0610
+#g_fo
+#pic KM0610.BS
+#key1 0 2 60 128 128
+#g_fi
+$
+Pulling my favorite varsity jacket
+on over my pajamas, I slipped out of
+the house
+%1Of course, I didn't forget to lock
+the front door.
+　
+#keyoff 0 2 60
+#sevabclose
+*0620
+#g_fo
+#pic KM0620.BS
+#g_fi
+$
+There was nobody else in the
+elevator besides me
+It was already past midnight, so
+that was only natural
+　
+*0630
+#g_fo
+#pic KM0630.BS
+#g_fi
+$
+So when I stepped off the elevator
+and started to leave the apartment
+building, I was terribly startled
+In the entrance lobby... someone was
+there
+　
+*0640
+#ov_lap KM0640.BS
+$
+Backlit as they were, I couldn't see
+their faces, but there were two of
+them together
+Could it be Dad and Mom
+　
+*0650
+$
+Yet the figures didn't say a word,
+even as I drew closer
+They seemed to be someone else.
+Keeping my head slightly lowered, I 
+walked past the pair.
+　
+*0655
+#seq_fo 5
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Just then--"Hey, kid. What are you
+doing?"
+　
+*0660
+#g_fo
+#seqrev studioC 5
+#vabon \KM\KM002
+#seqon \KM\KM002.SEQ;1
+#pic KM0640.BS
+#g_fi
+$
+Someone called out to me.
+It sounded like a young man
+"You shouldn't be out at this hour.
+"Oh my, this child is still so
+little.
+The other one seemed to be a young
+woman
+　
+*0670
+$
+Somehow, I felt relieved.
+With Dad and Mom vanishing right
+after I'd been thinking about the 
+Mask Person, I had been feeling 
+terribly alone and helpless
+　
+*0680
+$
+At a time like this, being told 
+something so ordinary like "Children
+shouldn't be out walking late at
+night"--strange as it might sound-- 
+actually made me feel happy
+　
+*0690
+$
+That's it
+I could ask these people to help me 
+look for Dad and Mom.
+Having grown-ups around would 
+definitely be reassuring in all 
+kinds of ways
+　
+*0700
+$
+Thinking that, I looked up.
+"Um, excuse me...
+The rest of the words wouldn't come
+In the moonlight, the two faces I 
+could now see clearly were...
+　
+#seq_fo 2
+#seqclose
+*0710
+#g_fo
+#pic KM0710.BS
+#sevabon \KM\SND\KMS040.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+The faces of Mask People!
+Cold silver masks, frigid as ice, 
+just like the one I'd seen in that
+picture book when I was little...
+　
+#keyoff 0 0 60
+*0720
+#g_fo
+#pic BLACK.BS
+#sevabclose
+#seqrev studioC 5
+#vabon \KM\KM004
+#seqon \KM\KM004.SEQ;1
+#sevabon \KM\KMS041.VAB;1
+#key1 0 0 60 128 128
+#g_fi
+$
+"Aaaaaah!
+It was a piercing scream.
+Only after I screamed did I realize 
+the voice was my own.
+%1
+　
+*0725
+$
+Blind with panic, I bolted out of 
+the apartment building.
+　
+*0730
+#keyon 0 1 60 128 128
+#key1 0 2 60 128 128
+$
+"Hey, kid! Wait!"
+It was the man's voice.
+%1He was chasing after me
+I ran desperately down the empty
+street, devoid of people or cars.
+I ran, and ran, and ran..
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0740
+#g_fo
+#pic KM0740.BS
+#g_fi_change 180 180 180
+$
+How long had I been running
+Before I knew it, I could no longer 
+hear the man's voice.
+　
+*0750
+#seqrev studioC 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+$
+I leaned against a nearby utility 
+pole and caught my breath
+Inside me was both the relief of
+having escaped and an indescribable 
+sense of terror
+The Mask People... they really
+existed
+　
+*0760
+#g_fo
+#pic KM0760.BS
+#g_fi
+$
+Streetlights cast pools of white
+light here and there, keeping the 
+road bright despite the night
+Yet perhaps because there were no 
+people or cars, the usually bustling
+street looked completely different.
+　
+*0770
+$
+It seemed almost like a television
+set, completely devoid of any sign
+of life
+　
+*0780
+#g_fo
+#pic BLACK.BS
+#sevabon \KM\SND\KMS045.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Just then, the steady sound of
+footsteps reached my ears
+　
+*0785
+#g_fo
+#pic KM0785.BS
+#g_fi
+$
+Instinctively, I ducked behind the
+utility pole and peeked out 
+cautiously.
+Walking past in front of me was a 
+man wearing a dark blue uniform
+　
+*0790
+#keyon 0 1 60 128 128
+$
+A police officer.
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+*0800
+#sevabon \KM\SND\KMS045.VAB;1
+#keyon 0 0 60 128 128
+$
+Was he out patrolling the 
+neighborhood for the night?
+Either way, I had to tell him about 
+Dad and Mom
+While I was at it, I'd tell him 
+about that couple of Mask People
+from earlier, too
+　
+*0810
+$
+He might not believe me, though
+I started to call out to the police 
+officer
+No... wait a second
+　
+*0820
+#g_fo
+#pic KM0740.BS
+#g_fi_change 180 180 180
+$
+What if this police officer was a 
+Mask Person, too?
+That couple back there had proved 
+that Mask People really exist
+There was no saying he wasn't a Mask
+Person just because he was a police 
+officer
+　
+*0830
+$
+Or could what I saw earlier have
+been a hallucination?
+Had I been thinking so much about 
+the Mask Person that I'd
+hallucinated something like that?
+Once I started thinking that way, I 
+began to lose my certainty.
+　
+*0840
+$
+Of course
+Besides, there was no way a Mask
+Person could ever become a police 
+officer, right?
+　
+*0850
+#g_fo
+#pic KM0785.BS
+#g_fi
+$
+Even as I stood there, the police 
+officer was getting farther and 
+farther away.
+If I didn't decide soon, I'd lose 
+sight of him.
+　
+#keyoff 0 0 60
+#sevabclose
+*0860
+*仮面　分岐３
+#pic KM0785.BS
+#bunki #7 #1-3 #6
+$
+I...
+1. decided to run the opposite way
+   from the police officer. 
+2. decided to be cautious and think 
+   a little longer. 
+3. decided to call out to the police
+   officer. 
+　
+#1-3
+#seqrev studioC 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+#sevabon \KM\SND\KMS045.VAB;1
+#keyon 0 0 60 128 128
+$start
+I decided to be careful and think a 
+little longer
+　
+*0870
+$
+...Is that police officer a Mask
+Person?
+...Or isn't he a Mask Person?
+　
+*0875
+#g_fo
+#keyoff 0 0 60
+#pic BLACK.BS
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fi
+$
+While I agonized over what to do, 
+the footsteps grew fainter and
+fainter until they vanished 
+completely.
+It seemed he had walked right on
+past.
+　
+*0880
+#g_fo
+#pic KM0740.BS
+#sevabon \KM\SND\KMS045.VAB;1
+#keyon 0 0 60 128 128
+#g_fi_change 180 180 180
+$
+...No sooner had I thought that than
+the footsteps began growing louder
+again, little by little
+Maybe he had gone as far as the fork
+in the road and turned back
+I hid behind the utility pole again 
+and decided to steal a peek
+　
+*0890
+#g_fo
+#pic KM0890.BS
+#g_fi
+$
+This time, I could see the police 
+officer head-on as he walked toward 
+me.
+I swallowed hard and held my breath
+His face, bathed in the pale glare
+of the streetlight, was..
+　
+#keyoff 0 0 60
+*0895
+#sevabclose
+#g_fo
+#pic KM0895.BS
+#seqrev studioB 8
+#vabon \KM\KM004
+#seqon \KM\KM004.SEQ;1
+#sevabon \KM\SND\KMS050.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+I knew it--he was a Mask Person
+　
+#keyoff 0 1 60
+*0900
+#keyon 0 2 60 128 128
+$
+Maybe because some part of me had 
+already braced for it, I managed not
+to scream, yet a chill still ran
+straight to my core
+What on earth was going on here
+　
+#keyoff 0 2 60
+#sevabclose
+*0910
+#g_fo
+#pic KM0910.BS
+#g_fi
+$
+Could it be... were Mask People 
+swarming all over town?
+Were they strutting through the 
+sleeping town at night as if they 
+owned the place
+　
+*0920
+#g_fo
+#pic KM0895.BS
+#g_fi
+$
+The Mask People have a police 
+officer's uniform
+For all I know, they might even have
+a pistol.
+　
+*0930
+$
+Now that things had come to this, it
+was safe to assume both Dad and Mom 
+had been spirited away by them.
+Somehow, I had to rescue them
+　
+*0940
+#g_fo
+#pic KM0740.BS
+#g_fi_change 180 180 180
+$
+In that case, I needed to find an 
+ally of my own.
+No matter how you looked at it, 
+facing the Mask People all alone was
+reckless.
+Now then, who should I ask...
+That question was settled right 
+away.
+　
+#seq_fo 2
+#seqclose
+*0950
+#g_fo
+#pic KM0950.BS
+#seqrev studioA 8
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+#g_fi_change 120 120 120
+$
+Shotaro
+He was my childhood friend and my 
+best friend, after all.
+Shotaro wouldn't just brush me off
+and laugh at me when I was being
+dead serious.
+　
+*0960
+$
+He had a sharp tongue, sure, but he 
+was a good guy at heart, pretty 
+smart, and someone I could count on
+　
+*0970
+#g_fo
+#pic KM0740.BS
+#g_fi_change 180 180 180
+$
+Shotaro's house wasn't too far from 
+here.
+It was just a little ways past the
+elementary school
+I decided to head over to Shotaro's 
+house
+　
+#seq_fo 2
+#seqclose
+*0975
+#g_fo
+#pic KM0975.BS
+#sevabon \KM\SND\KMS055.VAB;1
+#g_fi_change 165 165 165
+#keyon 0 0 60 60 60
+$
+Only the faint footsteps of my
+sneakers echoed through the deserted
+town at night
+　
+*0980
+$
+With both hands shoved into my
+jacket pockets, I walked along
+thinking about the Mask People.
+　
+*0990
+#g_fo
+#pic KM0990.BS
+#g_fi
+$
+...Why did things like the Mask 
+People exist in the first place
+What were they?
+Aliens?
+Or monsters
+...I didn't know.
+　
+*1000
+$
+Then why did they only show 
+themselves in town at night
+Were they trying to take over the 
+town?
+Or were they just quietly living
+here in secret?
+...I didn't know.
+　
+*1010
+$
+I didn't know... I didn't know, yet 
+an unbearable sense of dread
+wouldn't leave me alone
+I had a feeling that if I left them 
+be, something terrible was going to 
+happen.
+I had to hurry, explain everything
+to Shotaro, and rescue Dad and Mom.
+　
+*1020
+#g_fo
+#pic KM1020.BS
+#g_fi
+$
+Lost in thought, I walked along 
+staring down at my feet
+Then I noticed a different color of 
+light spilling across the road, 
+unlike the white glow of the
+streetlights.
+　
+#keyoff 0 0 60
+#sevabclose
+*1025
+#g_fo
+#pic KM1025.BS
+#g_fi
+$
+When I looked up, I was at the
+elementary school
+The lights in the gymnasium were on
+　
+*1030
+#seqrev studioC 8
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+$
+Why would they be on at an hour like
+this?
+Unlike the quiet glow of the
+streetlights, that vivid orange 
+light looked deeply ominous
+The school building itself was
+pitch-dark, and the sheer contrast
+made it all the more eerie.
+　
+*1040
+$
+The elementary school bothered me 
+terribly, but I also had to get to
+Shotaro's house
+　
+*1050
+*仮面　分岐４
+#pic KM1025.BS
+#bunki #8 #9 #1-4
+$
+I...
+1. went inside the school.
+2. went back home for now.
+3. headed to Shotaro's house for
+   now. 
+　
+#1-4
+#seqrev studioC 8
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+$start
+I headed to Shotaro's house for now
+　
+*1060
+#g_fo
+#pic KM1060.BS
+#g_fi
+$
+I could always come back to the 
+elementary school later with
+Shotaro
+I walked past the elementary school 
+and decided to go straight to 
+Shotaro's house
+　
+#seq_fo 2
+#seqclose
+*1070
+#wipe9 KM1070.BS
+#seqrev studioA 8
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+$
+Unlike ours, Shotaro's house was a
+standalone house.
+I made it up to the front of the
+house, but all the lights out front 
+were off.
+　
+*1080
+$
+Shotaro's room faced the backyard,
+so from the front I couldn't tell 
+whether his light was on or not
+　
+*1090
+#g_fo
+#pic KM1090.BS
+#g_fi
+$
+I decided to slip around to the 
+back.
+The cinder-block wall surrounding 
+the house came up to about my chest
+I had to edge along the top of it 
+like a balance beam
+　
+*1100
+#seq_fi 5
+$
+Shotaro and I played like this all
+the time, but doing it in pitch 
+darkness was a whole different
+story
+I had to be careful not to fall
+　
+*1110
+$
+Taking roughly twice as long as 
+usual, I finally made it to the 
+backyard.
+Sure enough, it was pitch-dark back 
+here, too
+Shotaro's room even had the curtains
+drawn tight, so I couldn't see
+inside at all
+　
+#seq_fo 2
+#seqclose
+*1120
+*仮面　分岐５
+#pic KM1090.BS
+#bunki #10 #1-5 #11
+$
+I...
+1. decided to go back and ring the
+   front doorbell.
+2. tried tapping on Shotaro's 
+   bedroom window.
+3. decided to head home for now.
+　
+#1-5
+$start
+I tried tapping on Shotaro's bedroom
+window.
+　
+*1130
+#sevabon \KM\SND\KMS060.VAB;1
+#keyon 0 0 60 128 128
+#key1 0 1 60 128 128
+$
+Closing one hand into a fist, I 
+tapped gently on the windowpane
+...No response.
+%1This time, I knocked pretty hard.
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*1140
+$
+...Silence.
+Was Shotaro... not in his room?
+No... don't tell me even Shotaro was
+spirited away by the Mask People...
+　
+*1150
+#g_fo
+#pic KM1150.BS
+#g_fi_change 120 120 120
+#keyon 0 2 60 128 128
+$
+You have to be kidding me! If that
+happened to Shotaro too... I
+wouldn't know what to do anymore.
+Having to fight the Mask People all 
+by myself...!
+　
+*1160
+$
+Suddenly, I wanted to crouch down 
+right where I was and bawl my eyes
+out, not caring who saw
+The Mask People, the darkness of
+night, being all alone--everything
+was unbearably terrifying
+　
+*1170
+$
+If this was all just a bad dream...
+Wake me up right now! I have no one 
+on my side.
+...That dread was nearly crushing 
+me.
+What was going to happen to me?
+　
+*1180
+$
+No matter how far I ran, the Mask 
+People would find me sooner or later
+and catch me.
+And then... would they kill me?
+　
+*1185
+#g_fo
+#pic KM1185.BS
+#keyon 0 3 60 128 128
+#g_fi
+$
+With the police officer's pistol--
+BLAM!
+Just like that...
+　
+#keyoff 0 3 60
+*1190
+#g_fo
+#pic KM1190.BS
+#keyon 0 4 60 128 128
+#g_fi
+$
+Or else... would they put me on 
+display
+　
+*1200
+$
+Locked inside a cage like at the
+zoo, with a sign hung out front
+"Rare Creature: Earthling, Yuki 
+Kogure. Admission: Adults 500 yen,
+Children 300 yen. Notice: Please do 
+not feed.
+　
+#keyoff 0 4 60
+#keyoff 0 2 60
+*1210
+#g_fo
+#pic KM1210.BS
+#keyon 0 5 60 128 128
+#seqrev studioB 4
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+#g_fi
+$
+"Kogure, is that you?
+I spun hurriedly toward the voice
+I had been so lost in my stupid 
+daydream that I hadn't noticed at 
+all
+　
+#keyoff 0 5 60
+*1220
+$
+The window was open, and the light
+inside was on
+Shotaro, wearing his pajamas, was 
+staring down at me with an
+exasperated look.
+　
+*1230
+#g_fo
+#pic KM1070.BS
+#g_fi
+$
+"Shotaro!
+Thank goodness... he was safe
+Having even a single ally makes all 
+the difference in the world
+Overwhelmed with relief, I wrapped
+my arms tightly around Shotaro's
+head.
+　
+*1240
+$
+"Hey, cut it out! Let go of me
+already!"
+Shotaro yelped.
+　
+*1250
+$
+"What are you doing here at this
+hour?
+When he asked, I had him let me in
+through the window for the time 
+being, and I told Shotaro 
+everything.
+　
+*1260
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+About talking with Mom about the
+Mask Person
+About staying up past midnight.
+About Mom and Dad disappearing.
+About seeing the Mask People couple
+About the police officer...
+　
+*1270
+$
+Shotaro didn't laugh it off or make 
+fun of me
+He crossed his arms, furrowed his 
+brow, and put on a serious
+expression.
+Before long, he spoke
+"If you already know that much, 
+there's no point playing games
+anymore."
+　
+*1280
+#seq_fo 2
+#keyon 0 2 60 128 128
+$
+...What did he mean by that
+What did Shotaro know
+"Kogure, we're going to the school.
+"The school?"
+"Yeah. Once we get to the school, 
+everything will make sense.
+　
+*1290
+#g_fo
+#pic KM1290.BS
+#g_fi
+$
+Now that I thought about it..
+The lights had been on in the 
+elementary school gymnasium
+　
+*1300
+$
+Could that have something to do with
+all this?
+Still..
+I hadn't mentioned that to Shotaro.
+　
+*1310
+$
+So why did he bring up the school
+Wait... was Shotaro in league with
+the Mask People too
+Was I really all alone after all?
+　
+#keyoff 0 2 60
+*1320
+#g_fo
+#pic KM1320.BS
+#g_fi
+#seq_fi 5
+$
+"What's wrong, Kogure? Let's get
+going."
+Shotaro seemed unusually impatient, 
+almost anxious.
+Was he really... one of them?
+　
+#sevabclose
+*1330
+*仮面　分岐６
+#pic KM1320.BS
+#bunki #13 #12 #1-6
+$
+I decided to... 
+1. Press Shotaro for answers. 
+2. Go home. 
+3. Go to the elementary school. 
+　
+#1-6
+#seqrev studioB 4
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+$start
+I decided to go to the elementary 
+school.
+　
+*1340
+$
+I was losing my mind.
+Suspecting my best friend like that
+So many bizarre things had happened 
+one after another that my nerves
+must be frayed.
+I headed toward the elementary
+school with Shotaro
+　
+#seq_fo 2
+#seqclose
+*1350
+#g_fo
+#pic KM1350.BS
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#sevabon \KM\SND\KMS055.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+We were finally going to confront 
+the Mask People..
+Just thinking about it made my
+shoulders tense up.
+"Hey, what are you so tense for?
+Relax, man, relax."
+Shotaro said breezily
+　
+*1360
+#g_fo
+#pic KM1360.BS
+#g_fi
+$
+Looming pitch-black against the 
+night, the school building looked 
+far larger and far more frightening 
+than it did by day.
+It didn't seem at all like the place
+where we studied and played every 
+day
+We slipped right past the main
+building and walked toward the
+　
+$
+gymnasium
+　
+*1370
+#g_fo
+#pic KM1025.BS
+#keyoff 0 0 60
+#sevabclose
+#g_fi
+$
+The lights were still on inside,
+shining almost blindingly bright.
+　
+*1375
+#g_fo
+#pic KM1375.BS
+#g_fi
+$
+We took cover in the shadow of the
+bushes right beneath the gymnasium
+windows
+Barging straight inside would be
+dangerous, so we needed to scout the
+enemy first
+　
+*1380
+$
+I slowly craned my neck and peered
+inside.
+　
+#seq_fo 2
+#seqclose
+*1390
+#g_fo
+#pic KM1390.BS
+#sevabon \KM\SND\KMS040.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+...There they were! Mask People!!
+　
+#keyoff 0 0 60
+#sevabclose
+*1400
+#ov_lap KM1400.BS
+#seqrev studioB 4
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+#sevabon \KM\SND\KMS070.VAB;1
+#keyon 0 1 60 128 128
+$
+There were so many I couldn't even
+begin to guess their numbers.
+It looked as though every single
+Mask Person in town had gathered
+here.
+They stood lined up in neat rows, 
+just like during an elementary
+school assembly
+　
+*1410
+$
+Every last one of them had that same
+silver mask for a face, yet from
+their builds I could still tell 
+their gender and rough age.
+Old people, young adults, middle- 
+aged men, high school girls... there
+really were all kinds of them
+　
+*1420
+$
+Only, there were no children.
+Even the smallest ones looked to be 
+my age, or a little older
+Could there be some meaning behind
+that?
+　
+#keyoff 0 1 60
+#sevabclose
+*1430
+#g_fo
+#seq_fo 2
+#seqclose
+#pic BLACK.BS
+*#sevabon \KM\SND\KMS080.VAB;1
+#key1 0 0 60 128 128
+#g_fi
+$
+Just then, "You two, what are you 
+doing in a place like this?
+Someone called out to us.
+%1Oh no
+We were spotted?!
+　
+#keyoff 0 0 60
+#sevabclose
+*1440
+#g_fo
+#pic KM0895.BS
+#seqrev studioB 4
+#vabon \KM\KM006
+#seqon \KM\KM006.SEQ;1
+#g_fi
+$
+When I looked back, sure enough, a
+Mask Person was standing there.
+Worse, it was the police officer
+from earlier.
+Instinctively, I ducked behind
+Shotaro
+Shotaro planted his feet wide,
+standing tall as if to shield me.
+　
+*1450
+#g_fo
+#pic KM1450.BS
+#g_fi
+$
+I had never felt more grateful to my
+best friend than I did at that
+moment.
+"It's nothing."
+Shotaro's voice was completely calm
+"We'll head over right away."
+　
+*1460
+#g_fo
+#pic KM0895.BS
+#sevabon \KM\SND\KMS080.VAB;1
+#key1 0 1 60 128 128
+#g_fi
+$
+"You'd better. The assembly is about
+to start.
+%1Saying that, the police officer 
+walked away
+　
+#keyoff 0 1 60
+#sevabclose
+*1465
+#g_fo
+#pic KM1450.BS
+#g_fi
+$
+"Yes, sir. Thank you.
+Shotaro replied
+　
+#seq_fo 2
+#seqclose
+*1470
+#seqrev studioB 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+$
+...That's strange
+Something's wrong
+　
+*1480
+$
+Why hadn't the police officer done
+anything to hurt Shotaro?
+Why...?
+　
+*1490
+#g_fo
+#pic KM1490.BS
+#g_fi
+$
+"Come on, Kogure, let's go.
+Shotaro turned back toward me
+His face.
+His face was...
+　
+*1500
+#sevabon \KM\SND\KMS090.VAB;1
+#ov_lap KM1500.BS 30
+#keyon 0 0 60 128 128
+$
+Where his eyes should have been, two
+narrow, upturned slits opened onto a
+hollow darkness staring straight at 
+me.
+A wide, V-shaped gash twisted into
+an eerie smirk... and that "mouth"
+did not move at all as he spoke
+　
+#keyoff 0 0 60
+*1510
+$
+A mask gleaming cold silver,
+expressionless as ice..
+　
+*1520
+#ov_lap BLACK.BS 90
+#seq_fo 2
+#seqclose
+#key1 0 1 60 128 128
+$
+...After that, I don't remember 
+anything.
+%1When I came to... it was morning.
+　
+#keyoff 0 1 60
+#sevabclose
+*1530
+#sevabon \KM\SND\SE\KYS040.VAB;1
+#key1 0 3 65 128 128
+$
+"Yuki! Hurry up and get out of bed!
+It was Mom's voice.
+%1Letting out a sigh, I sat up in bed
+For some reason, my body felt heavy,
+and my head still wasn't quite
+clear
+　
+#keyoff 0 3 65
+#sevabclose
+*1540
+$
+I felt like I'd had an unusually
+vivid dream
+What it was about... I couldn't 
+remember.
+The only thing left in my memory was
+that it had been a terrifying 
+nightmare
+　
+*1550
+#g_fo
+#seqrev studioB 8
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+#sevabon \KM\SND\KMS100.VAB;1
+#pic KM1550.BS
+#g_fi
+$
+"Go wash your face before 
+breakfast!"
+Mom called out again, and without 
+thinking, I raised a hand to my 
+cheek
+...Huh? What is this?
+Something feels dry and flaky
+　
+*1560
+$
+It felt like dried, stiffened paste 
+was clinging to my skin
+I ran my fingers across it.
+The paste-like stuff was stuck all
+over my face.
+Ugh... that feels awful
+　
+*1570
+$
+What is this stuff?
+I hurried off to wash my face
+　
+*1580
+#g_fo
+#pic KM1580.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+Using cold water and soap, I
+scrubbed my face thoroughly
+Just to be sure, I washed it a
+second time
+　
+#keyoff 0 1 60
+*1590
+$
+Once I dried my face with a towel, I
+finally felt refreshed.
+When I touched my skin, that dry, 
+flaky feeling was gone.
+I breathed a sigh of relief
+　
+#seq_fo 2
+#seqclose
+*1600
+#g_fo
+#pic KM1600.BS
+#key1 0 2 60 128 128
+#g_fi
+$
+I hung the towel back on the rack 
+and casually looked up.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+%1"Aaaahhhh...!
+The next instant, I let out a shrill
+scream.
+In the mirror was an unbelievable 
+sight
+　
+#keyoff 0 2 60
+#sevabclose
+*1610
+#g_fo
+#pic KM1610.BS
+#seqrev studioB 8
+#vabon \KM\KM006
+#seqon \KM\KM006.SEQ;1
+#g_fi
+$
+Above the same striped pajamas from 
+last night, my familiar face was
+gone.
+In its place was...
+Something cold and silver, with two 
+hollow holes and a V-shaped slit...
+　
+*1620
+$
+The face of a Mask Person..
+　
+*1630
+#g_fo
+#pic KM1630.BS
+#g_fi
+$
+Everything came flooding back
+What happened last night... wasn't a
+dream...?
+　
+*1640
+$
+After I blacked out, had the Mask 
+People caught me and turned me into 
+one of them
+Was that how they grew their
+numbers
+　
+#seq_fo 2
+#seqclose
+*1650
+#g_fo
+#pic KM1650.BS
+#sevabon \KM\SND\KMS070.VAB;1
+#keyon 0 1 65 128 128
+#g_fi
+$
+"Yuki! What's wrong?"
+I heard the quick slap of slippers.
+Hearing my scream, Mom was coming to
+check on me
+But... what kind of face could I
+possibly show Mom now
+　
+*1660
+#g_fo
+#pic KM1600.BS
+#g_fi
+$
+If she saw her dear only son with a 
+face like this, Mom might faint on
+the spot.
+What do I do...
+Even as I panicked, Mom's footsteps 
+drew closer
+"Yuki?"
+　
+#keyoff 0 1 65
+#sevabclose
+*1670
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+There wasn't even time to hide my 
+face.
+Still wearing the face of a Mask
+Person, I came face-to-face with
+Mom
+　
+*1680
+#ov_lap KM1670.BS
+$
+"Oh, goodness. Don't scare me like
+that.
+Mom said it as if nothing were out
+of the ordinary
+I was the one who nearly fainted.
+　
+*1690
+#g_fo
+#pic KM1690.BS
+#sevabon \KM\SND\KMS110.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+Mom's face was...
+Exactly the same as mine!
+　
+#keyoff 0 1 60
+*1700
+#g_fo
+#sevabclose
+#pic KM1700.BS
+#seqrev studioB 8
+#vabon \KM\KM006
+#seqon \KM\KM006.SEQ;1
+#g_fi
+$
+Two expressionless masks stood side 
+by side
+Both of them dressed like ordinary
+humans from the neck down
+The sight went beyond eerie--it was 
+ludicrous
+　
+*1710
+#g_fo
+#pic KM1710.BS
+#g_fi
+$
+"What's going on so early in the
+morning?"
+Dad's voice called out from the 
+living room
+"Oh, Papa. Could you come here for a
+second?
+Mom called out to Dad cheerfully.
+Her tone was no different from any
+other day
+　
+*1720
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I felt as if I had been left behind,
+all alone
+　
+*1730
+$
+I was utterly exhausted, past the 
+point of caring about anything.
+　
+*1735
+#ov_lap KM1735.BS
+$
+So even when I saw Dad in his suit, 
+his face replaced by a mask, I no 
+longer had the strength to be 
+shocked
+　
+*1740
+$
+"Well, well. So Yuki has joined the 
+grown-ups now?"
+Taking one look at me, Dad spoke
+with satisfaction
+　
+*1750
+#g_fo
+#pic KM1690.BS
+#g_fi
+$
+From beside him, Mom chimed in.
+"I heard Shotaro over at the
+Kiriyamas' was eight when it
+happened, though everyone's 
+different, I suppose. Ten is still
+pretty early.
+　
+*1760
+#g_fo
+#pic KM1760.BS
+#g_fi
+$
+"Yuki, let me give you a celebratory
+gift.
+I've been looking forward to this 
+day."
+Dad handed me the object he had been
+holding
+It was a small gift box
+　
+*1770
+#g_fo
+#pic KM1735.BS
+#g_fi
+$
+"As you discovered today, this is 
+our true form
+However, it means nothing if someone
+else tells you.
+Each and every person has to realize
+it on their own
+　
+*1780
+$
+There are still many people who do
+not know. So you must never show
+that face in the daytime.
+You must act just as you always 
+have.
+That is what I just gave you this 
+for."
+　
+#seq_fo 2
+#seqclose
+*1790
+#g_fo
+#sevabon \KM\SND\KMS110.VAB;1
+#keyon 0 2 60 128 128
+#pic KM1790.BS
+#wait 30
+#g_fi
+$
+I tore open the wrapping paper and
+took out Dad's "celebratory gift.
+It was thin and flimsy, with a
+rubbery texture
+It was folded up.
+I unfolded it
+　
+#keyoff 0 2 60
+#sevabclose
+*1800
+#g_fo
+#pic KM1800.BS
+#seqrev studioB 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+#g_fi
+$
+In my hands, my familiar face (or 
+rather, should I be calling this the
+"mask
+now?) wore a strangely serious, 
+composed expression
+Soft, limp, and boneless... my very 
+own face.
+　
+*1810
+$
+"Well made, isn't it? I had it
+remade every year, just in case you 
+realized.
+Dad's proud voice sounded far, far
+away.
+　
+*1820
+$
+That was my limit
+I couldn't take it anymore.
+　
+*1830
+#g_fo
+#pic BLACK.BS
+#sevabon \KM\SND\KMS110.VAB;1
+#key1 0 3 60 128 128
+#g_fi
+$
+I flung my face away from me and
+fainted on the spot..
+%1
+　
+#keyoff 0 3 60
+#sevabclose
+#wait 40
+*1840
+$
+...Have you realized it yet, I
+wonder?
+What your own true face really looks
+like...
+　
+#ov_lap KM0990.BS
+#wait 120
+*1850
+#g_fo
+#pic KMNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KMEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+#2
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+$start
+I decided to somehow force myself to
+sleep
+　
+*1870
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I pulled the covers up over myself
+and squeezed my eyes shut
+Even with my eyes closed, I could 
+feel the thick, clinging darkness 
+against my skin
+It felt like I was suffocating.
+　
+*1880
+#sevabon \KM\SND\KMS120.VAB;1
+#keyon 0 0 60 128 128
+$
+I have to fall asleep soon... hurry
+The more I panicked, the more 
+hopelessly wide awake I became.
+How many minutes were left until
+midnight?
+　
+*1890
+$
+I was terrified to look at the
+clock
+I felt like if I opened my eyes, I
+really wouldn't be able to sleep all
+night
+I just have to sleep, before
+midnight, somehow..
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*1900
+#ov_lap KM1520.BS
+#keyon 0 1 60 128 128
+$
+...Before I knew it, it was morning
+　
+#keyoff 0 1 60
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#mov \MOVIE\END24.STR;1 75
+#end
+#3
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+$start
+I decided to think about the Mask 
+Person.
+　
+*1910
+#g_fo
+#pic KM0210.BS
+#g_fi
+$
+The Mask Person..
+Could something like that really
+exist
+When I really thought about it, the 
+whole idea started to seem
+ridiculous.
+　
+*1920
+$
+Take Santa Claus, for example
+The old man who brings you presents 
+on Christmas Eve.
+Except there's no such person in
+reality
+　
+*1930
+$
+Dad and Mom secretly get the
+presents ready.
+Wasn't the Mask Person the exact
+same thing?
+Just something grown-ups made up to 
+scare kids...
+　
+*1940
+$
+No, wait a minute
+You can't put Santa Claus and the 
+Mask Person in the same category.
+Santa Claus is a good guy, while the
+Mask Person is a bad guy.
+　
+*1950
+#g_fo
+#pic KM1950.BS
+#g_fi
+$
+Does the Mask Person really exist,
+after all
+Real... not real... not real...
+Real...
+　
+#ov_lap BLACK.BS
+$
+While lost in those thoughts, I 
+drifted off to sleep without even 
+realizing it.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END28.STR;1 65
+#end
+#4
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+$start
+I went straight to the bathroom
+　
+*1990
+#g_fo
+#pic KM0500.BS
+#g_fi
+$
+How strange the house felt did
+bother me a little, but first things
+first--the bathroom
+　
+*2000
+#sevabon \KM\SND\KMS130.VAB;1
+#g_fo
+#keyon 0 0 60 128 128
+#pic KM0480.BS
+#wait 40
+#g_fi
+#keyoff 0 0 60
+$
+Once I finished, I crept quietly
+back toward my room
+As I hurried down the short hallway,
+I couldn't stop myself from glancing
+back over and over again.
+Still, the Mask Person never
+appeared.
+　
+*2010
+#g_fo
+#pic KM0160.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+Once I climbed back into bed, 
+drowsiness swept over me all at 
+once, making it hard to believe I'd 
+been wide awake moments before.
+Maybe going to the bathroom had put 
+my mind at ease
+　
+#keyoff 0 1 60
+#sevabclose
+*2020
+$
+I curled up in my covers and slipped
+straight into a peaceful sleep.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END14.STR;1 25
+#end
+#5
+#seqrev studioB 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+$start
+I decided not to go to the bathroom
+　
+*2030
+#g_fo
+#pic KM0480.BS
+#g_fi
+$
+I looked at the darkness stretching 
+out as if it had no end
+In that instant, I spun on my heel
+and turned back
+I'd better not go to the bathroom
+　
+*2040
+$
+Something sinister, unlike any
+ordinary darkness, lurks in this
+blue darkness
+　
+*2050
+$
+I couldn't shake the feeling.
+Just thinking about walking through 
+this darkness to the bathroom 
+terrified me so much I felt like I
+might wet myself right there.
+　
+*2060
+$
+I just have to hold it a little 
+while, until I fall asleep.
+　
+*2065
+#g_fo
+#pic KM0160.BS
+#sevabon \KM\SND\KMS030.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+I went back to my room and crawled
+into bed.
+The warmth of the covers had cooled 
+a bit, and it felt uncomfortable.
+　
+#keyoff 0 2 60
+#sevabclose
+*2070
+$
+Still uneasy, I forced my eyes shut
+　
+#ov_lap BLACK.BS 80
+#seq_fo 2
+#seqclose
+*2080
+#ov_lap KM1520.BS
+#sevabon \KM\SND\KMS140.VAB;1
+#keyon 0 0 60 128 128
+$
+The next morning.
+When I woke up, it wasn't even six
+o'clock yet
+There was a damp, awful feeling
+Like when you sweat too much...
+No way, no way...
+　
+#keyoff 0 0 60
+*2090
+#g_fo
+#pic KM2090.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+I frantically threw back the covers
+And then... I let out a groan of
+despair
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END03.STR;1 45
+#end
+#6
+#seqrev studioC 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+#sevabon \KM\SND\KMS045.VAB;1
+#keyon 0 0 60 128 128
+$start
+I decided to call out to the police 
+officer
+　
+*2110
+#g_fo
+#pic KM0785.BS
+#g_fi
+$
+"Officer!
+Stepping out from behind the utility
+pole, I called out in a low, sharp
+voice
+Yet the police officer didn't turn
+around.
+　
+*2120
+$
+"Hey, Officer!"
+This time I raised my voice,
+breaking into a jog to catch up 
+behind him.
+I lightly tapped the back of his
+dark-blue uniform
+　
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+*2130
+#pic BLACK.BS
+#g_fi
+$
+"Hmm? What's the matter?"
+The police officer finally stopped
+walking and turned to face me
+He asked in an unhurried tone
+　
+*2140
+$
+"Oh, you're just a kid. What are you
+doing out at this hour, son
+Little kids should be home in bed."
+The police officer went on, without 
+a hint of urgency in his voice.
+But that was the least of my
+worries
+　
+*2150
+$
+Even as the words rolled out, the 
+police officer's mouth didn't move
+an inch
+His mouth was a V-shape upturned at 
+both corners, with no lips and no 
+teeth
+He had no nose, and where his eyes
+should have been were only two
+narrow holes.
+　
+*2160
+#g_fo
+#pic KM0895.BS
+#sevabon \KM\SND\KMS150.VAB;1
+#g_fi
+$
+His smooth, flat forehead gleamed 
+beneath the streetlight
+His skin was cold, just like metal.
+　
+*2170
+#keyon 0 0 60 128 128
+$
+...A Mask Person!
+　
+#keyoff 0 0 60
+*2180
+$
+"Hmm? What's wrong, son?"
+Unfazed, the Mask Person stepped
+closer toward me.
+I couldn't even run
+　
+#g_fo
+#pic END.BS
+#g_fi
+#sevabclose
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END07.STR;1 135
+#end
+#7
+#seqrev studioC 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+$start
+I decided to run away in the
+opposite direction from the police
+officer
+　
+*2190
+#g_fo
+#pic KM0785.BS
+#g_fi
+$
+I have a bad feeling about this
+Maybe I'm better off running away 
+from here
+　
+*2195
+#g_fo
+#pic KM1060.BS
+#sevabon \KM\SND\SE\KMS200.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+I bolted headlong in the opposite 
+direction from where the police 
+officer had walked.
+I heard footsteps, though I had no
+room to worry about them.
+　
+#keyoff 0 0 60
+#sevabclose
+*2200
+#sevabon \KM\SND\KMS160.VAB;1
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+$
+I hadn't gone far at all before a 
+second pair of footsteps began
+chasing after me from behind.
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#seqrev studioC 8
+#vabon \KM\KM006
+#seqon \KM\KM006.SEQ;1
+#pic BLACK.BS
+#sevabon \KM\SND\KMS163.VAB;1
+#g_fi
+*2210
+#keyon 0 0 60 128 128
+$
+...Did he spot me?!
+　
+*2220
+$
+The instant that thought crossed my 
+mind, my legs grew sluggish
+Normally, I should have been able to
+run much faster
+　
+*2230
+$
+...The more I panicked, the slower I
+moved forward
+The distance between me and my
+pursuer steadily shrank
+I could feel it on my very skin
+　
+#keyoff 0 0 60
+*2240
+#g_fo
+#pic KM2240.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+And then.
+At last, I was pinned down by both
+shoulders
+What incredible strength.
+"A kid shouldn't be wandering around
+at this hour, you know.
+　
+#keyoff 0 1 60
+#sevabclose
+*2250
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+He muttered lazily.
+And his face was...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END19.STR;1 77
+#end
+#8
+#seqrev studioA 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+$start
+I went inside the school.
+　
+*2290
+#g_fo
+#pic KM1360.BS
+#g_fi
+$
+I had never imagined school at night
+could be this eerie
+Everywhere I looked was pitch-black,
+filled with a cold, indifferent 
+silence
+A dusty smell stung my nostrils
+　
+*2300
+#g_fo
+#pic KM1390.BS
+#g_fi
+$
+I raised just my eyes above the 
+bottom of the window frame to peek
+inside the gymnasium.
+A gymnasium blazing with bright 
+lights in the dead of night
+It didn't feel like mere coincidence
+or an accident--I couldn't help 
+sensing some kind of evil will
+behind it
+　
+*2310
+#g_fo
+#pic KM2310.BS
+#sevabon \KM\SND\SE\KMS170.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+There were people inside the
+gymnasium
+And not just one or two
+There were swarms of them, far too
+many to even think about counting
+Dressed in all sorts of outfits,
+they were chattering away
+　
+*2320
+$
+They looked like they were having a 
+wonderful time.
+　
+*2330
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Suddenly, my eyes met one of theirs
+It was a housewife-looking woman
+wearing an apron over casual
+clothes
+Our eyes locked, we stayed frozen 
+like that for a long, long time
+　
+*2340
+#g_fo
+#pic KM2340.BS
+#g_fi
+$
+The woman's cold silver face didn't 
+twitch a muscle, yet I could tell 
+she was deeply shocked.
+Because..
+　
+*2350
+#key1 0 1 60 128 128
+$
+Her appearance looked so, so much 
+like someone I knew very well
+%1"...Mom?!
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+*2360
+$
+In a breathless gasp, that was all I
+managed to get out.
+With that, the paralysis holding us 
+both broke.
+　
+*2365
+#g_fo
+#pic KM2365.BS
+#seqrev studioC 8
+#vabon \KM\KM006
+#seqon \KM\KM006.SEQ;1
+#g_fi
+$
+Mom was pointing frantically toward 
+me.
+　
+*2370
+$
+She must have been alerting the 
+others around her
+I fled from that spot in a panic.
+　
+*2380
+#g_fo
+#pic KM2380.BS
+#sevabon \KM\SND\SE\KMS175.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Why... why... why had Mom become a
+Mask Person? There was nothing there
+to answer my question
+I ran
+I ran, and ran, and ran, sprinting
+at full speed until my chest felt 
+like it would burst
+　
+#keyoff 0 0 60
+*2390
+$
+As if I could somehow outrun what I 
+had just seen with my own eyes.
+　
+*2400
+#g_fo
+#pic KM0990.BS
+#key1 0 1 60 128 128
+#g_fi
+$
+But that was impossible
+Mom's face from just a moment ago 
+was burned vividly into my mind
+%1A cold silver mask, completely
+devoid of expression...
+...A mask
+　
+#keyoff 0 1 60
+#sevabclose
+*2410
+$
+I had been left behind, completely
+alone
+The nightmare had only just begun..
+...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END25.STR;1 40
+#end
+#9
+#seqrev studioC 8
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#sevabon \KM\SND\KMS055.VAB;1
+#keyon 0 0 60 128 128
+$start
+I went back home for now.
+　
+*2420
+#g_fo
+#pic KM2380.BS
+#g_fi
+$
+Somehow, everything about tonight 
+feels all wrong
+Maybe it's better not to wander 
+around outside at a time like this.
+I started heading back the way I had
+come.
+　
+*2430
+$
+I muffled my footsteps and walked 
+carefully, keeping watch all around 
+me.
+If I were to run into that police 
+officer from earlier... it would be 
+all over.
+Without me even realizing it, every 
+muscle in my body had gone stiff.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2440
+#g_fo
+#pic KM2440.BS
+#g_fi
+$
+When I reached our apartment
+building and stepped into the 
+brightly lit elevator, the tension
+finally left me
+"Which floor?
+"Oh, eighth floor, please."
+　
+*2450
+#sevabon \KM\SND\SE\KMS180.VAB;1
+#key1 0 0 60 128 128
+$
+The moment I answered, a chill shot 
+through my body
+%1...Someone is in here
+　
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#pic KM2450.BS
+#seqrev studioC 8
+#vabon \KM\KM006
+#seqon \KM\KM006.SEQ;1
+#g_fi
+$
+A young man was standing in front of
+the elevator's control panel.
+He was one half of the Mask People
+couple I had run into outside the 
+apartment building earlier.
+　
+*2460
+$
+Don't panic... I can't show any 
+weakness.
+Forcing myself to appear calm, I
+stole a glance upward
+The elevator climbed at an
+agonizingly slow pace
+　
+*2470
+$
+Third floor... fourth floor... fifth
+floor..
+　
+*2480
+$
+Sixth floor... seventh floor... just
+a little longer, just hold on a 
+little longer
+My whole body was rigid with
+tension, yet the Mask Person only 
+chuckled softly to himself and made 
+no move to come closer.
+　
+*2490
+#g_fo
+#pic KM2490.BS
+#sevabon \KM\SND\SE\KMS185.VAB;1
+#key1 0 0 60 128 128
+#g_fi
+$
+...Eighth floor
+Yet the elevator, which should have 
+slowed down, showed no sign of
+stopping, and the doors did not 
+open.
+　
+#keyoff 0 0 60
+#sevabclose
+*2500
+#g_fo
+#pic KM2500.BS
+#g_fi
+$
+Darting my eyes frantically across
+the panel, I saw every single floor 
+indicator light flickering on and 
+off
+　
+*2510
+$
+What's going on with this elevator?
+I wanted to rush over to the control
+panel, but the Mask Person was
+planted right in front of it.
+　
+*2520
+#g_fo
+#pic KM2520.BS
+#g_fi
+$
+"Now then, it's time for your 
+punishment.
+Watching me fight desperately 
+against despair, the Mask Person let
+out a thoroughly amused snicker
+"Naughty kids who wander around in
+the middle of the night... get spi- 
+ri-ted a-way by the Mask People."
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END20.STR;1 80
+#end
+#10
+$start
+I decided to go back to the front 
+entrance again and ring the 
+doorbell.
+　
+*2530
+#g_fo
+#pic KM1070.BS
+#seqrev studioC 8
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+#g_fi
+$
+I walked back around to the front of
+the house once more
+A story about Mask People was 
+already hard enough to believe as it
+was
+If I went sneaking in through the 
+backyard on top of that, I'd only 
+make myself look even more
+suspicious.
+　
+*2540
+#g_fo
+#pic KM2540.BS
+#sevabon \KM\SND\KMS190.VAB;1
+#key1 0 0 60 128 128
+#key2 0 2 60 128 128
+#g_fi
+$
+%1I pressed the doorbell at Shotaro's 
+house
+%2Before I had barely waited at all,
+the door cracked open just a sliver,
+still on its chain.
+"Yes, who is it?"
+I recognized that voice... it was 
+Shotaro's mom
+　
+#keyoff 0 0 60
+#keyoff 0 2 60
+*2550
+$
+"Oh my, Yuki? Whatever is the matter
+at this hour?
+Just as she always did, Shotaro's 
+mom raised her voice dramatically
+"Looking for Shotaro? Well, come on 
+inside first.
+　
+*2560
+#g_fo
+#pic KM2560.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+The door opened far more easily than
+I had expected.
+Without even pausing to wonder about
+it, I slipped off my shoes and
+stepped inside.
+I had to see Shotaro as soon as 
+possible.
+　
+#keyoff 0 1 60
+#sevabclose
+*2570
+$
+"Yuki, did something happen at
+home?
+Shotaro's mom called out to my back 
+as I started to dash toward his 
+room.
+　
+*2580
+$
+I figured it would only be polite to
+explain things properly
+Thinking that, I turned around.
+　
+#seq_fo 2
+#seqclose
+*2585
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Shotaro's mom tilted her head 
+slightly with a worried air, peering
+down at me.
+　
+*2590
+#g_fo
+#pic KM1850.BS
+#seqrev studioC 8
+#vabon \KM\KM004
+#seqon \KM\KM004.SEQ;1
+#sevabon \KM\SND\KMS190.VAB;1
+#keyon 0 2 60 128 128
+#g_fi
+$
+Resting above that neck... a silver 
+mask, somehow carrying a look of
+concern even in its utter lack of 
+expression, was staring straight at 
+me.
+　
+#keyoff 0 2 60
+#sevabclose
+*2600
+$
+In her usual voice, in her usual
+tone: "What's wrong, Yuki?"
+Those words alone echoed endlessly
+inside my ears.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END21.STR;1 150
+#end
+#11
+$start
+I decided to go back home for the 
+time being.
+　
+*2610
+#g_fo
+#seqrev studioC 8
+#vabon \KM\KM005
+#seqon \KM\KM005.SEQ;1
+#pic KM1090.BS
+#g_fi
+$
+Rather than showing up out of 
+nowhere, it would be better to call 
+ahead first
+I turned my back on Shotaro's house 
+and began making my way home.
+　
+*2620
+#g_fo
+#pic KM1060.BS
+#g_fi
+$
+Just as our apartment building was
+about to come into view, someone
+called my name.
+"Yuki!"
+　
+*2630
+#sevabon \KM\SND\SE\KMS200.VAB;1
+#key1 0 0 60 128 128
+$
+It was Dad! I bolted straight toward
+the sound of his voice.
+%1
+　
+*2640
+#g_fo
+#pic KM2640.BS
+#g_fi
+#keyoff 0 0 60
+$
+Right beside Dad stood Mom as well.
+Both of them wore expressions that
+looked like an equal mix of anger 
+and worry
+"What's going on, going outside at
+this hour?"
+　
+*2650
+$
+At the sight of my parents safe and 
+sound, tears spilled from my eyes 
+before I could stop them.
+Sobbing, I told Dad and Mom 
+everything.
+Ah, finally, this terror is over...
+...I thought to myself as I spoke
+　
+*2660
+$
+"You poor thing, you must have had a
+scary dream."
+Mom gently stroked my head.
+"Anyway, let's head home. 
+Everything's going to be fine,
+Yuki," Dad said
+　
+*2670
+#g_fo
+#pic KM0670.BS
+#g_fi
+$
+And so, I went back home.
+Back to my familiar home, where 
+there was nothing at all to worry 
+about
+And yet..
+　
+*2680
+#ov_lap KM2680.BS
+#keyon 0 1 60 128 128
+$
+Was that really just a dream?
+No matter how I try, I just can't 
+believe it.
+Somewhere out of my sight, something
+might already be in motion.
+　
+#keyoff 0 1 60
+#sevabclose
+*2690
+$
+"Normalcy" might be breaking down 
+bit by bit, like seeping water.
+Before I even realize it, little by 
+little...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END12.STR;1 80
+#end
+#12
+#seq_fo 2
+#seqclose
+$start
+I decided to go home.
+　
+*2710
+#g_fo
+#pic BLACK.BS
+#seqrev studioA 4
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#g_fi
+$
+"Shotaro, I think I'm going home
+after all."
+Could Shotaro be one of the Mask
+People too?
+Once that thought took hold, my 
+nerves were on edge
+Could going to the elementary school
+be a trap
+　
+*2720
+$
+Maybe the Mask People are lying in
+wait at the elementary school..
+　
+*2730
+#g_fo
+#pic KM1320.BS
+#g_fi
+$
+"Are you sure? Aren't we going to 
+look for your mom and dad?"
+He sounds disappointed.
+Is Shotaro really worried about me?
+Or is this all just an act too?
+　
+*2740
+$
+I didn't know what to believe 
+anymore
+More than anything, I just wanted to
+be alone.
+...I can't trust anyone anymore
+　
+*2750
+#g_fo
+#pic KM1090.BS
+#g_fi
+$
+"I'm going home."
+Muttering the words, I left 
+Shotaro's house behind.
+　
+#seq_fo 2
+#seqclose
+*2760
+#g_fo
+#pic KM1060.BS
+#sevabon \KM\SND\KMS070.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+A Mask Person might leap out of the 
+darkness at any second.
+...Feeling that terror, I somehow 
+made it back to my apartment
+building--only for Shotaro's voice
+to call out behind me
+　
+*2770
+$
+"Yuki! Wait up!
+He was worried about me, so he ran
+after me.
+I felt my strength come rushing 
+back.
+Shotaro really is my best friend
+after all
+　
+#keyoff 0 1 60
+#sevabclose
+*2780
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Turning toward the voice, I saw two 
+figures standing right in front of
+me and let out a scream
+　
+*2790
+#g_fo
+#seqrev studioC 8
+#vabon \KM\KM004
+#seqon \KM\KM004.SEQ;1
+#pic KM2790.BS
+#g_fi
+$
+One was Shotaro
+The other was... that police officer
+from earlier.
+Shotaro had brought him here! And 
+that wasn't all
+Standing beside the Mask Person 
+officer, Shotaro's face was also... 
+that of a Mask Person
+　
+*2800
+#g_fo
+#pic KM0670.BS
+#sevabon \KM\SND\SE\KMS200.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+I bolted into the apartment 
+building's entrance
+There was no time to wait for the 
+elevator.
+　
+#keyoff 0 0 60
+#sevabclose
+*2805
+#g_fo
+#pic KM2805.BS
+#g_fi
+$
+Just as I started toward the stairs,
+a strong hand grabbed my shoulder
+　
+*2810
+#g_fo
+#pic KM0895.BS
+#sevabon \KM\SND\SE\KMS210.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+I slowly turned my head and locked
+eyes with the Mask Person police
+officer
+"...Help! Somebody!
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END13.STR;1 103
+#end
+#13
+#seq_fo 2
+#seqclose
+$start
+I decided to press Shotaro for
+answers
+　
+*2830
+#g_fo
+#seqrev studioC 8
+#vabon \KM\KM003
+#seqon \KM\KM003.SEQ;1
+#pic KM1290.BS
+#g_fi
+$
+"Why are we going to the elementary 
+school? Shotaro, do you know
+something
+Are you hiding something?
+As I pressed in on him, Shotaro held
+up both hands in front of him to
+calm me down.
+"Whoa, easy now. Don't get so worked
+up.
+　
+*2840
+$
+"How did you know the lights were on
+in the elementary school gym? You 
+know what that is, don't you?
+Shotaro looked away from me, then 
+after a moment turned back with an
+uneasy look in his eyes
+　
+*2850
+#g_fo
+#pic KM1320.BS
+#g_fi
+$
+"Well, I guess I have no choice.
+We've known each other a long time, 
+so maybe I'll tell you.
+"Tell me.
+"Do you really want to know?"
+"Yeah."
+　
+*2860
+$
+"...Really and truly?
+　
+*2870
+$
+Suddenly, I started to feel afraid
+of hearing what Shotaro had to say.
+Still, I had no choice but to 
+listen.
+Otherwise, I'd never make sense of
+any of this
+I nodded at Shotaro
+　
+*2880
+$
+Shotaro nodded back
+"It's simple, really. You see...
+it's like this.
+　
+#seq_fo 2
+#seqclose
+*2885
+#g_fo
+#pic BLACK.BS
+#sevabon \KM\SND\SE\KMS220.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Shotaro pinched the edge of his 
+face, right near his jaw, and peeled
+off the skin.
+%1It made a sickening sound
+　
+*2895
+#g_fo
+#keyoff 0 0 60
+#seqrev studioC 8
+#vabon \KM\SND\SE\KM007
+#seqon \KM\SND\SE\KM007.SEQ;1
+#pic KM1790.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+Shotaro's face-skin fell to the 
+ground with a dull thud
+From the ground, the face of the
+Shotaro I knew stared up at me.
+　
+#keyoff 0 1 60
+*2900
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Slowly, trembling with dread, I 
+raised my eyes.
+　
+*2910
+$
+Stumbling backward, I let out a 
+choked, voiceless gasp.
+"No... it can't be. This isn't
+real.
+Revealed beneath it, Shotaro's other
+face was...
+　
+*2920
+#g_fo
+#pic KM1500.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+That mask
+...Shotaro, too, was a Mask Person.
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END24.STR;1 75
+#end
+

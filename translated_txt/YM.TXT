@@ -1,0 +1,6925 @@
+#seqrev studioB 4
+#vabon \YM\YM001
+#seqon \YM\YM001.SEQ;1
+#g_fo
+#pic YM0005.BS
+#g_fi
+*0020
+#wait 120
+#g_fo
+#pic YM0020.BS
+#seqvol 90 90
+#g_fi
+$start
+Snow is drifting down
+Beyond the window, only cold
+darkness streamed past--not a single
+cedar tree was visible.
+Yet the slowly drifting snow cast a 
+pale blue-white glow, refusing to be
+swallowed by the darkness
+　
+*0030
+#g_fo
+#pic YM0030.BS
+#g_fi
+$
+I shifted my gaze to the windowpane 
+right beside me
+With my elbow propped up and my chin
+resting in my hand, I was staring 
+back at myself.
+　
+*0040
+#g_fo
+#pic YM0040.BS
+#g_fi
+$
+Those cold eyes seemed far too calm 
+for a man about to carry out his
+vengeance
+　
+*0050
+#g_fo
+#pic YM0050.BS
+#g_fi
+$
+Especially for a man who knew the 
+target of that vengeance was riding 
+right here on this bus.
+　
+#seq_fo 2
+#seqclose
+*0060
+#ov_lap BLACK.BS
+#seqrev off 0
+#vabon \YM\YM002
+#seqon \YM\YM002.SEQ;1
+#ov_lap YM0060.BS
+$
+My younger sister, Miho, died two 
+weeks ago
+She jumped from the balcony of her
+eighth-floor apartment, aiming
+straight for the parking lot below.
+　
+*0070
+#g_fo
+#pic YM0070.BS
+#g_fi
+$
+It had been snowing that day, too
+The snow that began falling at noon 
+had, by evening, blanketed the
+asphalt of the parking lot in a 
+thick layer of white.
+　
+*0080
+#g_fo
+#pic YM0080.BS
+#sevabon \YM\SND\SE\YMS010.VAB;1
+#g_fi
+$
+Yet that snow did nothing to soften 
+the impact of Miho's fall
+
+　
+#ov_lap YM0575.BS
+#keyon 0 0 60 128 128
+#g_col_change 155 145 145
+#wait 6
+#g_col_change 160 140 140
+#wait 6
+#g_col_change 165 135 135
+#wait 6
+#g_col_change 170 130 130
+#wait 6
+#g_col_change 175 125 125
+#wait 6
+#g_col_change 180 120 120
+#wait 6
+#g_col_change 185 115 115
+#wait 6
+#g_col_change 190 110 110
+#wait 6
+#g_col_change 195 105 105
+#wait 6
+#g_col_change 200 100 100
+#wait 6
+#keyoff 0 0 60
+$
+It only soaked up the blood pouring 
+from her, turning crimson
+　
+#keyoff 0 0 60
+*0090
+#sevabclose
+#g_fo
+#pic YM0090.BS
+#g_fi
+$
+Inside her apartment, everything had
+been tidied as if before a move,
+with packed boxes stacked high in 
+the center of the room.
+And perched atop the highest box lay
+her suicide note.
+　
+*0100
+$
+The suicide note was nothing more 
+than a single folded sheet of 
+stationery left out in the open,
+blunt and containing only a few 
+lines
+Written in her familiar handwriting,
+the page read as follows:
+　
+*0110
+$
+"Betrayed by you, the one I trusted 
+most, I can no longer believe in
+anything in this world. There is no 
+point in going on like this, and I
+have decided there is no need to.
+Sincerely, Miho Yamahashi
+　
+*0120
+$
+Based on these facts, the police
+ruled it a suicide, and I too 
+accepted the bare fact that Miho had
+jumped of her own accord.
+　
+*0130
+$
+Even so, I could not help feeling 
+stunned by their conclusion that it 
+had not been an impulsive act, but a
+deliberate, premeditated suicide.
+　
+*0140
+#g_fo
+#pic YM0140.BS
+#g_fi
+$
+I had spoken with her on the phone
+the very day before it happened
+During that call, she had happily 
+told me that "everything in this
+world" was going wonderfully.
+　
+*0150
+#g_fo
+#pic YM0150.BS
+#g_fi
+$
+After graduating from junior college
+last year, Miho had stayed in Tokyo 
+and taken a job at a travel agency
+affiliated with a railway company
+She told me it was a pleasant 
+workplace and that she was satisfied
+with her job.
+　
+*0160
+$
+When she came back to our parents'
+home for the Obon holidays, she 
+confided in me alone that she had 
+started seeing someone from the same
+company
+　
+*0170
+$
+And on that final phone call, she 
+said she was planning a ski trip
+with her coworkers over the upcoming
+New Year's break, and that her
+boyfriend would be coming along too
+　
+*0180
+#g_fo
+#pic YM0180.BS
+#g_fi
+$
+"I'm so happy every day."
+The truly joyful sound of her voice 
+saying that to me still lingers in
+my ears
+　
+*0190
+#g_fo
+#pic YM0190.BS
+#g_fi
+$
+Yes--"everything in this world" had 
+been going smoothly
+So why, then, did Miho have to die?
+What on earth could have happened in
+the single day between our phone
+call and her jump
+　
+*0200
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The police, however, seemed to have 
+no interest in digging that deep, 
+and briskly closed the case as a
+suicide over a broken heart
+　
+*0210
+#g_fo
+#pic YM0210.BS
+#g_fi
+$
+I asked the detective in charge,
+"Please find Miho's boyfriend and 
+look into him," only to be told that
+no such person appeared to exist at 
+her company
+　
+*0220
+$
+According to the detective, every 
+one of Miho's coworkers said there
+had been no sign she was dating 
+anyone at the office.
+In fact, they had apparently been 
+surprised to hear from the detective
+that Miho even had a boyfriend.
+　
+*0230
+$
+I pressed him desperately, insisting
+that was impossible
+In the end, though, all it taught me
+was that when there is a suicide
+note, witnesses, and no room for
+doubt, no real investigation is ever
+carried out
+　
+#seq_fo 2
+#seqclose
+*0240
+#g_fo
+#pic YM0240.BS
+#seqrev studioB 4
+#vabon \YM\YM003
+#seqon \YM\YM003.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+Sleepless night after sleepless 
+night followed.
+Miho and I had been an exceptionally
+close brother and sister.
+As much as I doted on her, Miho 
+adored me even more
+　
+*0245
+$
+Someone out there betrayed that same
+Miho.
+Betrayed her so badly she lost all
+hope in this world.
+　
+*0250
+#g_fo
+#pic YM0250.BS
+#sevabon \YM\SND\SE\YMS010.VAB;1
+#g_fi
+$
+Whenever I thought of that bastard, 
+I couldn't sit still and lashed out 
+at anyone within reach.
+Before long, everyone stopped coming
+near me
+Even so, his shadow never left my 
+mind.
+　
+*0260
+$
+Only then did it finally dawn on me 
+that the police were completely 
+useless
+I resolved to uncover the truth 
+behind Miho's suicide with my own 
+hands
+　
+*0270
+$
+I would track him down and make him 
+answer for driving Miho to her
+death
+A sin must be paid for.
+　
+*0280
+#g_fo
+#pic YM0280.BS
+#g_fi
+$
+And then a plan came to me.
+I would join the very ski tour
+Miho's coworkers were taking... the 
+one Miho was supposed to have gone
+on.
+　
+*0290
+$
+That way, I could accomplish both 
+goals at once: find Miho's
+boyfriend, and take my vengeance on 
+him
+　
+*0300
+$
+Fortunately, Miho had told me plenty
+of details about the trip
+Right down to where the tour bus
+departed from and at what time.
+One week after Miho's death, I
+finally had a reason to live for
+tomorrow.
+　
+#seq_fo 2
+*0310
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The sleepless nights continued all
+the same.
+Yet this insomnia was nothing like
+before--it was almost pleasant.
+　
+*0320
+#g_fo
+#pic YM0320.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+Before I knew it, the snow had
+stopped
+Midnight had passed as well
+The bus pressed steadily onward 
+along the mountain pass
+　
+*0330
+#g_fo
+#pic YM0330.BS
+#g_fi
+$
+I turned my eyes toward the interior
+of the bus.
+Roughly two-thirds of the seats were
+filled, and most of the passengers
+were dozing
+Nothing could be heard inside the 
+cabin except the rumble of the
+engine.
+　
+*0340
+$
+Split into about five separate
+groups, the tour participants-- 
+unsurprisingly for a ski trip--were 
+mostly young people around my own 
+age
+　
+*0350
+#g_fo
+#pic YM0350.BS
+#g_fi
+$
+I had been watching this crowd
+closely ever since we gathered at 
+the bus stop, yet I still had no
+idea which group was from Miho's
+company
+　
+*0360
+$
+The sooner I found out, the better, 
+though there was no need to rush
+right now
+There was plenty of time.
+　
+*0370
+#g_fo
+#pic YM0370.BS
+#g_fi
+$
+I slipped a hand quietly inside my
+down jacket and felt for the
+mountaineering knife hidden in its
+inner pocket.
+Miho had given it to me back when I 
+was in my college mountaineering
+club, though I had scarcely ever
+used it
+　
+*0380
+$
+It had been half a good-luck charm
+to me
+Yet this knife was going to play the
+most crucial role of all in my
+vengeance
+　
+*0390
+$
+Picturing that moment when it would 
+come, I slowly closed my eyes
+　
+#keyoff 0 2 60
+*0400
+#ov_lap BLACK.BS
+#keyon 0 3 60 128 128
+$
+It happened all at once
+The instant the screech of slammed
+brakes rang out, the bus began
+fishtailing violently from side to
+side as if snagged on something
+　
+#keyoff 0 3 60
+*0410
+#g_fo
+#pic YM0410.BS
+#g_fi
+#gakusta
+#keyon 0 4 60 128 128
+$
+Having been dozing off, I couldn't
+react in time; my head slammed left 
+and right as I groaned, "What the 
+hell are you doing?
+Luggage came tumbling down from the 
+overhead racks.
+　
+*0420
+$
+Just as I managed to grab the 
+handrail on the seat in front of me,
+a scream rose from the front, 
+followed at the exact same moment by
+a jarring impact.
+We seemed to have struck something, 
+yet the bus did not stop--it lurched
+forward, pitching nose-first as it
+kept moving
+　
+#gakuend
+*0430
+#g_fo
+#pic YM0430.BS
+#g_fi
+#gakusta
+$
+I peered down through the window.
+The torn end of the guardrail 
+screeched high and shrill as it kept
+scraping along the side of the bus.
+　
+*0440
+$
+Beyond the guardrail was the cliff, 
+and beyond that, only the void.
+At last I understood why the bus was
+pitching forward.
+　
+#keyoff 0 4 60
+#sevabclose
+#gakuend
+*0450
+#g_fo
+#pic YM0450.BS
+#sevabon \YM\SND\SE2\RNS020.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Before long, the shuddering stopped
+Then a weightless sensation rose up 
+through the soles of my feet.
+I gripped the handrail with all my
+strength.
+　
+*0460
+$
+The bus had left the ground 
+completely.
+All I could hear were the 
+passengers' screams
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+#sevabon \YM\SND\SE\YMS010.VAB;1
+#keyon 0 6 60 128 128
+$
+Yet mere seconds later, a thunderous
+crash drowned out every scream, and 
+a violent impact slammed into my
+body.
+　
+#keyoff 0 6 60
+#sevabclose
+#seqclose
+*0470
+#g_fo
+#pic YM0470.BS
+#seqrev off 0
+#vabon \YM\YM002
+#seqon \YM\YM002.SEQ;1
+#g_fi
+$
+A lone woman stood on the railing of
+a balcony
+Flurries of snow blurred my vision, 
+yet I knew at once who she was.
+　
+*0480
+#g_fo
+#pic YM0480.BS
+#g_fi
+$
+It was Miho
+From somewhere I could not place, I 
+was watching her in profile
+And somehow, I already knew what
+Miho was about to do.
+　
+*0490
+$
+I shouted at the top of my lungs, 
+"Stop!"
+　
+*0500
+$
+My voice did not seem to reach her.
+It felt as though I were yelling at 
+a figure on a television screen
+Just as I tried to shout again, Miho
+suddenly turned her head and looked 
+at me
+　
+*0510
+#g_fo
+#pic YM0510.BS
+#g_fi
+$
+Standing bolt upright on the
+railing, she still looked horribly
+unreal, as if seen through a
+television screen, and I could
+barely make out her expression.
+　
+*0520
+#g_fo
+#pic YM0520.BS
+#g_fi
+$
+Yet in the gaze fixed upon me, there
+burned an unmistakable resentment
+At the sight of a fierce passion in 
+my sister I had never imagined, the 
+words died in my throat
+　
+*0530
+#g_fo
+#pic YM0510.BS
+#g_fi
+#ov_lap YM0530.BS
+$
+Then Miho faced forward again and 
+clasped her hands before her chest
+as if in prayer
+Slowly closing her eyes, she leaned 
+forward and cast herself into the 
+void.
+　
+*0540
+#g_fo
+#pic YM0540.BS
+#sevabon \YM\SND\SE\YMS015.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+With her loosely tied hair and the
+hem of her long skirt billowing 
+wide, Miho fell through the 
+darkening dusk sky.
+　
+#keyoff 0 0 60
+#sevabclose
+*0550
+$
+My gaze plunged after her
+In that space where nothing felt
+solid, only the rush of acceleration
+felt terribly real.
+　
+*0560
+#g_fo
+#pic YM0070.BS
+#g_fi_change 120 120 120
+$
+Before I knew it, a pure white
+parking lot dusted with snow was
+rushing up toward us.
+I stared at Miho's cold, almost 
+expressionless profile.
+　
+*0570
+$
+Miho, is this how you die
+What was that look you turned on me?
+What left you with such bitter
+regret...
+　
+*0575
+#ov_lap BLACK.BS
+#sevabon \YM\SND\SE\YMS010.VAB;1
+#key1 0 0 60 100 100
+$
+But we were already far too close to
+the ground for me to ask her.
+And then...
+%1
+　
+#keyoff 0 0 60
+#seq_fo 2
+#sevabclose
+#seqclose
+*0580
+$
+And then my body jerked violently,
+and my eyes snapped open.
+I seemed to be lying on my side
+I held a hand before my face and
+squinted into the dimness
+　
+*0590
+#g_fo
+#pic YM0580.BS
+#seqrev studioB 5
+#vabon \YM\YM004
+#seqon \YM\YM004.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+On the floor right in front of me, a
+cheap chandelier-style light fixture
+cast an orange glow
+It was the interior light of the
+bus
+　
+*0600
+$
+Only then did I remember that the 
+bus had plunged off the cliff
+　
+*0610
+#g_fo
+#pic YM0610.BS
+#sevabon \YM\SND\SE\YMS020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The bus had flipped upside down and 
+come to rest on its roof.
+I was lying sprawled across the 
+ceiling
+　
+#keyoff 0 0 60
+*0620
+#g_fo
+#pic YM0620.BS
+#g_fi_change 120 120 120
+$
+I pushed myself up and checked for
+injuries.
+Aches flared all over my body,
+though none were unbearable;
+thankfully, I seemed to have escaped
+serious injury.
+　
+*0630
+$
+Careful not to hit my head on the 
+seats jutting down from above, I got
+to my feet and looked around.
+　
+#sevabclose
+#seq_fo 2
+#seqclose
+*0640
+#g_fo
+#pic YM0640.BS
+#sevabon \YM\SND\SE\YMS060.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The passengers lay scattered in 
+grotesque postures.
+Some lay flat on their stomachs
+Some with their arms twisted at 
+angles no human joint could bear.
+Others with their legs mangled the
+same way.
+　
+*0650
+$
+Some with their necks wrenched
+crooked
+Some with their torsos bent wrong
+And some with every part of them
+twisted together.
+　
+*0660
+$
+Lit by that orange glow, their limp 
+forms looked like marionettes whose 
+strings had been cut.
+Dark wet smears of blood glistened
+across their bodies
+　
+*0670
+$
+Faint groans drifted through the
+cabin, each one so feeble it sounded
+ready to fade away at any moment.
+I felt as though I were staring 
+straight into hell.
+　
+*0680
+#g_fo
+#pic YM0680.BS
+#g_fi
+$
+Turning my eyes away from the 
+bodies, I looked up
+Past the inverted rear seats, the 
+blood-spattered rear window dimly 
+reflected the carnage inside, 
+revealing nothing of what lay 
+beyond.
+　
+*0690
+#g_fo
+#pic YM0690.BS
+#g_fi
+$
+Noticing a man slumped before that
+window give a slight twitch, I took 
+a step toward him
+　
+#keyoff 0 0 60
+#sevabclose
+*0700
+#sevabon \YM\SND\SE\YMS020.VAB;1
+#keyon 0 0 60 128 128
+#gakugaku 30
+$
+At once, the floor beneath me 
+lurched slightly and shifted
+forward
+A groan of stressed metal vibrated
+through my soles.
+Letting out a pathetic little yelp
+before I could stop myself, I 
+dropped into a low crouch
+　
+#keyoff 0 0 60
+*0710
+$
+When the bus finally stopped
+tilting, a voice called out behind
+me.
+"Not that way! Come over here!"
+　
+*0720
+#g_fo
+#pic YM0720.BS
+#seqrev studioB 5
+#vabon \YM\YM003
+#seqon \YM\YM003.SEQ;1
+#seq_fi 5
+#g_fi
+$
+Cautiously, I twisted around toward 
+the voice
+Out in the darkness beyond the
+shattered windshield, a dark
+silhouette was waving frantically
+　
+*0730
+$
+The headlights must have been 
+smashed, leaving him only a dim 
+shadow, though by the voice it was a
+man
+　
+*0740
+$
+"Half the bus is hanging over the 
+cliff! Move toward the back and 
+you'll go right over!
+His voice cracked with urgency as he
+waved me forward again and again.
+　
+*0750
+#g_fo
+#pic YM0750.BS
+#g_fi
+#sevabon \YM\SND\SE\YMS153.VAB;1
+#keyon 0 0 60 128 128
+$
+Giving a tight nod, I crept forward 
+across the ceiling, testing each
+step on a hull balanced like a
+seesaw.
+　
+#keyoff 0 0 60
+#sevabclose
+*0760
+#g_fo
+#pic YM0760.BS
+#g_fi
+$
+For a split second, thoughts of the 
+man by the rear seats made me glance
+back.
+He was completely still
+　
+*0770
+$
+I had no way of knowing whether he
+was alive or already dead, yet in 
+this state there was no way to save 
+him anyway; telling myself that, I
+turned to press on.
+　
+*0780
+#seq_fo 3
+#seqclose
+#pic YM0780.BS
+#gakugaku 10
+#key1 0 0 60 128 128
+$
+Just then, the man's body convulsed 
+violently, flopping like a landed 
+fish.
+%1The bus gave a faint tremor
+I held my breath, bracing for what
+came next
+Praying that nothing would.
+　
+#keyoff 0 0 60
+*0790
+#g_fo
+#pic YM0790.BS
+#seqrev studioB 6
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#seqvol 90 90
+#g_fi
+#keyon 0 0 60 128 128
+$
+Instead, with a metallic shriek like
+a wounded beast, the bus began
+tipping back toward the abyss
+　
+#keyoff 0 0 60
+*0800
+#sevabclose
+#g_fo
+#pic YM0800.BS
+#sevabon \YM\SND\SE\YMS153.VAB;1
+#g_fi
+#keyon 0 0 70 128 128
+$
+I scrambled up the ceiling, now 
+pitched as steeply as a hillside, 
+clawing my way toward the 
+windshield.
+The tilt halted at roughly forty- 
+five degrees, only for the entire 
+bus to start sliding down the cliff 
+at that angle
+　
+*0810
+$
+For every step I took upward, the 
+floor--or rather, the ceiling-- 
+slipped just as far beneath me.
+Like sprinting the wrong way up a 
+descending escalator.
+It reminded me of a mouse sprinting 
+at full speed inside a wheel.
+　
+*0820
+$
+No matter how desperately it runs,
+the wheel only spins faster around
+it, and it never moves an inch
+forward
+　
+*0830
+$
+A sudden chill rushed through my
+toes, and I started to ease my pace
+　
+#keyoff 0 0 70
+#sevabclose
+*0835
+#g_fo
+#pic YM0835.BS
+#sevabon \YM\SND\SE\YMS020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Yet most of the bus--over two-thirds
+of its body--was already jutting out
+over the edge of the cliff.
+　
+#keyoff 0 0 60
+#sevabclose
+*0840
+$
+If I stopped moving now, the bus
+would plummet without question.
+　
+*0850
+#g_fo
+#pic YM0850.BS
+#sevabon \YM\SND\SE\YMS153.VAB;1
+#g_fi
+#keyon 0 0 73 128 128
+$
+Summoning every ounce of willpower, 
+I drove my legs even faster
+At last, I reached the area around
+the driver's seat
+In reality it could only have been
+about two seconds, yet to me it felt
+like an agonizingly long time
+　
+#keyoff 0 0 73
+#sevabclose
+*0860
+#g_fo
+#pic YM0860.BS
+#g_fi
+$
+A man lying flat on his stomach 
+leaned in through the windshield and
+stretched out his hand.
+　
+*0870
+$
+"Grab on, quick! It's about to go!"
+Several other voices overlapped with
+the man's shout
+It sounded like there were a few
+others up there with him.
+I thrust out my right hand to catch 
+his, readying myself to leap.
+　
+*0880
+#g_fo
+#pic YM0880.BS
+#g_fi
+$
+Just then, a man in uniform crawled 
+out in front of me from the shadows 
+of the left-hand seats.
+It was the bus driver
+The driver tried to haul himself up 
+against a seat, only to lose his
+balance at once and come tumbling 
+toward me
+　
+*0890
+#g_fo
+#pic YM0890.BS
+#g_fi
+*闇舞　分岐１
+#pic YM0890.BS
+#bunki #2 #3 #1-1
+$
+1. Dodge the falling driver and leap
+   for the man's hand.
+2. Catch the driver and pass him up 
+   to the man's hand. 
+3. Catch the driver and hold tight
+   to his belt. 
+　
+*0910
+#1-1
+#seq_fo 3
+#seqclose
+#g_fo
+#pic YM0910.BS
+#seqrev studioB 6
+#vabon \YM\YM005
+#seqon \YM\YM005.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS025.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+I caught the falling driver in my 
+arms and gripped his belt tight
+Then, with my free hand, I reached
+out to seize the hand the man was 
+offering.
+　
+#keyoff 0 0 60
+*0920
+#g_fo
+#pic YM0850.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Bracing a foot against an interior
+light, I stretched my arm as far as 
+it would go
+I made it
+　
+#keyoff 0 1 60
+#sevabclose
+*0930
+#g_fo
+#pic YM0960.BS
+#g_fi
+$
+Clamping my hand in his broad,
+sturdy grip, the man began hauling
+both the driver and me upward with
+ease.
+　
+*0940
+#g_fo
+#pic YM0930.BS
+#g_fi
+$
+I looked up at the man again from 
+close range
+He had a powerful build
+He was a full size larger than I
+was
+Hoisting the weight of two men like 
+this didn't even look unnatural on
+him
+　
+*0950
+#g_fo
+#pic YM0950.BS
+#g_fi
+$
+Suddenly, the driver dangling from
+my other hand seemed to grow
+heavier
+The driver had lost consciousness
+　
+*0960
+#g_fo
+#pic YM0960.BS
+#g_fi
+$
+I knew I'd made the right call
+grabbing the man's hand first. If 
+the order had been reversed, the
+driver would have blacked out, lost 
+his grip, and sent us both straight 
+to hell
+　
+*0970
+#g_fo
+#pic YM0970.BS
+#sevabon \YM\SND\SE\YMS030.VAB;1
+#g_fi
+$
+Just as I was pulled free of the bus
+and set foot on the cliff, the bus
+plunged out into the void once more
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Clinging to the cliff edge, I looked
+back.
+　
+*0980
+#g_fo
+#pic YM0980.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+That massive body had shrunk to the 
+size of a tiny box, slipping away 
+into the darkness
+For a fleeting second, it looked
+like an iron coffin
+　
+#keyoff 0 0 60
+#ov_lap YM0985.BS
+#keyon 0 1 60 128 128
+$
+Soon, right as the bus vanished from
+sight, a faint roar like distant
+thunder drifted up from below
+　
+#keyoff 0 1 60
+#seq_fo 2
+*0990
+#g_fo
+#pic YM0990.BS
+#seqclose
+#g_fi
+#keyon 0 2 55 100 100
+$
+Hauled onto the top of the cliff at 
+last, I crouched down in the snow 
+and let out a deep breath
+　
+*1000
+$
+All strength had drained from my
+limbs; they felt like dead sticks
+Yet the unmistakable certainty of 
+being "alive" remained firmly inside
+my chest.
+　
+*1010
+#g_fo
+#pic YM1010.BS
+#g_fi
+$
+The clouds were drifting fast
+Through breaks in the thick shadows,
+the moon kept peeking out in brief
+glimpses.
+　
+*1015
+#g_fo
+#pic YM1015.BS
+#g_fi_change 90 90 110
+$
+Drinking in that light, the snow
+cast a pale, bluish glow over our 
+surroundings.
+You could call it a breathtaking
+sight
+　
+*1020
+$
+Yet to my eyes, having just 
+witnessed the hellish carnage lit by
+that orange glow, the snowy 
+landscape looked hollow, like some
+painted fantasy
+Even though this quiet snow was the 
+ordinary, natural reality
+　
+#keyoff 0 2 55
+*1030
+#g_fo
+#pic YM1030.BS
+#seqrev studioB 4
+#vabon \YM\YM003
+#seqon \YM\YM003.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+"That was a close one."
+The man who had pulled me up was
+crouching right beside me
+　
+*1040
+$
+I thanked him first for saving me,
+then asked as I got to my feet,
+"Who are you? What the hell just
+happened?
+　
+*1050
+$
+The instant I stood up, I staggered
+　
+*1055
+#g_fo
+#pic YM1060.BS
+#g_fi
+$
+The man steadied me again and 
+smiled.
+It was a childlike smile.
+"Whoa, don't ask everything at once.
+Just take a breath and calm down, 
+okay?
+　
+*1060
+$
+Matching the muscular build obvious 
+even beneath his thick sweater, he
+had a square, heavy-set jaw and 
+thick, resolute eyebrows.
+　
+*1070
+$
+Beneath them, however, his small
+eyes carried the gentle, easygoing
+warmth you often see in big men.
+They reminded me of an elephant's 
+eyes.
+　
+*1080
+$
+"To answer your first question, my
+name's Kajino
+I'm an office worker. And these 
+three here are all my coworkers."
+The man who introduced himself as 
+Kajino pointed toward the three 
+coworkers standing off to the side--
+two men and a woman
+They were all young, around my own
+　
+$
+age
+　
+*1090
+#g_fo
+#pic YM1090.BS
+#g_fi
+$
+A man of average height and build 
+wearing glasses spoke up: "I'm
+Kizawa.
+With his clean, well-proportioned 
+features, he was quite handsome
+　
+*1100
+#g_fo
+#pic YM1100.BS
+#g_fi
+$
+The other man was tall and skinny as
+a matchstick. "I'm Murata,"
+he said
+He had a narrow, high-strung face
+　
+*1110
+#g_fo
+#pic YM1110.BS
+#g_fi
+$
+Then Kajino pointed to the woman. 
+"And this is Sasaki."
+Her sharp, straight nose gave her a 
+strong-willed look, yet she 
+possessed plenty of feminine allure
+　
+*1120
+$
+Still, her face had gone so pale you
+could see it right through her
+somewhat heavy makeup
+Even while Kajino introduced her, 
+she kept her neatly bobbed head 
+bowed and hugged her slender frame
+tight
+　
+*1130
+#g_fo
+#pic YM1130.BS
+#g_fi
+$
+"That bus went down nose-first and
+flipped right over like this, yeah?
+Kajino gestured with his hands to 
+show how the bus had plunged over 
+the edge.
+　
+*1140
+$
+"We were sitting in the very back
+I think that's why we made it."
+I nodded.
+　
+*1145
+#g_fo
+#pic YM1015.BS
+#g_fi_change 90 90 110
+$
+It seemed only six of us had managed
+to escape the bus: the driver,
+myself, and Kajino's group of four.
+　
+*1150
+$
+Yet it was Kajino's phrase--"office 
+worker"--that caught in my mind
+It made me think of Miho.
+If the "person" tied to Miho had
+remained aboard that bus, there 
+would be nothing left for me to do.
+　
+*1160
+#g_fo
+#pic YM1160.BS
+#g_fi
+$
+But if these people worked at the 
+same company as Miho, then I still
+had to carry out my mission
+I couldn't just slink back home 
+empty-handed simply because I'd been
+caught in an unexpected accident.
+　
+*1170
+#g_fo
+#pic YM1170.BS
+#g_fi
+$
+Because I had to uncover the meaning
+behind the gaze Miho had fixed on me
+in that dream
+So that the rest of my own life 
+wouldn't become meaningless--and
+above all, for Miho..
+　
+#seq_fo 2
+*1180
+#g_fo
+#pic YM1030.BS
+#g_fi
+#keyon 0 2 50 100 100
+$
+Just as my thoughts reached that
+point, Kajino asked, "What's your 
+name?
+　
+*1190
+#g_fo
+#pic YM1160.BS
+#g_fi
+$
+I started to give my real name, then
+stopped myself.
+If these people were Miho's 
+coworkers, hearing that I shared her
+surname might put them on their 
+guard
+　
+*1200
+#g_fo
+#pic YM1030.BS
+#g_fi
+$
+So I gave a false name instead. 
+"It's Takeda.
+Kajino nodded
+　
+*1210
+#g_fo
+#pic YM1060.BS
+#g_fi
+$
+"All right, guess that takes care of
+your first question. As for the 
+other one, though, I wish I knew
+myself--I really have no idea."
+　
+*1220
+#g_fo
+#pic YM1220.BS
+#g_fi
+$
+Kajino turned his gaze toward the 
+driver lying beside me.
+"Looks like there's someone who can 
+answer for me, though. Thanks to
+you."
+　
+*1230
+#g_fo
+#pic YM1230.BS
+#g_fi
+$
+Just then, the driver opened his
+eyes and lifted his head.
+　
+#keyoff 0 2 50
+#sevabclose
+#seqclose
+*1235
+#g_fo
+#pic YM1235.BS
+#seqrev studioB 4
+#vabon \YM\YM004
+#seqon \YM\YM004.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+As the driver shook his head and
+looked around in confusion, Kajino
+told him that the bus had plunged 
+into the valley and that only the 
+six of us here had survived
+　
+*1240
+$
+The driver gave a weak nod and
+stared blankly at the ground where
+the bus had crashed
+　
+*1250
+#g_fo
+#pic YM1250.BS
+#g_fi
+$
+Kajino asked why the bus had gone 
+off the cliff
+The driver, who gave his name as
+Kawamae, said, "Well... I'm not 
+really sure myself," before 
+beginning to explain.
+　
+*1260
+$
+"...It happened right as we came up 
+on a fairly sharp curve
+All of a sudden, the steering 
+wouldn't turn..
+　
+*1270
+#g_fo
+#pic YM1270.BS
+#g_fi
+$
+I thought I saw something black move
+at the edge of my vision, maybe,
+though I can't be sure... Anyway, 
+the wheel locked up completely. I 
+slammed on the brakes, but the tires
+just slid across the snow and 
+wouldn't stop at all...
+　
+*1280
+$
+...And we went straight into the
+guardrail..."
+　
+#g_fo
+#pic YM1250.BS
+#g_fi
+*1290
+$
+After muttering that much, he bowed 
+his head and apologized to us
+"Anyway... I'm truly sorry.
+I swallowed the urge to scream at 
+him
+　
+*1300
+$
+Yelling wouldn't change a thing, and
+seeing how pathetically crestfallen 
+the driver looked drained away
+whatever anger I had left
+　
+*1310
+$
+Kawamae looked four or five years 
+older than us--still shy of thirty
+at most
+For a bus driver, he was still on 
+the young side.
+Even so, this blunder was far too 
+careless to excuse as mere
+"inexperience."
+　
+#seq_fo 2
+#seqclose
+*1320
+#g_fo
+#pic YM1320.BS
+#sevabon \YM\SND\SE\YMS030.VAB;1
+#g_fi
+#keyon 0 2 50 128 128
+$
+"Well then, what do we do now?"
+Kajino spoke loudly enough for
+everyone to hear.
+　
+*1330
+#g_fo
+#pic YM1100.BS
+#g_fi
+$
+At that, Murata raised his voice.
+"First off, let's get somewhere we
+can actually be rescued
+If we stay here, we'll just freeze
+to death.
+　
+*1340
+#g_fo
+#pic YM1340.BS
+#g_fi
+$
+"Where to?"
+Kizawa asked.
+"If we wander off blindly, we might 
+end up getting lost out here.
+　
+*1350
+#g_fo
+#pic YM1350.BS
+#g_fi
+$
+"Staying here is no different, is 
+it?!"
+Murata snapped in the same high-
+strung voice I had first taken him
+to have
+　
+*1355
+#g_fo
+#pic YM1355.BS
+#g_fi
+$
+Kajino calmed him down and turned 
+toward me
+"What do you think, Takeda?
+　
+#keyoff 0 2 50
+#sevabclose
+*1360
+#g_fo
+#pic YM0990.BS
+#seqrev studioB 6
+#vabon \YM\YM006
+#seqon \YM\YM006.SEQ;1
+#sevabon \YM\SND\SE\YMS040.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+I looked around us.
+The spot where we were standing was 
+a flat stretch about fifteen meters 
+wide jutting out partway down a 
+sheer rock face, forming a kind of
+rocky ledge
+　
+#keyoff 0 0 60
+*1370
+#g_fo
+#pic YM1370.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Behind us, the nearly vertical rock 
+wall towered straight up out of 
+sight, making it impossible to tell 
+how far up we had fallen from
+　
+#keyoff 0 0 60
+*1375
+$
+Beyond this barren patch of flat
+ground, where not even a single 
+blade of grass grew, lay the abyss
+into which the bus had fallen
+　
+*1380
+#g_fo
+#pic YM1380.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Even peering down over the edge, all
+I could see was pitch-black darkness
+churning below, giving no clue as to
+how deep the drop really was.
+　
+#keyoff 0 0 60
+*1390
+#g_fo
+#pic YM1390.BS
+#g_fi
+$
+Just short of the cliff edge, there 
+was a spot where the snow had been
+gouged out and shards of glass lay
+scattered
+　
+*1400
+$
+It was where the bus had first hit.
+You could call it the spot that had 
+divided the living from the dead.
+If that impact point had been even a
+single meter closer to the cliff, 
+the bus would have gone straight
+over right away
+　
+*1410
+#g_fo
+#pic YM1410.BS
+#g_fi
+#sevabclose
+$
+A shiver ran down my spine, and I 
+turned my head to the right, tearing
+my eyes away from the cliff
+The rock wall behind us curved
+forward right up to the cliff's 
+edge, blocking the path ahead
+　
+*1420
+$
+Still, while this side of the rock
+wall was quite steep, its slope was 
+gentler, and it didn't look 
+impossible to climb if someone was
+determined enough
+　
+*1430
+$
+After taking stock of that, I turned
+my gaze to the left
+　
+*1435
+#g_fo
+#pic YM1435.BS
+#g_fi
+$
+On that side, a gentle downward 
+slope stretched out, leading toward 
+a pitch-dark forest spreading far in
+the distance.
+　
+*1440
+$
+In short, we were hemmed in on three
+sides by the cliff and the rock 
+walls, with only one way out leading
+toward the forest
+　
+*1450
+#g_fo
+#pic YM1390.BS
+#g_fi
+*闇舞　分岐２
+#pic YM1390.BS
+#bunki #5 #4 #1-2
+$
+1. I suggested staying put here 
+   until a rescue team arrived. 
+2. I suggested climbing over the
+   rocks blocking our right.
+3. I suggested heading down the left
+   slope toward the forest. 
+　
+*1460
+#1-2
+#g_fo
+#pic YM1435.BS
+#seqrev studioB 6
+#vabon \YM\YM006
+#seqon \YM\YM006.SEQ;1
+#seqvol 100 100
+#g_fi
+$start
+I suggested leaving this place by 
+taking the only thing resembling a
+path--the downward slope toward the 
+forest.
+By all rights, the golden rule in a 
+situation like this was to stay put 
+and wait for rescue
+Still, a bad premonition had been 
+gnawing at me
+　
+*1470
+#g_fo
+#pic YM1390.BS
+#sevabon \YM\SND\SE\YMS030.VAB;1
+#g_fi
+$
+A voice had been echoing inside my
+head for some time now, warning me
+not to stay here.
+　
+*1480
+#g_fo
+#pic YM1015.BS
+#keyon 0 2 50 100 100
+#g_fi_change 90 90 110
+$
+Wind swept down from above the
+rocks, whipping up the snow and 
+blurring our vision
+Suddenly, I caught a faint, sour
+stench.
+　
+*1490
+#g_fo
+#pic YM1390.BS
+#g_fi
+$
+"Let's get moving anyway. Inside the
+forest has to be at least a little
+better than an exposed ledge like 
+this.
+Everyone nodded at my proposal.
+Everyone except one
+　
+*1500
+#g_fo
+#pic YM1100.BS
+#g_fi
+$
+"Go on without me if you want. I'm
+climbing up here.
+Murata tilted his head back and 
+looked up at the rocky face behind
+us.
+　
+*1505
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I looked up at the crag as well
+　
+#g_fo
+#pic YM1370.BS
+#g_fi
+*1510
+$
+Climb this rock wall?
+Under normal conditions, maybe, but 
+buried under snow this thick and
+with only moonlight to see by, there
+was no way anyone could scramble up 
+it.
+　
+*1520
+$
+Because of one man's reckless 
+impulse, an already perilous
+situation was tipping toward
+something even worse.
+That was the one thing we had to
+prevent at all costs.
+I tried to talk him out of it
+　
+*1530
+#g_fo
+#pic YM1530.BS
+#g_fi
+$
+"Come on, Murata, there's no way--"
+"It's not impossible.
+Murata cut me off
+His tone was as sharp as the wind 
+whipping against the cliff.
+　
+*1540
+$
+"The closer we get to the road we 
+came from, the easier we'll be to 
+spot.
+I shook my head. "You can't make
+it.
+"Even if I can't, I have to try."
+And then Murata turned his eyes 
+toward Sasaki
+　
+*1550
+#g_fo
+#pic YM1550.BS
+#g_fi
+$
+"Right, Sasaki?
+Sasaki gave a start, then slowly
+lifted her head
+"I... I..."
+She muttered on
+　
+*1560
+$
+"I don't want anyone to be put in 
+danger...
+Her voice was faint, yet it reached 
+our ears clearly.
+　
+*1570
+#g_fo
+#pic YM1570.BS
+#g_fi
+$
+Murata paid no heed, however, 
+clinging to the rock face as he 
+began to climb.
+　
+*1580
+#g_fo
+#pic YM1580.BS
+#g_fi
+$
+"Murata! Didn't you hear what Rie 
+just said?"
+Kizawa called out after Murata's
+back.
+　
+*1585
+#g_fo
+#pic YM1585.BS
+#g_fi
+$
+Without turning around or pausing 
+his hands and feet, Murata answered
+　
+*1590
+$
+"Kizawa, you have no right to stop
+me. Keep your mouth shut.
+His tone was as sharp and dismissive
+as ever
+Kizawa froze in his tracks.
+　
+*1600
+#g_fo
+#pic YM1600.BS
+#g_fi
+$
+Murata, recklessly trying to scale
+the rocky crag for Sasaki's sake, 
+and Kizawa, who called Sasaki "Rie.
+Sensing the delicate tension passing
+between the two men over Rie Sasaki,
+I found myself unable to call out to
+either of them.
+　
+#keyoff 0 2 50
+#sevabclose
+#seq_fo 2
+#seqclose
+*1610
+#g_fo
+#pic YM1610.BS
+#g_fi
+#sevabon \YM\SND\SE\YMS060.VAB;1
+#keyon 0 0 60 128 128
+$
+As I watched Murata's back in 
+frustration while he climbed the
+rock face in silence, something 
+moved far above him, near the summit
+of the crag
+　
+*1620
+#ov_lap YM1620.BS
+$
+Large enough to make out even from
+where we stood, at first I thought a
+boulder had shifted
+　
+*1625
+#ov_lap YM1625.BS
+$
+Yet the two red points gleaming 
+against that huge black mass, and 
+the eerie way they swayed slowly
+from side to side, could never
+belong to anything inanimate.
+　
+#keyoff 0 0 60
+*1630
+#g_fo
+#pic YM1670.BS
+#sevabon \YM\SND\SE\YMS030.VAB;1
+#g_fi
+#keyon 0 2 50 128 128
+$
+Suddenly, the moon slipped behind a 
+bank of clouds.
+In an instant, the scene before our 
+eyes vanished into darkness
+　
+#keyoff 0 2 50
+#sevabclose
+*1640
+#g_fo
+#pic YM1640.BS
+#sevabon \YM\SND\SE\YMS060.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The massive black bulk of "It"
+melted into the darkness as well.
+Only those two red points--which
+could only be its "eyes"--emitted a 
+glow that seemed to bleed out of the
+blackness
+They looked like twin candle flames 
+the color of blood.
+　
+#keyoff 0 0 60
+*1650
+#sevabclose
+#sevabon \YM\SND\SE\YMS070.VAB;1
+#keyon 0 1 60 80 80
+$
+Bobbing up and down, those "eyes" 
+began to descend toward us.
+　
+#keyoff 0 1 60
+#gakugaku 60
+#sevabclose
+*1660
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE\YMS060.VAB;1
+#g_fi
+#gakugaku 60
+#keyon 0 1 60 128 128
+$
+We heard Murata scream.
+It was a dying shriek that made you 
+want to clap your hands over your 
+ears.
+　
+#keyoff 0 1 60
+#g_fo
+#pic YM1660.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+Almost at once, however, the scream 
+broke off with a sound like a water-
+filled sack being stomped flat.
+　
+#keyoff 0 2 60
+*1670
+#sevabclose
+#g_fo
+#pic YM1010.BS
+#sevabon \YM\SND\SE\YMS030.VAB;1
+#g_fi
+#keyon 0 2 50 128 128
+$
+The moon reappeared, and the
+darkness receded.
+Everything had happened in the brief
+moment it took a cloud to drift 
+across the sky.
+　
+#keyoff 0 2 50
+#sevabclose
+*1680
+#g_fo
+#pic YM1680.BS
+#sevabon \YM\SND\SE\YMS060.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Before our eyes lay a mangled lump
+of flesh that had once, it seemed,
+been Murata
+　
+#keyoff 0 0 60
+*1690
+#g_fo
+#pic YM1690.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+And just beyond it crouched "It," 
+poised on all fours
+The breath streaming from its mouth 
+trailed white in the air, like smoke
+from a locomotive
+Even on all fours, it towered taller
+than any of us.
+　
+#keyoff 0 3 60
+*1700
+#g_fo
+#pic YM1700.BS
+#g_fi
+$
+Stepping forward on forelegs as 
+thick as a woman's waist, the 
+creature lumbered slowly toward us.
+We stood watching in silence, as
+though witnessing something from
+another world
+　
+*1710
+#g_fo
+#pic YM1710.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+But when "It" stepped on Murata's 
+head, the sickening crunch--like a
+watermelon splitting open--forced us
+to accept that this nightmare was 
+real.
+　
+#keyoff 0 4 60
+#sevabclose
+*1720
+#g_fo
+#pic YM1720.BS
+#g_fi
+#seqrev studioB 6
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#sevabon \YM\SND\SE\YMS070.VAB;1
+#keyon 0 0 60 128 128
+#key1 0 1 60 128 128
+$
+The five of us turned our backs on
+"It" and sprinted down toward the 
+forest.
+%1"It" let out a bellow
+The thunderous roar shook the air 
+behind us
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*1730
+#g_fo
+#pic YM1730.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+It was unlike the roar of any living
+creature I had ever heard
+Yet there was no mistaking the
+fierce rage packed inside it.
+　
+#keyoff 0 1 60
+*1740
+#g_fo
+#pic YM1740.BS
+#g_fi
+#key1 0 2 60 128 128
+$
+Fighting down the desperate urge to 
+look back, I kept running
+A sheer cliff wall flanked us on the
+right
+%1Stones began showering down from
+above
+Some of them were as big as a fist.
+　
+#keyoff 0 2 60
+*1750
+$
+Clicking my tongue--of all the times
+for this--I batted them away with my
+hand.
+　
+*1760
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+Just then, the sound of someone 
+collapsing echoed behind me
+Unable to stop myself, I glanced
+back.
+　
+#keyoff 0 3 60
+*1765
+#g_fo
+#pic YM1765.BS
+#g_fi
+$
+Kizawa was crouched on the ground,
+blood streaming from his head
+A falling stone had struck him
+square in the skull
+　
+*1770
+#g_fo
+#pic YM1640.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+"It" was closing in right behind
+him
+Its eyes blazing bright red
+　
+#keyoff 0 1 60
+#savabclose
+*1780
+#g_fo
+#pic YM1780.BS
+#g_fi
+$
+"Kizawa!"
+Sasaki stopped dead and tried to
+rush back to him.
+　
+*1790
+$
+Seeing her move to save Kizawa
+without a moment's hesitation, I
+sensed something far deeper than
+simple concern for a fellow 
+survivor.
+　
+*1800
+$
+I clicked my tongue again
+Of all the times for this
+　
+*1810
+#g_fo
+#pic YM1810.BS
+#g_fi
+*闇舞　分岐３
+#pic YM1810.BS
+#bunki #6 #1-3 #7
+$
+1. I ignored them and kept running. 
+2. I stopped and pulled Sasaki back 
+   by the arm as she ran to Kizawa. 
+3. I stopped and ran back to Kizawa 
+   with Sasaki. 
+　
+*1820
+#1-3
+#g_fo
+#seqrev studioB 6
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#seqvol 90 90
+#pic YM1820.BS
+#g_fi
+$start
+I stopped, grabbed Sasaki's arm as
+she lunged toward Kizawa, and yanked
+her back. It was an almost purely 
+reflexive move.
+　
+*1830
+$
+It was already too late to save 
+Kizawa.
+So I stopped her to keep her from 
+throwing her life away for nothing.
+　
+*1840
+$
+...If I had to put a reason to what 
+I did, that would probably be it.
+"Humanity" and "morality" had 
+nothing to do with it
+　
+*1850
+#g_fo
+#pic YM1850.BS
+#g_fi
+$
+Sasaki, however, seemed to have a 
+much clearer reason of her own.
+She twisted against my grip and 
+screamed.
+"Let go of me!"
+"No."
+I tightened my grip on her arm.
+　
+*1860
+$
+"He's beyond saving. 'It' is getting
+too close."
+"I don't care, let me go! What's the
+point if I'm the only one who 
+survives?!"
+　
+*1865
+#g_fo
+#pic YM1865.BS
+#g_fi
+$
+Hearing Sasaki's near-hysterical
+cry, my hand almost faltered for a
+split second.
+　
+*1870
+$
+Because it reminded me of Miho's
+suicide note.
+　
+*1875
+#seq_fo 2
+#seqclose
+#g_fo
+#pic YM1875.BS
+#sevabon \YM\SND\SE\YMS080.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+At that exact moment, several 
+boulders large enough to wrap your
+arms around came thundering down
+from directly above where Kizawa
+lay
+　
+#keyoff 0 1 60
+*1880
+#g_fo
+#pic YM1880.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+They crushed Kizawa in an instant,
+piling up into a wall of rock
+The wall sealed off the path, 
+blocking the way of "It."
+　
+#keyoff 0 2 60
+#sevabclose
+*1890
+#g_fo
+#seqrev studioB 6
+#vabon \YM\YM004
+#seqon \YM\YM004.SEQ;1
+#pic YM1890.BS
+#g_fi
+$
+The strength drained from Rie 
+Sasaki's arm.
+She stood frozen in a daze, staring 
+at the boulders that had buried 
+Kizawa.
+　
+*1900
+#g_fo
+#pic YM1900.BS
+#g_fi
+$
+"Come on. Kajino and Kawamae are
+waiting."
+I urged her on and turned back.
+　
+*1905
+#g_fo
+#pic YM1905.BS
+#g_fi
+$
+There must have been a rockfall in
+this direction too, for a massive 
+boulder just like the others lay a
+few meters ahead of me.
+　
+*1910
+$
+If I had left her behind and bolted 
+straight down into the forest, I
+might have been crushed beneath this
+very boulder.
+Was this what people called "Luck"?
+　
+*1920
+$
+Far beyond the rockfall, Kajino was 
+waving at us.
+I waved back.
+　
+*1930
+#g_fo
+#pic YM1880.BS
+#sevabon \YM\SND\SE\YMS080.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+Behind us, "It" let out a roar.
+From the sound of it, "It" was
+struggling desperately to climb over
+the rockfall in its path.
+　
+#keyoff 0 3 60
+#sevabclose
+$
+"It" would surely clear those rocks 
+and come to kill us again
+A cold premonition told me as much.
+That meant we had to get as far away
+as we could while "It" was still
+held up
+　
+*1950
+#g_fo
+#pic YM1950.BS
+#g_fi
+$
+"Let's go."
+I spoke to Sasaki again, took her by
+the hand, and started walking toward
+the forest.
+She followed in silence
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+*1960
+#wipe2 150 YM1960.BS
+#seqrev studioB 6
+#vabon \YM\YM002
+#seqon \YM\YM002.SEQ;1
+$
+"...Anyway, that's all for the ski
+trip, but there's one more thing I
+wanted to talk to you about."
+　
+*1970
+$
+Until then, Miho had been chattering
+excitedly about her upcoming New
+Year's ski trip, when the tone of 
+her voice shifted slightly.
+　
+*1980
+#g_fo
+#pic YM1980.BS
+#g_fi
+$
+I tightened my grip on the receiver
+"Today, Akira..."
+"Yeah?"
+　
+*1985
+#g_fo
+#pic YM1960.BS
+#g_fi
+$
+"A senior coworker told me he likes 
+me... Hey, wait--what's so funny?
+　
+*1990
+#g_fo
+#pic YM1980.BS
+#g_fi
+$
+"...Sorry. You got so serious all of
+a sudden, I wondered what on earth
+had happened...
+"It's nothing to laugh at! He was 
+completely serious.
+　
+*2000
+$
+"My bad, my bad. So what did you
+tell him?
+　
+*2010
+#g_fo
+#pic YM1960.BS
+#sevabon \YM\SND\SE\YMS090.VAB;1
+#g_fi
+$
+"'There's someone...'
+"Uh-huh."
+"'Someone I've already set my heart 
+on,' I told him."
+　
+*2015
+#g_fo
+#pic YM2015.BS
+#g_fi
+$
+For a moment, I was left speechless
+I had still thought of her as just a
+kid
+　
+*2020
+#g_fo
+#pic YM1980.BS
+#g_fi
+$
+"You mean that guy from your company
+you were just talking about--the one
+going on the ski trip with you?
+"Yeah... pretty much.
+"What did your senior say?"
+"'Is it someone I know?'"
+　
+*2030
+#g_fo
+#pic YM2030.BS
+#g_fi
+$
+"And?
+"'It's someone you don't know,' I 
+said.
+　
+*2040
+#g_fo
+#pic YM0140.BS
+#g_fi
+$
+"You could've just told him.
+Different departments or not, you're
+both at the same company, right?"
+"I couldn't say that...
+I supposed working at the same
+company made things awkward in
+situations like that.
+　
+*2050
+$
+"...I see. Still, even if you 
+couldn't help it, as someone who
+confessed to the woman he loves 
+today too, I can't help feeling a 
+little sorry for him.
+　
+*2060
+$
+"Huh? Wait, what do you mean by 
+that?
+"I proposed to Nami today."
+　
+*2065
+$
+This time, it was Miho who fell 
+speechless.
+　
+*2070
+$
+It seemed to have had an even bigger
+impact than I'd hoped
+When her voice came back on the line
+a moment later, she still sounded 
+stunned
+　
+*2080
+$
+"Nami... the one you introduced me
+to this summer?
+"Yes, Nami Oda.
+"So, how did the proposal go?
+"Went great. She even accepted the
+ring.
+Silence again
+　
+*2090
+$
+That wasn't quite the reaction I had
+been expecting.
+　
+*2100
+#g_fo
+#pic YM2030.BS
+#g_fi
+$
+"I see... Congratulations, Akira.
+After a brief pause, Miho's voice 
+carried scarcely any emotion, as
+though it had leaked away somewhere 
+along the phone line.
+She still seemed to be in shock
+　
+*2110
+#g_fo
+#pic YM0140.BS
+#g_fi
+$
+"Hey now, you don't sound all that
+thrilled about it."
+　
+*2115
+#g_fo
+#pic YM2115.BS
+#g_fi
+$
+"No! That's not it at all
+I'm happy for you, really."
+　
+*2120
+$
+When I said "Thanks," Miho laughed, 
+"You're welcome," and went on
+　
+*2130
+$
+"Anyway, I have work early tomorrow,
+so I'd better hang up
+Look forward to a souvenir from the 
+ski trip, okay?
+"Sure. Hope things work out between 
+you and him too."
+"Yeah. Talk to you later.
+"Later.
+　
+*2140
+#g_fo
+#pic BLACK.BS
+#key1 0 1 60 128 128
+#key2 0 0 64 128 128
+#g_fi
+$
+%1After hearing the line click dead, I
+set the receiver down as well
+%2That was the last conversation I
+ever had with Miho.
+　
+#keyoff 0 0 64
+#keyoff 0 1 60
+#seq_fo 2
+#seqclose
+*2150
+#g_fo
+#pic YM2150.BS
+#wait 120
+#sevabclose
+#sevabon \YM\SND\SE\YMS030.VAB;1
+#g_fi
+#keyon 0 2 50 128 128
+$
+I, who had lost my younger sister 
+midway through life, realized I was 
+standing in the middle of a dark
+forest.
+Inside the forest it was pitch-dark,
+and nothing could be heard save for 
+the sound of our footsteps.
+　
+*2160
+$
+Illuminated by faint moonlight
+filtering through the branches, the 
+trees towered silently like soulless
+giants.
+　
+#keyoff 0 2 50
+#sevabclose
+*2170
+#g_fo
+#pic YM2170.BS
+#sevabon \YM\SND\SE\YMS090.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Suddenly, a sound came from behind
+us.
+All four of us spun around by 
+reflex.
+Snow was fluttering down from the 
+branches overhead
+Unable to bear the weight any 
+longer, a bough had shaken off its
+load of snow.
+　
+#keyoff 0 2 60
+#sevabclose
+*2180
+$
+It was as if the forest were trying 
+to drive away the intruders 
+disturbing its slumber.
+　
+*2185
+#g_fo
+#pic YM1030.BS
+#seqrev studioB 6
+#vabon \YM\SND\YM012
+#seqon \YM\SND\YM012.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+"About that rockfall earlier...
+Kajino broke the silence.
+　
+*2190
+$
+"When the bus went off the road and 
+slammed into the cliff, I think part
+of the rock face gave way, and
+that's what sent those boulders 
+down...
+　
+*2200
+#g_fo
+#pic YM1900.BS
+#g_fi
+$
+No one answered
+That was probably what had happened,
+though I couldn't have cared less
+　
+*2210
+#g_fo
+#pic YM2210.BS
+#g_fi
+$
+"I knew it... it was my fault after 
+all!"
+All at once, Sasaki stopped in her
+tracks, buried her face in her
+hands, and began to weep.
+　
+*2220
+$
+"If I'd just aborted the child, 
+Miho, Kizawa, and Murata wouldn't 
+have had to die!"
+　
+*2230
+$
+I couldn't believe my ears.
+Yet she had unmistakably said 
+"Miho."
+　
+*2235
+#g_fo
+#pic YM2235.BS
+#g_fi
+$
+Kajino put his hands on Sasaki's
+shoulders and shook her
+　
+*2240
+$
+"What are you talking about? The
+deaths of those three have nothing
+to do with your child!"
+　
+*2250
+#g_fo
+#pic YM1900.BS
+#g_fi
+$
+"That 'Child'--is it Kizawa's?"
+I asked
+The memory of her trying to go back 
+for Kizawa flashed through my mind.
+　
+*2260
+$
+"Sorry, Takeda, but this doesn't
+concern--
+"It does. Let him hear it."
+　
+*2270
+#seq_fo 2
+#seqclose
+#g_fo
+#pic YM2270.BS
+#seqrev studioB 4
+#vabon \YM\SND\YM009
+#seqon \YM\SND\YM009.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+Cutting Kajino off, Sasaki turned to
+face me
+"Yes, it's Kizawa's child. But I
+didn't realize it until after we'd
+broken up."
+　
+*2280
+$
+She lowered her gaze and went on.
+"It was only over a stupid fight, 
+and with the baby and everything, I 
+wanted to get back together with
+him. I couldn't bring myself to tell
+him, though, so I talked to Kajino
+and Murata.
+　
+*2290
+$
+We agreed we'd all go on a trip 
+together, and I'd tell him then..."
+　
+*2300
+#g_fo
+#pic YM2300.BS
+#g_fi
+$
+I nodded.
+Now I understood why Murata had been
+so desperate to climb over the
+rocks, no matter the risk
+He had been thinking of the strain
+on a pregnant Sasaki.
+But what about Miho...?
+　
+*2310
+#seq_fo 2
+#g_fo
+#pic YM2310.BS
+#sevabon \YM\SND\SE2\02020.VAB;1
+#g_fi
+#keyon 0 2 64 128 128
+$
+"Who is 'Miho'?
+Kawamae, the driver, who had barely 
+spoken a word until then, asked 
+instead
+　
+#keyoff 0 2 64
+#sevabclose
+*2320
+#g_fo
+#pic YM2320.BS
+#g_fi
+#seq_fi 2
+$
+"Miho... her last name was
+Yamahashi, a junior colleague who 
+joined our company this year... 
+After Kizawa and I broke up, she was
+the one he asked out.
+Head still bowed, Sasaki spoke in a 
+trembling voice
+　
+*2330
+$
+"As soon as I found out, I
+confronted her at work and told her,
+'Give him up.' I must have been out 
+of my mind.
+I said some awful things to her."
+"And then?"
+　
+*2340
+$
+"The next day, she jumped from her
+apartment building.
+　
+*2350
+#g_fo
+#pic YM2350.BS
+#g_fi
+$
+With that, she buried her face in 
+her hands again and began to sob.
+　
+*2360
+#g_fo
+#pic YM1900.BS
+#g_fi
+$
+"When you confronted her, what
+did... Yamahashi say...?"
+I asked
+I fought with everything I had to 
+keep my voice from shaking.
+　
+*2370
+#g_fo
+#pic YM2370.BS
+#g_fi
+$
+Kajino answered in her place.
+"Apparently, she had already turned 
+Kizawa down. 'There's someone else I
+have my heart set on,
+she told him...
+　
+*2380
+$
+That matched what Miho had told me.
+And yet..
+"Yet she committed suicide.
+"That had nothing to do with Sasaki.
+Yamahashi had no interest in
+Kizawa.
+　
+*2390
+#g_fo
+#pic YM2390.BS
+#g_fi
+$
+"No! I killed her
+We were close, and I even called her
+a thief--it must have shocked her so
+much...
+Sasaki broke down sobbing
+　
+*2400
+$
+Kajino laid a hand on her shoulder
+and turned back toward us
+"It had nothing to do with her! You 
+both think so too, don't you?
+　
+*2410
+#g_fo
+#pic YM2410.BS
+#g_fi
+$
+"I'm in no position to judge. Still,
+I doubt it had anything to do with
+you."
+Kawamae said.
+Whether he truly believed it or was 
+putting on an act, his tone was 
+strangely full of conviction.
+　
+#seq_fo 2
+#seqclose
+*2420
+#g_fo
+#pic YM1980.BS
+#seqrev studioB 6
+#vabon \YM\YM002
+#seqon \YM\YM002.SEQ;1
+#g_fi
+$
+The night we last spoke on the
+phone, Miho must have already had 
+that clash with Sasaki.
+Yet Miho had sounded completely 
+normal, showing no sign whatsoever
+that any such quarrel had happened.
+　
+*2430
+$
+And besides, if you looked at the 
+quarrel itself, it really was 
+nothing more than a 
+misunderstanding.
+　
+*2440
+#seq_fo 2
+#seqclose
+#g_fo
+#pic YM1900.BS
+#seqrev studioB 8
+#vabon \YM\SND\YM010
+#seqon \YM\SND\YM010.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS100.VAB;1
+#g_fi_change 70 0 0
+$
+Still, I agreed with Sasaki
+After all, there could be no other
+reason for Miho's suicide than her
+clash with Sasaki
+The "you" in Miho's suicide note
+could most naturally only refer to
+Sasaki.
+　
+*2450
+#g_col_change 100 0 0
+$
+And besides--this much was decisive 
+--when all was said and done, Miho
+jumped that very night.
+　
+*2460
+#g_col_change 130 0 0
+$
+Yes, Miho was a victim who died 
+"betrayed."
+A surge of excitement rushed through
+me.
+At last, I knew the reason for
+Miho's suicide.
+And the target of my vengeance.
+　
+*2470
+#g_col_change 160 0 0
+$
+Even if it all stemmed from a petty 
+misunderstanding, they had to answer
+for Miho's death.
+　
+*2480
+#g_fo
+#pic YM2480.BS
+#g_fi
+$
+One of them was already dead, 
+crushed beneath the rocks
+　
+*2485
+#g_fo
+#pic YM2350.BS
+#g_fi
+$
+The other was right here in front of
+me, collapsed in tears.
+　
+#sevabclose
+#seq_fo 2
+#seqclose
+*2490
+#g_fo
+#pic YM2170.BS
+#sevabon \YM\SND\SE\YMS110.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Once again, a sound came from behind
+us.
+Everyone heard it and fell silent
+As if matching our stillness, the 
+sound stopped too
+　
+#keyoff 0 1 60
+*2500
+#sevabclose
+#sevabon \YM\SND\SE\YMS100.VAB;1
+#keyon 0 1 60 128 128
+$
+It wasn't the sound of falling snow 
+--it was a sound only a living thing
+could make.
+I strained my eyes toward the sound,
+but saw nothing except darkness
+Yet every one of us could sense a 
+malevolent presence lurking beyond
+that darkness
+　
+#keyoff 0 1 60
+#sevabclose
+*2510
+*闇舞　分岐４
+#pic YM2170.BS
+#bunki #9 #8 #1-4
+$
+"It" was here.
+1. We decided to run flat-out 
+   through the forest to escape 
+   "It."
+2. Ignoring "It," I chose to carry
+   out my vengeance.
+3. We decided to climb a suitable 
+   tree and wait for "It" to pass.
+　
+*2520
+#1-4
+#g_fo
+#pic YM2520.BS
+#sevabon \YM\SND\SE\YMS110.VAB;1
+#g_fi_change 100 100 100
+#keyon 0 0 60 128 128
+$start
+We decided to climb a suitable tree 
+and wait for "It" to pass. Choosing 
+one still thick with green leaves 
+even in this season, we climbed up
+one by one, starting with Sasaki.
+　
+*2530
+#g_fo
+#pic YM2530.BS
+#g_fi_change 100 100 100
+$
+We climbed high enough that "It"
+wouldn't notice us unless it
+deliberately looked up, and hid 
+ourselves
+　
+*2540
+$
+Even if we were spotted, I doubted
+something as massive as "It" could
+climb this tree
+We could even hold out up here until
+rescue arrived.
+　
+*2550
+#g_fo
+#pic YM2550.BS
+#g_fi
+$
+"Haven't climbed a tree since I was 
+a kid."
+Perched in the fork of a branch,
+Kajino whispered in a low voice
+　
+*2560
+$
+"Yeah, same here.
+I whispered back.
+　
+*2565
+#g_fo
+#pic YM2565.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Just then, the sound of snow
+crunching underfoot rose from below
+Kawamae whispered
+"'It' is here."
+　
+*2570
+#g_fo
+#pic YM2570.BS
+#g_fi
+$
+I peered down through a gap in the
+branches.
+Covered in black fur, the broad back
+of "It" slowly moved across my field
+of vision
+It looked like a massive boulder
+walking on four legs.
+　
+*2580
+$
+"It" came right up beside our tree.
+There seemed to be no sign of "It"
+looking up.
+Without thinking, I nearly let out a
+sigh.
+　
+#keyoff 0 1 60
+*2585
+#g_fo
+#pic YM2585.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+Just then, "It" stood up and began
+snorting, sniffing the air.
+"It" was picking up our scent
+　
+#keyoff 0 2 60
+*2590
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I hurriedly held my breath and went 
+rigid once more
+　
+*2595
+#g_fo
+#pic YM2585.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+I hadn't accounted for "It"'s sense 
+of smell.
+Cursing my inability to control my
+own scent through sheer willpower, I
+watched "It"'s every move
+　
+#keyoff 0 2 60
+*2600
+#g_fo
+#pic YM2520.BS
+#g_fi_change 120 120 120
+#keyon 0 1 60 128 128
+$
+As if our prayers had been answered,
+however, "It" dropped back down onto
+all fours and moved away from our 
+tree.
+　
+#keyoff 0 1 60
+*2610
+#g_fo
+#pic YM2550.BS
+#g_fi
+#keyon 0 1 60 80 80
+$
+Everyone slowly exhaled
+As "It" set its forelegs back down
+on the ground, I thought I caught a 
+brief glance up in our direction, 
+though it seemed I had worried for
+nothing
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*2620
+#g_fo
+#pic YM2620.BS
+#g_fi
+#gakusta
+#keyon 0 3 60 128 128
+#keyon 0 4 60 128 128
+$
+Suddenly, a low rumble shook the
+earth, and a tremendous impact
+rattled the tree.
+The tree whipped violently from side
+to side, as if battered by a
+typhoon
+　
+*2630
+$
+Clinging desperately to a branch to 
+keep from being shaken loose, I 
+peered down below
+　
+#keyoff 0 3 60
+#keyoff 0 4 60
+#sevabclose
+#gakuend
+*2640
+#g_fo
+#pic YM2640.BS
+#seqrev studioB 6
+#vabon \YM\YM005
+#seqon \YM\YM005.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS120.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+#key2 0 1 60 128 128
+$
+%1"It" was staring straight up at us, 
+red eyes blazing.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"It" backed away from the tree, took
+a running start, and slammed its
+massive body into the trunk with
+full force.
+%2Once again, the tree lurched from 
+side to side.
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*2650
+#g_fo
+#pic YM2650.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+"It" had noticed us after all
+And now "It" was trying to shake us 
+out of the tree
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+%1For the third time, "It" rammed the 
+tree.
+A violent shudder tore through the
+branches.
+　
+#gakugaku 60
+#keyoff 0 1 60
+*2660
+#g_fo
+#pic YM2530.BS
+#g_fi_change 120 120 120
+#gakusta
+$
+At this rate, it was only a matter
+of time before we were shaken off 
+like ripe persimmons.
+No--even before that, the tree
+itself might be uprooted and brought
+crashing down
+　
+#gakuend
+#seq_fo 2
+#seqclose
+*2665
+#keyon 0 2 62 128 128
+$
+Just as I was thinking we had to do 
+something, Sasaki let out a scream.
+Instinctively, I turned my eyes 
+toward her.
+　
+#keyoff 0 2 62
+*2670
+#sevabclose
+#g_fo
+#pic YM2670.BS
+#seqrev studioB 5
+#vabon \YM\SND\YM011
+#seqon \YM\SND\YM011.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+Sasaki was dangling from a branch by
+both hands.
+　
+*2680
+#g_fo
+#pic YM2585.BS
+#sevabon \YM\SND\SE\YMS120.VAB;1
+#g_fi
+$
+"It" stopped ramming the trunk and
+moved toward her.
+　
+*2685
+#g_fo
+#pic YM2685.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+"It" reared up and reached out for
+her, falling just short
+　
+#keyoff 0 4 60
+#sevabclose
+#g_fo
+#pic YM2670.BS
+#g_fi
+*2690
+$
+Yet it was only a matter of time
+before Sasaki's strength gave out 
+and she lost her grip
+　
+*2695
+#g_fo
+#pic YM2695.BS
+#g_fi
+$
+"Hold on! I'm coming to get you!"
+Kajino, right beside me, started to 
+head toward Sasaki.
+I grabbed Kajino by the arm
+　
+*2700
+$
+"Stop! It's too late--you can't save
+her!"
+"Let go of me!"
+"You'll just be throwing your life
+away!
+"I don't care!"
+　
+*2710
+#g_fo
+#pic YM2710.BS
+#g_fi
+$
+Looking into Kajino's eyes as he
+struggled to tear himself free from 
+my grip, I understood why he was so 
+desperate to save her
+　
+#seq_fo 2
+#seqclose
+*2720
+$
+Still, I didn't want Kajino to die
+for nothing
+"The one she loves is Kizawa. Not 
+you."
+　
+*2730
+$
+Kajino froze.
+I pressed the point home.
+Even knowing how cruel and low it 
+was
+"The child in her belly isn't yours 
+either.
+　
+*2740
+#g_fo
+#seqrev studioB 5
+#vabon \YM\YM002
+#seqon \YM\YM002.SEQ;1
+#pic YM2740.BS
+#g_fi
+$
+Yet Kajino slowly shook his head.
+　
+*2750
+$
+"That doesn't matter. It's nothing.
+His voice was quiet, yet heavy with 
+unyielding resolve.
+Hearing that answer, I felt as
+though some curse binding me had
+suddenly broken
+　
+*2760
+#g_fo
+#pic YM2760.BS
+#g_fi
+$
+In this dark forest where nothing 
+swirled but despair, it felt as if a
+single ray of light had pierced 
+through
+　
+*2770
+#g_fo
+#pic YM2770.BS
+#g_fi
+$
+I released Kajino and handed him the
+climbing knife from inside my coat.
+"Take it with you. It's my good luck
+charm."
+Kajino took it and smiled
+"Thank you.
+　
+*2780
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 5
+#vabon \YM\SND\YM011
+#seqon \YM\SND\YM011.SEQ;1
+#pic YM2780.BS
+#g_fi
+$
+Tucking the knife into his belt,
+Kajino edged toward the branch
+Sasaki was clinging to.
+Dropping flat onto his stomach, he
+gripped the branch and reached out a
+hand to her
+　
+*2790
+#g_fo
+#pic YM2790.BS
+#sevabon \YM\SND\SE\YMS110.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Down below, "It" stood waiting for
+the fruit named "Sasaki" to fall.
+　
+*2800
+#g_fo
+#keyoff 0 2 60
+#sevabclose
+#pic YM2800.BS
+#g_fi
+$
+"Sasaki! Grab my hand!"
+Sasaki reached up with one hand to
+take hold of his.
+She was easily within reach
+　
+*2810
+#g_fo
+#pic YM2810.BS
+#g_fi
+$
+Yet Sasaki pulled her outstretched
+hand back
+"...I'm sorry."
+　
+#seq_fo 2
+#seqclose
+*2820
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE\YMS130.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+#key2 0 1 60 128 128
+$
+With a faint smile and those words, 
+she let go of the branch.
+%1Before the falling woman could reach
+the ground, "It" caught her in its
+grasp and bit her head clean off.
+%2
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*2830
+#g_fo
+#pic YM2830.BS
+#g_fi
+#key1 0 2 60 128 128
+$
+Tossing aside the mangled lump of 
+flesh, "It" looked up at us, bared
+its blood-stained fangs, and let out
+a strange sound
+%1
+　
+*2840
+#g_fo
+#pic YM2840.BS
+#keyoff 0 2 60
+#sevabclose
+#seqrev studioB 4
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#seqvol 100 100
+#g_fi
+$
+There was no mistaking it
+"It" was "mocking" us
+　
+*2850
+#g_fo
+#pic YM2855.BS
+#g_fi
+$
+Kajino drew my knife.
+"Takeda. I'll hold 'It' off
+Run while you can."
+　
+*2855
+$
+Before I could even stop him, Kajino
+leaped down
+　
+*2857
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE\YMS130.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+Aiming the knife at "It"'s unguarded
+face, he drove the blade straight 
+into its blood-red, gleaming right
+eye
+　
+#keyoff 0 3 60
+*2860
+#g_fo
+#pic YM2860.BS
+#g_fi
+#key1 0 4 60 128 128
+$
+"Go to hell, you monster!
+Kajino gouged the blade even deeper 
+into "It"'s eye
+%1"It"'s roar thundered through the 
+dim forest.
+　
+#keyoff 0 4 60
+*2870
+#g_fo
+#pic BLACK.BS
+#g_fi
+#key1 0 5 60 128 128
+$
+"Run! Hurry!"
+%1Clinging to "It"'s face, Kajino 
+looked up and shouted at us--just as
+"It" swung a foreleg and swatted him
+flying.
+　
+#keyoff 0 5 60
+*2880
+#g_fo
+#pic YM2880.BS
+#g_fi
+#keyon 0 6 60 128 128
+$
+Sent hurtling through the air,
+Kajino slammed into a tree across 
+from us
+　
+#keyoff 0 6 60
+*2885
+#g_fo
+#pic YM2885.BS
+#g_fi
+$
+His torso was twisted at an 
+unnatural angle
+　
+*2890
+#g_fo
+#pic YM2550.BS
+#g_fi
+$
+"Kajino!"
+Just as I made to jump down, someone
+grabbed my shoulder from behind
+　
+*2895
+#g_fo
+#pic YM2895.BS
+#g_fi
+$
+It was Kawamae.
+"We have to get out of here."
+"But Kajino..."
+　
+*2900
+$
+Kawamae shook his head.
+"Would you let his sacrifice go to
+waste?"
+Speechless, I looked down at "It"
+　
+*2905
+#g_fo
+#pic YM2905.BS
+#g_fi
+#keyon 0 7 60 128 128
+$
+"It" kept clawing frantically at its
+face, bellowing as it tried to tear 
+the knife out of its eye.
+　
+#keyoff 0 7 60
+*2910
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 8 60 128 128
+$
+I gave a nod and leaped down from 
+the tree.
+　
+#keyoff 0 8 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2915
+#g_fo
+#pic YM2915.BS
+#g_fi
+#seqrev studioB 6
+#vabon \YM\YM005
+#seqon \YM\YM005.SEQ;1
+#seqvol 120 120
+$
+Then, waiting for Kawamae to climb
+down, I started running in the
+opposite direction from "It".
+　
+*2920
+#g_fo
+#pic YM2920.BS
+#sevabon \YM\SND\SE\YMS135.VAB;1
+#g_fi
+#keyon 0 0 64 128 128
+$
+We ran, and ran, and kept on
+running
+Together with Kawamae, dodging the
+trees in our path, vaulting over
+thickets, and plowing through the 
+snow, we ran without stopping
+　
+*2930
+$
+The forest stretched on endlessly
+Would this forest ever come to an 
+end
+　
+*2940
+$
+Could it be that we would never make
+it out of this forest, no matter how
+far we ran?
+Were we, too, doomed to die here
+after all
+Nothing but dark, foreboding
+thoughts filled my mind
+　
+*2950
+#g_fo
+#pic YM2950.BS
+#g_fi
+$
+One after another, the trees
+emerging from the darkness ahead
+took on the shapes of those I had 
+met and parted from over these past 
+few hours
+　
+*2960
+$
+Murata, Kizawa, Sasaki, Kajino.
+　
+*2965
+#ov_lap YM2965.BS
+$
+And among those trees stood the 
+figure of Miho.
+She was glaring at me with the exact
+same look of bitter resentment I had
+once seen in my dream
+　
+*2970
+$
+Miho... Kizawa and Sasaki are dead.
+So why are you looking at me with 
+those eyes?
+Why do you turn that gaze on me
+I lowered my face and ran past
+Miho's tree, which offered no 
+answer.
+　
+#keyoff 0 0 64
+#sevabclose
+*2975
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE\YMS140.VAB;1
+#g_fi
+$
+When I raised my head again, the
+edge of the forest came into view
+　
+*2980
+#g_fo
+#pic YM2980.BS
+#g_fi
+$
+Beyond the woods lay a snow-covered 
+slope
+It was dangerously steep, yet there 
+was no other way.
+　
+*2990
+#key1 0 1 60 128 128
+$
+Kawamae and I exchanged a nod, then 
+started down the slope all at once, 
+half-sliding, half-tumbling
+%1
+　
+*3000
+#g_fo
+#pic YM3000.BS
+#keyoff 0 1 60
+#sevabclose
+#g_fi
+$
+Lying before us at the bottom of the
+slope was the very bus we had barely
+escaped with our lives just hours 
+ago
+With unsteady steps, I approached 
+the bus, now turned into an iron
+coffin.
+　
+*3010
+$
+Was I fated never to escape this bus
+after all...?
+　
+#seq_fo 2
+#sevabon \YM\SND\SE2\02020.VAB;1
+*3020
+#keyon 0 2 60 128 128
+$
+As I stared numbly at the exposed 
+chassis of the overturned wreck, I
+noticed something black--like a 
+waterlogged rag--tangled around the 
+front axle shaft.
+I called Kawamae over, and together 
+we pulled it free
+　
+#keyoff 0 2 60
+#sevabclose
+*3030
+#g_fo
+#pic YM3030.BS
+#g_fi
+$
+The black mass was roughly the size 
+of a dog, with a single clawed leg
+covered in long fur dangling by a 
+strip of skin
+　
+*3040
+$
+I held up the blood-soaked lump of
+flesh and spoke with grim certainty
+"It's the child of 'It'. Kawamae, 
+that 'something black' you saw--this
+was it.
+　
+*3050
+#g_fo
+#pic YM3050.BS
+#g_fi
+$
+"I see... This got tangled in the 
+axle, and that's why the steering 
+gave out...
+Kawamae let out something like a
+groan and hung his head
+　
+*3060
+#g_fo
+#pic YM3000.BS
+#g_fi
+$
+At last, I knew the truth
+I spoke the words in a trembling
+voice
+"...And 'It'--its parent--came
+hunting us down. To take vengeance
+on us for killing its child..."
+　
+*3070
+$
+Yes--"It" was just like me.
+A wretched avenger, robbed by death 
+of one bound to it by blood and 
+love.
+　
+*3080
+#ov_lap BLACK.BS
+$
+I buried my head in my hands.
+　
+*3085
+#sevabon \YM\SND\SE\YMS140.VAB;1
+#ov_lap YM2980.BS
+#keyon 0 2 60 80 80
+$
+Just then, a roar that shook the air
+thundered down from the top of the
+slope we had descended.
+　
+#sevabclose
+#keyoff 0 2 60
+#seqclose
+*3090
+#g_fo
+#pic YM3090.BS
+#seqrev studioC 7
+#vabon \YM\SND\YM011
+#seqon \YM\SND\YM011.SEQ;1
+#sevabon \YM\SND\SE\YMS150.VAB;1
+#seqvol 90 90
+#g_fi
+#key1 0 0 60 128 128
+$
+It was "It"
+Seeing what dangled from my hand
+with its single remaining red eye,
+"It" let out another bellow and 
+charged down the slope with 
+terrifying speed.
+%1
+　
+*3100
+#g_fo
+#pic YM3030.BS
+#g_fi
+#keyoff 0 0 60
+$
+Now that I understood why "It" was
+hunting us, I was forced to choose
+between two paths
+Either accept the vengeance of "It",
+or refuse it.
+　
+*3110
+#g_fo
+#pic YM3110.BS
+#g_fi
+$
+In that moment, I caught the heavy
+smell of gasoline hanging in the air
+and turned my eyes toward the bus
+Gasoline was gushing steadily from
+the tank.
+　
+*3120
+#g_fo
+#pic YM3120.BS
+#g_fi
+$
+I made up my mind
+I pulled a Zippo lighter from my
+pocket.
+Miho had given it to me for my
+birthday last autumn.
+I turned to face Kawamae.
+　
+*3130
+$
+"Kawamae. I'm going to lure 'It'
+inside the bus. You hide in those 
+bushes over there..."
+　
+*3140
+#g_fo
+#pic YM3140.BS
+#g_fi_change 120 120 120
+$
+I gestured toward the bushes with my
+chin and handed him the lighter
+"Thirty seconds after 'It'
+disappears into the bus, use this to
+set the bus on fire. I'll get out 
+the moment it catches."
+　
+*3150
+#g_fo
+#pic YM3150.BS
+#g_fi
+$
+Having heard my plan, Kawamae showed
+a flicker of surprise at the lighter
+in his hand, then quickly nodded.
+"Thirty seconds. Leave it to me."
+　
+*3160
+#g_fo
+#pic YM3000.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+I nodded back and sprinted toward 
+the bus
+%1I circled around to the rear window
+　
+#keyoff 0 1 60
+*3165
+#g_fo
+#pic YM3165.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Having reached the bottom of the
+slope, "It" turned its head toward
+me.
+The area around its right eye 
+glistened dark and wet.
+　
+#keyoff 0 0 60
+*3170
+#g_fo
+#pic YM3170.BS
+#g_fi
+$
+I held the child of "It" high in my 
+hand.
+"Over here! Your child is right 
+here!
+　
+*3180
+#g_fo
+#pic YM3180.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+"It" exploded with rage
+　
+#keyoff 0 2 60
+*3185
+#g_fo
+#pic YM3185.BS
+#sevabclose
+#sevabon \YM\SND\SE\YMS110.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Letting out one thunderous howl,
+"It" charged straight at me
+　
+#keyoff 0 1 60
+#sevabclose
+*3190
+#g_fo
+#pic YM3190.BS
+#g_fi
+#sevabon \YM\SND\SE\YMS153.VAB;1
+#keyon 0 0 60 128 128
+$
+I crouched low and slipped inside 
+through the shattered, mangled rear 
+window.
+The interior lights had already gone
+out
+Even so, moonlight streaming through
+the windows dimly illuminated the 
+carnage inside.
+　
+#keyoff 0 0 60
+*3200
+$
+The corpses of the passengers came
+into view
+I felt a pang of guilt for pulling
+them into this along with "It".
+　
+*3210
+#g_fo
+#pic YM3210.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Just as I took a few careful steps
+to avoid trampling them, "It" forced
+its massive frame into the bus.
+Crushing the victims underfoot
+without hesitation, "It" crept
+toward me on all fours, inch by 
+agonizing inch.
+　
+#keyoff 0 1 60
+*3220
+#g_fo
+#pic YM3220.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+I began counting the seconds in my
+head.
+In this darkness I wouldn't have
+been able to see a watch's second 
+hand anyway, nor did I have the time
+to look
+　
+#keyoff 0 2 60
+*3230
+#keyon 0 3 60 128 128
+$
+The bus was lying on its side
+Careful not to lose my footing, I 
+backed away slowly along the space
+between the seats and the ceiling
+Through the soles of my feet, I felt
+window glass crunching beneath me
+　
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*3240
+#g_fo
+#pic YM3240.BS
+#sevabon \YM\SND\SE\YMS155.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Suddenly, "It" closed the distance
+between us with a swiftness 
+unimaginable for a frame so massive
+I caught my breath.
+My ears burned.
+　
+#keyoff 0 0 60
+*3250
+#keyon 0 1 60 128 128
+$
+The second hand in my head ticked 
+past twenty
+Ten seconds remained until the
+promised thirty
+　
+#keyoff 0 1 60
+#sevabclose
+*3260
+*闇舞　分岐５
+#pic YM3240.BS
+#bunki #1-5 #11 #10
+$
+1. I decided it was too risky to
+   wait and escaped right away. 
+2. I decided to stall "It" twenty 
+   more seconds and flee at forty.
+3. I backed up a few more steps to
+   keep "It" distracted.
+　
+*3280
+#1-5
+#g_fo
+#pic YM3190.BS
+#seqrev studioC 7
+#vabon \YM\SND\YM011
+#seqon \YM\SND\YM011.SEQ;1
+#seqvol 90 90
+#g_fi
+$start
+Ten seconds still remained before 
+the promised thirty, but I judged it
+too dangerous to hold out any longer
+and decided to make my escape
+　
+*3290
+$
+Escaping before the agreed time 
+meant giving "It" a chance to get 
+out too, yet there was no helping 
+it.
+　
+*3300
+#g_fo
+#pic YM3300.BS
+#sevabon \YM\SND\SE\YMS160.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+"Here, take it back!"
+I hurled the child of "It" that I 
+had been holding.
+　
+#keyoff 0 0 60
+*3310
+#g_fo
+#pic YM3220.BS
+#g_fi
+#keyon 0 1 60 100 100
+#key1 0 2 60 100 100
+$
+"It" scrambled to catch its own 
+child
+%1In that split-second opening, I 
+turned my back on "It" and bolted 
+for the shattered windshield.
+　
+#keyoff 0 1 60
+#keyoff 0 2 60
+*3320
+#g_fo
+#pic YM3165.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+"It" howled
+The roar filled the cramped cabin,
+rattling the windowpanes overhead
+　
+#keyoff 0 3 60
+*3330
+#g_fo
+#pic YM3330.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+By the time I reached the bus's 
+driver's seat, I heard the crackle
+of flames behind me
+There should still have been time 
+left before the promised thirty 
+seconds
+　
+*3340
+$
+Even so, for me--already trying to
+get out without waiting--the timing 
+could not have been more perfect.
+　
+*3350
+#g_fo
+#pic YM3350.BS
+#g_fi
+$
+Planting a foot on the seat, I
+launched myself in a single leap and
+plunged out through the windshield.
+　
+#keyoff 0 4 60
+*#sevabclose
+*3360
+#g_fo
+#pic YM3360.BS
+#g_fi
+#keyon 0 5 60 128 128
+$
+Landing in the snow, I scrambled to 
+my feet and sprinted straight ahead
+I had to put as much distance 
+between myself and the bus as I 
+could
+At any moment, the gas tank was 
+bound to ignite and explode
+　
+#keyoff 0 5 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*3370
+#g_fo
+#pic BLACK.BS
+#g_fi
+#sevabon \YM\SND\SE\YMS170.VAB;1
+#key1 0 0 60 128 128
+#keyon 0 1 60 128 128
+$
+Sure enough, the instant I heard the
+air whistle behind me, a deafening
+blast thundered out
+%1The thunderous boom split my ears 
+and shook every bone in my body
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*3380
+#g_fo
+#pic YM3380.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+An instant later, the shockwave 
+slammed into me
+As though shoved by an unseen hand, 
+my body was sent flying several 
+meters through the air before 
+crashing down into the snow
+　
+*3390
+#key1 0 3 60 128 128
+$
+Snow kicked up by the blast rained
+down across my back
+Mingled with the crackle of the 
+burning bus, I heard the roar of
+"It".
+%1To my ears, it sounded like a dying 
+shriek.
+　
+#keyoff 0 3 60 128 128
+#keyoff 0 2 60 128 128
+#keyoff 0 2 60 128 128
+*3400
+#ov_lap BLACK.BS
+#wait 150
+#ov_lap YM3400.BS
+#keyon 0 4 60 50 50
+$
+Letting out a deep sigh, I lifted my
+head and realized I was lying right 
+at the edge of the cliff.
+The ground broke off right before my
+eyes, and darkness yawned beyond it
+　
+*3410
+$
+I had no idea how high up I was,
+only that the rushing of a river
+echoed from far below
+　
+#keyoff 0 4 60
+*3420
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 5 60 128 128
+$
+Just as I began to push myself up,
+someone struck me in the back,
+knocking me flat onto my spine.
+　
+#keyoff 0 5 60
+*3425
+#ov_lap YM3425.BS
+#keyon 0 6 60 128 128
+$
+The figure planted a knee on my 
+chest and clamped a hand around my
+throat.
+The strength behind it was
+terrifying.
+　
+#keyoff 0 6 60
+#sevabclose
+*3430
+#ov_lap YM3430.BS
+$
+Pinned down with my head hanging out
+over the cliff, I couldn't move a 
+muscle.
+It was Kawamae.
+　
+*3440
+#seqrev studioB 8
+#vabon \YM\SND\YM012
+#seqon \YM\SND\YM012.SEQ;1
+#seqvol 90 90
+$
+"I meant to burn you alive along
+with that monster, yet here you are,
+slipping neatly away--isn't that
+right, Akira Yamahashi?
+Kawamae looked down at me and spoke
+"H-How do you know my name...?"
+I asked in a raspy voice.
+　
+*3450
+$
+"Your little sister used to tell me 
+about you practically every day.
+Still, I didn't realize it was you
+at first. It only hit me when I saw 
+this.
+　
+*3460
+#g_fo
+#pic YM3460.BS
+#g_fi
+$
+With his free hand, Kawamae thrust
+the lighter I had given him in my 
+face.
+"I'm the one who picked this out for
+Miho.
+　
+*3470
+$
+Staring at the lighter, I remembered
+that the bus Kawamae had been 
+driving belonged to the same railway
+company as the travel agency where
+Miho worked
+　
+*3480
+#g_fo
+#pic YM3480.BS
+#g_fi
+$
+Working at the travel agency, it was
+only natural for Miho and her 
+coworkers to take one of their own
+company's bus tours
+　
+*3490
+#g_fo
+#pic YM3490.BS
+#g_fi
+$
+And in her final phone call, Miho 
+had told me her boyfriend was going 
+skiing with her too..
+"So it was you... You're the
+'boyfriend from the same company' 
+Miho told me about...
+　
+*3495
+#g_fo
+#pic YM3430.BS
+#g_fi
+$
+Kawamae nodded.
+　
+*3500
+$
+Never in my wildest dreams had I
+imagined the bus driver was Miho's
+boyfriend
+I had never once doubted he was 
+among the passengers.
+　
+*3510
+#g_fo
+#pic YM0090.BS
+#g_fi
+$
+"Which means...
+The words in Miho's suicide note...
+"Betrayed by the one I trusted
+most..."--they came back to me.
+　
+*3520
+#g_fo
+#pic YM3430.BS
+#g_fi
+$
+"Then the person Miho wrote about in
+her suicide note was you.
+Hearing that, Kawamae began to
+laugh
+Yet there wasn't a trace of mirth in
+his face.
+　
+*3530
+$
+"...I see. Just as I thought, you 
+came here knowing nothing at all.
+"What? What the hell are you saying 
+I don't know?
+　
+*3540
+#g_fo
+#pic YM3540.BS
+#g_fi
+$
+At my question, Kawamae stopped 
+laughing and tightened his grip 
+around my throat even harder.
+I choked.
+　
+*3550
+#ov_lap YM3550.BS
+$
+"Let me spell it out for you.
+Kawamae leaned his face in close.
+He looked far older than when I had 
+first seen him.
+"The person Miho wrote about in her 
+suicide note was you.
+　
+*3560
+#g_fo
+#pic YM3560.BS
+#g_fi
+$
+"That's a lie!"
+I forced out the shout and thrashed 
+beneath him
+But Kawamae had me pinned at every
+crucial joint, and I couldn't break 
+free.
+　
+*3570
+#g_fo
+#pic YM3550.BS
+#g_fi
+$
+"It's the truth."
+Kawamae said quietly.
+"Miho was in love with you.
+　
+#seq_fo 2
+#seqclose
+*3580
+#g_fo
+#pic YM3560.BS
+#g_fi
+$
+All the strength drained from my
+body.
+Every ounce of will to fight back 
+vanished.
+　
+*3590
+$
+"Don't tell me... the reason Miho 
+jumped was...
+"That's right. Because she found out
+you got engaged."
+　
+*3600
+#g_fo
+#pic YM3550.BS
+#seqrev studioB 4
+#vabon \YM\SND\YM013
+#seqon \YM\SND\YM013.SEQ;1
+#seqvol 100 100
+#g_fi
+$
+Kawamae went on
+I listened in stunned silence
+"Miho never stopped talking about 
+you. Listening to her, I just 
+thought the two of you were a close 
+brother and sister.
+　
+*3610
+$
+I assumed she simply adored you as
+an older brother. But that wasn't 
+the truth. Miho didn't love you as a
+brother--she loved you as a man."
+　
+*3620
+#g_fo
+#pic YM3620.BS
+#sevabon \YM\SND\SE\YMS170.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Once more, the moon hid behind the
+clouds, and snow began to fall.
+Reflecting the flames rising from 
+the bus, the snow was dyed orange
+It looked as though the snow itself 
+were burning.
+　
+#keyoff 0 2 60
+#sevabclose
+*3630
+#g_fo
+#pic YM3630.BS
+#g_fi
+$
+"One day two weeks ago, Miho called 
+me... saying she wanted to apologize
+one last time. She was crying
+When I urged her to go on, Miho told
+me she was in love with her brother
+　
+*3640
+$
+But the day before, that brother had
+gotten engaged to another woman. She
+had lost all will to live
+So she was going to jump from there 
+and end her life.
+　
+*3650
+#g_fo
+#pic YM3560.BS
+#g_fi
+$
+Unconsciously, I found myself 
+shaking my head
+Kawamae paid it no mind and 
+continued
+　
+*3660
+$
+"It was so sudden, I couldn't find
+my voice.
+When I stayed silent, Miho said she 
+had only been dating me to get her
+brother's attention, and apologized 
+for it.
+Then, before I could say a word, she
+hung up."
+I kept shaking my head.
+　
+*3670
+#g_fo
+#pic YM3670.BS
+#g_fi
+$
+"It's not a lie."
+Saying that, Kawamae reached into 
+his pocket with his free hand and 
+pulled out a folded envelope.
+　
+*3675
+#g_fo
+#pic YM3675.BS
+#g_fi
+$
+"Right after that call, I rushed
+straight to Miho's apartment
+building.
+　
+*3680
+#ov_lap YM3680.BS
+$
+I was too late. By the time I got 
+into her room, Miho had just
+jumped.
+　
+$
+Kawamae paused for a moment and 
+rubbed his eyes with his sleeve
+　
+*3690
+#g_fo
+#pic YM3690.BS
+#g_fi
+$
+"As I started to rush toward the
+balcony, I spotted a suicide note 
+inside an envelope.
+After reading it, I slipped the 
+envelope into my pocket and left
+only the letter itself back where I 
+found it.
+Then I left the room before anyone
+else arrived.
+　
+*3700
+#g_fo
+#pic YM3700.BS
+#g_fi
+$
+I took only the envelope because
+leaving it behind would have given
+away who the person in the suicide
+note was.
+　
+*3710
+$
+Wiping away his tears once more,
+Kawamae unfolded the envelope and 
+held it out for me to see
+　
+*3720
+#g_fo
+#pic YM3720.BS
+#g_fi
+$
+Across the center of the plain brown
+envelope, a name was written in 
+Miho's familiar handwriting: "To
+Akira Yamahashi."
+"Do you know why I didn't want
+anyone else to see this?"
+　
+#seq_fo 2
+#seqclose
+*3730
+#g_fo
+#pic YM3730.BS
+#sevabon \YM\SND\SE\YMS180.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Kawamae crumpled the envelope in his
+fist.
+"So I could take vengeance with my
+own hands on the 'brother' who
+trampled on Miho's heart!
+　
+#keyoff 0 1 60
+*3740
+#g_fo
+#pic YM3740.BS
+#g_fi
+*ok
+#keyon 0 2 60 128 128
+$
+Kawamae was just like me.
+He, too, was a man with a place 
+waiting for him in hell
+Kawamae was a man who had loved Miho
+with all his heart.
+　
+#keyoff 0 2 60
+#sevabclose
+*3750
+#g_fo
+#pic YM3750.BS
+#seqrev studioB 4
+#vabon \YM\SND\YM012
+#seqon \YM\SND\YM012.SEQ;1
+#g_fi
+$
+"Why did you come here?
+Could it be for the same reason as
+me?
+A faint smirk appeared on Kawamae's 
+face.
+I nodded.
+　
+*3760
+$
+"Then I'll take vengeance in your 
+place."
+Saying that, he leaned his face in
+close, that faint smirk still on his
+lips, and whispered to me
+"...On you.
+　
+*3770
+*闇舞　分岐６
+#pic YM3750.BS
+#bunki #13 #1-6 #12
+$
+1. I shook my head, yanked his
+   collar, and kicked to hurl him 
+   back.
+2. Kawamae stood up and put his foot
+   on my head. I didn't resist. 
+3. As he rose, I grabbed his hair 
+   and rolled aside to swap places. 
+　
+*3790
+#1-6
+#g_fo
+#seqrev studioB 4
+#vabon \YM\SND\YM012
+#seqon \YM\SND\YM012.SEQ;1
+#pic YM3790.BS
+#g_fi
+#sevabon \YM\SND\SE\YMS190.VAB;1
+#keyon 0 3 60 128 128
+$start
+I nodded.
+Kawamae stood up and planted his
+foot on my head
+I didn't resist
+The one taking vengeance and the one
+suffering it had simply traded
+places.
+　
+*3800
+#g_fo
+#pic YM3800.BS
+#g_fi
+$
+I remembered that dream I had once--
+the one where Miho stared at me with
+eyes full of resentment
+　
+*3810
+$
+Now I understood all too clearly why
+she had looked at me like that.
+And who it was that needed to 
+atone..
+I began to close my eyes.
+　
+#keyoff 0 3 60
+#seq_fo 2
+#seqclose
+*3820
+#pic YM3820.BS
+#keyon 0 1 60 128 128
+$
+Suddenly, a massive shadow towered
+up behind Kawamae
+The unmistakable stench of singed 
+fur filled the air.
+　
+#keyoff 0 1 60
+*3830
+#g_fo
+#pic YM3830.BS
+#keyon 0 2 60 128 128
+#keyon 0 3 60 128 128
+#g_fi
+$
+It was "It.
+"It" was still alive.
+Even the one red eye "It" had left
+had been scorched by the flames, its
+light gone.
+　
+#keyoff 0 3 60
+#keyoff 0 2 60
+*3840
+#g_fo
+#pic YM3840.BS
+#key1 0 4 55 128 128
+#key2 0 5 60 128 128
+#g_fi
+$
+%1Yet "It" snorted, pinpointed our
+position, and charged toward us,
+shaking the ground.
+Still standing, Kawamae took the
+full force of "It" charging straight
+into him.
+%2
+　
+#keyoff 0 5 60
+#keyoff 0 4 55
+#sevabclose
+*3850
+#g_fo
+#pic YM3850.BS
+#sevabon \YM\SND\SE\YMS160.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Two shadows, one large and one
+small, sailed over my head and
+vanished into the darkness.
+　
+*3855
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic YM3400.BS
+#sevabon \YM\SND\SE\YMS190.VAB;1
+#key1 0 6 60 90 90
+#g_fi
+$
+Just after they disappeared from
+sight, the sound of splashing water 
+echoed up from the bottom of the
+valley.
+%1This time, I couldn't save him.
+　
+#keyoff 0 6 60
+#sevabclose 
+*3860
+#ov_lap BLACK.BS 30
+#seqrev studioB 6
+#vabon \YM\SND\YM014
+#seqon \YM\SND\YM014.SEQ;1
+#seqvol 90 90
+#ov_lap YM3860.BS
+$
+The distant mountains were shifting 
+from black to a deep gray
+It was dawn
+　
+*3870
+#sevabon \YM\SND\SE\YMS195.VAB;1
+#keyon 0 0 60 128 128
+$
+Against the backdrop of those 
+mountains, I saw the silhouette of a
+helicopter flying this way.
+　
+#keyoff 0 0 60
+#sevabclose
+*3875
+#ov_lap YM3620.BS
+$
+The bus was still burning
+Snow burning orange drifted through 
+the darkness.
+　
+*3880
+$
+I wished this snow would burn me to 
+ashes
+Yet all the snow could do was lay a 
+thin blanket over me.
+　
+*3890
+#ov_lap YM3890.BS
+$
+After being taken to a hospital at
+the foot of the mountain, I heard 
+from a local police officer that
+Kawamae's body had been found 
+downstream.
+However, the officer said the bear
+that had fallen with Kawamae was
+nowhere to be found
+　
+*3900
+$
+I didn't recall ever describing "It"
+as a bear, yet I only replied, "I 
+see."
+The officer left, declaring that for
+the safety of the local residents,
+they would find that bear no matter 
+what--dead or alive
+　
+*3910
+#ov_lap YM3910.BS
+$
+To me, whether "It" was alive or
+dead made no difference
+Even if "It" had survived, having 
+lost the one "It" loved, "It" must
+be an empty shell, no better than a 
+corpse.
+　
+*3920
+$
+I knew that feeling all too well.
+Because that was exactly what I was
+　
+*3930
+#g_fo
+#pic YMNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#pic YMEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+*3970
+#2
+#seq_fo 3
+#seqclose
+#g_fo
+#pic YM0890.BS
+#seqrev studioB 6
+#vabon \YM\YM005
+#seqon \YM\YM005.SEQ;1
+#seqvol 90 90
+#g_fi
+$start
+I dodged the driver as he toppled 
+toward me and lunged straight for 
+the man's outstretched hand
+　
+*3980
+$
+The driver slipped right past me and
+fell.
+I felt sorry for him, but in my 
+current state I couldn't possibly 
+spare the effort to save someone
+else--least of all the driver who 
+had gotten us into this mess.
+　
+*3990
+#g_fo
+#pic YM3990.BS
+#g_fi
+$
+At the full stretch of my right arm,
+my hand brushed against the man's
+Yet the instant I tried to grip it, 
+something yanked me downward and
+tore my hand away
+　
+*3995
+#g_fo
+#pic YM3995.BS
+#g_fi
+$
+When I looked back, the driver was
+clinging to my leg.
+　
+*4000
+$
+In his blood-soaked face, only his
+lips writhed like some separate 
+creature, forcing out words
+Even the inside of his mouth was the
+color of blood.
+"Help... me..."
+　
+*4010
+#g_fo
+#pic YM4010.BS
+#g_fi
+$
+But there was nothing I could do
+anymore
+To the eye, the distance between my 
+hand and the man's did not look like
+much.
+In reality, however, they were so 
+far apart that no matter what I did,
+I could never reach
+　
+*4020
+$
+Just as stars twinkling side by side
+in the night sky are, in truth, 
+separated by a dizzying expanse
+　
+#seq_fo 2
+#seqclose
+*4030
+#g_fo
+#pic YM4030.BS
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+Once again, the bus left the ground 
+and hurtled out into the void
+I braced myself to plunge straight
+down into hell.
+Yet in spite of myself, my mouth
+kept screaming the same words as the
+driver, over and over again
+　
+*4040
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END04.STR;1 45
+#end
+*4050
+#3
+#seq_fo 3
+#seqclose
+#g_fo
+#pic YM0910.BS
+#seqrev studioB 6
+#vabon \YM\YM005
+#seqon \YM\YM005.SEQ;1
+#seqvol 90 90
+#g_fi
+$start
+I caught the driver as he slumped 
+against me and decided to have him
+grab the hand the man was holding 
+out
+Seeing that the driver could never
+make it out on his own, I judged it 
+better to have him pulled up first.
+　
+*4060
+#g_fo
+#pic YM4060.BS
+#g_fi
+$
+"Stay with me!"
+I guided the driver's hand onto the 
+hand the man was reaching down.
+　
+*4070
+#g_fo
+#pic YM0930.BS
+#g_fi
+$
+The man began hoisting the driver up
+with ease
+Looking up at him from close range, 
+the man was a full size larger than 
+me; even beneath his heavy clothes, 
+I could tell he was solidly built
+With his free hand, the man reached 
+to grab the driver's jacket
+　
+*4080
+#g_fo
+#pic YM4080.BS
+#g_fi
+$
+It was at that exact moment
+That the driver suddenly let go of
+the hand he had been gripping
+　
+*4090
+#g_fo
+#pic YM0890.BS
+#g_fi
+$
+The driver's body broke free from 
+the man
+He came plummeting straight down
+toward me where I was bracing him 
+from below.
+I tried desperately to catch the
+driver, only for my feet to slip, 
+sending the two of us tumbling down 
+together into the back of the bus
+　
+*4100
+#g_fo
+#pic YM4030.BS
+#sevabon \YM\SND\SE2\YMS200.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The bus tore free from the cliff and
+began its free fall
+From here on, it would only pick up 
+speed
+And then slam into the ground once
+more.
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+#sevabclose
+*4105
+#g_fo
+#pic YM0950.BS
+#g_fi
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+$
+I peered into the driver's face
+He had lost consciousness
+　
+*4110
+$
+I tried not to dwell on the 
+possibility that this man might 
+already be dead
+After all, it was only a difference 
+of dying a few seconds sooner or
+later
+　
+*4120
+$
+I also tried not to dwell on why I
+had not grabbed the man's hand
+first
+Because it was far too late to
+change anything now
+　
+*4130
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END25.STR;1 40
+#end
+*4150
+#4
+#seq_fo 2
+#seqclose
+#g_fo
+#pic YM1410.BS
+#seqrev studioB 6
+#vabon \YM\YM003
+#seqon \YM\YM003.SEQ;1
+#seqvol 90 90
+#g_fi
+$start
+I suggested climbing over the rocks 
+blocking our way to the right
+"Let's try to climb higher, even a
+little.
+If we get closer to the road we came
+from, I think we'll have a better 
+chance of someone finding us...
+　
+*4160
+#g_fo
+#pic YM1100.BS
+#g_fi
+$
+Murata agreed at once
+"Yeah, you're right. I was thinking 
+myself that rocks this size wouldn't
+be impossible to get over."
+　
+*4170
+#g_fo
+#pic YM1340.BS
+#g_fi
+$
+"What are you talking about! There's
+no way we can climb huge snow-
+covered rocks like these.
+Besides, Rie is here!
+　
+*4180
+#g_fo
+#pic YM1550.BS
+#g_fi
+$
+At Kizawa's shout, Sasaki stiffened
+She tightened the grip of her 
+wrapped arms even further
+It was as though by doing so, she 
+could shield herself from every 
+calamity.
+　
+*4190
+#g_fo
+#pic YM1530.BS
+#g_fi
+$
+Murata narrowed his eyes and looked 
+up at the rocky crag.
+"We're leaving Sasaki behind.
+His tone was quiet, yet resolute.
+　
+*4200
+#g_fo
+#pic YM4200.BS
+#g_fi
+$
+Sasaki--whose given name, it seemed,
+was "Rie"--snapped her head up and
+looked at Murata.
+Her eyes held a silent question; her
+face, pure terror
+　
+*4205
+#g_fo
+#pic YM4205.BS
+#g_fi
+$
+Kizawa fixed Murata with a hard 
+stare
+　
+*4210
+$
+"Are you saying we just abandon Rie 
+here?
+　
+*4215
+#g_fo
+#pic YM4215.BS
+#g_fi
+$
+"No!"
+Murata spun around to face him. 
+Before a tone that brooked no 
+argument, Kizawa flinched
+　
+*4220
+$
+"Climbing this cliff is obviously 
+going to get us rescued faster than 
+standing around dithering in a place
+like this!"
+Having poured all that out in one 
+breath, Murata paused and looked
+around at the rest of us.
+　
+*4230
+#g_fo
+#pic YM1550.BS
+#g_fi
+$
+When his gaze reached Sasaki, he
+added: 
+"For us... and for Sasaki, too.
+　
+*4240
+#g_fo
+#pic YM1570.BS
+#g_fi
+$
+Then he turned his back, clung to 
+the rock, and began to climb.
+Kizawa, who called Sasaki "Rie," and
+Murata, who had started climbing the
+rocky crag for her sake
+With Rie Sasaki between them, I 
+could sense the delicate tension
+hanging in the air between the two
+men
+　
+*4250
+#g_fo
+#pic YM4250.BS
+#g_fi
+$
+After a moment of silence, Kajino-- 
+who had been listening to the 
+exchange without a word--stepped
+smoothly forward and pressed his
+massive frame against the rock.
+"Kizawa, Mr. Kawamae, stay here with
+Sasaki. I'll climb up with Murata."
+　
+*4260
+$
+His voice carried a resolve as
+unyielding as the very rock he was
+about to scale.
+　
+*4270
+#g_fo
+#pic YM4270.BS
+#g_fi
+$
+I felt a genuine liking for this
+man
+And so I began climbing the rock as 
+well.
+　
+*4275
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Suddenly, darkness swallowed us 
+whole
+The moon had slipped behind the 
+clouds.
+　
+#seq_fo 2
+#seqclose
+*4280
+#g_fo
+#pic YM1610.BS
+#seqrev studioB 6
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#sevabon \YM\SND\SE2\YMS210.VAB;1
+#seqvol 90 90
+#g_fi
+$
+At the same time, a damp, raw stench
+drifted down from somewhere above 
+the rocks
+An overwhelming sense of dread
+seized me
+　
+*4285
+#g_fo
+#pic YM4285.BS
+#g_fi
+#keyon 0 0 65 128 128
+#gakugaku 60
+$
+Just then, a violent rumble shook 
+the earth, rattling our footholds
+　
+#keyoff 0 0 65
+*4290
+$
+A voice rang out inside my head:
+"Don't look up.
+Yet defying that voice, I looked up
+　
+*4295
+#g_fo
+#pic YM4295.BS
+#g_fi
+#keyon 0 0 65 128 128
+#gakugaku 100
+$
+Some colossal "thing" was barreling 
+down toward us, tumbling as it came
+　
+#keyoff 0 0 65
+*4300
+#g_fo
+#pic YM1640.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+"That thing" gave off two points of 
+red light, the very color of blood.
+The instant I realized those points 
+of light--swaying like candle flames
+as they closed in on us--were 
+"eyes," Murata, just above me, let
+out a shriek.
+%1
+　
+*4310
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+But that shriek cut off almost at 
+once, and a moment later, tepid 
+liquid rained down onto my face
+From its unmistakable thickness and 
+smell, it had to be blood
+Yet I could not comprehend what on
+earth had just happened
+　
+#keyoff 0 1 60
+*4320
+#g_fo
+#pic YM1670.BS
+#g_fi
+$
+At that moment, the moon began to 
+peek out from behind the clouds once
+more.
+　
+*4330
+#sevabclose
+#g_fo
+#pic YM2585.BS
+#sevabon \YM\SND\SE\YMS080.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+And then I saw it
+"It," its two red eyes gleaming,
+rising up and hoisting its boulder- 
+like bulk
+　
+#keyoff 0 2 60
+*4340
+#g_fo
+#pic YM4340.BS
+#sevabclose
+#g_fi
+$
+Dangling from its long, sharp-clawed
+hand was Murata's head.
+　
+*4345
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE\YMS160.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The creature hurled the head
+straight at us.
+The severed head flew through the 
+air, spraying blood
+I no longer knew where on earth to
+turn my eyes.
+　
+#keyoff 0 0 60
+#sevabclose
+*4350
+#g_fo
+#pic YM1010.BS
+#seq_fo 2
+#seqclose
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS030.VAB;1
+#keyon 0 2 50 90 90
+#g_fi
+$
+I looked up at the sky.
+The moon still kept half of its 
+round body hidden within the clouds
+And before that hidden half could 
+emerge, everyone here would be
+killed.
+　
+*4360
+#keyoff 0 2 50
+#sevabclose
+#g_col_change 220 60 60
+$
+When that moment came, the moon in
+the sky would surely look stained 
+the color of blood.
+　
+*4370
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END26.STR;1 56
+#end
+*4380
+#5
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 6
+#vabon \YM\YM003
+#seqon \YM\YM003.SEQ;1
+#seqvol 90 90
+#pic YM1390.BS
+#g_fi
+$start
+I suggested we stay right here until
+a rescue team arrived
+If we moved carelessly, we could
+easily end up stranded out here
+It was the ironclad rule of the 
+mountains
+　
+*4390
+#g_fo
+#pic YM4205.BS
+#g_fi
+$
+"Right? That's what I was thinking
+too."
+Kizawa said, looking over at Murata
+　
+*4395
+#g_fo
+#pic YM1570.BS
+#g_fi
+$
+Murata, however, casually brushed 
+off Kizawa's gaze, walked up to the 
+rock face, and set his hands on it.
+"What are you doing?! We just agreed
+to stay here!
+　
+*4400
+#g_fo
+#pic YM1585.BS
+#g_fi
+$
+"Then stay here if you want."
+Murata snapped back, glancing over
+his shoulder at Kizawa.
+　
+*4410
+$
+"Instead of wasting time sitting
+around in a place like this, we're
+way better off climbing up right now
+and going for help.
+Then he turned toward Sasaki and
+asked, 
+　
+*4415
+#g_fo
+#pic YM1550.BS
+#g_fi
+$
+"Isn't that right, Sasaki?"
+　
+*4420
+$
+Sasaki quickly raised her head.
+"I... I'm..."
+Saying only that in a surprisingly
+low voice, she immediately looked 
+back down
+　
+#g_fo
+#pic YM1585.BS
+#g_fi
+$
+Seeing that, Murata did not wait for
+the rest and turned back to the 
+rock.
+　
+*4430
+$
+I started to call out to stop Murata
+from doing something so reckless.
+Just then, someone placed a hand on 
+my shoulder
+　
+#seq_fo 2
+#seqclose
+*4435
+#g_fo
+#pic YM1030.BS
+#seqrev studioB 6
+#vabon \YM\YM006
+#seqon \YM\YM006.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+It was Kajino
+"Kizawa, Takeda, and Kawamae -- wait
+here for us."
+　
+*4440
+#g_fo
+#pic YM4440.BS
+#g_fi
+$
+Then he walked over toward the rock
+"I'm climbing up with Murata.
+　
+*4450
+#g_fo
+#pic YM4250.BS
+#g_fi
+$
+His tone carried a resolve as 
+unyielding as the rock wall before
+us.
+I knew there was nothing I could
+say
+　
+*4455
+#g_fo
+#pic YM1610.BS
+#g_fi
+$
+Even so, while I stood frozen 
+thinking I had to say something, the
+two of them had already climbed 
+about three meters up
+　
+*4460
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Suddenly, the moon vanished 
+completely behind the clouds.
+A darkness fell so thick I could not
+even see my own hand.
+　
+*4470
+#sevabon \YM\SND\SE2\YMS220.VAB;1
+#keyon 0 0 60 128 128
+$
+Caught in total darkness out in 
+unfamiliar wilderness, everyone 
+froze without thinking.
+Silence joined the darkness
+Only the pounding of my own heart 
+echoed in my ears
+　
+*4480
+$
+All at once, a terrible premonition 
+seized me, bringing an unbearable 
+sense of urgency (...WE CANNOT STAY 
+HERE!
+　
+#keyoff 0 0 60
+*4485
+#g_fo
+#pic YM1610.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+Just as a cry nearly tore from my 
+throat, a roar thundered down from
+high above, ripping through the 
+silence before I could.
+　
+#keyoff 0 1 60
+*4490
+$
+It was a "voice" unlike anything I
+had ever heard before
+Yet I knew beyond a doubt that it 
+had not come from a human being, and
+that it burned with monstrous fury.
+　
+#sevabclose
+*4500
+#g_fo
+#pic YM1625.BS
+#g_fi
+#seqrev studioB 6
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS060.VAB;1
+#keyon 0 0 60 128 128
+$
+I looked up
+On the rocky ledge some three meters
+above Murata and Kajino, I saw two
+red points side by side, swaying in 
+the dark.
+　
+*4510
+$
+Instinct told me they were "eyes.
+　
+#keyoff 0 0 60
+#sevabclose
+*4515
+#g_fo
+#pic YM1640.BS
+#sevabon \YM\SND\SE\YMS060.VAB;1
+#g_fi
+#gakusta
+#key1 0 1 55 128 128
+$
+Those red eyes began descending,
+picking up speed.
+%1Murata let out a scream
+　
+#keyoff 0 1 55
+#sevabclose
+#gakuend
+*4520
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE2\YMS220.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+It was cut short almost at once, and
+a moment later several rocks came 
+tumbling down in front of me.
+"It" must have kicked them loose on 
+the way down.
+　
+#keyoff 0 2 60
+*4530
+$
+From the sound of them, I guessed 
+each was about the size of a human
+head.
+　
+*4540
+#g_fo
+#pic YM1670.BS
+#g_fi
+$
+Just then, the moon peeked out from 
+between the clouds.
+Once again, the world was bathed in 
+pale blue light
+　
+*4550
+#g_fo
+#pic YM4550.BS
+#g_fi
+$
+I looked down at my feet.
+Just as I thought, head-sized rocks 
+lay scattered there -- except among 
+them was an actual human head
+It was Murata's severed head.
+　
+*4560
+#g_fo
+#sevabclose
+#pic BLACK.BS
+#g_fi
+#sevabon \YM\SND\SE\YMS160.VAB;1
+#keyon 0 0 60 128 128
+#key1 0 1 60 128 128
+$
+The instant I looked up to tear my
+eyes away, another head came flying 
+straight at my chest.
+%1By reflex I caught it, and looked 
+down at it...
+No -- I could not stop myself from
+looking
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+*4565
+#pic YM4565.BS
+$
+In my hands, Kajino's head slowly 
+opened its eyes and looked up at me
+　
+*4570
+$
+Not only did Kajino open his eyes,
+they focused squarely on me
+Worse still, his lips even began to 
+part.
+...Even though there was nothing
+left of him but a head.
+　
+*4580
+#g_fo
+#pic YM1720.BS
+#g_fi
+$
+As I spun around to run down into 
+the forest, Sasaki let out a shrill 
+scream and pointed at me.
+　
+*4590
+#g_fo
+#pic YM4565.BS
+#g_fi
+$
+I realized I was still holding
+Kajino's head
+　
+*4595
+#g_fo
+#pic YM1900.BS
+#sevabon \YM\SND\SE2\YMS220.VAB;1
+#g_fi
+#key1 0 3 60 128 128
+$
+Something stretched taut inside me
+snapped, and I collapsed onto the 
+ground right where I stood.
+I could no longer make sense of 
+anything.
+%1The ground rumbled right behind me.
+　
+#keyoff 0 3 60
+#seq_fo 2
+#seqclose
+*4600
+#g_fo
+#pic YM1640.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+"It."
+　
+#keyoff 0 1 60
+*4610
+#g_fo
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#pic YM1660.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+A roar thundered.
+A woman screamed.
+The scream was cut short.
+Blood rained down, and the stench of
+death hung in the air
+　
+#keyoff 0 1 60
+*4620
+#g_fo
+#pic YM4565.BS
+#g_fi
+$
+I lowered my gaze
+The head in my hands was still
+staring at me
+Staring at the way I was going to 
+die
+　
+#sevabclose
+*4625
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END15.STR;1 40
+#end
+*4630
+#6
+#g_fo
+#seqrev studioB 6
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#pic YM1720.BS
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS150.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$start
+I ignored them and kept on running.
+Even if I ran back now, it was
+already too late.
+"It" was already closing right in
+　
+*4635
+#g_fo
+#pic YM1765.BS
+#g_fi
+$
+Kizawa simply had no luck
+That was all.
+　
+*4640
+$
+Why throw away my own life just to
+keep an unlucky man company
+Who could blame me for that
+　
+*4650
+#g_fo
+#pic YM1720.BS
+#g_fi
+$
+Raging inwardly with thoughts like
+these, I sprinted toward the forest
+Only a few meters ahead, I could see
+the dark opening that led into the
+forest.
+　
+*4660
+$
+Truth be told, I had no idea how
+vast those woods were or whether
+they were truly safe, yet at that 
+moment I felt as though the forest
+alone could shield me from every
+calamity.
+　
+#keyoff 0 1 60
+#sevabclose
+*4670
+#g_fo
+#pic BLACK.BS
+#g_fi
+#sevabon \YM\SND\SE2\YMS230.VAB;1
+#keyon 0 0 60 128 128
+$
+Suddenly, something blotted out my
+vision from the right, and a dull 
+impact tore through my body
+　
+#keyoff 0 0 60
+*4680
+#g_fo
+#pic YM4680.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+I was knocked sideways onto the 
+ground, crushed beneath a monstrous 
+weight from above
+All the air was forced out of my
+lungs, leaving me unable to breathe
+%1I could hear the bones shattering 
+throughout my body.
+　
+#keyoff 0 1 60
+*4690
+#g_fo
+#pic YM1905.BS
+#g_fi
+#key1 0 2 60 128 128
+$
+I realized the weight crushing me 
+was one of the massive boulders from
+the rockfall, easily an armful
+across.
+%1My throat let out a thin whistling
+wheeze as it gasped for air
+　
+#keyoff 0 2 60
+#sevabclose
+*4700
+#seq_fo 2
+#seqclose
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+$
+So this was to be my dying cry.
+In the end, just like Kizawa, I 
+simply had no luck.
+　
+*4710
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END17.STR;1 76
+#end
+*4720
+#7
+#g_fo
+#seqrev studioB 6
+#vabon \YM\SND\YM007
+#seqon \YM\SND\YM007.SEQ;1
+#pic YM1765.BS
+#g_fi
+$start
+I stopped in my tracks and ran back 
+to Kizawa alongside Sasaki.
+It wasn't as if I were driven by
+something like "morality.
+I was simply acting as I saw fit.
+　
+*4730
+#g_fo
+#pic YM4730.BS
+#g_fi
+$
+It was the same as when I had helped
+Kawamae, the driver, escape from the
+bus earlier
+I suppose this is just what they
+call my "nature."
+　
+*4740
+#g_fo
+#pic YM4740.BS
+#g_fi
+$
+"Stay with me! Get on your feet!"
+Sasaki and I flanked Kizawa and 
+tried to hoist him up by his arms
+　
+*4750
+$
+Still unconscious, though, Kizawa 
+hung limp as a rag doll with no 
+spine to it, taking far more
+strength to lift than I had 
+imagined.
+I had never realized how heavy an 
+unconscious man could be.
+　
+*4760
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Just as we finally got him slung
+over our shoulders, everything
+around us abruptly darkened
+I already knew what had cast that 
+shadow.
+　
+*4770
+#g_fo
+#pic YM1730.BS
+#g_fi
+$
+Sure enough, "It" was standing right
+before our eyes
+Reared up on its hind legs alone, 
+"It" towered well over three meters 
+tall.
+　
+*4780
+#g_fo
+#pic YM4780.BS
+#g_fi
+$
+Even looking up at that crag-like 
+bulk, however, I wasn't particularly
+surprised
+The moment I ran back here, I had 
+already braced myself for this.
+　
+*4790
+#g_fo
+#pic YM4790.BS
+#g_fi
+#sevabon \YM\SND\SE2\YMS240.VAB;1
+#keyon 0 0 60 128 128
+$
+"It" bellowed again
+It was a roar that pierced right
+through me, rattling me down to my
+very bones.
+In its crimson-glowing eyes, a
+fierce intent to kill burned
+unmistakably.
+　
+#keyoff 0 0 60
+*4800
+#g_fo
+#pic YM4800.BS
+#g_fi
+$
+"Sasaki. Shoulder Kizawa and get as 
+far away from here as you can."
+Leaving Kizawa to Sasaki, I drew the
+climbing knife from inside my coat.
+　
+*4810
+#g_fo
+#pic YM2390.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+Sasaki, however, couldn't bear
+Kizawa's weight alone and collapsed 
+onto the ground beside him.
+Clinging tightly to Kizawa, she 
+began to wail and sob
+I couldn't make out a word she was
+screaming
+　
+#keyoff 0 2 60
+*4820
+$
+Seeing that, I gave up calling out
+to her and focused entirely on "It" 
+and its movements
+　
+*4825
+#g_fo
+#pic YM4825.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+"It" swung its right arm down from
+directly above my head.
+　
+#keyoff 0 3 60
+*4830
+$
+The strike came faster than I had 
+expected, yet not so fast that I
+couldn't dodge it
+With plenty of room to spare, I 
+threw my body away from the 
+descending arm.
+　
+*4840
+#g_fo
+#pic YM4840.BS
+#g_fi
+$
+Yet, to my astonishment, "It" halted
+its downward-sweeping right arm dead
+in midair, halfway along the
+trajectory I had already read
+　
+*4850
+#g_fo
+#pic BLACK.BS
+#key1 0 4 60 128 128
+#g_fi
+$
+A feint
+The instant I cursed under my 
+breath, my body was sent flying
+%1I had walked right into the decisive
+blow--a devastating left punch from 
+"It".
+　
+#keyoff 0 4 60
+*4860
+#g_fo
+#pic YM4680.BS
+#sevabclose
+#seq_fo 2
+#seqclose
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+I crashed down onto the snow.
+I couldn't move a muscle, and I 
+couldn't see a thing.
+All I could feel was the cold bite
+of the snow pressed against my face
+Yet even that sensation gradually 
+faded away, slipping into darkness
+alongside my consciousness.
+　
+*4865
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END23.STR;1 78
+#end
+*4870
+#8
+#g_fo
+#pic YM2170.BS
+#seqrev studioB 4
+#vabon \YM\SND\YM010
+#seqon \YM\SND\YM010.SEQ;1
+#seqvol 90 90
+#g_fi
+$start
+Ignoring "It," I chose to see my
+vengeance through
+My whole reason for coming here in
+the first place was to avenge Miho.
+Now that I knew who was responsible,
+my own life meant nothing to me
+　
+*4880
+#g_fo
+#pic YM4800.BS
+#g_fi
+$
+I drew the climbing knife from my 
+coat and closed in on Sasaki.
+I had to carry out my vengeance 
+before "It" arrived
+　
+*4885
+#g_fo
+#pic YM1130.BS
+#g_fi
+$
+"Hey, Takeda. What do you think 
+you're doing?
+　
+*4890
+$
+Kajino pointed at the knife in my 
+hand.
+"You've got the wrong target, 
+haven't you?"
+I snapped back.
+"I'm Miho Yamahashi's brother."
+　
+*4900
+#g_fo
+#pic YM1900.BS
+#g_fi
+$
+Silence fell over everyone.
+With that single line, everything 
+seemed to click into place for them
+　
+*4905
+#g_fo
+#pic YM1030.BS
+#g_fi
+$
+"Don't do something so pointless. 
+Even you must realize by now that 
+whatever happened between Yamahashi 
+and Sasaki was just a 
+misunderstanding.
+　
+*4910
+$
+Kajino stepped in front of Sasaki,
+blocking my path.
+"Then why did my sister die?"
+"I don't know. But at the very
+least, Sasaki had nothing to do with
+it. Besides, this is hardly the time
+to be doing something like this!"
+　
+*4920
+#g_fo
+#pic YM4800.BS
+#g_fi
+$
+"To me, this matters more. Step 
+aside, Kajino."
+　
+*4925
+#g_fo
+#pic YM4925.BS
+#g_fi
+$
+I took another step forward
+At that moment, Sasaki rose to her
+feet behind Kajino.
+　
+*4930
+#g_fo
+#pic YM2270.BS
+#g_fi
+$
+"Move aside, Kajino. With Kizawa
+gone, there's no point in me
+surviving alone anyway.
+Repeating the same words she had
+said when Kizawa died, she tried to 
+push past Kajino and step forward
+　
+*4940
+#g_fo
+#pic YM4940.BS
+#g_fi
+$
+Watching her, a sudden thought
+struck me: what on earth was I even 
+doing
+I had never believed this act of
+"vengeance" was some kind of
+"justice" to begin with
+　
+*4950
+$
+Still, I had believed that at least 
+it held some "meaning"...
+　
+*4955
+#g_fo
+#pic YM1170.BS
+#g_fi
+$
+Everything was for Miho
+　
+*4960
+#g_fo
+#pic YM1900.BS
+#g_fi
+$
+Yet against a single woman who had
+the man she loved and two of her
+colleagues die on her account, and
+now collapsed weeping in remorse
+over it--where, truly, could any
+"meaning" be found?
+　
+*4970
+$
+Was something this senseless
+supposed to be the ending I had 
+envisioned?
+　
+*4980
+#g_fo
+#pic YM4980.BS
+#g_fi
+#sevabon \YM\SND\SE2\YMS250.VAB;1
+#key1 0 0 60 128 128
+$
+Seizing the instant my guard
+dropped, Kajino lunged at me.
+%1We tumbled to the ground, locked in 
+a tangle.
+　
+#keyoff 0 0 60
+#seq_fo 2
+*4990
+#g_fo
+#pic YM4680.BS
+#g_fi
+$
+The knife skittered across the snow
+　
+*4995
+#g_fo
+#pic YM4995.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+A foot bristling with sharp claws 
+and long fur came down on top of it
+　
+#keyoff 0 1 60
+#seqclose
+*5000
+#g_fo
+#pic YM1730.BS
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+#g_fi
+#keyon 0 2 60 128 128
+$
+"It" was standing there
+Flames of murderous intent blazed 
+crimson in its eyes. It seemed this,
+after all, was to be my ending.
+　
+#keyoff 0 2 60
+#sevabclose
+*5010
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END21.STR;1 150
+#end
+*5020
+#9
+#g_fo
+#pic YM1720.BS
+#g_fi
+#seqrev studioB 6
+#vabon \YM\YM005
+#seqon \YM\YM005.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS150.VAB;1
+#keyon 0 1 60 128 128
+$start
+We decided to sprint straight 
+through the forest at full speed and
+outrun "It.
+"Run!
+Get as far away as you can!
+　
+*5030
+$
+Kajino shouted, and we sprinted at
+full speed in the opposite direction
+from "It"
+　
+*5035
+#g_fo
+#pic YM3185.BS
+#g_fi
+#gakusta
+$
+Sensing our flight, "It" came 
+charging after us, making the ground
+shudder
+　
+#gakuend
+*5040
+#g_fo
+#pic YM5040.BS
+#g_fi
+$
+Dodging the trees that loomed one 
+after another out of the darkness to
+block our path, I kept running, 
+desperate to shake off the presence 
+of "It" pressing painfully at my
+back.
+　
+#keyoff 0 1 60
+#sevabclose
+*5050
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE2\YMS250.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+"Ah!"
+Sasaki cried out right behind me.
+Instinctively, I stopped and looked 
+back.
+　
+#keyoff 0 0 60
+*5055
+#g_fo
+#pic YM5055.BS
+#g_fi
+$
+Sasaki had tripped and fallen
+　
+*5060
+#g_fo
+#pic YM5060.BS
+#g_fi
+$
+"Leave me behind!
+I have no right to survive!
+When I saw her look up and plead
+with me, her face smeared with mud, 
+snow, and tears, I suddenly thought,
+for some reason, what a pitiful 
+woman she was--that she, too, was a 
+victim just like Miho
+　
+#seq_fo 2
+#sevabclose
+#seqclose
+*5070
+#g_fo
+#pic YM1235.BS
+#g_fi
+$
+And I realized that I had forgiven
+her
+　
+*5080
+#g_fo
+#pic YM5080.BS
+#g_fi
+#seqrev studioB 6
+#vabon \YM\YM006
+#seqon \YM\YM006.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE\YMS150.VAB;1
+#keyon 0 1 60 128 128
+$
+I took her by the hand, pulled her
+to her feet, and started running
+again
+She screamed, "Let go of me!" but I 
+ignored her and kept running.
+　
+*5085
+#g_fo
+#pic YM2760.BS
+#g_fi
+$
+In the midst of this hopelessly dark
+forest, I felt as if I had finally
+found a glimmer of light.
+　
+#keyoff 0 1 60
+#sevabclose
+*5090
+#g_fo
+#pic YM1720.BS
+#g_fi
+$
+Freed from that curse, my body
+bounded forward as if flying.
+Even my hand pulling Sasaki along 
+felt somehow lighter.
+I looked back over my shoulder.
+　
+*5100
+#pic YM5100.BS
+#sevabon \YM\SND\SE2\YMS260.VAB;1
+#keyon 0 0 60 128 128
+$
+Reduced to only her upper body, 
+Sasaki was trailing behind me,
+dangling from my right hand
+Dripping blood from beneath her 
+chest, she still had those same 
+pleading eyes from when she had 
+cried, "Let go.
+　
+#keyoff 0 0 60
+*5110
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+I let her go.
+　
+#keyoff 0 1 60
+#sevabclose
+#seqclose
+*5120
+#g_fo
+#pic YM1640.BS
+#g_fi
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+#sevabon \YM\SND\SE2\YMS250.VAB;1
+#keyon 0 2 60 128 128
+$
+Then, out of the darkness emerged 
+"It", Sasaki's lower half dangling
+from its grasp.
+　
+#keyoff 0 2 60
+#sevabclose
+*5130
+#g_fo
+#pic YM4680.BS
+#g_fi
+$
+I collapsed onto the snow
+For the past few moments, someone 
+had been screaming continuously
+I realized the scream was my own at 
+the exact instant my consciousness
+slipped away.
+　
+*5140
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END05.STR;1 75
+#end
+*5170
+#10
+#g_fo
+#pic YM3240.BS
+#seqrev studioC 7
+#vabon \YM\SND\YM011
+#seqon \YM\SND\YM011.SEQ;1
+#seqvol 90 90
+#g_fi
+$start
+Ten seconds left until the promised 
+thirty-second mark.
+Trying somehow to keep "It" occupied
+until then, I backed away a few more
+steps
+　
+*5180
+#g_fo
+#pic YM3140.BS
+#g_fi
+$
+How close to the bus had Kawamae
+gotten by now, I wondered
+Hemmed in on either side by the 
+floor and the ceiling, I had no way 
+of glimpsing what was going on
+outside
+　
+*5190
+#g_fo
+#pic YM5190.BS
+#sevabon \YM\SND\SE\YMS170.VAB;1
+#keyon 0 2 60 128 128
+#g_fi
+$
+Just then, the sound of fire burning
+came from outside
+Black smoke from burning gasoline 
+began seeping in through the bus
+floor on my right
+　
+*5200
+$
+Had Kawamae already set the fire?
+Even though barely twenty seconds 
+could have passed
+Completely panicked, I tried to dash
+toward the windshield behind me, my 
+escape route.
+　
+#keyoff 0 2 60
+#sevabclose
+*5210
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+For a split second, my attention
+strayed from "It"
+　
+*5220
+#g_fo
+#pic YM3165.BS
+#sevabon \YM\SND\SE2\YMS250.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Of course, "It" did not let this
+chance slip by.
+　
+#keyoff 0 2 60
+#sevabclose
+*5225
+#g_fo
+#pic YM4825.BS
+#sevabon \YM\SND\SE2\YMS240.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+Closing the distance in a single
+rush, "It" thrust out a strike with 
+one foreleg
+Four long, razor-sharp claws lined
+up in a straight horizontal row
+That was the last sight I ever saw.
+　
+#keyoff 0 3 60
+#sevabclose
+*5225
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END03.STR;1 45
+#end
+*5230
+#11
+#g_fo
+#pic YM3240.BS
+#seqrev studioC 7
+#vabon \YM\SND\YM011
+#seqon \YM\SND\YM011.SEQ;1
+#seqvol 90 90
+#g_fi
+$start
+In ten more seconds, Kawamae would
+set fire to the bus
+However, I decided to hold out for
+another twenty seconds to keep "It" 
+occupied, and make my escape at the 
+forty-second mark
+　
+*5240
+#g_fo
+#pic YM3220.BS
+#g_fi
+$
+Rather than fleeing the instant 
+Kawamae lit the fire, holding out 
+like this would far more surely put 
+an end to "It".
+　
+*5250
+$
+Cautiously yet swiftly, I backed up 
+a few paces, putting distance 
+between "It" and me once more
+　
+*5255
+#g_fo
+#pic YM5190.BS
+#sevabon \YM\SND\SE\YMS170.VAB;1
+#keyon 0 2 60 128 128
+#g_fi
+$
+At that moment, the sound of fire 
+burning reached me from outside
+The smell of burning gasoline 
+drifted in through the bus floor, 
+which now served as a wall.
+　
+*5260
+$
+Kawamae had lit the fire.
+It was a little earlier than
+planned, but since I had intended to
+stay inside the bus for a while 
+after ignition anyway, it posed no
+problem
+　
+*5270
+#g_fo
+#pic YM5270.BS
+#g_fi
+$
+Noticing something amiss, "It"
+looked around
+I could not let "It" get away like
+this.
+I thrust the child of "It" out in 
+front of me
+　
+*5280
+#g_fo
+#pic YM5280.BS
+#g_fi
+$
+"What's the matter?! Your child is
+right here!
+　
+*5285
+#g_fo
+#pic YM3165.BS
+#g_fi
+$
+"It" turned its eyes back onto me
+Even through the smoke filling the
+cabin, I could clearly see those red
+eyes burning with rage.
+　
+#keyoff 0 2 60
+#sevabclose
+*5290
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Suddenly, a chill ran down my spine
+Somewhere nearby, I heard the sharp 
+whistle of rushing air.
+　
+*5300
+#g_fo
+#pic YM3380.BS
+#sevabon \YM\SND\SE2\YMS270.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+An instant later, a deafening roar
+echoed out, and a pillar of fire
+erupted right before my eyes, 
+engulfing me.
+The flames seared the membranes of
+my eyes, mouth, and nose in an
+instant
+I collapsed on the spot, writhing in
+total darkness as I gasped for light
+　
+$
+and air
+　
+#keyoff 0 1 60 128 128
+*5310
+$
+Scorching wind tickled my cheeks.
+Unable to bear the terror of being
+burned alive like this, I let out a 
+voiceless scream.
+I wished for "It" to kill me in a 
+single instant.
+　
+#seq_fo 2
+#seqclose
+*5320
+#g_fo
+#pic BLACK.BS
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+#g_fi
+$
+Then, as if my wish had been heard, 
+a leg of "It" was set down upon my
+head.
+　
+#g_fo
+#pic YM5325.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+And my wish was granted
+　
+#keyoff 0 0 60
+#sevabclose
+*5330
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END20.STR;1 80
+#end
+*5350
+#12
+#seq_fo 2
+#seqclose
+#g_fo
+#pic YM3750.BS
+#sevabon \YM\SND\SE2\YMS280.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+Then, Kawamae tried to get back up.
+　
+*5355
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Seizing that opening, I grabbed 
+Kawamae by the hair, yanked him 
+close, and rolled sideways to 
+reverse our positions
+I pinned Kawamae down and rose to my
+feet.
+　
+*5360
+#g_fo
+#pic YM5360.BS
+#g_fi
+$
+The tables had turned
+　
+*5370
+$
+It was true that I might have 
+betrayed Miho
+Even so, I had no intention of
+letting an outsider like Kawamae
+condemn me.
+"I'll settle this myself. Leave me
+out of it."
+　
+*5380
+$
+Even as I spoke those words, I was
+reeling from the violent shock
+inside.
+　
+*5390
+#g_fo
+#pic YM5390.BS
+#g_fi
+$
+Until moments ago, when I had been
+the one seeking vengeance, I had
+never questioned passing judgment on
+someone else, regardless of whether 
+it was justified.
+Yet the moment I became the target
+of vengeance, I rejected being
+judged by another
+　
+*5400
+$
+How could a man that selfish
+possibly settle anything on his own
+　
+#keyoff 0 0 60
+#sevabclose
+#seqclose
+*5410
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+With an unbearable sense of 
+futility, I turned to look behind 
+me.
+　
+*5415
+#g_fo
+#pic YM5415.BS
+#sevabon \YM\SND\SE2\YMS260.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Right before my eyes stood "It"
+　
+#keyoff 0 0 60
+#sevabclose
+*5420
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+$
+"It" was still alive.
+Smoke was rising from all over its
+body.
+Even the single eye it had left was 
+ruined, its red glow extinguished
+Yet even so, "It" seized me firmly
+in both hands
+　
+*5430
+#g_fo
+#pic YM5430.BS
+#sevabon \YM\SND\SE2\YMS285.VAB;1
+#g_fi
+#KEYON 0 0 60 128 128
+$
+With an accuracy hard to believe for
+something blind, it drove its long
+fangs deep into my neck
+　
+#keyoff 0 0 60
+#sevabclose
+*5440
+$
+This is a fitting end for me now.
+I thought that as my consciousness
+slipped away.
+　
+*5450
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END24.STR;1 75
+#end
+*5470
+#13
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#sevabon \YM\SND\SE2\YMS290.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+Shaking my head, I quickly grabbed
+Kawamae by the collar and yanked him
+close
+Then I drove my foot up into his
+stomach, trying to hurl him 
+backward.
+　
+*5475
+#g_fo
+#pic YM5360.BS
+#g_fi
+$
+Raising my foot planted against his 
+stomach, I lifted Kawamae's body
+into midair
+　
+*5480
+#g_fo
+#pic YM3400.BS
+#g_fi
+$
+Then I hurled him into the valley 
+behind me
+Kawamae vanished from sight
+　
+*5485
+#g_fo
+#pic YM5485.BS
+#g_fi
+$
+Just before he fell, though, Kawamae
+had grabbed the back of my collar
+　
+*5490
+#g_fo
+#pic YM3850.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Lying on my back with half my body
+hanging over the cliff, I could not 
+bear Kawamae's weight and went
+flying out into the air with him.
+Even if I landed in the river, there
+was no way I would survive from this
+height.
+　
+#keyoff 0 1 60
+*5500
+#g_fo
+#pic YM5500.BS
+#g_fi
+$
+I fell, just as in that dream I once
+had
+Why Miho had looked at me with such 
+resentful eyes back then.
+I understand it now
+　
+#keyoff 0 0 60
+#sevabclose
+*5510
+#seqrev studioB 6
+#vabon \YM\SND\YM015
+#seqon \YM\SND\YM015.SEQ;1
+#seqvol 90 90
+$
+Miho, I'm sorry
+I'm coming to join you soon
+If I get to see you again, I'll do
+whatever you ask of me.
+And let's live together, just the 
+two of us, forever...
+　
+*5515
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END07.STR;1 135
+#end
+

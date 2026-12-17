@@ -1,0 +1,76 @@
+{
+  "glossary": [
+    {
+      "en": "I / the narrator (boku)",
+      "jp": "ぼく",
+      "note": "Unnamed first-person male protagonist, well past age twenty, who has been dating Mayuko for two years."
+    },
+    {
+      "en": "Mayuko",
+      "jp": "真由子",
+      "note": "The narrator's girlfriend of two years; becomes severely gaunt after eating the mysterious flesh."
+    },
+    {
+      "en": "The cloaked old man",
+      "jp": "男 / 老人",
+      "note": "Cloak-wearing figure (wearing a manto) who states his kind avoids contact with humans and guides the narrator into the underground drainage tunnel."
+    },
+    {
+      "en": "The creature (\"it\" / \"that thing\")",
+      "jp": "そいつ / あいつ",
+      "note": "Unidentified wriggling creature that splashes in the kitchen and evokes a bizarre compulsion to eat it."
+    },
+    {
+      "en": "Smiling woman",
+      "jp": "にこやかな女性",
+      "note": "Persistent religious canvasser whose eyes do not smile when she asks if the narrator is interested in religion."
+    },
+    {
+      "en": "Tavern",
+      "jp": "飲み屋",
+      "note": "Drinking establishment the narrator and Mayuko exit into the misty June drizzle at the start of the story."
+    },
+    {
+      "en": "The narrator's apartment",
+      "jp": "ぼくの部屋",
+      "note": "The protagonist's residence, including the kitchen (daidokoro), curtained window, and doorway where the creature is kept."
+    },
+    {
+      "en": "Wooden gate",
+      "jp": "木戸",
+      "note": "Boundary gate leading from the surface into the forgotten underground drainage tunnel."
+    },
+    {
+      "en": "Underground drainage tunnel",
+      "jp": "地下の排水路 / トンネル",
+      "note": "Century-old forgotten drainage culvert with a walkway (horou), littered with large animal bones and gaunt figures seated along the walls."
+    },
+    {
+      "en": "Dragon flesh",
+      "jp": "龍肉",
+      "note": "Key horror term (ryuniku); mysterious flesh needed for someone in the tunnel, tied to the creature and Mayuko's deterioration."
+    },
+    {
+      "en": "Large animal bones",
+      "jp": "大きな動物の骨",
+      "note": "Bones scattered along the floor of the underground drainage tunnel."
+    },
+    {
+      "en": "Human",
+      "jp": "人間",
+      "note": "Key thematic term contrasting the tunnel-dwellers (who refuse contact with humans) with the narrator's need to confirm his own humanity."
+    },
+    {
+      "en": "Rain / Drizzle / Mist",
+      "jp": "雨 / 霧雨 / もや",
+      "note": "Recurring June night weather motif obscuring the neon-lit street and framing the crying motif of \"Crying in the Rain\"."
+    },
+    {
+      "en": "Religious solicitation",
+      "jp": "勧誘",
+      "note": "Persistent proselytizing at the door by the smiling woman with unsmiling eyes."
+    }
+  ],
+  "narration_style": "First-person narration using the masculine pronoun \"boku\" (ぼく), structured as visual novel prose with branching [CHOICE] prompts.",
+  "synopsis": "Narrated in the first person by an unnamed man past twenty (boku), the story opens on a misty, rainy June night as he leaves a tavern with his girlfriend of two years, Mayuko, and encounters an unidentified creature that triggers an uncanny compulsion to eat it. After the creature is brought back to his apartment, a cloaked old man who shuns human contact leads him through a wooden gate into a forgotten, century-old underground drainage tunnel littered with large animal bones, where he finds a gaunt Mayuko and learns of \"dragon flesh.\""
+}

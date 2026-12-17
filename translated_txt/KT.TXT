@@ -1,0 +1,3958 @@
+#g_fo
+#seqrev off 0
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+#pic KT0005.BS
+#g_fi
+#wait 120
+#ov_lap KT0010.BS
+$start
+After seeing the last patron out, 
+Old Man Moriyama hung the "Closed"
+sign on the doorknob.
+Beyond the large glass-paned doors, 
+the twilight sky glowed with a
+golden light.
+　
+$
+In the autumn dusk, the old brick 
+library settled into a quiet, 
+peaceful hour
+　
+#g_fo
+#pic KT0030.BS
+#g_fi
+$
+"Well, shall we get going?"
+Moriyama called out to Chisato
+beside him.
+With a stiff expression, Chisato
+gave a small nod.
+　
+#g_fo
+#pic KT0040.BS
+#g_fi
+$
+She wasn't wearing her junior high
+uniform
+Instead, she was dressed plainly in 
+a shirt and jeans
+Partly, that was because Moriyama 
+had told her to wear something she
+didn't mind getting dirty, given the
+kind of work it was
+　
+$
+In truth, though, she never wanted
+to put that uniform on again.
+Part of it was that she'd only worn 
+it for half a year, so it still 
+didn't feel right on her...
+　
+#g_fo
+#pic KT0060.BS
+#sevabon \KT\SND\01010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Their footsteps echoed down the 
+long, high-ceilinged corridor bathed
+in the setting sun.
+　
+#keyoff 0 0 60
+$
+Suddenly, Chisato flinched and
+stopped in her tracks
+　
+#g_fo
+#pic KT0100.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+...Outside the window, a loud 
+rushing sound had erupted, like a 
+sudden downpour
+　
+$
+"Ah."
+Moriyama chuckled
+　
+#keyoff 0 1 62
+#g_fo
+#pic KT0030.BS
+#g_fi
+$
+"It's the birds. Small birds gather 
+in the tree branches right outside--
+hundreds of them.
+Right around this hour, they all
+start crying out at once.
+I wonder what on earth they're
+talking about."
+　
+#g_fo
+#pic KT0040.BS
+#g_fi
+$
+"I wouldn't know.
+That was all Chisato answered
+"Are you worried about the work?"
+　
+$
+"No. Thank you for taking me on,
+even though I'm on leave from 
+school.
+Chisato said, her face
+expressionless.
+　
+#g_fo
+#sevabclose
+#pic KT0030.BS
+#g_fi
+$
+"None of that matters."
+Moriyama replied lightly.
+"If a kid who loves books wants to
+lend a hand, she's more than welcome
+here.
+　
+#ov_lap KT0140.BS 30
+$
+What a lie.
+Chisato thought to herself.
+As if anyone exists who doesn't want
+to pry into other people's business
+　
+$
+Besides, Chisato didn't even
+particularly like books
+　
+#g_fo
+#pic KT0160.BS
+#g_fi
+$
+Before taking leave from school, she
+had been deceiving her parents.
+Leaving the house in the morning, 
+pretending to go to school, and 
+coming home in the evening.
+　
+$
+Finding a place to kill all those 
+hours wasn't easy
+If anyone spotted her, it would mean
+no end of trouble
+　
+#g_fo
+#pic KT0180.BS
+#g_fi
+$
+So while searching around, she had
+happened to spot this library on the
+outskirts of town
+　
+$
+Until then, she hadn't even known 
+such a place existed.
+It was apparently privately run, and
+perhaps because both the building 
+and the books were old, very few
+patrons ever came
+　
+#g_fo
+#pic KT0200.BS
+#g_fi
+$
+Figuring no one would find her here,
+she came every day until evening, 
+mechanically flipping through pages 
+so as not to draw suspicion
+　
+$
+Not a single word on the pages
+actually registered
+Yet that seemed to have caught the
+eye of the librarian, Old Man 
+Moriyama.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0220.BS
+#vabon \KT\SND\HO003
+#seqon \KT\SND\HO003.SEQ;1
+#g_fi
+$
+"If you like books so much, would 
+you help me sort them for a while?"
+One day, he had asked her that.
+She agreed only because it gave her 
+an excuse not to go to school
+Nothing more than that.
+　
+#g_fo
+#pic KT0230.BS
+#g_fi
+$
+So she brought it up with her 
+parents
+Naturally, they were stunned.
+It was the first time they learned
+their own daughter hadn't been going
+to school
+　
+$
+They asked her why.
+They tried to talk her out of it, 
+too
+But since Chisato refused to say a
+word, her parents eventually filed a
+leave of absence with the school.
+　
+#g_fo
+#pic KT0250.BS
+#g_fi
+$
+They also came to speak with
+Moriyama.
+Moriyama suggested they leave 
+Chisato in his care for a while,
+promising to take responsibility for
+her
+--Or so it seemed he had told them.
+　
+#g_fo
+#pic KT0270.BS
+#g_fi
+$
+He probably just took in a truant 
+kid on a passing whim
+...At least, that was what Chisato
+thought
+　
+$
+Whether it was kindness or pity, she
+had no intention of feeling 
+grateful.
+She didn't want to be understood.
+All she wanted was to be left alone
+　
+$
+If he started lecturing her about 
+anything, she would quit and go 
+somewhere else.
+After all, there was nowhere in the 
+world where she truly belonged.
+　
+#g_fo
+#pic KT0290.BS
+#sevabon \KT\SND\02010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+By the time the sky had grown 
+completely dark..
+　
+#ov_lap KT0295.BS
+$
+Over a home-cooked dinner made by 
+Moriyama in the ground-floor
+librarian's office, Chisato listened
+as he explained her duties.
+　
+$
+Old Man Moriyama lived all alone in 
+the librarian's office, looking 
+after the books
+Beyond the Western-style room, which
+looked like a law office, lay a 
+tatami room with a small kitchen
+attached.
+　
+#g_fo
+#pic KT0315.BS
+#g_fi
+$
+It was enough to get by on, though
+it didn't look particularly 
+comfortable
+"Have you always lived here?"
+Chisato asked
+　
+#g_fo
+#pic KT0320.BS
+#g_fi
+$
+"Yes. Must be thirty years now.
+I have no family, and as long as I
+have books, I don't need anything 
+else.
+　
+#g_fo
+#pic KT0330.BS
+#g_fi
+$
+Could a person really live a life 
+like that
+Living all alone in a place like
+this for so long...
+　
+$
+"Don't you ever get bored?"
+"I enjoy it. Surrounded by the books
+I love, with no need to deal with 
+other people.
+It's an easy life."
+　
+#g_fo
+#pic KT0350.BS
+#g_fi
+$
+That didn't sound so bad.
+The suffocating press of people 
+packed inside school.
+The agony of forcing herself to go
+along with her classmates
+　
+$
+None of that seemed to exist here
+Somehow, she felt a faint sense of
+relief.
+　
+#keyoff 0 0 60
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0375.BS
+#g_fi
+#key1 0 1 62 60 60
+#key2 0 2 64 128 128
+#key3 0 3 65 128 128
+$
+%1When night fell, Chisato pushed the 
+book cart into the stacks
+%2Behind the counter in the reading 
+room, a door opened onto a short
+flight of stairs.
+%3At the bottom of those stairs lay 
+the stacks.
+　
+#keyoff 0 3 65
+#keyoff 0 2 64
+#keyoff 0 1 62
+#g_fo
+#pic KT0380.BS
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+#g_fi
+#keyon 0 1 62 60 60
+$
+Rows of bookshelves stretched all 
+the way to the ceiling, dimly lit by
+murky fluorescent lights.
+Even the squeaking of the book
+cart's wheels sounded muffled, as 
+though swallowed by the books
+　
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#pic KT0390.BS
+#g_fi
+$
+Reaching a bookshelf toward the 
+back, Chisato came to a stop.
+She brought a ladder over and began 
+scanning the spines lined up from 
+the very top shelf down
+The books were dusty, and the 
+lettering on the aged labels had
+faded until it was hard to read
+　
+$
+Some were peeling right off
+Chisato's job was to check them 
+against the index cards and replace 
+the old labels.
+　
+#g_fo
+#pic KT0410.BS
+#sevabon \KT\SND\02020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+She loaded the books she had pulled 
+onto the book cart and wheeled it 
+over to a desk in the corner.
+On the desk, a lamp cast a pool of
+warm light.
+　
+#g_fo
+#pic KT0420.BS
+#g_fi
+$
+Beneath that light, she checked the 
+cards, wrote the call numbers onto
+fresh labels, pasted them on, and 
+carried the books back to the 
+shelves
+The monotonous work went on
+　
+#g_fo
+#pic KT0430.BS
+#g_fi
+$
+After keeping at it for a while, she
+noticed her arms growing heavy.
+Books were heavier than they looked,
+so hauling them back and forth was
+surprisingly hard labor
+Both her hands and her clothes were 
+coated in dust.
+　
+#keyoff 0 0 60
+#sevabclose
+$
+Still, Chisato found herself growing
+fond of the work.
+　
+#g_fo
+#pic KT0450.BS
+#g_fi
+$
+Looking around, the stacks were 
+vast.
+Tower after tower of bookshelves
+stretched far into the back
+　
+$
+There was no one else here.
+It was a space all her own.
+Never before had she had a place
+like this
+Not at home, and not at school.
+That thought brought her a deep 
+sense of calm
+　
+#seq_fo 4
+#seqclose
+#ov_lap BLACK.BS
+#vabon \KT\KT004
+#seqon \KT\KT004.SEQ;1
+#ov_lap KT0470.BS
+$
+Past ten o'clock, Old Man Moriyama
+came down
+　
+$
+"Good work today.
+Shall we call it a night?
+"I'm still fine to keep going."
+"Your family will be worried about
+you."
+"...I don't want to go home."
+"In that case..."
+　
+#g_fo
+#pic KT0220.BS
+#g_fi
+$
+"Would you like to stay the night?"
+"Is that really okay?
+At that, Moriyama smiled.
+　
+$
+"Looking at me like that, how could 
+I say no?
+In return, you'll have to keep me 
+company on my midnight rounds."
+　
+$
+"Yes.
+Chisato felt a sudden flutter of
+excitement in her chest
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0520.BS
+#sevabon \KT\SND\02020.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+Leading Chisato to the entrance of
+the stacks, Moriyama flicked off the
+light switch.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The stacks plunged into pitch 
+darkness.
+　
+#keyoff 0 1 62
+#keyon 0 2 64 128 128
+$
+...In that darkness, Chisato thought
+she saw a flicker of movement
+Moriyama didn't seem to notice.
+　
+#keyoff 0 2 64
+#g_fo
+#pic KT0540.BS
+#g_fi
+#keyon 0 3 65 80 80
+$
+Until it was time, the two of them
+sat in the librarian's office,
+drinking black tea and reading.
+Moriyama scarcely spoke a word to 
+her
+He treated Chisato's presence as if 
+it were the most natural thing in 
+the world
+　
+$
+Chisato was grateful for that
+She didn't want to talk about 
+herself
+She didn't want to force herself to 
+make conversation, either
+　
+#keyoff 0 3 65
+#sevabclose
+#g_fo
+#pic KT0560.BS
+#sevabon \KT\SND\02030.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The wall clock chimed twelve.
+Moriyama set down his book and stood
+up.
+　
+#keyoff 0 0 60
+#g_fo
+#pic KT0570.BS
+#g_fi
+#key1 0 2 64 128 128
+$
+"Well then, it's time."
+%1Taking a flashlight in hand,
+Moriyama stepped out of the room.
+Chisato followed after him.
+　
+#keyoff 0 2 64
+#g_fo
+#pic KT0580.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+They passed through the darkened
+reading room.
+Moonlight slanted in through the
+windows
+Aside from their footsteps, there 
+was not a single sound.
+　
+$
+"Why don't you turn on the lights?"
+Chisato asked
+　
+$
+"If I went turning on every light,
+the neighbors would start wondering 
+what's going on
+Besides, if someone were in here, 
+they'd get startled and run off,
+wouldn't they?"
+　
+$
+Something about Moriyama's
+explanation struck her as odd
+Wouldn't the sound of their 
+footsteps alone be enough to make an
+intruder flee
+Still, perhaps this was simply his
+routine
+　
+#keyoff 0 1 62
+#g_fo
+#pic KT0620.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+The two of them entered the stacks.
+With only an emergency light and
+small ventilation windows near the
+floor, the stacks were steeped in a 
+hazy gloom.
+　
+#keyoff 0 3 65
+#g_fo
+#pic KT0630.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+The beam of the flashlight
+illuminated the bookshelves
+"Ah, shoot.
+Moriyama spoke up
+　
+#g_fo
+#pic KT0640.BS
+#g_fi
+$
+"I left the key to the back room
+behind.
+Wait right here while I run back and
+fetch it, will you?
+　
+#g_fo
+#pic KT0650.BS
+#g_fi
+$
+Moriyama handed Chisato the 
+flashlight and headed back toward 
+the librarian's office.
+　
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#pic KT0620.BS
+#g_fi
+$
+Chisato was left all alone.
+All at once, a chill of unease crept
+over her.
+Dead silent and shrouded in 
+darkness, the stacks really were
+eerie
+　
+$
+What if someone really is in
+here...? Chisato tensed up.
+Just then..
+　
+#sevabon \KT\SND\03010.VAB;1
+#keyon 0 0 60 128 128
+$
+Close by, a low "hoo, hoo" echoed 
+out
+Startled, she nearly dropped the
+flashlight.
+Frantically, she swept the beam 
+around her.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+*0001
+#pic KT0685.BS
+#vabon \KT\SND\KT010
+#seqon \KT\SND\KT010.SEQ;1
+#g_fi
+#sevabon \KT\SND\03010.VAB;1
+#keyon 0 1 62 128 128
+#keyon 0 2 64 128 128
+$
+There, where the ceiling met a
+pillar, sat an owl statue
+　
+#keyoff 0 2 64
+#keyoff 0 1 62
+$
+"It can't be...
+A stone owl couldn't possibly hoot.
+Besides, that had sounded like the
+cry of a living bird.
+　
+$
+Could a bird have wandered inside
+...Suddenly, she sensed something 
+moving.
+　
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Startled, Chisato swung her 
+flashlight toward it, and..
+　
+#seq_fo 4
+#seqclose
+$
+This time, she actually dropped the 
+flashlight.
+It hit the floor with a clatter, yet
+"that thing
+showed no sign of noticing.
+　
+#g_fo
+#pic KT0720.BS
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fi
+$
+Right in front of Chisato, who stood
+frozen on the spot, a stone lion
+strolled calmly past.
+　
+#g_fo
+#pic KT0735.BS
+#g_fi
+$
+It really did look like a statue.
+Yet without a single footstep, it 
+walked slowly onward like a living
+creature.
+Even after it vanished from sight,
+Chisato could not move for a long 
+while
+　
+*0010
+*図書館　分岐１
+#pic KT0735.BS
+#bunki #3 #1-1 #2
+$
+Before long...
+1. She decided it was an illusion.
+2. She let out a scream.
+3. She ran to the librarian's 
+   office.
+　
+#1-1
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#sevabon \KT\SND\03010.VAB;1
+#keyon 0 3 65 128 128
+$start
+She let out a scream.
+　
+#keyoff 0 3 65
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0760.BS
+#g_fi
+#keyon 0 6 79 128 128
+$
+"What's the matter?
+Old Man Moriyama came hobbling
+hurriedly over.
+　
+#g_fo
+#pic KT0765.BS
+#g_fi
+$
+"A stone... a stone lion...!"
+After barely managing to get those
+words out, a sudden thought struck
+Chisato
+　
+$
+It had been a long time since she 
+had raised her voice so loudly.
+Yet after listening to Chisato's
+explanation, the old man did not
+laugh it off.
+　
+#keyoff 0 6 79
+#sevabclose
+#g_fo
+#pic KT0760.BS
+#vabon \KT\KT004
+#seqon \KT\KT004.SEQ;1
+#g_fi
+$
+"I wouldn't have thought such a 
+thing possible, yet even if it is 
+true, I suppose it wouldn't be so 
+strange
+There's a logic to it."
+"What do you mean?"
+　
+$
+"The carvings on a building have
+meaning, you see.
+The owl is a symbol of wisdom, and
+since it stays awake at night, it 
+serves as a night watchman as well.
+The lion stands as a guardian, too.
+　
+$
+Statues like that are placed here to
+watch over and protect the building
+When a building grows this old, 
+perhaps it wouldn't be any wonder if
+they came to life."
+　
+#g_fo
+#pic KT0810.BS
+#g_fi
+$
+"This is a library.
+Countless human thoughts and
+feelings bound inside these books 
+are stored away here.
+Perhaps all of that breathes life 
+into the building itself.
+"That's..."
+　
+#g_fo
+#pic KT0765.BS
+#g_fi
+$
+She thought it sounded absurd
+Still, hearing the meaning explained
+like that, she could almost accept
+it.
+Besides..
+　
+$
+She realized she had only been
+startled--not truly afraid.
+Part of her even wanted to see it 
+again
+Why she felt that way... she wanted 
+to know that, too
+And so...
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0840.BS
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+#g_fi
+$
+After that, Chisato kept staying at 
+the library late into the night
+Nothing happened when she was with
+Moriyama, but once she was all
+alone, all sorts of things appeared
+　
+#g_fo
+#pic KT0850.BS
+#g_fi
+$
+A Western dragon would drift lazily 
+through the air, or a winged serpent
+would glide overhead...
+　
+$
+Each time, it gave her a start, yet 
+little by little she grew curious 
+about what might show up next
+　
+$
+They didn't seem to pay Chisato any 
+mind.
+They never even looked her way.
+She decided that was for the best
+　
+#g_fo
+#pic KT0880.BS
+#g_fi
+$
+Before long, they began appearing 
+even while the fluorescent lights 
+were still on
+Perhaps they had grown used to
+having her around
+　
+#g_fo
+#pic KT0890.BS
+#g_fi
+$
+Having the stone lion stroll right
+past her while she pasted labels
+sent a pleasant thrill down her 
+spine
+Chisato began to understand why she 
+wasn't afraid of them
+　
+#g_fo
+#pic KT0900.BS
+#g_fi
+$
+Unlike humans, they harbored no 
+malice.
+Since they never bumped into her, 
+they must have been able to see her,
+yet they didn't try to frighten her 
+either; instead, it felt as though
+her presence was simply accepted as 
+a matter of course.
+　
+$
+With humans, no matter how kind 
+someone seemed, you could never tell
+what they were really thinking deep 
+down.
+That was what Chisato couldn't bear 
+--that was what she had fled from
+　
+$
+Here, she didn't have to worry about
+what they truly meant
+And she was glad, too, that they
+showed themselves only to her
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0180.BS
+#vabon \KT\SND\HO003
+#seqon \KT\SND\HO003.SEQ;1
+#g_fi
+$
+Chisato began to look forward to
+coming to the library
+It was no longer just a way to kill 
+time.
+In all the world, this was surely 
+her time alone.
+　
+$
+Before long, Chisato started going
+to the library during the day as
+well.
+　
+$
+Her parents must have been concerned
+about her spending all her time at
+the library, yet they said nothing.
+Perhaps they worried what she might 
+do if they tried too hard to stop 
+her
+　
+#g_fo
+#pic KT0230.BS
+#g_fi
+$
+For her part, Chisato didn't want to
+stay at home either
+At home, her parents walked on
+eggshells around her.
+They spoke to her timidly, as if
+dealing with a foreigner for the
+very first time
+And without meaning to, she found 
+herself replying as curtly as she 
+　
+$
+could
+　
+$
+She couldn't stand it
+She almost wished they would just 
+get angry at her.
+Why did they try so hard to 
+"understand" their daughter
+No one could ever truly understand.
+It only made it harder to breathe
+　
+$
+As long as she was at the library,
+she didn't have to think about any
+of that
+She could feel completely at ease
+　
+#g_fo
+#pic KT0420.BS
+#g_fi
+$
+Old Man Moriyama was simply 
+delighted to have someone helping 
+him so earnestly with the work.
+From afternoon into evening she 
+pasted labels, and at night she 
+tagged along on his rounds, then
+read quietly before going to sleep.
+Chisato gradually grew used to that 
+life.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0230.BS
+#sevabon \KT\SND\03010.VAB;1
+#g_fi
+#key1 0 4 67 128 128
+#key2 0 5 69 128 128
+$
+%1Then, one day..
+%2Early in the morning, her homeroom
+teacher came to visit Chisato's 
+house
+　
+#keyoff 0 5 69
+#keyoff 0 4 67
+#sevabclose
+#g_fo
+#pic KT1010.BS
+#vabon \KT\KT004
+#seqon \KT\KT004.SEQ;1
+#g_fi
+$
+"You're looking remarkably well."
+The teacher said so upon seeing the 
+healthy color in Chisato's face
+Chisato did not answer.
+She didn't want to think about
+school.
+　
+$
+"What have you been doing with
+yourself lately?"
+"..."
+"I hear you've been working part- 
+time at the town library. Your
+mother told me.
+　
+$
+If he already knew, there was no
+need to ask her
+"How about it? Isn't it about time
+you came back? Everyone's worried 
+about you, after all.
+...That was a lie
+　
+#g_fo
+#pic KT1040.BS
+#g_fi
+$
+She didn't want to hear the hollow, 
+superficial words of her classmates
+In the end, none of them ever 
+thought about anyone but themselves
+　
+$
+And yet, they still insisted on 
+meddling.
+As long as everything looked smooth 
+on the surface, they pretended
+nothing was wrong
+It was all a sham
+Still, the teacher continued.
+　
+#g_fo
+#pic KT1060.BS
+#g_fi
+$
+"I know it must be hard to come back
+after all this time
+Still, if there's anything I can do,
+I'll try.
+It's just... seeing that one empty
+desk has been bothering me.
+　
+#g_fo
+#pic KT1090.BS
+#g_fi
+$
+Maybe it's selfish of me, but I just
+can't let it go."
+The way he said it didn't sound like
+mere lip service.
+Those must have been the teacher's
+true feelings
+　
+*0020
+*図書館　分岐２
+#pic KT1090.BS
+#bunki #6 #1-2 #5
+$
+Chisato thought it over and 
+answered. 
+1. "You're being selfish."
+2. "I don't want to go."
+3. "All right. I'll go."
+　
+#1-2
+#vabon \KT\KT004
+#seqon \KT\KT004.SEQ;1
+$start
+She did feel bad for the teacher.
+　
+$
+Even so, she felt it was better to
+give him an honest answer
+Saying she would go just to humor 
+him, only to break down again, would
+only cause him more trouble
+　
+#g_fo
+#pic KT1100.BS
+#g_fi
+$
+"I see...
+The teacher looked disappointed, yet
+added, "Well, take your time and
+think it over
+I'll be waiting."
+With those parting words, he turned 
+and left.
+　
+#g_fo
+#pic KT1110.BS
+#g_fi
+$
+Watching him walk away from behind, 
+she couldn't help feeling sorry for 
+him
+Yet being made to feel that way left
+an unpleasant taste in her mouth.
+It almost felt as though he were
+fishing for sympathy.
+　
+$
+Wanting to put it out of her mind 
+quickly, Chisato left the house 
+right away.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1130.BS
+#vabon \KT\SND\HO003
+#seqon \KT\SND\HO003.SEQ;1
+#sevabon \KT\SND\04010.VAB;1
+#g_fi
+#keyon 0 0 60 100 100
+#key1 0 1 62 100 100
+$
+%1As she walked through the morning 
+town toward the library,
+"...Chisato?"
+Someone called out to her
+　
+#g_fo
+#pic KT1140.BS
+#g_fi
+$
+It was a classmate on her way to
+school.
+A girl who had always been kind to
+her
+　
+$
+But Chisato knew.
+She knew that behind her back, the
+girl had called her 'such a gloomy
+kid.'
+It wasn't those words that made her 
+angry
+　
+$
+What she hated was that the girl
+wouldn't say what she really thought
+to Chisato's face--and above all, 
+that she herself couldn't help
+letting it bother her
+　
+$
+"Chisato, what are you doing these
+days?
+"...Working."
+　
+$
+"Whoa, sounds tough. Hey, why don't 
+you come back? We talked it over in 
+homeroom, and everyone admitted we
+were wrong. Come back and join us 
+again."
+　
+$
+She didn't understand a thing
+When nothing had even been done to
+her, how could they say 'we were
+wrong'?
+It wasn't something that could be 
+brushed aside with words like that.
+She was glad, after all, that she 
+hadn't promised to go back to 
+school.
+　
+#g_fo
+#pic KT0180.BS
+#g_fi
+$
+"...I'm in a hurry.
+Saying only that, Chisato quickened 
+her pace, careful not to meet the 
+other girl's eyes
+Her unsettled feelings soon calmed
+once she reached the library.
+　
+#keyoff 0 1 62
+#keyoff 0 0 60
+#key1 0 3 65 128 128
+$
+"You're awfully early today."
+%1Though Old Man Moriyama remarked on 
+it, he didn't ask why and let her 
+straight into the stacks.
+Maybe he really was a good person,
+too
+Even if he didn't seem able to see
+'that'...
+　
+#keyoff 0 3 65
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0430.BS
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+#g_fi
+$
+Heading to the desk in the corner of
+the stacks, Chisato picked up one of
+the books stacked there
+With morning sunlight slanting
+through the high windows, the stacks
+took on a slightly different
+atmosphere.
+　
+$
+It was just like school right after 
+she had first enrolled.
+What would happen today
+Just thinking that made her chest 
+swell with anticipation, just like
+back then
+　
+#g_fo
+#pic KT1240.BS
+#g_fi
+$
+Back then, she hadn't had a single
+worry
+Every day had been nervous yet
+thrilling, wondering what was about 
+to begin.
+　
+#ov_lap KT1250.BS 50
+$
+How quickly all of that had turned
+into disappointment
+Nothing enjoyable ever happened;
+each day simply grew more 
+suffocating than the last
+　
+#g_fo
+#pic KT1260.BS
+#g_fi
+$
+Would these days at the library 
+eventually end up the same way...
+　
+#seq_fo 4
+#seqclose
+#sevabon \KT\SND\02020.VAB;1
+#keyon 0 2 60 128 128
+$
+"That won't happen.
+A small voice spoke
+"Huh?
+She looked around
+No one was there.
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic KT1285.BS
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fi
+$
+"Right here. Open it.
+The voice was coming from inside the
+book Chisato was holding.
+Tentatively, she opened it.
+　
+#g_fo
+#pic KT1290.BS
+#g_fi
+$
+Tucked inside the book was a single 
+bookmark, painted in vivid colors 
+with an illustration of a boy
+　
+#sevabon \KT\SND\05010.VAB;1
+#key1 0 0 60 128 128
+$
+He looked about five or six years 
+old
+His clothes and hairstyle were those
+of a child from old China
+%1Then, lightly, the illustration 
+drifted upward.
+　
+#ov_lap KT1300_2.BS 30
+#ov_lap KT1300_3.BS 30
+#keyoff 0 0 60
+#sevabclose
+#ov_lap KT1310.BS 30
+$
+Gliding smoothly through the air, it
+grew to about thirty centimeters
+tall and came to rest standing on 
+the floor
+　
+$
+"Who are you...?"
+Too stunned to even feel creeped
+out, Chisato stared in disbelief.
+"You seem to really like this place,
+big sister.
+The boy smiled brightly
+　
+$
+"You don't get scared when we come
+out, and I know you won't tell
+anyone.
+Thank you."
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1350.BS
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+#g_fi
+$
+"Not at all."
+A sudden happiness welled up inside 
+Chisato
+"I'm the one who's glad to have met 
+you all
+Because now I have friends of my
+very own.
+　
+$
+"You really call us your friends?
+The boy looked happy, too
+"Big sister, will you stay friends
+with us from now on?"
+"Of course.
+　
+#g_fo
+#pic KT1310.BS
+#g_fi
+$
+"Thank you.
+You really are a kind person.
+Even when ordinary people can see 
+us, they only ever get scared or try
+to chase us away.
+　
+#g_fo
+#pic KT1370.BS
+#g_fi
+$
+Even Chisato might have done the
+same.
+Back when she was still going to
+school, at least.
+Now, though, she felt far closer to 
+them than she did to human beings
+　
+#g_fo
+#pic KT1380.BS
+#g_fi
+$
+"I came today because I wanted to 
+tell you some good news,"
+the boy said.
+　
+$
+"Good news?
+"You mustn't tell anyone, okay?
+The boy said that, then added,
+"Soon, this library is going to be
+gone. They're going to tear it
+down.
+　
+#g_fo
+#pic KT1400.BS
+#g_fi
+$
+"Really?"
+Chisato was shocked
+Just when she had finally found a 
+place of her own...
+Still, what could possibly be good
+about that?
+　
+$
+"They say they don't need a building
+like this anymore. It's frustrating,
+but there's nothing we can do.
+Still..."
+　
+#g_fo
+#pic KT1420.BS
+#g_fi
+$
+"We aren't going to just disappear
+quietly
+We've been here for nearly a hundred
+years now, and we've come to have 
+lives of our own.
+Nobody out there understands that
+Tearing it down just because they 
+don't need it anymore is way too
+selfish."
+　
+#g_fo
+#pic KT1350.BS
+#g_fi
+$
+"You're right."
+Chisato nodded in heartfelt 
+agreement
+The boy spoke mournfully.
+　
+$
+"Humans make things purely for their
+own convenience, only to throw them 
+away in no time
+It never even crosses their minds 
+that the things they make have
+lives, too.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1450.BS
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fi
+$
+...So we want to teach them a 
+lesson.
+The boy raised his head
+Chisato flinched.
+The boy's eyes were stained red with
+fury.
+　
+$
+"Big sister."
+"What?"
+"Run away from here."
+"Huh?
+　
+#g_fo
+#pic KT1470.BS
+#sevabon \KT\SND\05010.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+"Leave this town and go somewhere 
+else. We're going to destroy this 
+whole town.
+　
+$
+"No way..."
+Even so, wasn't going that far... 
+taking things too far, Chisato
+thought
+But the boy spoke in an angry voice
+　
+#g_fo
+#pic KT1450.BS
+#g_fi
+$
+"Our minds are already made up. 
+Trying to stop us won't do any good.
+Listen... deep in the stacks, 
+there's a fish. Keep watching it.
+The moment the fish starts looking
+different, run at once.
+　
+$
+Just you, big sister. You mustn't 
+tell anyone. Because if you do...
+The boy smiled with an unearthly, 
+terrifying expression
+　
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1505.BS
+#g_fi
+$
+"You'll... die too, big sister.
+A chill ran down Chisato's spine.
+　
+#g_fo
+#pic BLACK.BS
+#sevabon \KT\SND\05020.VAB;1
+#g_fi
+#keyon 0 0 64 128 128
+$
+With a silent glide, the boy slipped
+back inside the bookmark.
+　
+#keyoff 0 0 64
+#sevabclose
+#g_fo
+#pic KT1550.BS
+#vabon \KT\KT003
+#seqon \KT\KT003.SEQ;1
+#g_fi
+$
+"What should I do..."
+She couldn't bring herself to think 
+he was lying.
+After all the time she had spent
+with them, Chisato had come to trust
+them far more than she trusted
+humans.
+　
+$
+Still, could they really do 
+something like destroy an entire
+town?
+And if they could, shouldn't she try
+to stop them?
+　
+$
+The boy had probably only warned her
+out of kindness toward her alone.
+Yet now that she had heard it, she
+couldn't simply leave it alone.
+　
+*0030
+*図書館　分岐３
+#pic KT1550.BS
+#bunki #1-3 #9 #8
+$
+Torn with worry, Chisato... 
+1. Decided to keep quiet after all. 
+2. Tried to stop the boy. 
+3. Decided to warn everyone.
+　
+#1-3
+#vabon \KT\KT003
+#seqon \KT\KT003.SEQ;1
+#g_fo
+#pic KT0390.BS
+#g_fi
+$start
+She decided to keep quiet after all
+　
+$
+If she told anyone, they would think
+she was crazy
+Even everything she had seen so far 
+might just be her own 
+hallucination... Thinking that, 
+there was nothing she could do.
+Still, unable to shake her worry, 
+she searched the back of the stacks
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1580.BS
+#sevabon \KT\SND\05020.VAB;1
+#g_fi
+#keyon 0 1 65 128 128
+$
+...The fish was there
+　
+#keyoff 0 1 65
+#sevabclose
+#vabon \KT\SND\KT010
+#seqon \KT\SND\KT010.SEQ;1
+#sevabon \KT\SND\05010.VAB;1
+#keyon 0 1 65 128 128
+$
+At the back of the stacks, on a 
+pillar half-embedded in the wall, 
+there was a carving of a fish
+She had never known such a thing
+existed there
+　
+$
+If that was real, then the boy's
+words couldn't be her own delusion
+either.
+Chisato grew uneasy
+　
+#keyoff 0 1 65
+$
+From then on, she came to the 
+library every morning to check on 
+the fish.
+Old Man Moriyama always let her in
+without asking a thing.
+More than once, Chisato thought 
+about telling Moriyama.
+　
+#g_fo
+#pic KT1630.BS
+#g_fi
+$
+Yet whenever she remembered the 
+boy's words, she couldn't bring 
+herself to speak.
+　
+$
+"If you tell anyone, miss, you'll 
+die too."
+His expression back then had carried
+an unmistakable, inhuman menace
+She didn't want to be killed.
+　
+#sevabclose
+#g_fo
+#pic KT0410.BS
+#g_fi
+$
+Not knowing what to do, Chisato 
+couldn't focus on her work and spent
+several days simply staring at the
+fish.
+And then, one day..
+Something had changed in the fish
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1650.BS
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fi
+$
+The carving's eyes were stained deep
+red
+Was this what he meant by its 
+appearance changing...?
+　
+$
+Only Chisato and Moriyama were
+allowed in and out of the stacks.
+She wanted to believe it was
+someone's prank, but that was 
+impossible.
+　
+$
+They really were planning to do 
+something
+She was beginning to feel certain of
+it.
+Chisato hesitated, but as she stared
+into those eerily red eyes, she 
+could bear it no longer and ran to
+the librarian's office.
+　
+#g_fo
+#pic KT1680.BS
+#g_fi
+$
+"The fish's eyes have turned red.
+Listening to Chisato's words in the 
+librarian's office, Moriyama gave a 
+quiet hum and nodded.
+　
+#g_fo
+#pic KT1690.BS
+#g_fi
+$
+"That is an ill omen, isn't it.
+"Really?"
+"There's a Chinese legend with that 
+exact same story.
+Moriyama said
+　
+#g_fo
+#pic KT1700.BS
+#g_fi
+$
+"The legend went that when the eyes 
+of a stone statue atop a mountain 
+turned red, the town would perish
+An old woman worried deeply about 
+it, so someone painted the statue's 
+eyes red as a prank
+Startled, the old woman fled.
+　
+$
+And the very instant she did, the 
+town collapsed and turned into a
+lake... or so the story goes.
+In fact, there are a couple of
+versions of that same tale.
+I wonder if it's just a made-up 
+story?"
+　
+#g_fo
+#pic KT1550.BS
+#g_fi
+$
+Chisato grew sick with worry.
+Even if it were someone's prank, it 
+didn't seem to matter
+They truly had to possess that kind 
+of power -- she was sure of it.
+　
+*0040
+*図書館　分岐４
+#pic KT1550.BS
+#bunki #11 #12 #1-4
+$
+So Chisato said to Moriyama:
+1. "Let's run away together." 
+2. "What if we erase the red eyes?" 
+3. "Isn't there some way to stop
+   it?" 
+　
+#1-4
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fo
+#pic KT1680.BS
+#g_fi
+$start
+"Isn't there some way to stop it?
+　
+$
+"You don't actually believe this
+story, do you?"
+Moriyama didn't seem to be taking it
+seriously
+So Chisato told him everything that 
+had happened so far, right from the 
+beginning
+　
+$
+She had been warned to stay silent, 
+yet she wanted to save at least 
+Moriyama, who had done nothing
+wrong
+　
+#g_fo
+#pic KT1690.BS
+#g_fi
+$
+"I see...
+Moriyama nodded matter-of-factly.
+"Well, I suppose something like that
+could happen.
+　
+$
+Still, the book only says the town
+perished -- it never wrote how to 
+stop it."
+"Then... if we tell everyone to 
+run..."
+　
+$
+"Who do you think would believe us?
+He had a point.
+People who barely listened past the 
+surface even in everyday
+conversation would never listen to a
+story this absurd
+Chisato was at a loss
+Just then..
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic BLACK.BS
+#sevabon \KT\SND\06010.VAB;1
+#g_fi
+#keyon 0 0 60 100 100
+$
+A low, roaring rumble echoed from 
+the direction of the stacks
+The two of them rushed over, threw
+open the door, and gasped..
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KT1810.BS
+#vabon \KT\SND\HO012
+#seqon \KT\SND\HO012.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#keyon 0 0 60 100 100
+#g_fi
+$
+Inside, the stacks had turned into a
+pond.
+Water was welling up from somewhere,
+rising steadily higher by the 
+second.
+Yet... this was the second floor.
+　
+$
+"Wait -- I remember now!"
+Moriyama clapped his hands together
+"In the legend, a sudden flood
+surges up and swallows the whole
+town.
+Every last detail matched the old 
+legend.
+　
+$
+No -- since it was the beings inside
+the books doing this, perhaps they
+were acting it out just as the story
+went.
+　
+#g_fo
+#pic KT1840.BS
+#g_fi
+$
+"...I'm going in.
+Chisato started to step into the
+stacks.
+Moriyama caught her by the arm.
+　
+$
+"Don't. If the legend is true,
+there's no surviving it
+There's nothing anyone can do, is 
+there?"
+　
+#g_fo
+#pic KT1795.BS
+#g_fi
+$
+True, she had no idea what to do.
+Besides, somewhere in her mind, a 
+voice whispered: what was the point 
+of saving the town anyway
+　
+$
+Who cared what happened to the
+people who had never accepted 
+her...?
+Even so, Chisato spoke.
+　
+#g_fo
+#pic KT1840.BS
+#g_fi
+$
+"I have to stop this.
+I don't care about the town
+But... that boy, and the lion, and
+everyone in the library -- they 
+aren't bad people
+　
+$
+If they do something like this, I 
+know they'll be punished for it
+And I'd feel too sorry for them."
+　
+#g_fo
+#pic KT1900.BS
+#g_fi
+$
+"I see...
+Moriyama nodded, seemingly
+impressed
+"I can understand that.
+That it's how you truly feel.
+　
+#g_fo
+#pic KT1840.BS
+#g_fi
+$
+"Mr. Moriyama..."
+Could this man actually understand
+her
+Maybe she had been wrong to think 
+all people were the same.
+　
+#seq_fo 4
+#keyoff 0 0 60
+#seqclose
+#keyon 0 0 60 80 80
+#g_fo
+#pic KT1900.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+"In that case, I can't very well
+refuse to help.
+Come with me for a moment."
+　
+#g_fo
+#pic KT1950.BS
+#g_fi
+$
+Old Man Moriyama led Chisato down to
+the ground-floor storage room and 
+dragged a small boat out from among 
+the clutter
+　
+#keyoff 0 1 62
+#g_fo
+#pic KT1930.BS
+#g_fi
+$
+Working together, the two of them 
+hauled it up to the second floor.
+"Something like this, here in the 
+library...?
+"A long time ago, there was an
+irrigation canal right beside this
+place
+I used to use this to travel along
+it.
+　
+$
+"An irrigation canal?
+Nowadays, the neighborhood was lined
+with nothing but houses and small 
+workshops
+"The town keeps changing.
+People's hearts change, too
+The only things that never change 
+are the library and its books
+Now then, let's push it out."
+　
+#keyoff 0 0 60
+#g_fo
+#pic KT1955.BS
+#vabon \KT\KT003
+#seqon \KT\KT003.SEQ;1
+#g_fi
+#keyon 0 0 60 80 80
+#key1 0 2 64 128 128
+#key2 0 3 65 128 128
+#gakugaku 10
+$
+%1Moriyama pushed the boat out into 
+the stacks and climbed aboard
+%2Chisato hopped aboard too
+The boat glided deeper into the 
+stacks.
+　
+#keyoff 0 3 65
+#keyoff 0 2 64
+$
+The water surged steadily past with 
+a rushing sound
+Across its clear, deep-blue surface 
+drifted unshelved books, desks, and 
+book carts.
+　
+#g_fo
+#pic KT1970.BS
+#g_fi
+$
+Chisato happened to look down into
+the water, and caught her breath.
+It was so deep she could not see the
+bottom.
+Far below, some small shadow glided 
+past.
+　
+$
+She had never imagined there could
+be enough water to float a boat, yet
+somehow this place seemed to have 
+become a space detached from
+reality
+And yet..
+　
+#g_fo
+#pic KT1990.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+"...It's freezing!"
+Dipping her hand into the water,
+Chisato gave a start.
+Strange as it was, this really was
+actual water.
+　
+#keyoff 0 4 67
+$
+At this rate, it was bound to 
+overflow the library and drown the
+entire town
+　
+#g_fo
+#pic KT2010.BS
+#g_fi
+$
+"What should we do?
+"First, let's go have a look at the 
+fish.
+It ought to know something.
+Showing no surprise at how the
+stacks had transformed, Moriyama
+rowed the boat further inside
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT2020.BS
+#vabon \KT\SND\KT010
+#seqon \KT\SND\KT010.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#keyon 0 0 60 80 80
+#g_fi
+$
+However..
+There was no fish carving atop the
+pillar.
+Instead, the water seemed to be 
+pouring in from beyond that wall.
+　
+$
+"Mr. Moriyama
+What's on the other side of this?
+"Nothing at all. Just the outside."
+　
+$
+Hearing that, Chisato stared in 
+bewilderment.
+If that was true, she wouldn't even 
+know where the source was to stop 
+it.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic BLACK.BS
+#vabon \KT\SND\HO012
+#seqon \KT\SND\HO012.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+#keyon 0 5 69 128 128
+$
+Just then..
+Splash! A sudden sound broke the
+water
+Chisato whipped around and let out
+an involuntary cry.
+　
+#keyoff 0 5 69
+#g_fo
+#pic KT2055.BS
+#g_fi
+$
+A massive silver fish had leaped
+from the water across from them
+　
+$
+It looked just like the statue.
+Yet its scales gleamed unmistakably 
+like those of a living creature
+And it was huge
+It had to be at least a meter long.
+　
+#g_fo
+#pic KT2070.BS
+#g_fi
+$
+"Aha, so that's the one that
+summoned the water.
+Moriyama spoke in a leisurely tone.
+　
+$
+"I suppose the fish grew bored of 
+being cooped up in here
+So it called up the water to try and
+go somewhere else."
+"Somewhere else?"
+　
+$
+"What would you think, if nothing 
+stood in your way and you were
+completely free?"
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT2100.BS
+#vabon \KT\KT005
+#seqon \KT\KT005.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+$
+Chisato thought about it.
+"I'm sure... I'd want to keep going 
+as far as I possibly could.
+　
+$
+...That was it.
+Chisato realized it then.
+She hadn't wanted to shut herself 
+away in here after all.
+She had wanted to run away.
+From the whole world.
+　
+#g_fo
+#pic KT2120.BS
+#g_fi
+$
+"If that's the case, I doubt it'll
+stop at just one town."
+Moriyama said calmly.
+"The whole world might end up 
+underwater.
+　
+$
+She... didn't want that
+Even if she survived, being left
+completely alone in the world would 
+be far more terrifying than dying
+　
+$
+No matter who they might be, if 
+there were no one else left, she
+wouldn't even be able to run away
+　
+#g_fo
+#pic KT2150.BS
+#g_fi
+$
+"Let's catch the fish."
+Chisato said.
+"We have to put it back on the
+pillar. Then surely..."
+"Hmm. Yes, but how?
+　
+$
+Moriyama crossed his arms as well 
+and sank into thought
+There had to be a way
+Chisato racked her brains 
+desperately
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#keyon 0 0 60 80 80
+$
+Suddenly, an idea struck her.
+"...Could we fish for it?
+"What was that?
+"They're fish, so couldn't we catch 
+them on a line?
+　
+#g_fo
+#pic KT2120.BS
+#g_fi
+$
+"I see.
+That's a fine idea you've got 
+there."
+Chisato felt a surge of gladness.
+"We'll need some bait, though."
+"As a matter of fact, I know just 
+the thing."
+　
+#g_fo
+#pic KT0810.BS
+#g_fi
+$
+Moriyama gave a nod, as if an idea
+had just struck him, and began
+rowing the boat
+They glided through the narrow
+aisles between the bookshelves.
+History, geography, science..
+The section labels on the shelves 
+drifted past them
+　
+#g_fo
+#pic KT0390.BS
+#g_fi
+$
+When they reached the section marked
+"Literature," Moriyama brought the
+boat to a stop.
+"A literature book?
+　
+$
+"You'll see soon enough. That 
+paperback on the very top shelf...
+yes, grab that one.
+Doing as he told her, Chisato 
+reached up to the highest shelf
+　
+$
+The water had already risen so high 
+that she could easily reach the 
+shelves near the ceiling.
+Moriyama took the book Chisato had
+pulled out and opened it.
+　
+#g_fo
+#pic KT2230.BS
+#g_fi
+$
+Tucked inside was a pamphlet
+advertising new releases.
+And on its cover was a drawing of an
+insect.
+　
+$
+"What kind of bug is this?"
+Chisato leaned in for a closer look 
+and asked
+"It's a 'silverfish.'
+"Huh?
+　
+$
+"A bug that lives in books.
+In Japanese, it's written with the
+characters for 'paper fish.
+See, it says so right here.
+I bet the fish in this library will 
+bite at something like this."
+　
+#g_fo
+#pic KT2260.BS
+#g_fi
+$
+"I had no idea a book like this even
+existed."
+Chisato murmured.
+Even if she had laid eyes on it 
+before, she would never have
+bothered to look inside
+　
+$
+"Once we get through this safely, 
+you ought to give it a read
+...Do you have a handkerchief?"
+　
+#g_fo
+#pic KT2275.BS
+#g_fi
+$
+Taking the handkerchief Chisato 
+handed him, Moriyama tore it with 
+his teeth into a thin cord and tied 
+the paperback book to the end of it
+He dangled it down into the water
+　
+$
+"Once we've caught it, the rest is
+up to you. Tell it to go back where 
+it belongs.
+"Okay..."
+　
+$
+Turning over in her mind what words 
+might make it understand, Chisato 
+waited in stillness
+Time crept by
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT2300.BS
+#vabon \KT\SND\HO012
+#seqon \KT\SND\HO012.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#keyon 0 0 60 80 80
+#g_fi
+$
+Before long..
+Through the clear water, she saw a
+silver fish glide smoothly toward 
+them.
+It circled around and around the
+desk, then abruptly darted straight 
+ahead and snapped at the bait
+　
+#g_fo
+#pic KT2310.BS
+#g_fi
+#keyon 0 2 64 128 128
+$
+The cord jerked violently in
+Moriyama's hands.
+He was nearly dragged down into the 
+water
+"This thing's heavy! Give me a
+hand!
+"Right!
+　
+#keyoff 0 2 64
+#g_fo
+#pic KT2320.BS
+#g_fi
+$
+The two of them hauled on the cord
+with all their might.
+The fish surged with terrible force,
+dragging the boat skimming across 
+the water
+Even so, Chisato refused to let go.
+Just then, the resistance suddenly
+went slack.
+　
+$
+"Now!
+Putting every ounce of strength in
+their bodies into it, they yanked 
+the cord in
+　
+#g_fo
+#pic KT2340.BS
+#g_fi
+#key1 0 2 64 128 128
+#gakusta
+$
+%1The fish breached the surface of the
+water
+The momentum sent them both tumbling
+onto the bottom of the boat
+　
+#gakuend
+#keyoff 0 6 71
+#g_fo
+#pic KT2345.BS
+#g_fi
+#key1 0 6 71 128 128
+#gakusta
+$
+%1The fish crashed down onto the
+floorboards with a heavy thud
+The boat rocked wildly, threatening 
+to sink
+　
+#gakuend
+#keyoff 0 2 64
+#g_fo
+#pic KT2350.BS
+#g_fi
+#keyon 0 7 72 128 128
+$
+The silver fish flopped and thrashed
+furiously
+Moriyama threw his weight across its
+back to pin it down
+"We don't have much time! Do
+whatever you can before it gets 
+away!
+　
+#g_fo
+#pic KT2360.BS
+#g_fi
+$
+Chisato peered down at the fish
+Its jaws snapped wide open.
+Rows of ferocious teeth bared 
+straight at her
+　
+#keyoff 0 7 72
+#keyoff 0 0 60
+#seq_fo 4
+#seqclose
+#vabon \KT\KT005
+#seqon \KT\KT005.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#keyon 0 0 60 80 80
+$
+And yet..
+Its round eyes seemed to be pleading
+with her.
+They were the exact same eyes as
+hers.
+Chisato thought to herself.
+She wanted to just let it go.
+　
+$
+Still, Chisato spoke to the fish, 
+slowly and gently
+　
+#g_fo
+#pic KT2390.BS
+#g_fi
+$
+"You want to keep going, as far as
+you can, don't you.
+But it's best for you to live in the
+place where you truly belong.
+If you run away, I know... you'll 
+only regret it.
+　
+$
+Even if this place is gone, I'll
+never forget any of you, so 
+please...
+　
+$
+"Don't do this. You can't hurt
+someone else just for your own sake
+In the end, that only hurts you,
+too
+　
+$
+If you don't want the library to
+disappear, I'll find some way to
+save it
+Even if everyone laughs at me, I'll 
+tell them all
+So... please.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT2360.BS
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+#sevabon \KT\SND\06010.VAB;1
+#keyon 0 0 60 80 80
+#g_fi
+$
+The fish's eyes seemed to shift ever
+so slightly
+The next instant, its form vanished 
+into thin air
+　
+#ov_lap BLACK.BS
+$
+Moriyama, who had been holding it 
+down, tumbled onto the floor of the 
+boat.
+　
+#g_fo
+#pic KT0450.BS
+#g_fi
+$
+...Before their eyes, the water 
+rapidly drained away.
+The boat had come to rest on the
+floor of the stacks
+Chisato stepped out
+Nothing anywhere was wet.
+The books were unharmed, too.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KT2450.BS
+#g_fi
+$
+Looking over, she saw the books 
+neatly stacked on the desk where she
+had been working, and the labels she
+had laid out were untouched
+　
+$
+They had never meant to harm the
+library
+A wave of relief washed over
+Chisato
+　
+#g_fo
+#pic KT0375.BS
+#g_fi
+$
+"Well then, I'd better go check how 
+things look down below.
+Wearing a face as though nothing had
+happened, Moriyama walked out of the
+stacks.
+　
+#g_fo
+#pic KT2475.BS
+#g_fi
+$
+Left behind, Chisato stood there in 
+a daze.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1310.BS
+#sevabon \KT\SND\SE\07010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+And then...
+A book on the desk opened all by
+itself, and that little boy 
+appeared.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KT2475.BS
+#vabon \KT\SND\KT007
+#seqon \KT\SND\KT007.SEQ;1
+#g_fi
+$
+"...I'm sorry."
+Chisato said.
+"I understand how you all feel.
+Still, I had no choice but to stop
+you."
+　
+#g_fo
+#pic KT2530.BS
+#g_fi
+$
+"It's all right."
+The boy was smiling
+"Just knowing you understood us is
+enough for me
+Now we can leave in peace."
+"Leave? Go where?
+　
+#g_fo
+#pic KT2520.BS
+#g_fi
+$
+"To the other world. We won't be
+coming back. Our place is going to
+disappear, after all.
+　
+#g_fo
+#pic KT2475.BS
+#g_fi
+$
+"I see...
+Chisato felt a pang of loneliness
+She had finally found someone she 
+could truly connect with...
+Just then, the boy spoke.
+　
+#g_fo
+#pic KT2530.BS
+#g_fi
+$
+"Won't you come with us, miss
+You're all alone in this world, 
+aren't you? If you stay with us, I
+know you'll be happy.
+　
+*0050
+*図書館　分岐５
+#pic KT2530.BS
+#bunki #1-5 #15 #14
+$
+"Well..." Chisato nodded, and 
+answered. 
+1. "Still, I'm staying right here." 
+2. "Won't you stay here with me?" 
+3. "Take me with you."
+　
+#1-5
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT2550.BS
+#vabon \KT\KT005
+#seqon \KT\KT005.SEQ;1
+#g_fi
+$start
+"Still, I'm staying right here.
+　
+#g_fo
+#pic KT2530.BS
+#sevabon \KT\SND\SE\07010.VAB;1
+#g_fi
+$
+"Why? Is it because we're not 
+human?"
+The boy's face clouded over
+"No."
+Chisato shook her head.
+　
+#g_fo
+#pic KT2475.BS
+#g_fi
+$
+"Honestly, you're far..
+more human than I am, I think
+But I want to try living in my own
+place
+If I don't give it a proper try, I
+know I'll regret it
+　
+$
+Because I realized I can't walk away
+from living people. I'm sorry."
+Those were Chisato's honest 
+feelings.
+　
+#g_fo
+#pic KT1380.BS
+#g_fi
+$
+Then...
+The boy broke into a bright smile
+"That's the way it should be.
+"Really?"
+　
+$
+"If you came with us, miss, you'd 
+become a monster too.
+After all, we really aren't human
+You mustn't end up like us.
+Now..
+　
+$
+"You'll be fine on your own now,
+won't you
+Honestly, that's what we were 
+worried about. Goodbye...
+　
+#g_fo
+#pic KT2590.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+%1With those final words, the boy 
+quietly shrank away and vanished
+back into the bookmark.
+　
+#ov_lap KT2591.BS
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT2390.BS
+#vabon \KT\KT002
+#seqon \KT\KT002.SEQ;1
+#g_fi
+$
+...Chisato felt on the verge of 
+tears
+They had been looking out for her 
+all along
+Perhaps they had never intended to
+destroy the town at all
+　
+$
+Maybe they had only wanted to help
+Chisato see what was truly in her 
+own heart..
+She wished she could have stayed
+with them forever
+　
+$
+Still, she knew this was how it had 
+to be
+Because now she understood how she
+needed to live.
+Being grateful for that and giving
+it her best was the one thing she 
+could do for them in return
+　
+#g_fo
+#pic KT2660.BS
+#g_fi
+$
+That was what Chisato thought
+Standing in the quiet daytime 
+stacks, Chisato smiled softly
+　
+#seq_fo 1
+#seqclose
+#g_fo
+#pic KT2670.BS
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+#g_fi
+$
+Before long, the library was torn 
+down.
+In its place, a large apartment 
+building went up.
+　
+#g_fo
+#pic KT1140.BS
+#g_fi
+$
+Chisato began going back to school.
+Of course, her personality didn't 
+change overnight.
+There were still days she stayed
+home, unable to stand the pitying 
+looks from the people around her.
+　
+#g_fo
+#pic KT2690.BS
+#g_fi
+$
+And yet..
+Remembering that she was human just 
+like everyone else, she stopped 
+bristling at them without reason.
+Besides, even if nobody knew it,
+Chisato had saved them.
+　
+$
+Maybe she actually liked everyone 
+more than she realized--she even
+found herself thinking things like
+that.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Some time later..
+　
+#g_fo
+#pic KT2715.BS
+#g_fi
+$
+A letter arrived at Chisato's house
+The sender was Old Man Moriyama
+　
+#g_fo
+#pic KT2720.BS
+#g_fi
+$
+Inside the envelope was a drawn map 
+of the neighboring town
+Along with the words, "Please come
+visit sometime.
+　
+#g_fo
+#pic KT2730.BS
+#g_fi
+#sevabon \KT\SND\01010.VAB;1
+#key1 0 2 64 128 128
+$
+Following the map, Chisato took a 
+bus out to the neighboring town
+%1Stepping off at the stop, Chisato 
+couldn't believe her eyes
+　
+#keyoff 0 2 64
+#sevabclose
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT2740.BS
+#vabon \KT\KT002
+#seqon \KT\KT002.SEQ;1
+#g_fi
+$
+In a corner of the park, the library
+stood, looking completely unchanged 
+from before
+Chisato ran inside through the front
+entrance.
+　
+#g_fo
+#pic KT2750.BS
+#g_fi
+$
+"Surprised?
+Old Man Moriyama, who came out to 
+greet her, looked full of life.
+　
+$
+"They didn't tear it down after 
+all."
+"It can no longer be used as a
+library, so it was preserved as a 
+memorial hall
+And that makes me the caretaker 
+here.
+　
+#g_fo
+#pic KT2770.BS
+#g_fi
+$
+"What about the books...?
+"We weren't allowed to keep those,
+I'm afraid.
+Still..."
+　
+#g_fo
+#pic KT2780.BS
+#g_fi
+$
+"They still come out. Those guys.
+"Huh?
+Chisato was stunned
+Moriyama was smiling warmly
+　
+$
+"I could see them all along. Though 
+it seems they thought I couldn't.
+"Is that right...
+So she hadn't been the only one
+　
+$
+"I lived inside that library for
+decades. I knew at least that much--
+and how they felt about this
+building, too. That's why I'd been
+pushing to have it relocated from 
+early on.
+
+　
+#g_fo
+#pic KT2835.BS
+#g_fi
+$
+"Then... you could have told me."
+　
+#g_fo
+#pic KT2780.BS
+#g_fi
+$
+"Maybe, but because I kept quiet, 
+you were able to get back on your 
+feet, and they got to meet you and
+say what they needed to say
+Isn't that good enough?
+A bittersweet ache welled up inside 
+Chisato
+　
+$
+Moriyama had known everything and 
+brought her together with them.
+There truly had been someone who
+loved the library
+...And who cared about her, too
+　
+#g_fo
+#pic KT2840.BS
+#g_fi
+$
+"Come on, shall we go meet them
+I wonder if you can still see them.
+"I can. I know I can.
+　
+$
+She wasn't the same person she had
+been back then.
+Yet she hadn't simply grown into an 
+ordinary adult, either.
+She hadn't forgotten how she felt in
+those days.
+So she was sure they would meet 
+again
+They would surely be glad to welcome
+　
+$
+her back, too
+That was how it felt to her
+　
+#g_fo
+#pic KT2850.BS
+#g_fi
+$
+Heart fluttering over what to tell
+them first, Chisato stepped inside
+the library
+Just like when she had first started
+school.
+　
+#ov_lap BLACK.BS
+#ov_lap KTNAME.BS
+#wait 120
+#g_fo
+#pic KTEND.BS
+#g_fi
+#wait 120
+#seq_fo 1
+#seqclose
+#g_fo
+#g_end
+#2
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fo
+#pic KT0520.BS
+#sevabon \KT\SND\SE\08010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+She ran toward the librarian's
+office.
+　
+$
+She had to tell Moriyama, she 
+thought
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic KT1700.BS
+#g_fi
+$
+"What's the matter? You look
+frantic."
+Moriyama gave her a puzzled look.
+Then, when Chisato told him what she
+had seen, he burst out laughing
+　
+$
+"No, there's no way anything like 
+that happened. I've been here for 
+decades, and I've never seen
+anything of the sort.
+　
+$
+"But it's true!
+Chisato pleaded desperately
+Because she kept insisting so 
+stubbornly, Moriyama seemed to grow 
+angry
+　
+#g_fo
+#pic KT2940.BS
+#g_fi
+$
+"I can't have you talking about the 
+library like it's some haunted
+house. Go on home."
+Chisato was thrown out.
+　
+#seq_fo 4
+#seqclose
+#ov_lap BLACK.BS
+#vabon \KT\SND\KT008
+#seqon \KT\SND\KT008.SEQ;1
+#ov_lap KT0160.BS
+$
+Left with nowhere to belong once
+again, Chisato couldn't bring 
+herself to return to school either, 
+and had nothing left to do but
+wander the town
+　
+#g_fo
+#pic KT2960.BS
+#g_fi
+$
+Then one day, she was stopped by a
+juvenile guidance officer
+When the officer treated her like a 
+delinquent without even asking why, 
+Chisato slapped him across the face 
+before she knew it.
+　
+$
+It was more than enough to make him 
+furious
+Even after she was taken to the 
+police and picked up by her parents,
+Chisato's heart only grew harder and
+more bitter
+　
+#g_fo
+#pic KT2980.BS
+#g_fi
+$
+Before long, Chisato truly slipped
+into delinquency.
+She never thought about the library 
+again
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#mov \MOVIE\END03.STR;1 45
+#end
+#3
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fo
+#pic KT3010.BS
+#g_fi
+$start
+She decided to think of it as an
+illusion.
+　
+$
+It was absurd that anything like
+this could happen
+It was just the atmosphere of the 
+stacks making her see things.
+Chisato tried to put it out of her
+mind.
+　
+#seq_fo 4
+#seqclose
+#vabon \KT\SND\KT008
+#seqon \KT\SND\KT008.SEQ;1
+$
+And yet..
+Even after that, the eerie figures
+kept appearing one after another, 
+darting around Chisato as if mocking
+her
+Chisato tried to convince herself 
+she couldn't see them
+Because she didn't want to be at
+school, or at home.
+　
+#g_fo
+#pic KT3040.BS
+#g_fi
+$
+Gradually, she suffered a nervous 
+breakdown
+Even at home, she screamed and waved
+her arms wildly, trying to drive the
+visions away.
+Even to her parents' eyes, something
+was clearly wrong with her.
+　
+#g_fo
+#pic KT3050.BS
+#g_fi
+$
+Dragged forcibly to a hospital, 
+Chisato was deemed unwell and 
+hospitalized.
+Inside her hospital room, Chisato 
+kept fighting the visions without 
+end
+　
+$
+Perhaps they had only been born of
+her own lonely heart...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END05.STR;1 75
+#end
+#5
+#vabon \KT\KT004
+#seqon \KT\KT004.SEQ;1
+#g_fo
+#pic KT1840.BS
+#g_fi
+$start
+"All right. I'll go."
+　
+#g_fo
+#pic KT1060.BS
+#g_fi
+$
+Just this once, she thought, she
+would respond to her teacher's
+kindness.
+Her teacher looked pleased.
+Her parents were happy, too
+Starting the next day, Chisato went 
+to school
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT3090.BS
+#vabon \KT\SND\KT008
+#seqon \KT\SND\KT008.SEQ;1
+#g_fi
+$
+However..
+Just as she had feared, she couldn't
+fit in.
+Her classmates spoke kindly to her, 
+yet even that felt like nothing more
+than pity
+　
+$
+She felt herself growing more and 
+more miserable.
+And so, without meaning to, she 
+ended up acting defiant
+That earned their resentment, and 
+Chisato became isolated within her
+class
+　
+#g_fo
+#pic KT3110.BS
+#g_fi
+$
+Out of concern, her teacher even
+spoke to the class for her, but once
+the current had turned, there was no
+stopping it
+　
+$
+Chisato began to suffer blatant 
+harassment.
+Gradually, she felt herself pushed
+into a corner..
+　
+#g_fo
+#pic KT3130.BS
+#g_fi
+$
+One day, Chisato jumped from the
+school rooftop.
+In that final instant, a fleeting 
+thought crossed Chisato's mind.
+She should have just stayed at the
+library..
+　
+#sevabon \KT\SND\SE\09010.VAB;1
+#key1 0 0 60 128 128
+$
+By then, however, her body was
+already slamming into the ground...
+%1
+　
+#g_fo
+#pic BLACK.BS
+#wait 30
+#keyoff 0 0 60
+#sevabclose
+#g_fi
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#mov \MOVIE\END16.STR;1 28
+#end
+#6
+#seq_fo 4
+#seqclose
+#vabon \KT\SND\KT010
+#seqon \KT\SND\KT010.SEQ;1
+#g_fo
+#pic KT1840.BS
+#g_fi
+$start
+"You're so selfish.
+　
+$
+She couldn't trust him after all.
+He only wanted her to come back for 
+his own peace of mind
+That was what she thought
+Her teacher looked deeply hurt.
+　
+#g_fo
+#pic KT1110.BS
+#g_fi
+$
+"I see. That's a shame. Still, do 
+you think you can get through life
+talking like that?"
+Her teacher left.
+　
+#g_fo
+#pic KT0420.BS
+#g_fi
+$
+Chisato tried to convince herself 
+that she was fine
+She still had the library
+Putting everything else out of her
+mind, Chisato threw herself into her
+part-time job at the library.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT3210.BS
+#vabon \KT\SND\KT008
+#seqon \KT\SND\KT008.SEQ;1
+#g_fi
+$
+But..
+One day, the library was suddenly 
+shut down
+A town official who came for an 
+inspection ruled that the building
+had grown too old and was unsafe.
+　
+$
+Out of a job, Old Man Moriyama went 
+off somewhere
+　
+#g_fo
+#pic KT3230.BS
+#g_fi
+$
+As a junior high student, Chisato 
+had nowhere else to work.
+After saying something like that, 
+she couldn't go back to school
+either.
+　
+#g_fo
+#pic KT3240.BS
+#g_fi
+$
+Chisato began shutting herself away 
+at home
+Worried, her parents kept bringing
+up one thing after another.
+She found it stifling
+Chisato's heart grew dark and 
+frayed.
+　
+$
+And then, one day..
+　
+#g_fo
+#pic KT3260.BS
+#g_fi
+#sevabon \KT\SND\SE\09010.VAB;1
+#keyon 0 1 62 128 128
+$
+During a fierce argument with her 
+mother in the kitchen, Chisato came 
+to her senses only to find she had
+stabbed her mother to death with a
+kitchen knife
+　
+#keyoff 0 1 62
+#g_fo
+#pic KT3270.BS
+#g_fi
+$
+Dazed and hollow, Chisato slowly
+pressed the knife to her own
+throat...
+　
+#keyon 0 2 64 128 128
+#g_fo
+#pic BLACK.BS
+#wait 30
+#keyoff 0 2 64
+#sevabclose
+#g_fi
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#mov \MOVIE\END23.STR;1 78
+#end
+#8
+#seq_fo 4
+#seqclose
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fo
+#pic KT3310.BS
+#sevabon \KT\SND\SE\10010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+She decided to warn everyone.
+　
+#g_fo
+#pic KT3320.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+Even if only one person believed
+her, she wanted that person to
+survive
+Chisato ran out into the town 
+streets
+　
+#keyoff 0 1 62
+#keyoff 0 0 60
+#keyon 0 1 62 128 128
+$
+"This town is going to be destroyed
+Everyone, listen! If you don't run
+now, you'll die!!
+　
+$
+...Not a single person would listen
+As Chisato kept screaming, a police 
+officer grabbed hold of her
+　
+#keyoff 0 1 62
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Even at the police box, Chisato 
+pleaded desperately to explain, but 
+there was no chance they would
+understand.
+When her parents rushed over, they
+took Chisato to a hospital.
+　
+#g_fo
+#pic KT3360.BS
+#g_fi
+#key1 0 2 64 128 128
+$
+The doctor made a show of listening 
+intently, though of course he did 
+not believe a word of it.
+　
+#gakusta
+$
+%1As Chisato sank into despair, a 
+violent rumbling from beneath the 
+earth suddenly reached her ears
+　
+#keyoff 0 2 64
+#gakuend
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Crushed beneath the collapsing
+ceiling, Chisato was still wondering
+whether she should have fled on her 
+own after all..
+　
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#mov \MOVIE\END26.STR;1 56
+#end
+#9
+#seq_fo 4
+#seqclose
+#vabon \KT\SND\HO012
+#seqon \KT\SND\HO012.SEQ;1
+#g_fo
+#pic KT0620.BS
+#g_fi
+$start
+She tried to stop the boy
+　
+$
+"Hey, come out! You mustn't do this
+Stop trying to destroy the town!"
+Chisato's voice echoed through the
+stacks.
+　
+#g_fo
+#pic KT3410.BS
+#g_fi
+$
+...As if in answer, the stone lion
+and all manner of 'things'
+materialized, surrounding Chisato
+Every eye glared at her
+Chisato was backed up against the 
+wall.
+　
+#g_fo
+#pic KT3420.BS
+#g_fi
+$
+"Big sister, you really don't 
+understand, do you?
+A voice spoke, and the boy appeared
+"I guess I have no choice but to
+keep you out of the way. Sorry, but 
+you're going to watch quietly."
+　
+#g_fo
+#pic KT3430.BS
+#sevabon \KT\SND\05020.VAB;1
+#g_fi
+#key1 0 2 67 128 128
+$
+%1The boy pulled out a single blank 
+bookmark and held it out before 
+Chisato
+　
+#keyoff 0 2 67
+#g_fo
+#pic KT3435.BS
+#g_fi
+#key1 0 0 64 128 128
+$
+%1In the next instant, Chisato's body 
+was smoothly drawn inside it.
+　
+#keyoff 0 0 64
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT0620.BS
+#g_fi
+#key1 0 3 69 128 128
+$
+"Stop! Let me out!"
+She screamed, yet there was no
+longer a soul left in the stacks.
+%1Trapped inside the bookmark, Chisato
+watched as water began pouring into 
+the stacks right before her eyes.
+　
+#g_fo
+#pic KT3450.BS
+#g_fi
+$
+The water welled up endlessly,
+sweeping Chisato away..
+　
+#keyoff 0 3 69
+#sevabclose
+#g_fo
+#pic KT3460.BS
+#vabon \KT\KT006
+#seqon \KT\KT006.SEQ;1
+#g_fi
+$
+When she came to, a vast lake 
+stretched all around her.
+Here and there, the tops of 
+buildings poked above the surface
+The town had turned into a lake
+　
+#g_fo
+#pic KT3470.BS
+#g_fi
+$
+Around Chisato, who stood dazed 
+inside the bookmark, the 'things' 
+went flying by with the boy at their
+head.
+　
+#g_fo
+#pic KT3480.BS
+#g_fi
+$
+Their faces were filled with wicked 
+smiles.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#sevabclose
+#mov \MOVIE\END19.STR;1 77
+#end
+#11
+#seq_fo 4
+#seqclose
+#vabon \KT\SND\HO012
+#seqon \KT\SND\HO012.SEQ;1
+#g_fo
+#pic KT1680.BS
+#g_fi
+$start
+"Let's escape together.
+　
+$
+She didn't care what happened to
+anyone else
+At the very least, she wanted to
+save Old Man Moriyama
+So she told him everything and tried
+to persuade him
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic KT1690.BS
+#vabon \KT\KT005
+#seqon \KT\KT005.SEQ;1
+#g_fi
+$
+Yet Moriyama shook his head
+"No, if that's really true, then I'm
+staying right here.
+"But--!
+　
+$
+"This place is my home.
+I've lived here for decades--where
+else could I possibly go at this
+point
+Besides, I don't have much time left
+anyway.
+If I'm going to die, there's no 
+better place than right here.
+　
+#g_fo
+#pic KT1550.BS
+#g_fi
+$
+Chisato was deeply moved.
+He had nowhere else he belonged 
+either...
+Now that she understood that, she 
+had to save him all the more.
+　
+#g_fo
+#pic KT3540.BS
+#g_fi
+$
+Chisato seized Moriyama's arm,
+trying to drag him out by force
+　
+#seq_fo 4
+#seqclose
+$
+But at that very moment..
+　
+#g_fo
+#pic KT3560.BS
+#sevabon \KT\SND\SE\06020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#gakusta
+$
+With a thunderous roar, water burst 
+through the ceiling and came
+crashing down in a torrent.
+　
+#gakuend
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Chisato and Moriyama were swallowed 
+by the water.
+Everything went pitch-black before
+her eyes.
+　
+#keyoff 0 0 60
+$
+When she came to...
+　
+#g_fo
+#pic KT3590.BS
+#vabon \KT\SND\KT008
+#seqon \KT\SND\KT008.SEQ;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+Chisato was underwater.
+She could hardly breathe.
+　
+$
+So this is how I die, she thought
+　
+#g_fo
+#pic KT1630.BS
+#g_fi
+$
+Before her eyes, the boy appeared
+"I'm sorry, miss. But there's no
+other way. We can't live alongside
+humans.
+...Goodbye.
+　
+$
+As the boy's figure faded away, 
+Chisato slowly lost consciousness
+　
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#mov \MOVIE\END02.STR;1 95
+#end
+#12
+#seq_fo 4
+#seqclose
+#vabon \KT\SND\HO012
+#seqon \KT\SND\HO012.SEQ;1
+#g_fo
+#pic KT1680.BS
+#g_fi
+$start
+"What if we got rid of the red
+eyes?
+　
+#g_fo
+#pic KT1700.BS
+#g_fi
+$
+"I see. Shall we give it a try?
+The two of them went into the 
+stacks.
+　
+#g_fo
+#pic KT1650.BS
+#sevabon \KT\SND\SE\06025.VAB;1
+#g_fi
+$
+The fish's red eyes wouldn't come 
+off just by wiping them
+So Moriyama brought over some 
+sandpaper
+　
+#ov_lap KT3700.BS 40
+#keyon 0 0 60 128 128
+$
+After working at it for a long time,
+the eyes wore down considerably, and
+at last the red color began to fade
+　
+#keyoff 0 0 60
+$
+"Just a little more."
+"Yes.
+At that moment...
+　
+#seq_fo 4
+#ov_lap KT3715.BS 40
+#key1 0 1 62 128 128
+$
+%1Suddenly, the stone crumbled away,
+leaving a gaping hole
+Behind the eyes, it was completely
+hollow.
+　
+#keyoff 0 1 62
+#sevabclose
+#seqclose
+#ov_lap KT3725.BS 40
+#sevabon \KT\SND\SE\06020.VAB;1
+#key1 0 0 60 128 128
+$
+%1From inside, water came gushing out 
+with tremendous force
+The two of them were swept away by
+the water
+　
+#g_fo
+#pic KT3730.BS
+#g_fi
+$
+The stacks rapidly flooded with 
+water
+As Chisato thrashed about, the boy
+appeared before her
+His face burned with anger.
+　
+#keyoff 0 0 60
+#vabon \KT\KT006
+#ov_lap KT3735.BS 40
+#seqon \KT\KT006.SEQ;1
+#key1 0 0 60 128 128
+$
+"Why do you keep getting in our way
+You really are just an ordinary 
+human after all
+I'm not going to try to save you
+anymore
+You might as well die along with
+him."
+%1The boy vanished.
+　
+#keyoff 0 0 60
+#g_fo
+#pic KT3590.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Chisato sank into the water
+　
+$
+Swallowing water and thrashing in 
+agony, she thought:
+　
+$
+They really couldn't understand how 
+humans felt after all
+If it was going to end like this, 
+she should have stayed among humans,
+no matter how cruel they were..
+　
+$
+That was Chisato's final thought.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#mov \MOVIE\END20.STR;1 80
+#end
+#14
+#seq_fo 4
+#seqclose
+#g_fo
+#vabon \KT\KT005
+#seqon \KT\KT005.SEQ;1
+#pic KT2550.BS
+#g_fi
+$start
+"Take me with you."
+　
+$
+Chisato realized it then.
+She really could open her heart to
+them far more than to other humans.
+With them, she could speak her true 
+feelings.
+　
+#g_fo
+#pic KT2530.BS
+#g_fi
+$
+The boy broke into a bright smile
+"I'm so glad. We didn't want to be
+parted from you, miss
+...Come on.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The boy trotted over with quick 
+little steps and took Chisato's 
+hand.
+And then...
+　
+#g_fo
+#pic KT3830.BS
+#sevabon \KT\SND\06030.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Chisato's body shrank before her
+eyes until she stood side by side 
+with the boy, and together they were
+drawn into the bookmark
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#ov_lap KT0450.BS 40
+#vabon \KT\KT001
+#seqon \KT\KT001.SEQ;1
+$
+...When Moriyama returned to the
+stacks and found Chisato gone, he 
+searched everywhere for her, but in 
+the end he could not find her
+He never noticed the change in a
+single bookmark
+　
+#g_fo
+#pic KT3850.BS
+#g_fi
+$
+He never noticed Chisato inside it, 
+holding hands with the boy...
+After that, the library was torn
+down, and its books were disposed 
+of.
+The bookmark, still tucked inside a 
+book, was sold off along with the 
+rest.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+No one knows where it is now.
+Nor whether Chisato is happy in that
+world beyond.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 4
+#seqclose
+#g_fo
+#mov \MOVIE\END14.STR;1 25
+#end
+#15
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KT2550.BS
+#vabon \KT\KT005
+#seqon \KT\KT005.SEQ;1
+#g_fi
+$start
+"Won't you stay here with me?
+She couldn't bear to part from the
+boy and the others like this.
+However, the boy shook his head
+　
+#g_fo
+#pic KT2530.BS
+#sevabon \KT\SND\06030.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+"I can't. We really don't belong in 
+the human world after all
+Please don't forget about us, miss.
+%1As soon as he finished speaking, the
+boy vanished.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Chisato rushed over
+　
+#g_fo
+#pic KT3935.BS
+#g_fi
+$
+On the desk lay a single bookmark
+Inside it, the boy was smiling.
+"...Goodbye."
+Murmuring sorrowfully, Chisato
+tucked the bookmark into her breast 
+pocket.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Soon after, the library was 
+demolished, and Chisato returned to 
+school.
+　
+#g_fo
+#pic KT3945.BS
+#g_fi
+$
+Unable to fit in with her class,
+Chisato gradually began losing
+herself in books.
+And that bookmark was always there
+with her.
+　
+#seq_fo 4
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+But one day..
+　
+#g_fo
+#pic KT3960.BS
+#vabon \KT\SND\KT008
+#seqon \KT\SND\KT008.SEQ;1
+#sevabon \KT\SND\06030.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+While Chisato was reading on the
+rooftop, a classmate approached her
+　
+#keyoff 0 1 62
+#g_fo
+#pic KT3970.BS
+#g_fi
+$
+"What's this?
+Isn't it cute?"
+When the classmate snatched the 
+bookmark away, Chisato grew angry
+　
+#g_fo
+#pic KT3960.BS
+#g_fi
+$
+"Give it back!"
+　
+#g_fo
+#pic KT3990.BS
+#g_fi
+#key1 0 3 65 80 80
+$
+"What's your deal? Why are you
+getting so worked up?
+%1At that moment, as the classmate
+playfully dodged out of reach, a
+gust of wind swept the bookmark from
+her fingertips.
+　
+#keyoff 0 3 65
+#seq_fo 4
+#g_fo
+#pic KT3130.BS
+#g_fi
+#key1 0 4 65 80 80
+$
+"Ah!"
+%1Chisato lunged forward to catch the 
+bookmark, lost her footing, and fell
+off the rooftop
+　
+#keyoff 0 4 65
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+...No one ever understood why she 
+had been so desperate for something 
+like that
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#seqclose
+#mov \MOVIE\END13.STR;1 103
+#end
+

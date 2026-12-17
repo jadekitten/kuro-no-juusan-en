@@ -1,0 +1,176 @@
+{
+  "glossary": [
+    {
+      "en": "I / me (protagonist, boku)",
+      "jp": "僕",
+      "note": "First-person male protagonist, an unsociable university student; unnamed in excerpts."
+    },
+    {
+      "en": "Old Woman / Crone",
+      "jp": "老婆",
+      "note": "Recurring monstrous entity first seen kneeling by the kitchen sink and later revealed to encompass the house itself."
+    },
+    {
+      "en": "Landlady",
+      "jp": "大家さん",
+      "note": "Kind woman under fifty who lives in the main house with her sick mother and rents out the boarding house."
+    },
+    {
+      "en": "Sick Mother",
+      "jp": "病気のお母さん",
+      "note": "The landlady's ill mother who lives with her in the main house."
+    },
+    {
+      "en": "She / Girlfriend",
+      "jp": "彼女",
+      "note": "Unnamed female companion who visits the protagonist, drinks with him, and accompanies him through the house."
+    },
+    {
+      "en": "Doctor",
+      "jp": "医者",
+      "note": "Physician who draws the protagonist's blood and prescribes habit-forming sleeping medication; later arrested."
+    },
+    {
+      "en": "Spirit Medium",
+      "jp": "霊媒師",
+      "note": "Exorcist/medium who declares the haunting beyond their power and leaves by taxi."
+    },
+    {
+      "en": "High School Girls",
+      "jp": "女子高生",
+      "note": "Two schoolgirls waiting at the bus stop when the protagonist attempts to flee."
+    },
+    {
+      "en": "That Person",
+      "jp": "あの人",
+      "note": "Vague reference used by the protagonist near the ending when claiming he always belonged to the entity."
+    },
+    {
+      "en": "Boarding House",
+      "jp": "下宿",
+      "note": "The protagonist's white-walled rented lodging, distinct from the landlady's main house."
+    },
+    {
+      "en": "Main House",
+      "jp": "母屋",
+      "note": "The primary residence on the property where the landlady lives."
+    },
+    {
+      "en": "Kitchen",
+      "jp": "台所",
+      "note": "Room with a sink and refrigerator where the protagonist wakes up paralyzed."
+    },
+    {
+      "en": "Kitchen Sink",
+      "jp": "流し台 / 流し",
+      "note": "Spot in the kitchen where the kneeling old woman first appears."
+    },
+    {
+      "en": "Bedroom",
+      "jp": "寝室",
+      "note": "Room where the protagonist originally laid out his futon to sleep."
+    },
+    {
+      "en": "Entryway",
+      "jp": "玄関",
+      "note": "Front entrance foyer of the house."
+    },
+    {
+      "en": "Hallway",
+      "jp": "廊下",
+      "note": "Corridor lined with fusuma sliding doors inside the house."
+    },
+    {
+      "en": "Dormitory",
+      "jp": "寮",
+      "note": "The protagonist's former four-person dorm room that he left to avoid socializing."
+    },
+    {
+      "en": "University",
+      "jp": "大学 / 学校",
+      "note": "The protagonist's university where he attends morning classes."
+    },
+    {
+      "en": "General Hospital",
+      "jp": "総合病院",
+      "note": "Hospital destination presented in a choice branch."
+    },
+    {
+      "en": "Internal Medicine Clinic",
+      "jp": "内科 / 近所の内科",
+      "note": "Neighborhood medical clinic destination presented in a choice branch."
+    },
+    {
+      "en": "Bus Stop",
+      "jp": "停留所",
+      "note": "Transit stop where the protagonist tries to escape and encounters two high school girls."
+    },
+    {
+      "en": "Narcotics Treatment Facility",
+      "jp": "麻薬の治療施設",
+      "note": "Rehabilitation facility where the protagonist is hospitalized for drug addiction in one branch."
+    },
+    {
+      "en": "Nightmare / Strange Dream",
+      "jp": "夢 / 変な夢",
+      "note": "Recurring disturbing dreams involving the old woman."
+    },
+    {
+      "en": "Bleached Bones",
+      "jp": "白骨",
+      "note": "Skeletal remains crumbling underfoot inside the house."
+    },
+    {
+      "en": "Purification Ritual / Exorcism",
+      "jp": "お祓い",
+      "note": "Spiritual cleansing sought by the protagonist in one choice branch."
+    },
+    {
+      "en": "Cassette Tape / Voice on the Tape",
+      "jp": "テープ / テープの声",
+      "note": "Recording that captures the protagonist's unintelligible sleep-talking before slowing down and stopping."
+    },
+    {
+      "en": "Sleep-Talking",
+      "jp": "寝ごと",
+      "note": "Unconscious muttering recorded on the tape."
+    },
+    {
+      "en": "Delusion",
+      "jp": "妄想",
+      "note": "Term the protagonist considers as a rational explanation for the phenomena."
+    },
+    {
+      "en": "Sleeping Medication",
+      "jp": "眠れる薬 / 薬",
+      "note": "Habit-forming pills prescribed by the doctor."
+    },
+    {
+      "en": "Narcotic",
+      "jp": "麻薬",
+      "note": "Addictive illegal drug classification of the doctor's sleeping medication."
+    },
+    {
+      "en": "Withdrawal Symptoms",
+      "jp": "禁断症状",
+      "note": "Physical dependency symptoms the protagonist suffers without the sleeping medication."
+    },
+    {
+      "en": "Seiza",
+      "jp": "正座",
+      "note": "Traditional formal kneeling posture assumed by the old woman in front of the sink."
+    },
+    {
+      "en": "Fusuma",
+      "jp": "ふすま",
+      "note": "Traditional Japanese sliding paper doors lining the hallway."
+    },
+    {
+      "en": "Futon",
+      "jp": "ふとん",
+      "note": "Japanese bedding that mysteriously moves with the protagonist from the bedroom to the kitchen."
+    }
+  ],
+  "narration_style": "First-person narration from the protagonist's perspective using the masculine pronoun 'boku', interspersed with interactive [CHOICE] branches.",
+  "synopsis": "Told in first-person narration (using the male pronoun boku), the story follows an unsociable university student who moves out of a four-person dormitory into a quiet white-walled boarding house where his landlady lives in the main house with her sick mother. After waking paralyzed in his kitchen to find an old woman kneeling by the sink and muttering, he is drawn into branching nightmares of addictive sleeping drugs, mysterious tape-recorded sleep-talking, an unsuccessful exorcism, and the horrific realization that the house itself is inside the old woman."
+}

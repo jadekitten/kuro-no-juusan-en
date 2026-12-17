@@ -1,0 +1,2659 @@
+#g_fo
+#seqrev studioC 4
+#vabon \RN\RN001
+#seqon \RN\RN001.SEQ;1
+#pic RN0005.BS
+#g_fi
+#wait 120
+#g_fo
+#pic RN0010.BS
+#g_fi_chage 120 120 120
+$start
+When someone is unlucky, they are 
+unlucky to the very core, and Yusuke
+Tanoue was without a doubt that kind
+of man.
+　
+$
+Thirty-two years old, and single.
+That alone was already bleak enough,
+yet on top of it all, the word
+"poverty" dogged his every step
+　
+$
+He worked as a lowly door-to-door 
+salesman, which meant knocking on 
+the doors of well-off homes in every
+corner of the country only to be
+chased away like a stray dog.
+　
+$
+Even when he forced himself to take 
+comfort in the thought that at least
+it put some money in his pocket, it 
+did not change the fact that he was 
+still miserable
+　
+#g_fo
+#sevabon \RN\SND\RNS005.VAB;1
+#pic RN0050.BS
+#g_fi
+#keyon 0 0 55 128 128
+$
+Today too, since morning, he had
+knocked on the doors of six 
+companies and fifty-one wealthy-
+looking homes, suffered fifty-seven 
+rejections, and now sat alone in his
+car letting out a sigh.
+　
+#keyoff 0 0 55
+#pic RN0060.BS
+$
+"Haa... Just no luck at all..."
+Tossing the stack of unsigned 
+contracts onto the passenger seat,
+Tanoue glared up resentfully at the 
+window of the company that had just 
+kicked him out.
+　
+#g_fo
+#pic RN0070.BS
+#g_fi
+$
+It must have been closing time; a 
+young woman was alone inside, 
+pulling down the blinds
+　
+#keyon 0 0 55 128 128
+$
+"Haa...
+Tanoue let out another sigh
+　
+#keyoff 0 0 55
+#g_fo
+#pic RN0100.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+(...No use moping. I'll just try
+again tomorrow...
+As he started the engine, he shook
+his head as if to cast off his bad
+luck.
+　
+$
+Then, forcing a bright expression 
+onto his face, he slowly shifted
+gears and drove off into the town,
+where night had already fallen.
+　
+#keyoff 0 1 60
+#sevabclose
+#sevabon \RN\SND\RNS010.VAB;1
+#keyon 0 0 60 128 128
+#ov_lap BLACK.BS
+#keyoff 0 0 60
+#seq_fo 2
+#sevabclose
+#seqclose
+#g_fo
+#pic RN0110.BS
+#seqrev studioB 4
+#vabon \RN\RN002
+#seqon \RN\RN002.SEQ;1
+#g_fi
+$
+Two hours later--Tanoue was sitting 
+in the corner of a run-down diner on
+the outskirts of town that looked 
+ready to collapse at any moment,
+quietly shoveling dinner into his 
+mouth
+　
+$
+On a television mounted to the wall,
+an utterly dull quiz show was 
+playing
+He was the only customer.
+　
+#g_fo
+#pic RN0130.BS
+#g_fi
+$
+The fried oyster set meal on his
+table was already mostly gone
+Idly poking at the few remaining
+side dishes, Tanoue stared vacantly 
+toward the television
+　
+$
+On screen, the host was announcing
+the contestants' final scores
+Once that wrapped up, some kind of
+viewer giveaway quiz segment began.
+　
+#g_fo
+#pic RN0145.BS
+#g_fi
+$
+Before long, when the show cut to 
+commercials, he rose from his seat.
+　
+#g_fo
+#pic RN0145.BS
+#g_fi
+*0010
+*ランナ　分岐１
+#pic RN0145.BS
+#bunki #2 #3 #1-1
+$
+1. "Ma'am, where's the restroom?" 
+2. "Ma'am, you're looking lovely."
+3. "Ma'am, the check, please."
+　
+#1-1
+#seqrev studioB 4
+#vabon \RN\RN002
+#seqon \RN\RN002.SEQ;1
+$start
+"Ma'am, the check, please."
+Walking toward the register, he was 
+still brooding over how unlucky he
+was
+　
+#sevabon \RN\SND\RNS015.VAB;1
+$
+Even those oysters he had just eaten
+seemed abnormally small compared to 
+the display model
+"That'll be eight hundred yen."
+"Eight hundred yen, right... Let's
+see... Huh?
+　
+$
+At that moment, Tanoue froze in 
+shock and nearly dropped his wallet
+　
+#g_fo
+#pic RN0185.BS
+#g_fi
+$
+Inside his wallet were only three 
+thousand-yen bills.
+He had been so swamped with work
+that he had completely forgotten to 
+withdraw cash from the bank
+　
+#g_fo
+#pic RN0190.BS
+#g_fi
+#keyon 0 0 55 128 128
+$
+"Haa...
+Reluctantly, he pulled out one of 
+the bills and paid for his meal
+After taking his change, he peered
+back into his wallet with a deflated
+look.
+(...Two thousand yen... huh...)
+　
+#keyoff 0 0 55
+$
+(Haa... Unlucky right down to the 
+bone...
+...Not like there's any bank open at
+this hour anyway...
+　
+#g_fo
+#pic RN0210.BS
+#wait 60
+#g_fi
+$
+Heaving yet another sigh, Tanoue's
+shoulders slumped as he trudged back
+toward his car.
+With a measly two thousand yen, he
+wouldn't even be able to afford the 
+cheapest flophouse.
+"...Nothing for it. Guess I'll sleep
+in the car.
+　
+#seq_fo 2
+#g_fo
+#pic RN0220.BS
+#wait 120
+#g_fi
+#keyon 0 1 60 60 60
+$
+Tanoue drove on without any 
+particular destination.
+He had made up his mind to sleep in 
+the car, yet he couldn't find 
+anywhere to park.
+　
+$
+Creeping along in search of 
+somewhere quiet with little traffic 
+and an easy spot to pull over, his
+car drifted further and further into
+a desolate stretch of countryside
+　
+#g_fo
+#pic RN0240.BS
+#g_fi
+$
+Before he knew it, he was deep into 
+a narrow, steep mountain pass road
+where not a single soul seemed to 
+pass.
+Along both sides of the unlit road, 
+dense, overgrown trees closed in as 
+if trying to swallow his car.
+　
+$
+(...I wanted somewhere without much 
+traffic, sure, but this is a bit
+much...
+Thinking that to himself, he kept 
+driving onward.
+　
+#g_fo
+#pic RN0260.BS
+#g_fi
+$
+Yet the winding mountain pass road
+stretched on endlessly, showing not 
+the slightest sign of turning 
+downhill.
+　
+$
+Gradually, he began to wonder if he 
+shouldn't just keep driving straight
+through the night until morning
+An all-night drive had a certain
+appeal of its own, after all.
+It was at that very moment...
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN0280.BS
+#sevabon \RN\SND\SSS010.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+In the beam of his headlights ahead,
+Tanoue noticed what looked like a 
+shadowy figure emerging from the
+dark.
+　
+#keyoff 0 2 60
+#g_fo
+#pic RN0290.BS
+#g_fi
+#keyon 0 2 60 128 128
+#keyon 0 2 70 128 128
+$
+Squinting suspiciously through the
+windshield, he made out a man in a
+suit, looking like an ordinary
+office worker
+Carrying a briefcase in his right 
+hand, the man was jogging right down
+the middle of the road.
+　
+#keyoff 0 2 60
+#keyoff 0 2 70
+#sevabclose
+#sevabon \RN\SND\RNS020.VAB;1
+#keyon 0 0 60 60 60
+$
+(...W-What kind of lunatic does 
+that...?)
+That thought crossed his mind, yet
+worn out from work, his usual 
+judgment had completely deserted
+him
+　
+#g_fo
+#pic RN0280.BS
+#g_fi
+$
+Sick and tired of his own rotten
+luck, Tanoue saw the man as nothing 
+more than an easy target on which to
+vent his frustration.
+(...Dammit, everyone just keeps 
+getting in my way...)
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RN0320.BS
+#sevabon \RN\SND\RNS025.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+"Watch where the hell you're
+running, idiot!
+Scowling deeply, Tanoue laid on the 
+horn, rolled down his window, and 
+bellowed.
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic RN0330.BS
+#sevabon \RN\SND\RNS020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+At that, without breaking the 
+mechanical rhythm of his swinging 
+arms, the Man tilted his head 
+slightly and drifted toward the 
+shoulder.
+It looked as though he meant to let 
+the car pass.
+　
+$
+"Tch. Good, you got the message..."
+Letting out a sneer, Tanoue pressed 
+his foot back down on the gas pedal
+　
+#ov_lap RN0350.BS
+$
+The car rapidly closed the distance 
+behind the still-jogging Man, 
+drawing up alongside him.
+As he pulled past, Tanoue cast a
+quick glance over at the Man.
+　
+#keyoff 0 0 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+And right then and there, he froze
+solid in sheer terror
+　
+#pic RN0365.BS
+#keyon 0 1 60 128 128
+$
+--The Man was smiling
+Worse still, the Man's face was as
+pure white as paper or wax.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN0370.BS
+#seqrev studioC 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#g_fi
+$
+Only then did it finally dawn on him
+that something was terribly wrong
+He forced himself to take deep
+breaths, desperately trying to calm 
+his frantically pounding heart.
+At the same time, he floored the
+accelerator and sped away to escape
+　
+#sevabon \RN\SND\RNS010.VAB;1
+#keyon 0 0 60 128 128
+#pic RN0380.BS
+$
+In the mirror, the Man's figure 
+shrank further and further into the 
+distance behind him
+Soon, as Tanoue rounded the next
+bend, the Man vanished completely 
+into the darkness
+"Whew..."
+　
+#keyoff 0 0 60
+#sevabclose
+#ov_lap RN0390.BS 30
+#ov_lap BLACK.BS
+$
+(...What the hell was that...?)
+Pressing his left hand against his
+chest to quiet a heartbeat that only
+seemed to pound harder...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RN0240.BS
+#g_fi
+*0020
+*ランナ　分岐２
+#pic RN0240.BS
+#bunki #1-2 #5 #6
+$
+1. Tried to picture the Man's face
+   again. 
+2. Turned on the car radio as a 
+   distraction. 
+3. Took a slow, deep breath.
+　
+#1-2
+#g_fo
+#pic RN0410.BS
+#sevabon \RN\SND\RNS020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+He tried picturing the Man's face 
+from a moment ago
+A face as flat and pure white as a
+Noh mask.
+Its slit-like eyes had been staring 
+intently straight at him... and he
+had definitely been smiling
+　
+#g_fo
+#pic RN0420.BS
+#g_fi
+$
+Without thinking much of it, Tanoue 
+glanced up at the rearview mirror
+And just like that, he froze solid
+with his mouth hanging open
+　
+#g_fo
+#pic RN0380.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+The Man who had just vanished into
+the darkness was somehow running
+about fifty meters behind the car
+Swinging both arms in steady rhythm,
+he was closing in on the car at a 
+terrifying speed.
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RN0440.BS
+#seqrev studioC 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#sevabon \RN\SND\RNS015.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+"...H... Hey...
+In the blink of an eye, the Man 
+caught up on foot and stayed glued
+right behind the car, less than a 
+meter away.
+　
+#g_fo
+#pic RN0450.BS
+#g_fi
+$
+Peering into the rearview mirror, 
+Tanoue saw the very face he had just
+pictured bobbing right there.
+Matching the exact pace of a car
+going fifty kilometers an hour, he
+wasn't even breathing hard.
+　
+$
+(...Oh no... this is bad... He must 
+be pissed about the horn...
+Damn it, putting on that phony
+smile...)
+　
+#g_fo
+#pic RN0420.BS
+#g_fi
+$
+Raising his left hand toward the
+rearview mirror, Tanoue bobbed his
+head repeatedly in an apologetic
+gesture
+　
+$
+Yet the Man in a Suit only kept 
+smiling pleasantly as he chased the 
+car at breakneck speed.
+(...All right, at this point...
+　
+#g_fo
+#pic RN0490.BS
+#g_fi
+$
+Nodding with resolve, Tanoue pulled 
+his wallet from his pocket and drew 
+out both of the last two thousand-
+yen bills he had left
+Rolling down the window once more,
+he reached his right hand outside,
+gripping the thousand-yen bills
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN0500.BS
+#sevabon \RN\SND\RNS020.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Then he snapped his fingers open and
+let go.
+The two thousand-yen bills fluttered
+backward like kites snapped free of 
+their strings
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic RN0510.BS
+#sevabon \RN\SND\RNS015.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+Yet the Man paid no heed to the 
+money, tearing straight after the 
+car
+His eyes still held that same 
+lifeless, mechanical smile.
+　
+#g_fo
+#pic RN0520.BS
+#g_fi
+$
+Eyes welling with tears, Tanoue 
+looked back at the Man.
+"Damn it all! If it's not money you 
+want, what the hell am I supposed to
+do?!"
+　
+#g_fo
+#pic RN0450.BS
+#g_fi
+$
+Still, inside the mirror, the Man 
+kept chasing his car with that eerie
+smile fixed on his pale white face.
+　
+#g_fo
+#pic RN0320.BS
+#g_fi
+$
+"Are you trying to kill me?..
+...
+　
+$
+The moment he said it aloud, Tanoue 
+shuddered in sheer terror
+　
+#g_fo
+#pic RN0550.BS
+#g_fi
+$
+In the mirror, the Man shook his
+head rapidly from side to side.
+(...H-He heard me?!...)
+　
+#g_fo
+#pic RN0560.BS
+#g_fi
+$
+When Tanoue peered into the mirror
+to be sure, the Man--still smiling--
+briskly raised the attache case in
+his right hand up beside his face
+　
+#ov_lap RN0580.BS
+$
+The latches snapped undone, and the 
+lid swung open with a bang.
+Out from inside unfolded a white
+cloth emblazoned with huge letters
+reading "I'M IT," popping open into 
+the pitch-black darkness like a pop-
+up book
+　
+$
+Still wearing that cheerful smile,
+the Man sprinted on, staring
+straight ahead.
+Tanoue was stunned speechless
+　
+#g_fo
+#pic RN0590.BS
+#g_fi
+$
+"Damn it, you monster."
+Frantically scanning around the 
+driver's seat, he snatched up a 
+paper cup of strawberry shake that
+had been sitting forgotten in the 
+cup holder for three days
+　
+#g_fo
+#pic RN0320.BS
+#g_fi
+$
+With a sweaty hand, he pressed the
+switch and rolled down the window
+At once, cold night air rushed in 
+with ferocious force.
+　
+#g_fo
+#pic RN0610.BS
+#g_fi
+$
+Noticing the window open, the Man in
+a Suit pumped his arms and legs 
+furiously, surging closer toward the
+driver's side
+　
+$
+"Eat this!"
+Shouting at the top of his lungs, 
+Tanoue hurled the paper cup straight
+at the Man's face
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN0630.BS
+#g_fi
+#sevabon \RN\SND\RNS020.VAB;1
+#keyon 0 3 60 128 128
+$
+(SPLAT!
+The paper cup struck the Man dead in
+the face, splattering pale pink 
+strawberry shake all over it.
+At that instant, the Man stopped
+dead in his tracks.
+　
+#keyoff 0 3 60
+#sevabclose
+*0111
+#g_fo
+#pic RN0520.BS
+#sevabon \RN\SND\RNS025.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+(Now's my chance!...)
+%1Tanoue slammed his foot down hard on
+the gas pedal
+(...While I still can...)
+　
+#keyoff 0 0 60
+#keyon 0 1 60 128 128
+#g_fo
+#pic RN0650_1.BS
+#g_fi_change 110 110 110
+$
+As the car picked up speed, the 
+Man's figure shrank farther and 
+farther behind.
+Before long, he was swallowed by the
+darkness behind and vanished
+completely from sight
+　
+#ov_lap RN0650_2.BS 30
+#ov_lap RN0650_3.BS 30
+#seq_fo 2
+#g_fo
+#pic RN0320.BS
+#g_fi
+$
+"Phew..."
+Rolling up the open window, Tanoue
+finally managed to catch his breath
+(...Still, I really am just..
+...hm?)
+　
+#keyoff 0 1 60
+#g_fo
+#pic RN0670.BS
+#g_fi
+#seq_fi 2
+$
+Staring into the rearview mirror, he
+felt the color drain visibly from 
+his face.
+"Oh come on, give me a break
+already!"
+　
+#g_flash 1 210 210 210
+#g_fo
+#pic RN0680.BS
+#g_fi
+$
+Out of the darkness reflected in the
+mirror, what looked like a shadowy
+figure began to materialize
+Emerging into the glow of the 
+taillights was, of course, that same
+Man in a Suit
+　
+#g_fo
+#pic RN0580.BS
+#g_fi
+$
+Still holding up the attache case 
+reading "I'M IT" in his right hand, 
+he was hurtling toward the car at a 
+blistering pace
+Before Tanoue knew it, the Man was
+back in his usual spot, less than a 
+meter behind the car.
+　
+#g_fo
+#pic RN0700.BS
+#g_fi
+$
+Face covered in shake, he tore down 
+the night road at fifty kilometers
+an hour
+His expression remained as eerily 
+cheerful as ever.
+　
+$
+"H-H-Help me!
+Throwing all pride and shame to the 
+wind, Tanoue finally cried out in 
+terror.
+　
+#seq_fo 2
+#seqclose
+#ov_lap WHITE.BS
+$
+Just then..
+　
+#keyon 0 2 60 128 128
+$
+Suddenly, his vision turned blinding
+white, and the deafening blare of a 
+horn tore through the air
+　
+#keyoff 0 2 60
+#g_fo
+#pic RN0740.BS
+#sevabclose
+#sevabon \RN\SND\RNS027.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Out of the dazzling white glare 
+loomed the silhouette of a massive
+truck barreling straight toward him 
+at terrifying speed
+　
+$
+As if utterly convinced the other 
+driver would yield, the truck showed
+no sign of hitting the brakes
+　
+#keyoff 0 0 60
+#sevabclose
+*0030
+#g_fo
+#pic RN0420.BS
+#g_fi
+*ランナ　分岐３
+#pic RN0420.BS
+#bunki #8 #1-3 #9
+$
+In a panic, Tanoue... 
+1. Swung the wheel to the right.
+2. Swung the wheel to the left. 
+3. Kept driving straight ahead. 
+　
+#1-3
+#sevabon \RN\SND\RNS030.VAB;1
+#keyon 0 0 60 128 128
+$start
+In a panic, Tanoue swung the wheel
+to the left
+And in the same motion, he stomped
+on the brakes with all his strength
+　
+#keyoff 0 0 60
+#g_fo
+#pic RN0780.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+To his right, the truck hurtling
+toward him at monstrous speed
+To his left, a pitch-black ravine 
+dropping into bottomless depths
+A desperate, hopeless crisis-- 
+　
+#keyoff 0 1 60
+#g_fo
+#pic RN0790.BS
+#g_fi
+#gakusta
+#keyon 0 2 60 128 128
+$
+Yet just a hair's breadth from
+plunging headlong off the cliff, the
+car slammed into the guardrail and
+came to a stop.
+　
+#keyoff 0 2 60
+#gakuend
+#sevabclose
+$
+Right beside him, the truck tore
+past with a deafening roar.
+　
+$
+"Whew... What kind of driving was 
+that, honestly...
+Tanoue let out a deep breath of 
+relief.
+The very next instant, he stiffened 
+with a jolt and looked back
+　
+#g_fo
+#pic RN0810.BS
+#sevabon \RN\SND\KT02020.VAB;1
+#keyon 0 2 60 128 128
+#g_fi
+$
+Yet the face of that Man in a Suit
+was nowhere to be seen.
+(...Huh? He... vanished?...
+　
+$
+...The Man had vanished like smoke.
+　
+#keyoff 0 2 60
+#sevabclose
+#ov_lap BLACK.BS
+#sevabon \RN\SND\RNS030.VAB;1
+#ov_lap RN0240.BS
+#keyon 0 3 60 70 70
+$
+Creeping slowly up toward the top of
+the mountain pass road, Tanoue
+turned over in his mind everything
+that had just happened.
+After driving for a while with
+fearful glances over his shoulder,
+he was finally starting to feel like
+himself again
+　
+$
+Looking back on it now, none of it
+seemed believable
+"Was it... all just a dream...?
+Tanoue muttered quietly aloud
+　
+#g_fo
+#pic RN0260.BS
+#g_fi
+$
+(...Right, it was a dream... I
+must've zoned out and dozed off 
+while driving, and then that truck
+woke me up... Happens all the time, 
+doesn't it...
+　
+$
+As if trying to convince himself, he
+kept grasping for one explanation 
+after another
+If he didn't, he felt like he might 
+lose his mind
+"It was... just a dream, yeah...
+That's all it was..."
+　
+$
+Tanoue murmured again, trying to let
+the words sink in
+　
+#g_fo
+#pic RN0420.BS
+#g_fi
+$
+Before he knew it, the car had
+climbed the mountain pass road and
+was nearing the summit.
+　
+#keyoff 0 3 60
+#sevabclose
+#g_fo
+#pic RN0890.BS
+#seqrev space 6
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#g_fi
+$
+At the top of the pass stood a
+stately roadside shrine, and beside 
+it sat a row of vending machines
+selling juice and other drinks.
+There were benches off to the side
+as well, making it look like a small
+rest area
+　
+$
+(...Maybe I should take a quick 
+breather...
+Tanoue slowly pulled the car over to
+the left.
+　
+#g_fo
+#pic RN0910.BS
+#g_fi
+$
+After scanning his surroundings just
+to be safe, he stepped out of the 
+car with deliberate bravado
+Walking up to the vending machines, 
+he picked out a coffee and fished 
+around in his pocket for loose
+change.
+(...Thank goodness I didn't throw my
+coins too..
+　
+$
+...Wait?)
+　
+#g_fo
+#pic RN0920.BS
+#g_fi
+$
+At that moment, reality snapped back
+into focus.
+He frantically yanked out his wallet
+and checked inside.
+　
+$
+Not a single bill was left.
+"It... wasn't... a dream...
+　
+#seq_fo 2
+#g_fo
+#pic RN0910.BS
+#sevabon \RN\SND\RNS040.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Just then, something rustled sharply
+behind the vending machines
+Tanoue's knees nearly buckled from
+the shock
+　
+#keyoff 0 0 60
+#seq_fi 2
+$
+(...N-n-no way, no way, no way...
+Inching backward toward his car, he 
+stared at the vending machines with 
+wide, bloodshot eyes.
+　
+#g_fo
+#pic RN0960.BS
+#g_fi
+$
+Yet what swayed out from the shadow 
+of the vending machines was not that
+Man in a Suit
+　
+#ov_lap RN0965.BS
+$
+Instead, a tiny Old Woman dressed in
+a yukata was walking toward him, a
+broad smile stretched across her
+face.
+　
+$
+(...W-what the hell is with this old
+hag..
+...
+　
+#g_fo
+#pic RN0995.BS
+#g_fi
+$
+Paying no mind to Tanoue's terrified
+expression, the Old Woman pressed 
+steadily closer to him.
+Matching her pace, Tanoue kept
+edging backward step by step.
+　
+#seq_fo 2
+$
+"Have a drink. Forget that juice--
+drink from my tits instead.
+　
+#ov_lap RN0980.BS
+$
+Suddenly, the Old Woman threw open
+the front of her kimono and looked
+at Tanoue's face with a wide, 
+leering grin.
+　
+#g_fo
+#pic RN1000.BS
+#g_fi
+$
+"Huh?..."
+Tanoue felt as though he had just 
+witnessed something beyond belief
+　
+$
+"W-what on earth are you saying...?
+　
+#g_fo
+#pic RN1010.BS
+#g_fi
+$
+The Old Woman, however, just kept 
+closing in on him relentlessly.
+"Drink up, don't be shy. Come on
+now."
+So saying, she cupped her breasts in
+both hands and thrust them out
+toward him.
+　
+#g_fo
+#pic RN1020.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+"G-goodbye!
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The next instant, he dove into the
+driver's seat as fast as humanly
+possible and slammed the door shut
+with all his might.
+%1
+　
+#keyoff 0 1 60
+#g_fo
+#pic RN1030.BS
+#g_fi
+$
+"Damn it all!
+Shouting through stinging tears, he 
+stomped the gas pedal to the floor
+and tore off once again
+　
+#keyon 0 2 60 128 128
+#g_fo
+#pic RN1050.BS
+#wait 60
+#g_fi
+#keyoff 0 2 60
+#keyon 0 3 60 70 70
+$
+(...Why... why does this keep 
+happening to me?...
+Truth be told, he was on the verge
+of bursting into tears.
+(...Why the hell do I have to run 
+into two monsters in a single 
+night?...
+　
+$
+Just then, sensing eyes somewhere 
+near his right shoulder, he turned
+to look
+"Ah..."
+　
+#keyoff 0 3 60
+#sevabclose
+#seqclose
+#g_fo
+#pic RN1060.BS
+#seqrev studioC 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#g_fi
+$
+The Old Woman from moments ago was
+flying right beside his window at 
+blistering speed.
+Holding up her bared chest with both
+hands, the hem of her yukata
+whipping in the wind, she was 
+hurtling along just outside the 
+glass
+　
+#g_fo
+#pic RN1070.BS
+#g_fi
+$
+"D-r-i-n-k... u-p
+Her lips were moving in those exact 
+shapes.
+　
+#g_fo
+*0320
+#pic RN0320.BS
+#sevabon \RN\SND\RNS050.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+"Get the hell away from me! You old 
+hag!!
+Sobbing, Tanoue pounded on the
+window.
+%1
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RN1080.BS
+#sevabon \RN\SND\RNS020.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Whether startled by the force of it 
+or not, the Old Woman flipped 
+backward into the air, curled her 
+back, and landed on the road.
+　
+$
+And just like that, she went
+tumbling over and over down the 
+road, receding into the distance
+behind him.
+　
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#g_fo
+#pic RN1100.BS
+#sevabon \RN\SND\RNS050.VAB;1
+#g_fi
+#keyon 0 1 60 70 70
+$
+Still, after everything that had
+just happened, he couldn't afford to
+let his guard down.
+Eyes stretched wide, Tanoue kept his
+gaze locked on the rearview mirror.
+And then...
+　
+#g_fo
+#pic RN1110.BS
+#g_fi
+#keyon 0 2 60 70 70
+$
+Out of the darkness reflected in the
+rearview mirror, a tiny shape 
+gradually began to emerge
+　
+#keyoff 0 2 60
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN1120.BS
+#seq_fi 2
+#g_fi
+$
+That shape grew larger and larger in
+his view, until it became 
+unmistakably clear: it was the
+silhouette of the Old Woman, yukata 
+hem flapping wildly as she charged
+furiously after the car
+　
+$
+"Not this routine again!!
+　
+#g_fo
+#pic RN1060.BS
+#g_fi
+$
+In the blink of an eye, the Old 
+Woman caught up to the car and once 
+again began sprinting right 
+alongside the driver's window
+　
+#g_fo
+#pic RN1150.BS
+#g_fi
+$
+Her tattered rag of a yukata
+streaming in the wind, she pumped 
+her short legs at full tilt,
+skittering furiously along beside 
+him
+Her speed was terrifying.
+　
+#g_fo
+#pic RN0520.BS
+#g_fi
+*0040
+*ランナ　分岐４
+#pic RN0520.BS
+#bunki #11 #12 #1-4
+$
+In a blind panic, Tanoue... 
+1. Jerked the wheel to the left.
+2. Kept driving straight ahead. 
+3. Jerked the wheel to the right. 
+　
+#1-4
+#g_fo
+#seqrev studioC 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#pic RN1170.BS
+#g_fi
+$start
+In a blind panic, Tanoue jerked the 
+wheel to the right.
+　
+#seq_fo 2
+#seqclose
+#sevabon \RN\SND\RNS060.VAB;1
+#keyon 0 0 60 128 128
+$
+With a high-pitched screech of
+tires, the car skidded sharply to 
+the right
+And just like that, he sent the Old 
+Woman flying... or so he thought.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#seqrev studioC 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#pic RN1190.BS
+#g_fi
+$
+Yet when he straightened the wheel
+back out, the Old Woman was 
+sprinting right alongside his window
+as if nothing had happened.
+　
+#seq_fo 2
+#seqclose
+#sevabclose
+#g_fo
+#pic RN1200.BS
+#sevabon \RN\SND\RNS060.VAB;1
+#g_fi
+#keyon 0 1 60 70 70
+$
+Worse yet, she was smiling.
+She peered inside the car with a
+creepy grin
+　
+#g_fo
+#pic RN1170.BS
+#g_fi
+$
+"Damn it!
+Tanoue jerked the wheel to the right
+again
+　
+#g_fo
+#pic RN1210.BS
+#g_fi_change 80 80 80
+$
+KYOEEEEEEEEEEEEE!
+In that instant, a bloodcurdling
+shriek echoed through the empty air
+Tanoue instinctively squeezed his 
+eyes shut
+　
+#keyoff 0 1 60
+#g_fo
+#pic RN1220.BS
+#g_fi
+#keyon 0 2 60 128 128
+#gakugaku 8
+$
+Then came a sharp thump right above 
+his head.
+Something seemed to have landed on
+the roof.
+　
+#keyoff 0 2 60
+#pic RN1250.BS
+#keyon 0 3 60 128 128
+$
+The very next moment...
+Tanoue thought his heart had
+stopped
+Suddenly, the Old Woman's face burst
+into view right in front of the 
+windshield.
+　
+#keyoff 0 3 60
+#keyon 0 1 60 70 70
+$
+Sprawled flat on her stomach atop 
+the roof, the Old Woman had thrust
+her head down upside down
+　
+#g_fo
+#pic RN1230.BS
+#g_fi
+$
+Literally inches from his face, the 
+Old Woman's deeply wrinkled visage
+was grinning straight at Tanoue
+Her dry, tangled hair hung down on
+end, making her head look several 
+times its normal size
+　
+#keyoff 0 1 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+On reflex, Tanoue slammed on the
+brakes.
+　
+#keyoff 0 0 60
+#keyon 0 4 60 128 128
+#gekugeku 30
+$
+A heavy jolt threw his body forward 
+with a dull thud as the seatbelt bit
+hard across his lower belly
+　
+#keyoff 0 4 60
+#g_fo
+#pic RN1270.BS
+#g_fi
+#sevabclose
+#sevabon \RN\SND\RNS065.VAB;1
+#keyon 0 0 60 128 128
+$
+And the Old Woman in the yukata on
+the roof, still keeping that smile
+fixed on him, went rocketing far
+down the road ahead according to the
+laws of inertia
+　
+#keyoff 0 0 60
+#ov_lap RN1280.BS 30
+#ov_lap RN1280_1.BS 30
+#ov_lap BLACK.BS 30
+#keyon 0 1 60 128 128
+$
+He hastily threw the gear into
+reverse and stomped the gas pedal 
+down as hard as he could.
+The car began speeding powerfully in
+reverse
+　
+#g_fo
+#pic RN1290.BS
+#g_fi
+$
+Resting his left hand on the back of
+the passenger seat and looking
+behind him, Tanoue began backing the
+car up as fast as he dared.
+He needed to turn around.
+　
+#g_fo
+#pic RN1300.BS
+#g_fi
+$
+Backing down a dark mountain road 
+with nothing but taillights was the 
+height of recklessness.
+Still, to turn around up in the 
+mountains, he had to reach a wider
+curve in the road
+　
+#keyoff 0 1 60
+$
+While still reversing, Tanoue stole 
+a glance toward the front
+In that instant, cold sweat erupted 
+from every pore in his body
+　
+#sevabclose
+#g_fo
+#pic RN1320.BS
+#seqrev studioC 4
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#g_fi
+$
+The Old Woman was now slowly getting
+back up
+(H-Hey, stay down, you...
+　
+#g_fo
+#pic RN1330.BS
+#g_fi
+$
+The Old Woman stood up with slow, 
+deliberate movements, squinting up
+at the sky as if trying to recall 
+something
+Then, unhurriedly, she stretched
+both arms up toward the starry sky.
+　
+$
+And all at once, she slipped her
+arms out through the collar of her
+robe, baring her entire upper body.
+　
+#g_fo
+#pic RN1350.BS
+#g_fi
+$
+Caught in the headlights, some kind 
+of black lettering stood out on the 
+Old Woman's small yet eerily
+muscular back
+　
+$
+Even as he told himself he did not
+want to see it, Tanoue could not
+stop himself from reading the words
+　
+#seq_fo 2
+#seqclose
+#sevabon \RN\SND\RNS065.VAB;1
+#ov_lap RN1370.BS
+#keyon 0 2 60 128 128
+$
+... "I'm a demon.
+　
+#keyoff 0 2 60
+#sevabclose
+#seqrev studioB 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+$
+(...What the hell is that supposed
+to mean?!
+In any case, with that back tattooed
+in brush script--"I'm a demon"--
+turned toward him, the Old Woman
+planted herself square in the middle
+of the road
+　
+#g_fo
+#pic RN1290.BS
+#sevabon \RN\SND\RNS065.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+(...Damn it, faster...)
+Tanoue focused every ounce of his 
+concentration on driving in reverse 
+once more
+　
+$
+As he kept backing up, he risked
+another split-second glance ahead
+　
+#g_fo
+#pic RN1405.BS
+#g_fi
+$
+The Old Woman's back was closer than
+before.
+　
+#g_fo
+#pic RN1410.BS
+#g_fi
+$
+(...?
+Unbelievably, the Old Woman was 
+sprinting backward at full tilt,
+keeping the back reading "I'm a 
+demon" facing straight at him
+　
+$
+(No way... Are you kidding me...)
+Speechless with shock, Tanoue still 
+forced himself to look back and push
+the car faster in reverse
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#sevabon \RN\SND\RNS070.VAB;1
+#g_fi
+$
+Yet the moment he turned his head,
+every single movement... even his 
+very breath..
+froze dead.
+　
+#pic RN1440.BS
+#keyon 0 0 60 128 128
+$
+In his field of vision through the
+darkness, dimly lit by the
+taillights... stood a familiar
+shadowy figure.
+　
+#seqrev studioB 4
+#vabon \RN\RN004
+#ov_lap RN1445.BS
+#seqon \RN\RN004.SEQ;1
+$
+Right behind the car, before he even
+knew it, the Man in a Suit was
+standing there, smiling pleasantly.
+　
+#keyoff 0 0 60
+#g_fo
+#pic RN1450.BS
+#g_fi
+$
+In front, a tiny, topless Old Woman 
+charging toward him backward; 
+behind, the eerily smiling Man in a 
+Suit.
+Tanoue no longer had any way out.
+　
+#keyon 0 2 60 128 128
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+(...God help me...)
+Giving up everything, Tanoue hit the
+brakes, clutched his head in his
+hands, and shut his eyes.
+　
+#seq_fo 2
+#seqclose
+#keyoff 0 2 60
+#pic RN2160.BS
+#sevabclose
+#sevabon \RN\SND\RNS075.VAB;1
+#keyon 0 0 60 128 128
+$
+With a loud boom, the Old Woman 
+leaped back-first onto the hood
+　
+#g_fo
+#pic RN1445.BS
+#g_fi
+$
+The Man in a Suit approached the
+driver's side with stiff, jerky 
+movements
+And then...
+　
+#keyoff 0 0 60
+#g_fo
+#pic WHITE.BS
+#wait 120
+#g_fi
+#keyon 0 1 60 90 90
+$
+...Chirp, chirp-chirp-chirp..
+　
+#keyoff 0 1 60
+#g_col_change 23 26 145
+#keyon 0 1 60 50 50
+$
+The faint chirping of birds,
+trembling through the calm mountain 
+air
+Before he realized it, the sky had
+shifted from black to deep indigo,
+and was now gradually brightening 
+into blue
+　
+#keyoff 0 1 60
+#g_fo
+#pic RN1510.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+A thin morning mist hung over the 
+surroundings as the birds' cries
+grew louder, echoing noisily all
+around.
+Scree-ee-ee..
+A bulbul cried out loudly
+　
+#keyoff 0 1 60
+$
+...Morning had come to the
+mountains
+Yusuke Tanoue, the traveling
+salesman drifting from town to town 
+like a migratory bird, cautiously 
+sat up in the uncanny stillness
+　
+#g_fo
+#pic RN1520.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Slowly opening his eyes, he looked
+around fearfully.
+Yet outside the windows, there was
+not a trace of the monsters
+　
+#keyoff 0 1 60
+#sevabclose
+#sevabon \RN\SND\KT02020.VAB;1
+#keyon 0 2 60 128 128
+$
+(Huh?...)
+For a moment, Tanoue had no idea
+what was going on
+He scrambled to gather his thoughts
+(...They're gone... Wait, could it
+be because morning came...?
+　
+#keyoff 0 2 60
+#sevabclose
+#sevabon \RN\SND\RNS040.VAB;1
+#keyon 0 1 60 128 128
+#g_fo
+#keyoff 0 1 60
+#seqvabclose
+#pic RN1540.BS
+#seqrev studioB 4
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#g_fi
+$
+Grabbing a plastic umbrella tossed
+on the back seat, Tanoue kept low 
+and crept cautiously out of the car
+　
+$
+Holding the tip of the umbrella out 
+like a weapon, he circled the car,
+scanning around for any sign of the 
+pair.
+...They really were gone.
+　
+#g_fo
+#pic RN1560.BS
+#g_fi
+*0050
+*ランナ　分岐５
+#pic RN1560.BS
+#bunki #14 #1-5 #15
+$
+Tanoue... 
+1. Stood dazed on the road. 
+2. Collapsed weakly onto the road.
+3. Got back in his car to leave at
+   once.
+　
+#1-5
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RN1570.BS
+#seqrev studioB 4
+#vabon \RN\RN001
+#seqon \RN\RN001.SEQ;1
+#g_fi
+$start
+Just like that, Tanoue's legs gave
+out and he collapsed weakly onto the
+road.
+(...I'm saved... I'm actually 
+saved...)
+　
+#seq_fo 2
+#seqclose
+*1580
+#g_fo
+#pic BLACK.BS
+#wait 100
+#g_fi
+#sevabon \RN\SND\RNS080.VAB;1
+#keyon 0 0 60 128 128
+$
+Tap, tap, tap..
+　
+#keyoff 0 0 60
+$
+Someone was tapping him on the
+shoulder.
+However, having driven all night and
+only just escaped that terrifying 
+chase, Tanoue showed no sign of 
+waking.
+　
+#g_fo
+#pic RN1600.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Slap, slap, slap...
+Someone had started slapping him
+across the cheek.
+"...Mm... Ugh...?
+Only then did Tanoue finally begin
+to stir, slowly opening his eyes.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN1610.BS
+#sevabon \RN\SND\RNS075.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+"Honestly, how long do you intend to
+keep sleeping...?
+In the blinding morning light,
+someone was speaking to him
+　
+#keyoff 0 1 60
+#sevabclose
+$
+Rubbing his eyes, still half-dazed, 
+Tanoue looked up toward the owner of
+the voice
+And then...
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Ah..."
+After letting out that single sound,
+he froze solid, his mouth still open
+in an "ah" shape.
+　
+#g_fo
+#pic RN1640.BS
+#seqrev studioB 4
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#sevabon \RN\SND\RNS080.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Standing there was a familiar 
+shadowy figure.
+A white-faced man dressed in a
+tightly fitted suit, holding a
+briefcase in his right hand
+　
+#keyoff 0 2 60
+$
+"A-ah, ah-wa, ah-wa-wa...
+Tanoue's legs gave out beneath him
+as he began scrambling backward
+"Ah-wa? What on earth is that 
+supposed to mean?
+　
+#g_fo
+#pic RN1660.BS
+#g_fi
+$
+The Man was saying something.
+Yet, paralyzed with terror, Tanoue
+could not take in a single word
+"H-he, h-h-help me...
+　
+#ov_lap RN1670.BS
+#keyon 0 2 60 128 128
+$
+From behind the Man in a Suit, a
+tiny Old Woman suddenly peeked out.
+It was that Old Woman
+　
+#keyoff 0 2 60
+#sevabclose
+$
+"Eek! Eeeeeek!"
+Flailing his arms and legs, Tanoue
+desperately tried to scramble away.
+"No way... N-no way..."
+　
+#g_fo
+#pic RN1690.BS
+#g_fi
+$
+"Now, that won't do. You can't just 
+run off on your own
+After all, it's our turn to run 
+now."
+The Man in a Suit looked down at him
+and spoke in a leisurely tone
+　
+#g_fo
+#pic RN1700.BS
+#g_fi
+$
+"Aye. You must abide by the rules,
+y'know.
+The Old Woman stroked her chin with 
+a smug look on her face
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \RN\RN002
+#seqon \RN\RN002.SEQ;1
+#pic RN1510.BS
+#g_fi
+$
+"...Huh?"
+Caught off guard by the unexpected
+turn, Tanoue stared back at them in 
+bewilderment.
+"...What in the world are you...?
+　
+#g_fo
+#pic RN1700.BS
+#g_fi
+$
+"Don't tell me you've never even
+heard of tag...
+The Old Woman in the yukata said
+with exasperation
+(...Tag? What the hell are these
+lunatics talking about...?)
+　
+#g_fo
+#pic RN1730.BS
+#g_fi
+$
+"Didn't I tell you I didn't want to 
+let an outsider join in?"
+The Man in a Suit said, turning to
+the Old Woman in the yukata
+　
+$
+"Not my problem. I don't care.
+Either way, I'm not 'it' anymore, am
+I?"
+"And I am certainly not 'it'
+either.
+　
+$
+"Hmm...
+The Old Woman crossed her arms.
+A brief silence fell between the two
+of them
+　
+#g_fo
+#pic RN1730.BS
+#g_fi
+$
+"...Shall we head back?
+"...Aye. Might as well.
+　
+#g_fo
+#pic RN1760.BS
+#g_fi
+$
+As he listened to their exchange, 
+Tanoue gradually began to grasp the 
+situation he was in
+　
+$
+(...I get it... So that's what this 
+was..
+Tag... A game of tag? They were 
+chasing me around all night for 
+something like that...? Don't screw 
+with me...)
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RN1780.BS
+#sevabon \RN\SND\RNS150.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Suddenly, Tanoue bolted upright with
+violent force
+He scanned his surroundings with
+bloodshot eyes.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RN1790.BS
+#sevabon \RN\SND\RNS075.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Far ahead down the road, where the
+morning mist had lifted, he could 
+see the Man in a Suit and the tiny
+Old Woman walking side by side.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN1810.BS
+#sevabon \RN\SND\RNS150.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+(...A game of tag? They tagged me,
+so now I'm "it"? Oh, this is gonna
+be fun...
+Tanoue glared darkly after the two
+retreating figures.
+(Real fun... yeah, real damn fun...
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Something snapped audibly somewhere 
+near Tanoue's temple.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic RN1510.BS
+#seqrev studioB 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#g_fi
+$
+"Damn you
+Get back here, you bastards!"
+Suddenly, Tanoue let out a
+thunderous roar
+At last, his fury had passed the
+breaking point.
+　
+#g_fo
+#pic RN1830.BS
+#g_fi
+$
+"Hold it right there!
+Screaming at the top of his lungs,
+he broke into a full sprint straight
+after the two of them
+　
+#g_fo
+#pic RN1840.BS
+#g_fi
+$
+"Hoho. Here comes 'it' now.
+The Old Woman said gleefully.
+"So it would seem."
+The Man in a Suit replied in his
+usual carefree manner
+"Well then, shall we make our 
+escape?
+　
+#g_fo
+#pic RN1845.BS
+#g_fi
+#wait 60
+#g_fo
+#pic RN1850.BS
+#g_fi
+$
+"Wait, damn you! I said wait!!"
+　
+#g_fo
+#pic RN1510.BS
+#g_fi
+$
+Tanoue's furious shouts echoed
+endlessly down the solitary mountain
+road as the morning light grew ever 
+brighter.
+　
+#g_fo
+#pic RNNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#pic RNEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+#2
+#g_fo
+#seqrev studioB 4
+#vabon \RN\RN002
+#seqon \RN\RN002.SEQ;1
+#pic RN0145.BS
+#g_fi
+$start
+"Ma'am, where's the restroom?
+A sudden bout of diarrhea hit him
+"Over there, over there."
+Still watching TV, the Diner Lady 
+pointed toward the back with a look 
+of annoyance.
+　
+#g_fo
+#pic RN1870.BS
+#g_fi
+$
+Tanoue hurried inside and relieved
+himself
+"Whew... what a relief.
+Just as Tanoue finally felt settled 
+and stood up...
+　
+#seq_fo 2
+#seqclose
+#seqrev studioC 4
+#vabon \RN\RN005
+#seqon \RN\RN005.SEQ;1
+$
+"Gah! There's... no toilet paper!!"
+Where the toilet paper roll was 
+supposed to be, only an empty brown 
+cardboard tube hung bleakly
+　
+$
+"How unlucky can I get...
+Cursing his miserable lot in life,
+Tanoue slumped down onto the floor
+right then and there...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END07.STR;1 135
+#end
+#3
+#g_fo
+#seqrev studioB 4
+#vabon \RN\RN002
+#seqon \RN\RN002.SEQ;1
+#pic RN0145.BS
+#g_fi
+$start
+"You're pretty, Ma'am."
+It was just a casual remark, tossed 
+out as he paid the bill
+When Tanoue happened to glance up,
+the Diner Lady's eyes were gleaming 
+with an unnatural brilliance.
+　
+#g_fo
+#pic RN1910.BS
+#g_fi
+$
+"Oh my, you make me so happpy..."
+Letting out a hair-raising, 
+sickeningly sweet voice, the Diner
+Lady clamped down hard on Tanoue's
+hand.
+　
+$
+"W-wait a second, Ma'am..."
+Tanoue tried to shake her off, but
+the Diner Lady's grip was 
+terrifyingly strong, dragging him 
+deeper and deeper into the back
+"S-s-s... s-someone, heeeelp
+meee--!!"
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RN1930.BS
+#seqrev studioC 4
+#vabon \RN\RN005
+#seqon \RN\RN005.SEQ;1
+#g_fi
+$
+Several months later.
+"Hey, one fried oyster set coming 
+right up!
+Back in the diner's kitchen, there
+was Tanoue, calling out 
+energetically and working briskly..
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END26.STR;1 56
+#end
+#5
+#keyoff 0 0 60
+#g_fo
+#pic RN1940.BS
+#g_fi
+#sevabon \RN\SND\RNS090.VAB;1
+#keyon 0 0 60 128 128
+$start
+He turned on the car radio for a
+distraction
+There was a bit of static, but the
+reception wasn't bad.
+As he fiddled absently with the 
+tuner, a sweet, charming voice came 
+through
+　
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioC 4
+#vabon \RN\RN005
+#seqon \RN\RN005.SEQ;1
+$
+"It's Manami-chan!"
+The show was "Manami Uno's All-Night
+Gulp.
+It was Tanoue's favorite show
+After everything that had happened, 
+he had completely forgotten what
+time it was
+　
+#g_fo
+#pic RN1960.BS
+#g_fi
+$
+Manami-chan's cute voice echoed 
+inside the car.
+<"Now, our first letter today is
+from Yusuke Tanoue of XX City!">
+"Whaaaat--!!"
+Tanoue was so shocked he nearly 
+jumped out of his seat.
+　
+#g_fo
+#pic RN1970.BS
+#g_fi
+$
+A postcard he had sent in on a whim 
+with time to kill was about to be 
+read on the air
+"All right! Looks like my luck's
+turning around!
+Without thinking, Tanoue threw up a 
+fist pump
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RN0790.BS
+#sevabon \RN\SND\KMS040.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Right ahead of him was a sharp
+curve
+Tanoue's hands were off the steering
+wheel
+"Ah..."
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RN1990.BS
+#sevabon \RN\SND\RNS090.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+The next instant, with a tremendous 
+crash, Tanoue's car shot off the
+road, tore through the brush, and 
+launched into midair.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Damn it... How can I be so 
+unlucky..."
+Inside the plummeting car, Tanoue 
+muttered to himself..
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END01.STR;1 150
+#end
+#6
+#g_fo
+#pic RN0420.BS
+#sevabon \RN\SND\RNS020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+He took a slow, deep breath
+His windpipe stung, burning hot
+His lungs felt ready to burst out of
+his chest, desperate for fresh
+oxygen.
+　
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioC 4
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#sevabon \RN\SND\RNS100.VAB;1
+#keyon 0 1 60 128 128
+$
+"Oh no... My chronic asthma..."
+By the time the thought crossed his 
+mind, it was already too late
+A rapid succession of coughs wracked
+his body, and Tanoue struggled to 
+breathe
+"S...someone... *cough*... save..
+ *cough, cough*... me..."
+　
+#g_fo
+#pic RN2030.BS
+#g_fi
+#keyon 0 3 60 128 128
+#key1 0 2 60 128 128
+$
+His cries for help were drowned out 
+by coughing, and Tanoue slumped 
+forward onto the steering wheel
+%1On the deserted late-night road, the
+car horn echoed endlessly like a
+scream...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 1 60
+#keyoff 0 2 60
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END22.STR;1 78
+#end
+#8
+#g_fo
+#pic RN1170.BS
+#g_fi
+#sevabon \RN\SND\RNS110.VAB;1
+$start
+In a panic, Tanoue cranked the wheel
+to the right.
+　
+#g_fo
+#pic RN2050.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+The car plunged into the thickets 
+along the side of the road.
+The left side should have been a
+cliff
+This way had to be safer.
+Gripping the wheel, Tanoue ducked 
+down low.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RN2060.BS
+#sevabon \RN\SND\RNS100.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Because of that, Tanoue didn't see
+it.
+He didn't see the massive swamp 
+waiting right in front of his car
+%1By the time he realized it, it was
+already too late.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RN2070.BS
+#seqrev studioC 4
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#sevabon \RN\SND\RNS110.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+With Tanoue still inside, the car 
+sank steadily into the swamp.
+"Aaaaah...!!"
+He frantically tried to open the
+door and escape, but the swamp's mud
+pressed against it from the outside 
+with crushing force
+　
+$
+"How can I be so unlucky...
+Inside the sinking car, Tanoue
+muttered quietly under his breath
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END19.STR;1 77
+#end
+#9
+#g_fo
+#pic RN0740.BS
+#g_fi
+#seqrev studioB 4
+#vabon \RN\RN001
+#sevabon \RN\SND\RNS120.VAB;1
+#keyon 0 0 60 128 128
+$start
+In a panic, Tanoue kept driving 
+straight ahead.
+The headlights of an oncoming dump
+truck bore down on him.
+Tanoue could see straight through 
+the truck's windshield with crystal 
+clarity
+"Th-that's...
+　
+#seqon \RN\RN001.SEQ;1
+$
+In the dump truck's driver's seat 
+was the stunned face of his father, 
+who had abandoned him and walked out
+when he was just a child.
+　
+#g_flash 4 220 220 220
+$
+"Dad... you became a dump truck 
+driver...?"
+That final thought flashed through
+Tanoue's mind
+Yet Tanoue never got the chance to
+shed tears of reunion
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END03.STR;1 45
+#end
+#11
+#g_fo
+#seqrev studioC 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#pic RN2120.BS
+#g_fi
+$start
+Frantically, Tanoue wrenched the
+wheel to the left
+He'd turned left earlier and made it
+--he'd be fine this time too!
+Thinking that was a mistake
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RN1990.BS
+#g_fi
+$
+This time, the car shot right off 
+the cliff, soaring through the air
+in what would have looked almost
+graceful to an onlooker
+"Waaaah, I knew it--!!"
+Tanoue regretted it from the bottom 
+of his heart, but it was already too
+late.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END28.STR;1 65
+#end
+#12
+#g_fo
+#seqrev studioC 4
+#vabon \RN\RN003
+#seqon \RN\RN003.SEQ;1
+#pic RN0420.BS
+#sevabon \RN\SND\RNS010.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$start
+Frantically, Tanoue kept driving
+straight ahead.
+If he just kept driving like this,
+she was bound to get tired
+eventually.
+Yes
+That had to be it
+　
+#keyoff 0 0 60
+#g_fo
+#pic RN1190.BS
+#keyon 0 0 65 128 128
+#g_fi
+$
+Tanoue desperately tried to convince
+himself, yet the Old Woman's running
+speed did not slacken in the
+slightest
+I... I can't shake her!
+　
+#keyoff 0 0 65
+#g_fo
+#pic RN2160.BS
+#keyon 0 0 70 128 128
+#g_fi
+$
+Even so, Tanoue just kept driving
+At this point, it's a matter of 
+pride
+I'll keep driving all the way to the
+end
+Steeling his resolve, Tanoue pressed
+down harder on the gas pedal.
+　
+#keyoff 0 0 70
+#g_fo
+#pic RN2170.BS
+#g_fi
+$
+Several hours later
+Through the town at dawn, a single
+car and a lone Old Woman were still 
+racing relentlessly on.
+Their eyes no longer registered 
+anything of the scenery around them
+　
+$
+As if they were the only two beings 
+left in the world, on and on without
+end, they kept running.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#sevabclose
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END21.STR;1 150
+#end
+#14
+#g_fo
+#seqrev studioB 4
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#pic RN1560.BS
+#g_fi
+$start
+Tanoue stood frozen on the road in a
+daze.
+"W-what on earth was all that just
+now...?
+As Tanoue muttered those words, a 
+shadowy figure silently appeared
+behind him.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+#sevabon \RN\SND\RNS130.VAB;1
+#key1 0 0 60 128 128
+$
+"You've seen something you should 
+not have seen, haven't you?
+　
+#g_fo
+#pic RN2200.BS
+#g_fi
+$
+%1The instant he turned around, a 
+sharp pain shot through Tanoue's
+heart
+　
+#keyoff 0 0 60
+#sevabclose
+#g_col_change 60 60 60
+$
+"Guh... ugh..."
+The man's voice echoed in Tanoue's
+ears as he groaned.
+"I'll tell you before you die. That 
+thing was a prototype human weapon
+developed by our great nation..."
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Yet the man's voice no longer 
+reached Tanoue's ears
+　
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END11.STR;1 96
+#end
+#15
+#g_fo
+#seqrev studioB 4
+#vabon \RN\RN004
+#seqon \RN\RN004.SEQ;1
+#pic RN2230.BS
+#g_fi
+$start
+Tanoue hurried back to his car, 
+intending to head home at once.
+　
+#sevabon \RN\SND\RNS140.VAB;1
+#g_fo
+#pic RN2240.BS
+#g_fi
+#key1 0 0 60 128 128
+#key2 0 1 60 128 128
+$
+"It was a dream. All of it was just 
+a dream
+Yes, that has to be it...
+%1Muttering to no one in particular,
+Tanoue slid the car key into the
+ignition.
+%2
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#g_fo
+#pic RN2250.BS
+#g_fi_change 80 80 80
+$
+"Heh... hehehe... A dream, a dream, 
+it's all just a dreaaam."
+Under the strain of one bizarre 
+event after another, Tanoue's mind
+had already snapped
+　
+#g_col_change 150 150 150
+#keyon 0 2 60 128 128
+$
+"This is a dreaaaam toooo!"
+Tanoue stomped down hard on the gas 
+pedal, sending the car rocketing
+forward
+　
+#keyoff 0 2 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+The car slammed straight into the 
+wall right beside it.
+Tragically, it was no dream--it was 
+reality
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 3 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END22.STR;1 78
+#end
+

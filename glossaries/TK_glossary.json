@@ -1,0 +1,111 @@
+{
+  "glossary": [
+    {
+      "en": "Koizumi",
+      "jp": "小泉 (小泉君)",
+      "note": "Protagonist and first-person narrator (\"boku\"); given name not stated in excerpts; addressed as Koizumi-kun by Kazumi Yabe."
+    },
+    {
+      "en": "Kazumi Yabe",
+      "jp": "矢部和美 (和美)",
+      "note": "Female companion on the train; referred to by given name Kazumi in dialogue."
+    },
+    {
+      "en": "Kiichiro Aida",
+      "jp": "会田紀一郎 (会田 / 会田さん)",
+      "note": "Burly male companion who tells ghost stories; addressed as Aida-san by Koizumi and Yui."
+    },
+    {
+      "en": "Yui",
+      "jp": "由伊 (由伊ちゃん)",
+      "note": "Koizumi's girlfriend (\"koibito\") and the fourth companion; surname not stated in excerpts."
+    },
+    {
+      "en": "the boy",
+      "jp": "少年",
+      "note": "Recurring protagonist of the third-person embedded story/flashback."
+    },
+    {
+      "en": "the girl",
+      "jp": "少女",
+      "note": "Recurring mysterious figure encountered by the boy in the third-person embedded story."
+    },
+    {
+      "en": "Megamigawa",
+      "jp": "女神川 (メガミガワ)",
+      "note": "River name; reading explicitly given in katakana as Megamigawa."
+    },
+    {
+      "en": "Megamigawa Iron Bridge",
+      "jp": "女神川の鉄橋 (メガミガワの鉄橋)",
+      "note": "Destination/landmark roughly 30 minutes ahead of the train; central to the story title \"Iron Bridge\" (Tekkyo)."
+    },
+    {
+      "en": "Iron Bridge",
+      "jp": "鉄橋",
+      "note": "Story title and key landmark."
+    },
+    {
+      "en": "night train",
+      "jp": "夜行列車",
+      "note": "Primary setting: a sparsely populated overnight train moving through a high-elevation inland area."
+    },
+    {
+      "en": "train car",
+      "jp": "車両 (隣の車両)",
+      "note": "Setting where the four companions are the only ones awake; includes references to the adjacent car."
+    },
+    {
+      "en": "ghost",
+      "jp": "幽霊",
+      "note": "Conventional ghost; contrasted with obake by Kazumi."
+    },
+    {
+      "en": "apparition / monster",
+      "jp": "お化け",
+      "note": "Supernatural creature or monster; paired with yurei (\"ghost\")."
+    },
+    {
+      "en": "ghost story",
+      "jp": "幽霊話",
+      "note": "Informal ghost story told by Aida to scare the group."
+    },
+    {
+      "en": "kaidan (supernatural horror tale)",
+      "jp": "怪談",
+      "note": "Traditional horror/ghost tale; discussed by Aida as fabricated entertainment for enjoying a scare."
+    },
+    {
+      "en": "psychic ability",
+      "jp": "霊能力",
+      "note": "Supernatural/spiritual power claimed by Koizumi in a branching dialogue choice."
+    },
+    {
+      "en": "rubber mask",
+      "jp": "ゴムマスク",
+      "note": "Horror prank prop worn by Yui to startle Aida."
+    },
+    {
+      "en": "something abominable / loathsome presence",
+      "jp": "いまわしいもの",
+      "note": "Dread-inducing quality the boy senses in the girl before fleeing."
+    },
+    {
+      "en": "grotesque appetite",
+      "jp": "悪食",
+      "note": "Compulsion to eat bizarre or repulsive things, attributed to Yui's recent strange behavior."
+    },
+    {
+      "en": "regrowing severed fingers",
+      "jp": "指を切っても新しいのが生えてくる",
+      "note": "Body-horror symptom exhibited by Yui according to Koizumi."
+    },
+    {
+      "en": "beyond time and space",
+      "jp": "時空を超えた彼方",
+      "note": "Uncanny source of a boy's innocent voice calling out over Koizumi's perception."
+    }
+  ],
+  "narration_style": "Mixed first-person and third-person narration. The primary frame narrative is told in the first person (\"boku\") by Koizumi, while an embedded story/flashback featuring \"the boy\" and \"the girl\" and certain branching scenes focusing on Aida shift to third-person narration.",
+  "synopsis": "Set aboard a sparsely populated night train passing through a cool, high-elevation inland region in midsummer, four awake companions--Koizumi, Kiichiro Aida, Kazumi Yabe, and Yui--trade ghost stories as they approach the Megamigawa Iron Bridge. The protagonist, Koizumi, narrates the main events in the first person (\"boku\"), while an embedded tale about a boy and a girl, along with certain branching scenes following Aida, shifts into third-person narration."
+}

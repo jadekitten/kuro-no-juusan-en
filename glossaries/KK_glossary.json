@@ -1,0 +1,96 @@
+{
+  "glossary": [
+    {
+      "en": "Tales of Demons",
+      "jp": "今昔鬼譚",
+      "note": "Story title (Konjaku Kitan) within Kuro no Juusan."
+    },
+    {
+      "en": "Unnamed Protagonist (\"I\")",
+      "jp": "ぼく",
+      "note": "First-person narrator (boku) in the frame story; a local boy living in Onikobe Village."
+    },
+    {
+      "en": "Rokusuke / Grandpa Rokusuke",
+      "jp": "六助 / 六助じいさん / 六助さん",
+      "note": "Elderly storyteller living alone in a thatched-roof house on the village outskirts; also appears as a boy in his third-person flashback tale."
+    },
+    {
+      "en": "Niwa",
+      "jp": "丹羽 / 丹羽くん",
+      "note": "Surname only given; a city boy with delicate features visiting relatives in Onikobe Village for the summer, and the protagonist's first friend, who claims to be Onido at the end."
+    },
+    {
+      "en": "Shinnosuke",
+      "jp": "新之介 / 新之介さん",
+      "note": "Tall, lanky boy from Rokusuke's youth who leads the group to the Demon's Shrine and later flees screaming down the trail."
+    },
+    {
+      "en": "Santa",
+      "jp": "三太 / 三太さん",
+      "note": "One of the four boys in Rokusuke's youth tale."
+    },
+    {
+      "en": "Sakichi",
+      "jp": "佐吉 / 佐吉さん",
+      "note": "One of the four boys in Rokusuke's youth tale; killed with an axe inside the locked shrine."
+    },
+    {
+      "en": "Onikobe Village",
+      "jp": "鬼首村",
+      "note": "Small isolated farming village in a basin at the foot of Mt. Onikobe."
+    },
+    {
+      "en": "Mt. Onikobe",
+      "jp": "鬼首山",
+      "note": "Mountain rising above the village; the text explicitly specifies the reading \"Onikobe\" for the kanji meaning \"Demon's Head.\""
+    },
+    {
+      "en": "Demon's Shrine",
+      "jp": "鬼のお堂 / お堂",
+      "note": "Windowless mountain shrine on Mt. Onikobe where the four boys shelter and Sakichi is murdered."
+    },
+    {
+      "en": "Onido (Demon Child)",
+      "jp": "鬼童",
+      "note": "Supernatural child-like demon (also readable as Kido) blamed for Sakichi's murder; possesses terrifying superhuman strength."
+    },
+    {
+      "en": "Locked room",
+      "jp": "密室",
+      "note": "Key horror-mystery term referring to the sealed, windowless Demon's Shrine."
+    },
+    {
+      "en": "Door bar (bolt)",
+      "jp": "かんぬき",
+      "note": "Wooden bar used to bolt the shrine door from the inside; central to the locked-room deduction."
+    },
+    {
+      "en": "Axe",
+      "jp": "斧",
+      "note": "Carried by young Rokusuke, mysteriously missing along with the corpse, and used by Onido to strike Sakichi's chest."
+    },
+    {
+      "en": "Corpse",
+      "jp": "死体",
+      "note": "Sakichi's dead body, initially found blocking the bolted shrine door before vanishing and later described lying still-warm beside the sleeping boys."
+    },
+    {
+      "en": "Culprit",
+      "jp": "犯人",
+      "note": "The killer responsible for Sakichi's murder inside the shrine."
+    },
+    {
+      "en": "Shriek / Death cry",
+      "jp": "絶叫 / 断末魔の絶叫",
+      "note": "Used for Shinnosuke's panicked shriek and Sakichi's soundless final agony."
+    },
+    {
+      "en": "Scream",
+      "jp": "悲鳴",
+      "note": "Used for the throat-tearing scream upon waking to Sakichi's corpse."
+    }
+  ],
+  "narration_style": "First-person narration (boku) in the frame story from the perspective of an unnamed village boy listening to Grandpa Rokusuke and investigating the mystery with Niwa, shifting to third-person narration during Grandpa Rokusuke's embedded flashback tale following young Rokusuke and his three companions.",
+  "synopsis": "Set in the isolated farming community of Onikobe Village at the foot of Mt. Onikobe during the final week of summer vacation, the frame story is narrated in the first person by an unnamed local boy who visits the elderly storyteller Grandpa Rokusuke with his city-raised friend Niwa. Grandpa Rokusuke's tale shifts to third-person narration to recount how his younger self and three companions (Shinnosuke, Santa, and Sakichi) took shelter inside the windowless Demon's Shrine on the mountain, leading to Sakichi's locked-room axe murder blamed on the monstrous Onido before Niwa delivers a chilling confession back in the present."
+}

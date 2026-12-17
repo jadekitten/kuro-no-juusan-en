@@ -1,0 +1,2491 @@
+#seqrev studioB 4
+#vabon \RA\SND\SE\ON005
+#seqon \RA\SND\SE\ON005.SEQ;1
+#g_fo
+#pic RA0005.BS
+#g_fi
+#wait 120
+#g_fo
+#pic BLACK.BS
+#sevabon \RA\SND\010.VAB;1
+#keyon 0 0 60 120 120
+#g_fi
+$start
+"A wish-granting game?"
+"Oh, I know that one. You mean
+Lamia, right?
+"Yeah, that's it.
+　
+*0020
+#g_fo
+#pic RA0020.BS
+#g_fi
+$
+It was the break between lessons.
+Kaho happened to overhear a few of
+the girls in class talking.
+　
+*0030
+#g_fo
+#pic RA0030.BS
+#g_fi
+*0040
+$
+"Lamia? Come on, that game's
+ancient."
+"So outdated.
+Comments like that flew back and
+forth, though Kaho had no way of
+knowing whether it really was 
+"outdated" or not
+　
+*0045
+#g_fo
+#pic RA0045.BS
+#g_fi
+$
+Ever since she was little, Kaho had 
+lived alone with her mother
+Six months ago, her mother had
+fallen ill and been admitted to the 
+hospital, just after Kaho entered 
+fourth grade.
+　
+*0050
+$
+Given her circumstances, Kaho had 
+never once set foot in an arcade.
+Even hearing the name Lamia was a 
+first for her
+　
+*0055
+$
+(A wish-granting game...)
+Kaho found herself curious about
+what kind of game it could be
+　
+*0060
+#g_fo
+#pic RA0030.BS
+#g_fi
+$
+"But really, Lamia actually granted 
+my wish!"
+"Yeah, right.
+"Doesn't it just spit out some
+random piece of advice?
+　
+*0070
+#g_fo
+#pic RA0070.BS
+#g_fi
+$
+You enter a wish, and it returns
+advice tailored to it
+Apparently, that was the kind of
+game Lamia was.
+　
+*0080
+#g_fo
+#pic RA0080.BS
+#g_fi
+$
+"All it ever prints is vague stuff
+you could read any way you want."
+"Totally. You'd have to be an idiot 
+to actually believe in it."
+The others around her had nothing 
+good to say about it.
+　
+*0085
+#g_fo
+#pic RA0085.BS
+#g_fi
+$
+Yet the girl who had brought it up
+insisted with an air of confidence,
+"There's a secret to it."
+　
+*0090
+$
+"A secret? What's that supposed to
+mean?
+"If you want your wish to actually
+come true, you have to pray to
+Lamia."
+"Pray?"
+"Are you serious?
+　
+*0100
+#g_fo
+#pic RA0100.BS
+#g_fi
+$
+"I'm dead serious."
+The girl was completely earnest
+"You say, 'Lady Lamia, Lady Lamia,
+Lady Lamia,' three times. You clasp 
+your hands, close your eyes, and
+pray.
+　
+*0110
+#g_fo
+#pic RA0045.BS
+#g_fi
+$
+"After you pray like that, Lamia has
+to smile. Do that, and your wish
+really comes true."
+"Huh...
+"Really?"
+"I swear it's true!
+　
+*0120
+#g_fo
+#pic RA0030.BS
+#g_fi
+$
+"Alright, alright. So what wish did 
+it grant you, then?
+　
+*0130
+#g_fo
+#pic RA0085.BS
+#g_fi
+$
+Asked that, the girl gave a coy 
+little giggle
+"Want me to tell you?
+　
+*0140
+#g_fo
+#pic RA0080.BS
+#g_fi
+$
+"Stop teasing us.
+"Just spit it out already!"
+　
+#g_fo
+#pic RA0085.BS
+#g_fi
+$
+"Well, thanks to Lamia...
+the girl answered, 
+"I'm going out with Masaya.
+　
+*0150
+#g_fo
+#pic RA0150.BS
+#g_fi
+$
+"Whaaat?!
+"No waaay!!
+"How, how, how?!"
+"I can't believe it!"
+　
+*0160
+#g_fo
+#pic RA0160.BS
+#g_fi
+$
+Masaya was the boy all the girls in 
+class idolized.
+At once, the group erupted into an
+uproar, like someone had poked a
+hornet's nest
+Such was the terrifying power of
+Masaya's popularity
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0170
+#g_fo
+#pic RA0100.BS
+#seqrev studioB 8
+#vabon \RA\RA002
+#seqon \RA\RA002.SEQ;1
+#g_fi
+$
+(A wish-granting game... huh.
+Tuning out the girls' commotion,
+Kaho drifted into thought
+It was only an arcade game. Yet 
+someone right here claimed it had 
+actually granted her wish
+　
+*0180
+#g_fo
+#pic RA0200.BS
+#g_fi
+*0200
+$
+(If wishes really can come true...)
+If that were truly the case, there
+was one wish she wanted granted more
+than anything
+(Could it cure Mom's illness?
+　
+*0240
+#g_fo
+#pic RA0045.BS
+#g_fi
+$
+Maybe she should try it once, just
+to see what kind of game it was
+Before long, Kaho began to think so
+　
+#seq_fo 2
+#seqclose
+*0260
+#g_fo
+#pic RA0260.BS
+#sevabon \RA\SND\020.VAB;1
+#key1 0 0 60 100 100
+#keyon 0 1 60 128 128
+#g_fi
+$
+%1The moment sixth period ended, Kaho 
+hurried to dash out of the
+classroom
+　
+#keyoff 0 1 60
+#keyon 0 2 60 128 128
+*0265
+#g_fo
+#pic RA0265.BS
+#wait 80
+#g_fi
+#keyoff 0 2 60
+$
+...Or so she tried, until--
+　
+*0270
+$
+"Kaho."
+Her homeroom teacher, Ms. Shimamura,
+called her to a stop. She was a 
+woman in her late thirties, about 
+the same age as Kaho's mother
+"What's the matter? Why such a
+rush?
+　
+#keyoff 0 0 60
+#sevabclose
+*0280
+#g_fo
+#pic RA0280.BS
+#g_fi
+*ラミア　分岐１
+#pic RA0280.BS
+#bunki #3 #1-1 #2
+$
+Kaho answered:
+1. "I'm going home to study." 
+2. "I'm going to visit Mom at the 
+   hospital." 
+3. "I'm going to the arcade." 
+　
+*0290
+#1-1
+#seqrev studioB 4
+#vabon \RA\SND\SE\ON005
+#seqon \RA\SND\SE\ON005.SEQ;1
+#sevabon \RA\SND\030.VAB;1
+#keyon 0 0 60 100 100
+$start
+"I'm going to visit Mom at the
+hospital.
+"Oh, is that right?
+Ms. Shimamura gave a deep nod
+"That must be hard on you. I hope 
+your mother gets well soon.
+　
+*0295
+#g_fo
+#pic RA0265.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+"Goodbye, Ms. Shimamura."
+"Goodbye, Kaho. Give my best to your
+mother.
+Kaho felt a twinge of guilt for 
+having lied on the spur of the
+moment.
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+*0310
+#g_fo
+#pic RA0310.BS
+#sevabon \RA\SND\031.VAB;1
+#keyon 0 0 60 90 90
+#g_fi
+$
+The arcade she was looking for was
+in a busy shopping district, about
+ten minutes from school by bus.
+She had barely ever been to that
+part of town, but from listening to 
+her classmates, she had a rough idea
+of where it was
+　
+*0320
+#g_fo
+#pic RA0320.BS
+#g_fi
+$
+(...This must be it.)
+Garish lights in primary colors 
+framed the entrance
+Lively electronic sounds spilled out
+from inside
+Hesitant, Kaho stepped up to the
+clear glass door.
+　
+*0330
+#g_fo
+#pic RA0330.BS
+#g_fi
+$
+"We will be closing permanently at
+the end of September. Thank you very
+much for your many years of 
+patronage."
+　
+$
+She spotted that notice posted on 
+the door.
+The end of September... today
+So she had made it just in time
+　
+*0340
+$
+(Mom)
+Kaho pictured her mother's face
+(I'm going to make a wish so you'll 
+get all better, okay?
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*0350
+#g_fo
+#pic RA0350.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Inside the dimly lit arcade,
+customers were few and far between.
+A young man with dyed brown hair
+stood behind the counter in the 
+back. He appeared to be the only
+attendant
+　
+*0360
+$
+With only the name Lamia to go on,
+Kaho peered into the screens of the 
+arcade cabinets one by one.
+It wasn't anywhere near the 
+entrance.
+Kaho made her way deeper into the 
+arcade, step by step.
+　
+*0370
+#g_fo
+#pic RA0370.BS
+#g_fi
+$
+All the way at the very back, she 
+finally found the machine she was 
+looking for
+It sat in an inconspicuous spot
+Perhaps that was the fate of an 
+outdated model.
+　
+#keyoff 0 1 60
+#sevabclose
+*0380
+#g_fo
+#pic RA0380.BS
+#g_fi
+$
+Yet to Kaho, it felt as though Lamia
+had been waiting for her to visit in
+that recessed corner.
+　
+*0390
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Taking a slow, deep breath, Kaho
+peered at the screen.
+　
+*0400
+#seqrev studioB 4
+#vabon \RA\RA001
+#seqon \RA\RA001.SEQ;1
+#ov_lap RA0400.BS
+$
+There stood the figure of a 
+beautiful woman
+(So this is Lamia...)
+Kaho stared intently at her face.
+It was an inorganic beauty, rendered
+in pixel art.
+Yet to Kaho, that only made her seem
+all the more mysterious
+　
+$
+The word "goddess" floated into 
+Kaho's mind
+A goddess who grants wishes..
+Yes, that's what Lamia was.
+　
+$
+However, trace the name Lamia back
+to its origins, and it belongs to a 
+monstrous creature, half-human and
+half-fiend.
+She could never have been any sort
+of "goddess"...
+Kaho knew nothing of that
+　
+#seq_fo 2
+#seqclose
+$
+What sort of intention the creator
+of this game had in naming it 
+Lamia--
+Of course, she never even paused to 
+wonder...
+　
+*0410
+#pic RA0410.BS
+#seqrev studioB 4
+#vabon \RA\RA002
+#seqon \RA\RA002.SEQ;1
+#seqvol 80 80
+#g_fi
+#sevabon \RA\SND\035.VAB;1
+#keyon 0 0 60 128 128
+$
+Kaho pulled a coin purse from her 
+pocket.
+(If it might cure Mom's illness,
+then it isn't a waste of money, 
+right?)
+　
+#keyoff 0 0 60
+#sevabclose
+*0425
+#g_fo
+#pic RA0425.BS
+#g_fi
+$
+Telling herself that, she dropped in
+a hundred-yen coin.
+　
+*0430
+#sevabon \RA\SND\040.VAB;1
+#keyon 0 0 60 128 128
+$
+At the clink of the coin falling, 
+she pressed the Start button.
+Lamia vanished from the screen.
+　
+#keyoff 0 0 60
+*0435
+#g_fo
+#pic RA0435.BS
+#g_fi
+$
+In her place, a syllabary keyboard
+appeared.
+　
+*0440
+#g_fo
+#pic RA0440.BS
+#g_fi
+$
+"Please enter your wish in 15 
+characters or less." Those
+instructions sat at the bottom of 
+the screen.
+　
+*0450
+#keyon 0 1 60 128 128
+$
+With unfamiliar hands, Kaho pressed 
+the characters on the screen one by 
+one
+Putting her whole heart into every
+single character.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+#ra_moji1
+#g_fo
+#seq_fo 2
+#pic RA0440.BS
+#g_fi
+*0470
+$
+Exactly fifteen characters.
+(I wonder if something like this is 
+okay?
+Kaho gradually began to grow uneasy
+　
+*0480
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Once she finished typing, Lamia 
+appeared on the screen once more.
+(Is she going to smile?
+Kaho fixed her eyes on Lamia's face
+　
+#ov_lap RA0400.BS
+$
+Without changing her expression at
+all, Lamia smoothly raised her right
+hand.
+Then, only her mouth began to move, 
+opening and shutting.
+　
+*0490
+$
+"I understand your wish well.
+I shall surely grant it."
+A voice streamed from the speaker in
+time with the movement of her lips.
+It was a mechanical, unmistakably 
+stilted voice
+　
+*0500
+#g_fo
+#pic RA0410.BS
+#seq_fi 2
+#g_fi
+$
+Kaho let out a sigh
+(Maybe this really was a huge waste 
+of money after all...
+No matter how she thought about it, 
+she couldn't believe something like 
+this would cure her mother's
+illness
+　
+*0520
+$
+Right then, however, Kaho 
+remembered.
+　
+*0530
+#g_fo
+#pic RA0380.BS
+#g_fi
+$
+...If you want your wish to come
+true properly, you have to pray 
+directly to Lamia
+　
+*0540
+#g_fo
+#pic RA0540.BS
+#g_fi
+$
+...Lady Lamia, Lady Lamia, Lady 
+Lamia--you repeat it three times.
+You clasp your hands together, shut 
+your eyes, and pray
+...And after you pray like that,
+Lamia has to smile, or it won't 
+work.
+　
+*0550
+#g_fo
+#pic RA0410.BS
+#g_fi
+$
+That was right.
+That's what that girl had told her.
+(I should... try praying.
+She had nothing to lose by trying
+　
+*0560
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Kaho closed her eyes and clasped
+both hands in front of her chest.
+Then, she began to pray to Lamia
+inside the screen
+　
+*0570
+$
+"Lady Lamia, Lady Lamia, Lady 
+Lamia..
+...Please grant my wish
+Lady Lamia, Lady Lamia...
+She started in a quiet murmur, but
+little by little her voice grew 
+louder.
+When she pictured her mother in that
+hospital room, it happened without
+　
+$
+her even realizing it
+　
+#seq_fo 2
+#seqclose
+*0590
+#g_fo
+#pic RA0390.BS
+#seqrev studioC 6
+#vabon \RA\RA001
+#seqon \RA\RA001.SEQ;1
+#sevabon \RA\SND\050.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+After praying earnestly for a while,
+Kaho gently opened her eyes
+...And then
+　
+*0595
+#ov_lap RA0595.BS
+$
+Lamia's lips, crimson red as if 
+stained with blood.
+Both corners slowly curled upward
+　
+*0600
+$
+(...She smiled.
+Lamia was smiling
+Wearing a faint, strangely cold 
+smile, she stared straight back at
+her
+　
+*0610
+#g_fo
+#pic RA0410.BS
+#g_fi
+$
+(She really smiled.
+Without thinking, Kaho leaned 
+forward
+(What's going to happen?)
+...At that moment
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0620
+#g_fo
+#pic RA0620.BS
+#g_fi
+*ラミア　分岐２
+#pic RA0620.BS
+#bunki #4 #5 #1-2
+$
+A light tap on her shoulder.
+Startled, Kaho turned to see... 
+1. A middle-aged salaryman. 
+2. The girls in class.
+3. The arcade attendant.
+　
+*0630
+#1-2
+#g_fo
+#pic RA0630.BS
+#sevabon \RA\SND\060.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$start
+It was the arcade attendant
+"What are you doing?"
+He was the brown-haired young man 
+from behind the counter earlier
+　
+*0640
+#keyon 0 1 60 128 128
+$
+"Oh, your slip already came out."
+he said, pointing
+　
+#keyoff 0 1 60
+*0645
+#g_fo
+#pic RA0645.BS
+#g_fi
+$
+Before she had noticed, a single
+slip of paper had been spat out from
+the lower part of the machine
+　
+*0650
+#g_fo
+#pic RA0630.BS
+#g_fi
+$
+"Let's see here."
+The attendant snatched up the slip
+of paper before Kaho could.
+"What does it say, I wonder?"
+he teased in a playful tone
+　
+*0660
+$
+When Kaho silently looked down, he
+added, "Relax. I won't peek."
+With that, the attendant held the 
+slip of paper out to Kaho
+"Here you go.
+　
+*0670
+#g_fo
+#pic RA0670.BS
+#g_fi
+$
+She breathed a sigh of relief
+He didn't seem like a bad person.
+Kaho took the slip of paper and 
+lowered her eyes to the printed 
+words
+　
+#keyoff 0 0 60
+*0680
+#sevabclose
+#seqrev studioA 5
+#vabon \RA\RA004
+#seqon \RA\RA004.SEQ;1
+$
+
+
+
+"Your wish has been granted."
+　
+*0690
+$
+That single line was all it said.
+(What is this?)
+Kaho was dumbfounded.
+(This isn't advice or anything!
+　
+*0700
+#g_fo
+#pic RA0700.BS
+#g_fi
+$
+Sensing something odd from her
+reaction, the attendant peered at 
+the slip too and tilted his head. 
+"Huh?
+"Must be broken, this machine. Sorry
+about that. Let me get your money 
+back.
+　
+*0705
+#g_fo
+#pic RA0370.BS
+#g_fi
+$
+As the attendant headed toward the
+counter, Kaho turned her eyes back
+to the screen
+　
+*0710
+#g_fo
+#pic RA0400.BS
+#g_fi
+$
+Lamia's expression had already
+returned to normal.
+　
+#g_fo
+#pic RA0670.BS
+#g_fi
+$
+"Your wish has been granted."
+She looked down at the words on the 
+slip of paper once more
+　
+*0720
+#g_fo
+#pic RA0410.BS
+#g_fi
+$
+(Could it be...
+Kaho thought.
+(Could my wish have actually come 
+true?..
+...No way.)
+Either way, she had to go to the
+hospital and see.
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic BLACK.BS
+#sevabon \RA\SND\060.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Crumpling the slip of paper and 
+shoving it into her pocket, Kaho
+bolted out of the arcade without
+waiting for the attendant to return
+　
+#keyoff 0 2 60
+*0760
+#sevabclose
+#seqrev studioC 6
+#vabon \RA\SND\SE\ON005
+#seqon \RA\SND\SE\ON005.SEQ;1
+#wipe1 RA0730.BS
+$
+By the time she reached the 
+hospital, dusk was already closing
+in.
+　
+*0765
+#g_fo
+#pic RA0765.BS
+#sevabon \RA\SND\070.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Kaho hurried down the hushed
+hospital corridor
+　
+#keyoff 0 0 60
+*0770
+#g_fo
+#pic RA0770.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+"Mom?
+Opening the door to the hospital
+room, Kaho called out softly.
+However..
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0780
+#g_fo
+#pic BLACK.BS
+#seqrev studioC 6
+#vabon \RA\RA003
+#seqon \RA\RA003.SEQ;1
+#g_fi
+$
+Her mother wasn't in the bed. There 
+wasn't even a trace that anyone had 
+been lying there.
+The blanket was neatly folded, and
+the sheets were completely
+undisturbed
+(It can't be...
+A wave of dread swept over Kaho
+　
+*0790
+#g_fo
+#pic RA0790.BS
+#sevabon \RA\SND\070.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+"Oh, Kaho."
+A familiar nurse stepped into the 
+room.
+"What's the matter?
+"Uh, um..."
+　
+#keyoff 0 1 60
+*0800
+$
+Kaho was completely bewildered.
+(Why isn't Mom here
+Why is the bed empty?
+Why...?
+　
+*0810
+$
+"You came to see your mother, didn't
+you?"
+the nurse said.
+When Kaho nodded, she smiled warmly.
+"She was discharged just a little 
+while ago."
+　
+*0820
+$
+"What?!
+Startled, Kaho looked back up at the
+nurse's face.
+"Really?"
+"Yes, really.
+　
+*0830
+$
+"Really, really?"
+"Yes. She suddenly made a full
+recovery.
+Even the doctor was amazed, saying
+she's much healthier now than an
+ordinary person..."
+　
+*0840
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+(My wish... came true...)
+Hardly able to believe it, Kaho 
+stared at the empty bed for a while
+(Lamia was real after all
+...Mom!
+　
+#seq_fo 4
+#seqclose
+*0850
+#keyon 0 1 60 128 128
+#g_fo
+#pic RA0850.BS
+#keyoff 0 1 60
+#g_fi_change 110 100 100
+#keyon 0 0 60 128 128
+$
+By the time Kaho arrived back home, 
+the sun had completely set.
+　
+#keyoff 0 0 60
+$
+Stopping in front of the front door,
+she pressed a hand against her
+racing heart.
+　
+*0860
+#g_fo
+#pic RA0860.BS
+#g_fi
+$
+Light was spilling out from the 
+window.
+(...She's here.
+She felt so happy she could leap for
+joy
+(Mom is home!
+　
+*0875
+#keyon 0 2 60 128 128
+#g_fo
+#pic RA0875.BS
+#wait 80
+#g_fi
+#keyoff 0 2 60
+$
+Kaho gently eased the front door
+open.
+She thought she would sneak inside
+and surprise her mother
+　
+*0880
+#g_fo
+#pic RA0880.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+A wonderful aroma drifted over from 
+the kitchen
+It was the smell of cream stew, 
+Kaho's favorite
+The cream stew Mom always made for
+her..
+It felt like a dream.
+　
+*0890
+#g_fo
+#pic BLACK.BS
+#wait 60
+#keyoff 0 1 60
+#sevabclose
+#g_fi
+$
+"Mom.
+Calling out, she burst into the 
+dining room
+The instant she did, Kaho froze
+　
+$
+(What is this?)
+She could not immediately grasp the 
+meaning of what lay before her eyes
+(What...)
+　
+*0900
+#g_fo
+#seqrev studioB 6
+#vabon \RA\RA005
+#seqon \RA\RA005.SEQ;1
+#pic WHITE.BS
+#g_fi_change 220 0 0
+$
+The room is red
+Red... Is this blood?
+Everything around her is stained
+with the color of red blood... This 
+is...
+　
+*0905
+#g_fo
+#pic RA0900.BS
+#g_fi
+$
+In the midst of it, her mother lay
+collapsed
+She lay there, soaked bright red.
+Protruding starkly from her chest 
+was what looked like the handle of a
+kitchen knife
+　
+*0910
+$
+"M... Mom..."
+Kaho staggered unsteadily forward
+"What's wrong? M--"
+　
+*0915
+$
+A trail of red footprints led away
+from the pool of blood toward the 
+window.
+Catching sight of them, the word
+"burglar" flashed into Kaho's mind.
+　
+*0920
+$
+(A burglar... a robber...
+(...No way!
+Her mother had been attacked by a 
+robber.
+And..
+(How could something like this...
+　
+*0930
+$
+The room had been completely
+ransacked
+There was no mistaking that someone 
+had searched the place for
+valuables
+"Mom.
+Even when she called out, her mother
+didn't move a muscle.
+"Mom!
+　
+*0935
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+As she started to rush over, her
+eyes caught a card resting on the 
+table
+　
+#seq_fo 2
+#seqclose
+*0940
+#g_fo
+#pic RA0940.BS
+#seqrev studioC 6
+#vabon \RA\RA002
+#seqon \RA\RA002.SEQ;1
+#g_fi
+$
+A birthday card
+And right beside it sat a white box 
+with a cake inside.
+...That's right
+Today was Kaho's tenth birthday
+　
+$
+Even as Kaho clung to her, her
+mother still gave no answer
+The knife blade had plunged deep
+straight into her heart, severing 
+her life completely
+　
+*0950
+$
+"Mom...
+Tears finally began to overflow
+"Mom, Mom..."
+　
+*0960
+#g_fo
+#pic RA0410.BS
+#g_fi
+$
+Once the tears started pouring, 
+there was no stopping them.
+Sobbing uncontrollably, as she
+called out for her mother over and
+over... suddenly.
+A single word rose to the surface of
+her mind.
+"...Lamia."
+　
+#seq_fo 2
+#seqclose
+*0970
+#g_fo
+#pic RA0970.BS
+#seqrev studioC 6
+#vabon \RA\RA001
+#seqon \RA\RA001.SEQ;1
+#g_fi
+$
+The inorganic beauty of that
+"goddess.
+Both corners of its lips curled 
+upward in that cold smile..
+　
+*0975
+$
+If only she hadn't made that wish to
+Lamia, none of this would have
+happened.
+That was how it felt.
+If only she hadn't made that wish..
+　
+#seq_fo 2
+#seqclose
+*0980
+#g_fo
+#pic RA0410.BS
+#g_fi
+*ラミア　分岐３
+#pic RA0410.BS
+#bunki #1-3 #7 #6
+$
+1. ...No. Kaho shook her head 
+   firmly.
+2. Sensing someone's presence, Kaho 
+   turned around. 
+3. ...That's right. Kaho cursed 
+   herself. 
+　
+*0990
+#1-3
+#seqrev studioB 8
+#vabon \RA\RA003
+#seqon \RA\RA003.SEQ;1
+$start
+...No
+Kaho shook her head firmly.
+(No. That's not it.
+　
+*1000
+#g_fo
+#pic RA1000.BS
+#g_fi
+$
+(Lamia just granted my wish. The
+robber breaking in was only by
+chance afterward...
+Yes. Her wish really had come true.
+　
+*1005
+#g_fo
+#pic RA1005.BS
+#g_fi
+$
+All I have to do is make another
+wish, Kaho thought.
+It cured her illness so fast. Surely
+bringing her back to life would 
+be...
+　
+*1020
+#g_fo
+#pic RA1020.BS
+#g_fi
+$
+Kaho bolted out of the house.
+　
+*1030
+#keyon 0 0 60 128 128
+#seq_fo 2
+#wait 60
+#keyoff 0 0 60
+#seqclose
+*1040
+#g_fo
+#pic RA1040.BS
+#sevabon \RA\SND\080.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+Bursting into the arcade, Kaho paid 
+no heed to anything else and ran
+straight to the back.
+　
+#keyoff 0 1 60
+*1045
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Practically throwing herself at it, 
+she stared at the screen.
+　
+*1055
+#ov_lap RA0400.BS
+#key1 0 2 60 128 128
+#key2 0 3 60 128 128
+$
+Lamia greeted Kaho in the very same 
+spot as before, wearing the same
+beautiful, blank expression
+%1Too impatient to even catch her 
+breath, she fed a coin into the 
+slot.
+%2
+　
+#keyoff 0 2 60
+#keyoff 0 3 60
+#sevabclose
+*1060
+#g_fo
+#pic RA0435.BS
+#sevabon \RA\SND\090.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Then she typed her wish on the
+keyboard that appeared on the 
+screen.
+　
+#keyoff 0 0 60
+*1080
+#g_fo
+#pic BLACK.BS
+#g_fi
+#ra_moji2
+#g_fo
+#pic RA0480.BS
+#g_fi
+$
+Holding her breath, she watched 
+Lamia's figure reappear
+Its right hand rose smoothly, and a 
+stiff mechanical voice began to 
+play.
+"I have understood your wish well. I
+shall certainly grant it.
+　
+#key1 0 1 60 128 128
+*1085
+$
+(Smile!
+Kaho screamed silently inside
+Yet Lamia's expression did not
+change.
+(Hurry up and smile!)
+%1Kaho pounded on the screen with both
+hands
+　
+#keyoff 0 1 60
+*1090
+#g_fo
+#pic RA1090.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+"What's the matter?
+Turning around at the voice, she saw
+the arcade attendant standing there
+"Hey, you're the girl from earlier. 
+Making another wish?"
+　
+*1100
+$
+Scratching his head apologetically, 
+he said, "Sorry, kid. Looks like
+that machine's broken."
+　
+*1105
+#g_fo
+#pic RA1105.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+"It's not broken!
+Kaho shouted involuntarily.
+　
+*1110
+#g_fo
+#keyoff 0 1 60
+#keyoff 0 2 60
+#seqrev studioB 8
+#vabon \RA\RA003
+#seqon \RA\RA003.SEQ;1
+#pic RA0390.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+"It's not broken at all. It's 
+not..."
+　
+#keyoff 0 2 60
+#sevabclose
+*1120
+#g_fo
+#pic RA0480.BS
+#g_fi
+$
+Yet Lamia on the screen still 
+refused to smile.
+(Oh, that's right.)
+She had forgotten something 
+important
+(The prayer...)
+　
+*1130
+$
+"Lady Lamia, Lady Lamia, Lady 
+Lamia..."
+Clasping her hands together in front
+of her chest, Kaho closed her eyes.
+"...Please grant my wish. Lady
+Lamia, Lady Lamia..."
+　
+#seq_fo 2
+#seqclose
+*1140
+#seqrev studioB 8
+#vabon \RA\RA001
+#ov_lap RA0595.BS
+#seqon \RA\RA001.SEQ;1
+$
+When she finished her prayer and
+opened her eyes, Lamia's lips moved 
+slowly.
+Faintly, that somehow cold smile
+appeared.
+　
+*1145
+*1155
+#g_fo
+#pic RA0645.BS
+#sevabon \RA\SND\100.VAB;1
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+#g_fi
+$
+Before long, the machine spat out 
+that slip of paper.
+"Oh, man. This thing really is
+broken after all.
+Peering over Kaho's shoulder at the 
+slip of paper, the arcade attendant 
+said in a carefree voice.
+　
+#keyoff 0 1 60
+*1200
+#g_fo
+#pic RA0670.BS
+#g_fi
+$
+
+
+
+"Your wish has been granted."
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*1210
+#g_fo
+#pic RA1210.BS
+#sevabon \RA\SND\105.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Her house came into view.
+Kaho sprinted the last dozen meters 
+there with all her strength
+　
+#keyoff 0 0 60
+#key1 0 1 60 128 128
+$
+Convinced that her wish had come
+true.
+%1Without breaking stride, she pulled 
+open the front door
+　
+#keyoff 0 1 60
+#sevabclose
+*1220
+#g_fo
+#pic RA1220.BS
+#g_fi
+$
+Mother was waiting in the entryway
+for Kaho to come home
+　
+*1230
+#g_fo
+#pic RA1230.BS
+#seqrev studioC 8
+#vabon \RA\RA006
+#seqon \RA\RA006.SEQ;1
+#g_fi
+$
+And yet..
+Her eyes were pale and cloudy
+And in her chest, the kitchen knife 
+was still buried deep
+　
+$
+Lamia had indeed brought Mother back
+to life
+Only, as a living corpse.
+　
+*1245
+#g_fo
+#pic RA1245.BS
+#sevabon \RA\SND\110.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Mother's mouth opened, letting out a
+foul sound like a clogged drainpipe
+Along with it, dark, clotted blood
+dripped from her lips
+　
+*1247
+$
+From that wet, gurgling sound, Kaho 
+barely managed to make out "words."
+Wel...come home
+That was what she had been trying to
+say
+　
+#keyoff 0 0 60
+*1250
+#g_fo
+#pic RA1250.BS
+#g_fi
+$
+Her right hand, crusted with dried
+blood, rose and gripped Kaho's arm.
+It was a hand so cold it sent a 
+chill down her spine.
+　
+*1255
+#g_fo
+#pic RA1255.BS
+#g_fi
+$
+Letting Mother pull her by the arm, 
+Kaho stepped inside the house
+　
+*1260
+#g_fo
+#pic RA1260.BS
+#g_fi
+$
+Mother led Kaho into the dining room
+and sat her down at the table
+　
+*1265
+#g_fo
+#pic RA1265.BS
+#g_fi
+$
+Then, sluggishly, she shuffled
+toward the kitchen.
+In the pot on the stove, the stew 
+from earlier was still simmering.
+　
+*1270
+#g_fo
+#pic RA1280.BS
+#keyon 0 1 60 128 128
+#g_fi
+$
+Turning off the burner, Mother
+reached for the stew pot.
+It had to be scalding hot, yet she
+showed no sign of noticing.
+With her bare hands, she lifted the 
+pot effortlessly and carried it over
+to the table.
+　
+#keyoff 0 1 60
+*1285
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The cream stew was bubbling at a
+rolling boil.
+Mother scooped it up with both hands
+and transferred it onto the plates
+already set out
+Without changing her expression 
+once.
+　
+*1290
+$
+"M-Mom... your hands...
+　
+*1295
+#g_fo
+#pic RA1295.BS
+#g_fi
+$
+When Kaho blurted out the words,
+Mother sluggishly lowered her gaze
+to her hands.
+"Are you okay? Isn't it hot?"
+　
+#g_fo
+#pic RA1830.BS
+#g_fi
+$
+At Kaho's question, Mother stiffly
+contorted her purple lips
+　
+*1300
+#g_fo
+#pic RA1300.BS
+#g_fi
+$
+Next, Mother pulled over the cake 
+box resting on the table.
+　
+*1305
+#g_fo
+#pic RA1305.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+Opening the lid, she roughly grabbed
+a fistful of what was inside.
+Then she held out the mangled cake
+in front of Kaho.
+　
+#keyoff 0 3 60
+*1310
+#g_fo
+#pic RA1310.BS
+#g_fi
+$
+She shoved the lump of cake into the
+stunned Kaho's mouth.
+　
+#ov_lap BLACK.BS 30
+$
+It was suffocatingly sweet.
+And faintly metallic... it tasted of
+blood
+　
+*1315
+#g_fo
+#pic RA1245.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Another eerie sound came from 
+Mother's mouth.
+Please... eat
+That seemed to be what she said
+Kaho squeezed her eyes shut and 
+swallowed the cake in her mouth
+　
+#keyoff 0 0 60
+*1320
+#g_fo
+#pic RA1320.BS
+#g_fi
+$
+Mother smiled stiffly again
+Then she began sloppily licking the 
+cream off her own hands
+　
+*1325
+#g_fo
+#pic RA1295.BS
+#keyon 0 2 60 128 128
+#g_fi
+$
+With every wet gulp, dark crimson 
+blood spilled with a heavy gurgle 
+from the wound in her chest
+　
+#keyoff 0 2 60
+#sevabclose
+*1330
+#g_fo
+#pic RA1330.BS
+#g_fi
+$
+Kaho looked up at Mother's corpse-
+pale face with helpless, bewildered 
+eyes.
+Mother's body had certainly come
+back to life. Yet inside her head,
+her brain had already begun to rot.
+　
+*1335
+$
+Faintly lingering memories from 
+before she died
+Tracing those fragments, she was
+trying, in her own way, to celebrate
+Kaho's birthday..
+　
+#seq_fo 2
+#seqclose
+*1340
+#g_fo
+#pic RA1340.BS
+#seqrev studioC 8
+#vabon \RA\RA002
+#seqon \RA\RA002.SEQ;1
+#g_fi
+$
+Finally grasping what had happened, 
+tears welled up in Kaho's eyes.
+"No. That's not it.
+Kaho said in a trembling voice.
+"This isn't what I wished for
+What I wished for was..."
+　
+*1345
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+This isn't Mom. Even if she came
+back to life, not like this..
+(That's it. If I just ask Lamia one 
+more time...)
+　
+*1350
+#g_fo
+#pic RA1260.BS
+#g_fi
+$
+Thinking that, she looked at the
+clock on the wall
+Five minutes to eleven.
+　
+*1355
+#g_fo
+#pic RA1355.BS
+#g_fi
+$
+No, it was hopeless
+If she remembered right, the arcade 
+closed at 11:00 PM.
+　
+*1365
+#g_fo
+#pic RA1365.BS
+#g_fi
+$
+Besides, the sign had said it was 
+closing down for good today
+Even if she left right now, she 
+would never make it in time
+　
+*1380
+*ラミア　分岐４
+#pic RA1365.BS
+#bunki #8 #9 #1-4
+$
+And Kaho... 
+1. Resolved that things could not go
+   on like this.
+2. Ran away.
+3. Gave up and took Mother's hand.
+　
+*1390
+#1-4
+#g_fo
+#pic RA1390.BS
+#seqrev studioC 8
+#vabon \RA\RA002
+#seqon \RA\RA002.SEQ;1
+#g_fi
+$start
+And so Kaho gave up and took
+Mother's hand
+Oh, how cold it was
+As cold as a machine with no blood
+running through it.
+(There's nothing I can do now, is 
+there? After all, I'm the one who 
+wished for this.)
+　
+*1395
+$
+(Like this...
+(Together with Mom, now that she's
+become like this...
+(I have to go on living...)
+(...From now on, forever.
+(Forever...
+　
+*1397
+$
+Still clutching Mother's cold hand, 
+Kaho squeezed her eyes shut
+Before long, the clock pointed to 
+eleven at night
+　
+#seq_fo 2
+#seqclose
+*1400
+#g_fo
+#pic RA1260.BS
+#sevabon \RA\SND\120.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#wait 40
+#keyoff 0 0 60
+#sevabclose
+#seqclose
+*1410
+#ov_lap BLACK.BS
+#ov_lap RA1365.BS
+$
+Around that same time, at the arcade
+where Lamia stood..
+　
+$
+With all the customers gone, he 
+pulled down the entrance shutter a
+little earlier than the usual eleven
+o'clock closing time.
+Then, while tidying up inside the 
+shop...
+He stopped in front of Lamia.
+　
+#g_fo
+#pic RA0070.BS
+#seqrev studioC 8
+#vabon \RA\RA001
+#seqon \RA\RA001.SEQ;1
+#g_fi
+$
+(Something's definitely off with
+this machine.
+Peering into the screen, he tilted
+his head in puzzlement.
+(It's broken, just like I thought.
+Still, even so...
+　
+#g_fo
+#pic RA0595.BS
+#g_fi
+$
+The screen was flickering 
+erratically
+And inside it, Lamia was smiling, 
+its bright red lips curled up at the
+corners
+　
+$
+He had never once seen this game's
+screen behave like this before.
+There was something downright eerie 
+about it.
+　
+#g_fo
+#pic RA0070.BS
+#g_fi
+$
+(...Ah, whatever.
+He looked away from the screen.
+After all, this place was finished
+after tonight anyway...
+　
+$
+Tomorrow afternoon, a dealer was
+coming to haul away the used arcade 
+cabinets.
+What would become of Lamia after
+that?
+Would it be scrapped, or end up 
+shipped off to some other arcade?
+Either way, it had nothing to do
+with him.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+He switched off the machine's power
+　
+#g_fo
+#pic RA1460.BS
+#g_fi
+$
+Lamia's ceaselessly smiling face
+warped violently for an instant,
+then vanished
+　
+#g_fo
+*0001
+#pic RA1390.BS
+#seqrev studioB 4
+#vabon \RA\RA005
+#seqon \RA\RA005.SEQ;1
+#sevabon \RA\SND\120.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Squel--..
+She felt a bizarre sensation against
+her palm.
+Squelch..
+(Huh?
+Startled, Kaho snapped her eyes 
+open.
+　
+#ov_lap RA1420.BS 30
+#ov_lap RA1420_1.BS 30
+$
+Something horrifying was happening.
+Mother's hand, clasped inside 
+Kaho's, was beginning to lose its 
+shape
+　
+#g_fo
+#pic RA1440.BS
+#g_fi
+$
+The skin was peeling away, and the
+flesh beneath was melting into mush
+Dissolved flesh oozed out from
+between Kaho's fingers.
+Slowly, it dripped away in long,
+trailing strands.
+　
+#g_fo
+#pic RA1435.BS
+#g_fi
+$
+It wasn't only the hand that had
+started to melt
+Her shoulders, her chest, her legs, 
+and even her face
+Before Kaho's very eyes, every part 
+of her dissolved into a thick,
+viscous sludge.
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 4
+#seqclose
+#seqrev studioB 4
+#vabon \RA\RA002
+#seqon \RA\RA002.SEQ;1
+#sevabon \RA\SND\120.VAB;1
+#keyon 0 1 60 128 128
+#g_fo
+#pic RA1340.BS
+#g_fi
+$
+"Mom.
+Kaho stared wide-eyed in stunned
+horror.
+"Oh, Mom...
+　
+#keyoff 0 1 60
+#g_fo
+#pic RA1430.BS
+#sevabclose
+#sevabon \RA\SND\110.VAB;1
+#key1 0 0 60 128 128
+#g_fi
+$
+On the verge of melting away
+completely, her mother's lips moved 
+ever so slightly, as if answering 
+her daughter's voice.
+%1Goodbye
+Or at least, Kaho felt as though
+that was what she said.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic RANAME.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RAEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+*1570
+#2
+#g_fo
+#pic RA0280.BS
+#seqrev hall 2
+#vabon \RA\SND\SE\TK008
+#seqon \RA\SND\SE\TK008.SEQ;1
+#sevabon \RA\SND\010.VAB;1
+#keyon 0 0 60 120 120
+#g_fi
+$start
+"I'm going to the arcade.
+At that, Ms. Shimamura's cheerful 
+expression visibly darkened
+　
+*1575
+#g_fo
+#pic RA1575.BS
+#g_fi
+$
+"The arcade?"
+Her teacher glared down at Kaho
+　
+*1580
+$
+"Your mother is seriously ill, and
+you're heading straight to an arcade
+the moment school lets out?
+"Um, Ms. Shimamura, I..."
+She tried to say that wasn't why, 
+but the words wouldn't come out 
+right
+　
+#keyoff 0 0 60
+#sevabclose
+*1595
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Afterward, Kaho was marched to the
+faculty room and forced to listen to
+an endless lecture on just how
+"harmful" arcades and video games 
+were to the healthy upbringing of 
+young minds
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END26.STR;1 56
+#end
+*1610
+#3
+#g_fo
+#pic RA0280.BS
+#seqrev hall 2
+#vabon \RA\SND\SE\TK008
+#seqon \RA\SND\SE\TK008.SEQ;1
+#sevabon \RA\SND\010.VAB;1
+#keyon 0 0 60 120 120
+#g_fi
+$start
+"I'm going home to study.
+Having told such a transparent lie, 
+Kaho immediately felt a pang of 
+regret.
+　
+*1615
+#g_fo
+#pic RA1615.BS
+#g_fi
+$
+"Oh, my, how admirable.
+Ms. Shimamura beamed.
+"And what are you studying, I 
+wonder?
+"Um... math."
+　
+*1620
+$
+"That makes sense, Kaho. You did
+rather poorly on your last math 
+test, didn't you?
+"Uh... yes.
+"With grades like that, your mother 
+in the hospital is bound to worry."
+"...Yes."
+　
+$
+"Mm, good for you, good for you. In 
+that case, why don't I stay after 
+right now and give you special help 
+with the parts you don't
+understand?
+"...Huh?"
+Kaho froze in alarm
+"But Ms. Shimamura, I..."
+　
+$
+"Now, now, don't be shy. There's no 
+need to hold back."
+Ms. Shimamura was thoroughly well-
+meaning, through and through.
+"Come along now, Kaho."
+Kaho had no way to refuse
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END04.STR;1 45
+#end
+*1650
+#4
+#sevabon \RA\SND\130.VAB;1
+#g_fo
+#pic RA1650.BS
+#seqrev studioB 8
+#vabon \RA\SND\SE\TK008
+#seqon \RA\SND\SE\TK008.SEQ;1
+#keyon 0 0 60 128 128
+#g_fi
+$start
+It was a middle-aged salaryman.
+"What's the matter, little lady?"
+As he spoke, the man's eyes crawled 
+over Kaho's body from head to toe
+　
+$
+"If there's anything you don't
+understand, I'll teach you. I can 
+teach you anything at all. Hey, 
+little girl."
+A sleazy, leering grin spread across
+the man's face as he spoke.
+　
+$
+"Hey, little girl. Come play with 
+me. Let's play all kinds of games 
+together. Heh, heh-heh.
+"...No.
+Shuddering, Kaho shook her head
+　
+$
+"Don't say that--hey, hey, little 
+girl. Come play with me, come play!
+"No!"
+　
+$
+This must be one of those "perverts"
+she had heard rumors about, Kaho
+thought
+If she let him lure her away
+somewhere, he would surely do all 
+sorts of awful things to her.
+　
+$
+"Come here, little girl."
+The man stretched out both hands and
+closed in on Kaho
+"Ehe, eheh-eheheh..."
+　
+*1660
+#keyoff 0 0 60
+#g_fo
+#pic RA1660.BS
+#sevabclose
+#sevabon \RA\SND\080.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+"Nooo!"
+Screaming at the top of her lungs,
+Kaho fled the arcade.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END05.STR;1 75
+#end
+*1680
+#5
+#g_fo
+#seqrev studioB 4
+#vabon \RA\RA003
+#seqon \RA\RA003.SEQ;1
+#pic RA1680.BS
+#sevabopen \RA\SND\RAS130.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$start
+It was the girls in her class
+"Oh, it really is Kaho!
+"Huh. So Kaho comes to the arcade 
+too? Didn't see that coming."
+"Wait a sec--were you eavesdropping 
+on us at school today or something?
+　
+$
+Not knowing how to answer, Kaho 
+stayed silent and looked down
+"You heard us talking about Lamia 
+and came here because of it, didn't 
+you? Come on, admit it.
+　
+$
+"Did you make your wish to Lamia
+yet?"
+"I wonder what kind of wish you 
+made.
+"Did Lamia smile for you like she's 
+supposed to?"
+Bombarded by all their questions at 
+once, Kaho could only stand there 
+flustered
+　
+$
+"Is it about a boy, after all?"
+"It is, isn't it? Huh?"
+"...Well, um...
+"Don't hide it, don't hide it!"
+"No, it's not that, I..."
+　
+$
+"Who could the lucky guy be?"
+"Masaya is off-limits!"
+"And Kenji is off-limits too! I'm 
+going to wish for him myself.
+　
+$
+She tried to tell them they had it
+all wrong, but they didn't look like
+they would listen
+Pushing the hesitant Kaho aside, the
+girls crowded around and took over
+Lamia before she knew it.
+Watching them from the side..
+　
+$
+Kaho let out a small sigh
+(This is so stupid...
+All her enthusiasm had completely 
+drained away.
+What had gotten into me? Come to
+think of it, there was no way a 
+machine like this could ever grant a
+wish.
+　
+$
+Leaving behind the girls clamoring
+over this boy and that boy, Kaho
+briskly walked away
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END16.STR;1 28
+#end
+*1730
+#6
+#g_fo
+#pic RA1730.BS
+#seqrev studioB 8
+#vabon \RA\RA002
+#seqon \RA\RA002.SEQ;1
+#g_fi
+$start
+...That's right
+Kaho cursed herself
+(Everything that happened is all my 
+fault.)
+(I'm the one to blame. It's me...
+
+　
+*1740
+#g_fo
+#pic RA1740.BS
+#g_fi
+$
+When she looked up, her eyes fell on
+the handle of the kitchen knife 
+buried in her mother's chest.
+(There's no point in someone like me
+staying alive anymore.)
+(Someone like me...
+　
+*1745
+#g_fo
+#pic RA1745.BS
+#g_fi
+$
+Slowly, she reached out for the 
+knife and pulled it free.
+(What's the point anymore...)
+　
+*1750
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The sharp blade, slick with her 
+mother's blood.
+Before long, Kaho turned it toward
+her own throat.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END22.STR;1 78
+#end
+*1760
+#7
+#g_fo
+#pic RA1650.BS
+#seqrev studioB 8
+#vabon \RA\RA003
+#seqon \RA\RA003.SEQ;1
+#sevabon \RA\SND\150.VAB;1
+#g_fi
+$start
+Sensing someone's presence, Kaho
+turned around
+An unfamiliar middle-aged man was 
+standing beyond the doorway. Before 
+she even had time to wonder why he
+was there..
+　
+*1765
+#g_fo
+#pic RA0410.BS
+#g_fi
+$
+"Good lord, this is terrible.
+The man cried out in a low voice.
+"Who on earth could have done 
+something like...
+　
+*1770
+$
+Looking at Kaho with concern, the 
+man asked, "Are you all right?"
+and opened both arms wide
+"Mom, my mom...
+Sobbing out her plea, she was just
+about to run toward the man when-- 
+　
+*1775
+#g_fo
+#pic RA1650.BS
+#g_fi
+$
+Kaho noticed it
+The red stains spattered across the 
+man's clothes
+(...Blood?)
+Her legs froze in shock
+　
+*1780
+#g_fo
+#pic RA0410.BS
+#g_fi
+$
+The culprit always returns to the 
+scene of the crime.
+She had heard that somewhere before
+(He's the one...)
+　
+*1785
+#g_fo
+#pic RA1650.BS
+#g_fi
+$
+Catching Kaho's reaction, the man's 
+expression changed.
+"What bad luck you have, kid.
+Saying that, his whole face twisted 
+into a smile. It was a chilling,
+ruthless smile.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END17.STR;1 76
+#end
+*1800
+#8
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RA1330.BS
+#seqrev studioB 8
+#vabon \RA\RA003
+#seqon \RA\RA003.SEQ;1
+#sevabon \RA\SND\140.VAB;1
+#g_fi
+$start
+She couldn't let things go on like
+this--she felt that with fierce 
+certainty
+The thing standing here isn't Mom
+It's nothing more than a moving 
+corpse.
+That was what she told herself.
+　
+*1810
+#g_fo
+#pic RA1810.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+"You're not Mom..."
+She reached both hands out toward 
+the handle of the kitchen knife 
+stuck in her chest.
+Gripping it tightly, she wrenched it
+free with all her strength. Thick,
+dark-red blood welled out from the
+wound
+　
+$
+Aiming straight at the face of her
+mother, who had grabbed another 
+fistful of cake and was thrusting it
+out toward her...
+　
+#keyoff 0 0 60
+*1815
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"You're not Mom!"
+Screaming at the top of her lungs,
+Kaho swung the knife blade down
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#sevabclose
+#seqclose
+#mov \MOVIE\END21.STR;1 150
+#end
+*1850
+#9
+#seq_fo 2
+#seqclose
+#g_fo
+#pic RA1330.BS
+#seqrev studioB 8
+#vabon \RA\RA003
+#seqon \RA\RA003.SEQ;1
+#g_fi
+$start
+She fled.
+Staggering forward with the literal 
+gait of a zombie, her mother came 
+chasing after her
+Wet, gurgling sounds kept bubbling
+from her throat
+She was trying to call Kaho's name.
+　
+*1860
+#g_fo
+#pic RA0410.BS
+#g_fi
+$
+(That thing is not Mom!
+Shaking her head with a shudder,
+Kaho bolted from the room
+(It's not Mom!)
+　
+*1865
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Once out of the house, Kaho ran 
+without looking back.
+She ran down the dark streets, with 
+nowhere to go
+...But then
+　
+$
+After turning several corners, her
+momentum carried her straight out 
+into the middle of the street--just 
+as...
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END13.STR;1 103
+#end
+

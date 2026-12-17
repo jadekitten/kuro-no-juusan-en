@@ -1,0 +1,76 @@
+{
+  "glossary": [
+    {
+      "en": "Kaho",
+      "jp": "香穂",
+      "note": "Protagonist; fourth-grade elementary school girl living with her mother until her mother's hospitalization six months ago. No surname appears in the excerpts."
+    },
+    {
+      "en": "Mother / Mom",
+      "jp": "母 / お母さん",
+      "note": "Kaho's mother, hospitalized for illness six months ago and later encountered in an uncanny, cold state at home (\"お母さんじゃない！\")."
+    },
+    {
+      "en": "Lamia / Lady Lamia",
+      "jp": "＜ラミア＞ / ラミアさま",
+      "note": "An supposedly outdated wish-granting arcade machine/entity that accepts wishes, moves its lips with a cold smile, and dispenses printed advice slips."
+    },
+    {
+      "en": "Arcade attendant",
+      "jp": "ゲームセンターの店員",
+      "note": "Brown-haired young man working behind the counter at the game center."
+    },
+    {
+      "en": "Middle-aged salaryman / Pervert",
+      "jp": "サラリーマン風の中年男 / へんしつしゃ",
+      "note": "Creepy middle-aged man who approaches Kaho at the arcade and later tries to lure her, matching rumors of a \"pervert\" (henshitsusha)."
+    },
+    {
+      "en": "Girls in class",
+      "jp": "クラスの女の子たち",
+      "note": "Kaho's female classmates who discuss Lamia during the break between lessons."
+    },
+    {
+      "en": "Game center / Arcade",
+      "jp": "ゲームセンター",
+      "note": "Dimly lit arcade housing Lamia, closing permanently at the end of September (\"九月末日もって、店じまい\")."
+    },
+    {
+      "en": "Hospital",
+      "jp": "病院",
+      "note": "Hospital where Kaho's mother was admitted six months earlier."
+    },
+    {
+      "en": "Dining room",
+      "jp": "ダイニング",
+      "note": "Room in Kaho's home that abruptly turns blood-red (\"部屋が赤い\") when she returns and calls for her mother."
+    },
+    {
+      "en": "Wish-granting game",
+      "jp": "願いをかなえるゲーム",
+      "note": "In-universe description of Lamia as a game that prints advice in response to an entered wish."
+    },
+    {
+      "en": "Slip of paper",
+      "jp": "例の紙切れ",
+      "note": "Printed slip containing advice/prophecy spat out by the Lamia machine after Kaho's prayer."
+    },
+    {
+      "en": "Cold smile",
+      "jp": "冷ややかなあの笑み",
+      "note": "Eerie expression on Lamia's animated lips after Kaho finishes praying."
+    },
+    {
+      "en": "The room is red",
+      "jp": "部屋が赤い",
+      "note": "Key horror cue when Kaho rushes into the dining room at home."
+    },
+    {
+      "en": "Mother's cold hand",
+      "jp": "冷たい母の手",
+      "note": "Horror motif as Kaho clings to her mother's cold hand while realizing something is terribly wrong."
+    }
+  ],
+  "narration_style": "Third-person limited narration centered on Kaho (\"香穂は...\"), with internal thoughts in parentheses and spoken dialogue in quotation marks, interspersed with player [CHOICE] prompts.",
+  "synopsis": "Told in third-person limited narration (with parenthetical internal monologue and choice prompts), the story follows Kaho, a fourth-grade schoolgirl whose mother fell ill and was hospitalized six months prior. Seeking a miracle on the final day before a dimly lit local arcade closes at the end of September, Kaho prays to an eerie wish-granting game machine called Lamia, triggering unsettling encounters with strangers and a bloody nightmare back at home."
+}

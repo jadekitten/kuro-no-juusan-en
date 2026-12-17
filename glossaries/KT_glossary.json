@@ -1,0 +1,156 @@
+{
+  "glossary": [
+    {
+      "en": "Her Library",
+      "jp": "彼女の図書館",
+      "note": "Story title"
+    },
+    {
+      "en": "Chisato",
+      "jp": "千里",
+      "note": "Protagonist; a junior high school girl who avoids school after six months and helps at the library"
+    },
+    {
+      "en": "Old Man Moriyama / Moriyama",
+      "jp": "森山老人 / 老人 / おじいさん",
+      "note": "Elderly caretaker of the library; later referred to as caretaker (kanrinin) of the memorial hall"
+    },
+    {
+      "en": "Caretaker",
+      "jp": "管理人",
+      "note": "Role Moriyama assumes after the library is preserved as a memorial hall"
+    },
+    {
+      "en": "Homeroom Teacher / Teacher",
+      "jp": "担任の先生 / 先生",
+      "note": "Chisato's school teacher who visits her house in the morning to check on her"
+    },
+    {
+      "en": "The Boy",
+      "jp": "男の子",
+      "note": "5- or 6-year-old boy in traditional Chinese clothing and hairstyle who emerges from a bookmark illustration"
+    },
+    {
+      "en": "Old Brick Library / The Library",
+      "jp": "古びたレンガ造りの図書館 / 図書館",
+      "note": "Primary setting; an old brick library building"
+    },
+    {
+      "en": "The Stacks / Book Stacks",
+      "jp": "書庫",
+      "note": "Dimly lit underground book archive reached via a short staircase behind the reading room counter"
+    },
+    {
+      "en": "Reading Room",
+      "jp": "閲覧室",
+      "note": "Main room of the library with the service counter"
+    },
+    {
+      "en": "Librarian's Office",
+      "jp": "司書室",
+      "note": "Office room Chisato can flee toward when frightened in the stacks"
+    },
+    {
+      "en": "Ground-Floor Storage Room / Storage Room",
+      "jp": "一階の物置 / 物置",
+      "note": "First-floor clutter room from which Moriyama pulls out a small boat"
+    },
+    {
+      "en": "Chisato's House",
+      "jp": "千里の家",
+      "note": "Home where Chisato's homeroom teacher visits her"
+    },
+    {
+      "en": "School / School Rooftop",
+      "jp": "学校 / 学校の屋上",
+      "note": "Chisato's junior high school, and the rooftop from which she jumps in one branch"
+    },
+    {
+      "en": "Memorial Hall",
+      "jp": "記念館",
+      "note": "Designation of the preserved library building in the corner of the park"
+    },
+    {
+      "en": "Park / Corner of the Park",
+      "jp": "公園 / 公園の隅",
+      "note": "Location where the former library stands as a memorial hall"
+    },
+    {
+      "en": "Underwater / In the Water",
+      "jp": "水の中",
+      "note": "Suffocating watery void where Chisato encounters the boy in a death scene"
+    },
+    {
+      "en": "Closed Sign",
+      "jp": "閉館の札",
+      "note": "Sign hung on the library doorknob after the last patron leaves"
+    },
+    {
+      "en": "Junior High Uniform",
+      "jp": "中学の制服",
+      "note": "School uniform Chisato refuses to wear again after half a year"
+    },
+    {
+      "en": "Book Cart",
+      "jp": "ワゴン",
+      "note": "Squeaking cart Chisato pushes into the stacks"
+    },
+    {
+      "en": "Stone Owl / Owl Statue",
+      "jp": "石のフクロウ / フクロウの彫像",
+      "note": "Carved stone owl at the junction of the ceiling and pillar in the stacks"
+    },
+    {
+      "en": "Flashlight",
+      "jp": "懐中電灯",
+      "note": "Light Chisato drops in the stacks when sensing movement"
+    },
+    {
+      "en": "Bookmark",
+      "jp": "しおり",
+      "note": "Bookmark tucked inside a book bearing a colorful illustration of the boy"
+    },
+    {
+      "en": "Illustration of the Boy",
+      "jp": "男の子の絵",
+      "note": "Picture on the bookmark that floats into the air and grows to about 30 cm tall"
+    },
+    {
+      "en": "Fish",
+      "jp": "魚",
+      "note": "Supernatural fish Chisato watches each morning and plans to catch with Moriyama"
+    },
+    {
+      "en": "Red Eyes",
+      "jp": "目が赤いの",
+      "note": "Unsettling red-eyed entity or phenomenon referenced in a player choice"
+    },
+    {
+      "en": "Small Boat / Boat",
+      "jp": "小さなボート / ボート",
+      "note": "Boat dragged from the ground-floor storage room and rowed by Moriyama into the stacks"
+    },
+    {
+      "en": "Bait",
+      "jp": "エサ",
+      "note": "Lure needed to fish for the supernatural fish"
+    },
+    {
+      "en": "Birds / Small Birds",
+      "jp": "小鳥 / 鳥",
+      "note": "Hundreds of birds crying outside at dusk, echoed by birdlike sounds inside the stacks"
+    },
+    {
+      "en": "Illusion / Delusion",
+      "jp": "錯覚 / 妄想",
+      "note": "Psychological explanations Chisato tries to apply to the supernatural occurrences"
+    },
+    {
+      "en": "Blatant Harassment",
+      "jp": "露骨ないやがらせ",
+      "note": "Bullying Chisato suffers at school, driving her to jump from the rooftop in one ending"
+    }
+  ],
+  "narration_style": "Third-person limited narration (referring to Chisato by name and as 'kanojo' / 'she', while closely conveying her internal thoughts and punctuated by second-person/menu player choices).",
+  "synopsis": "Set in an old brick library and its dimly lit underground stacks during autumn, the story follows Chisato, a junior high school girl who avoids school after facing harassment and works alongside the elderly caretaker Moriyama. Told in third-person limited narration closely following Chisato's thoughts, it draws her into eerie supernatural occurrences inside the library, including a living bookmark of a young Chinese boy, mysterious fish, and a small boat rowed through the stacks."
+}

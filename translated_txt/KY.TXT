@@ -1,0 +1,2802 @@
+#seqrev studioB 5
+#vabon \KY\KY002
+#seqon \KY\KY002.SEQ;1
+#g_fo
+#pic KY0005.BS
+#g_fi
+#wait 120
+#g_fo
+#pic KY0010.BS
+#sevabon \KY\SND\KYS010.VAB;1
+#g_fi
+#keyon 0 0 60 50 50
+$start
+On holidays, the department store 
+rooftop amusement park fills with 
+the noisy cheers of children.
+　
+#pic KY0020.BS
+$
+To the adults doing their shopping, 
+children are nothing more than
+bothersome baggage.
+Usually, while young couples enjoy
+their shopping, the older couples 
+are left in charge of looking after 
+the grandchildren
+　
+#pic KY0030.BS
+$
+Sure enough, all across this rooftop
+amusement park, energetic children
+could be seen tugging along weary-
+faced grandmothers and grandfathers
+　
+#pic KY0040.BS
+$
+Every single child playing in the 
+amusement park becomes a hero
+　
+#g_fo
+#pic KY0050.BS
+#g_fi
+$
+Motorcycles rocking back and forth.
+A small merry-go-round turning with 
+a creak
+A whack-a-mole game with paint
+peeling off the moles' heads.
+Small crowds gather around rides and
+games like these, each child lost in
+a world of make-believe
+　
+#g_fo
+#pic KY0060.BS
+#g_fi
+$
+Amid this peaceful clamor, only two 
+men sitting on a bench remained 
+strangely quiet
+One was a tall, lanky, dark-skinned 
+man; the other was pale and fat
+　
+#g_fo
+#pic KY0070.BS
+#g_fi
+$
+Both were dressed in neat, holiday- 
+appropriate clothes of a sort, yet
+their expressions were grim
+They kept licking their soft-serve
+ice cream as if it tasted vile.
+　
+$
+People around them made a conscious 
+effort to steer clear of the sour-
+faced men
+If the soft-serve was bad, that was 
+the stand's fault
+Nobody wanted to get caught in the
+fallout
+　
+$
+Even an innocent child who wandered 
+near them unthinkingly would flinch 
+at the sharp glare thrown back at 
+them and scurry away.
+　
+$
+Choosing the department store 
+rooftop for their secret meeting had
+been, in a sense, the right call.
+　
+#keyoff 0 0 60
+#g_fo
+#pic KY0105.BS
+#g_fi
+$
+So thought Hyosuke Kabutonuma,
+watching from a short distance away 
+from the men's bench.
+　
+$
+In a place like this, there were
+scarcely any others belonging to the
+same world as those two
+Or rather, anyone of that sort would
+stick out far too much.
+There was little risk of being
+eavesdropped on
+　
+#g_fo
+#pic KY0070.BS
+#g_fi
+$
+At the same time, the men themselves
+stood out glaringly from everyone 
+around them
+　
+$
+Kabutonuma had been tailing the 
+lanky man all day long since
+morning
+If by any chance he botched today's 
+tail, the past three months of
+effort would go up in smoke in an 
+instant
+　
+#g_fo
+#pic KY0140.BS
+#g_fi
+$
+Considering the stakes, even someone
+as confident in his abilities as he 
+was had no choice but to be careful
+So far, though, everything seemed to
+be going smoothly
+　
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic KY0150.BS
+#seqrev studioB 5
+#vabon \KY\SND\AU006
+#seqon \KY\SND\AU006.SEQ;1
+#g_fi
+$
+Kabutonuma had always been an expert
+at tailing, but ever since that 
+incident a few days ago... that 
+incident that had drastically 
+altered his life, his five senses 
+had grown sharper than ever before, 
+putting him in peak form as a tail.
+　
+#g_fo
+#pic KY0160.BS
+#sevabon \KY\SND\KYS010.VAB;1
+#g_fi
+#keyon 0 1 62 60 60
+$
+For hours since morning, Lanky had
+wandered all over town, and once
+inside the city's largest department
+store, he had made full use of every
+elevator, escalator, and staircase
+to roam throughout the entire 
+building.
+　
+$
+It was blatantly obvious he was 
+trying to shake any tail, just in 
+case someone was following him.
+To Kabutonuma, however, there was no
+easier mark to follow than a man
+like this
+　
+#g_fo
+#pic KY0180.BS
+#g_fi
+$
+Once most people run through their
+repertoire of anti-surveillance 
+tricks, they relax and grow careless
+in everything they do afterward
+　
+#g_fo
+#pic KY0190.BS
+#g_fi
+$
+Lanky was no exception.
+Besides, Lanky stood out wherever he
+went.
+Blending into a crowd was simply
+impossible for a man like him
+　
+#keyoff 0 1 62
+#g_fo
+#pic KY0040.BS
+#g_fi
+#keyon 0 0 60 80 80
+$
+And when Lanky finally reached the
+rooftop, he headed without
+hesitation straight for a man 
+sitting idly on a bench
+And boldly sat down right beside
+him
+　
+$
+For Kabutonuma, it was fair to say
+today had been the easiest day he'd 
+had in days
+　
+#g_fo
+#pic KY0070.BS
+#g_fi
+$
+Now, as for these two men
+From any angle, they were 
+unmistakably suspicious characters.
+　
+$
+They seemed to be trying to 
+camouflage the unnaturalness of 
+sitting on a bench in a place like
+this by licking soft-serve cones, 
+only for it to backfire 
+spectacularly
+　
+$
+The stiff, strained smile on the
+young woman at the concession stand 
+as she handed them the cones had
+been genuinely comical.
+Kabutonuma felt sorry for her
+　
+#g_fo
+#pic KY0250.BS
+#g_fi
+$
+Still, neither man was foolish
+enough to speak loudly.
+While licking their ice cream with
+sour scowls, they exchanged muttered
+words from time to time
+　
+$
+Missing what they said here would 
+render the whole effort pointless
+To get closer to the men, Kabutonuma
+decided to make a move.
+　
+#keyoff 0 0 60
+#seq_fo 1
+#sevabclose
+#seqclose
+*0010
+*殺し屋　分岐１
+#pic KY0250.BS
+#bunki #3 #2 #1-1
+$
+Kabutonuma... 
+1. looked down at the ground. 
+2. took out a telescope and peered
+   through it.
+3. circled around behind the men. 
+　
+#1-1
+#g_fo
+#pic KY0060.BS
+#seqrev studioB 5
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+#g_fi
+$start
+Kabutonuma circled around behind the
+men
+Behind the bench where the two sat, 
+potted ornamental trees roughly the 
+height of a person stood lined up in
+a row
+Kabutonuma casually strolled over 
+and observed the pair from the
+shadow of the trees
+　
+$
+Kabutonuma was still only twenty- 
+three
+Even standing alone in a place like 
+this, he didn't look nearly as out
+of place as the two men behind him.
+　
+$
+From here, he could catch every 
+single word of their conversation 
+without missing a thing
+However, if either man so much as 
+glanced back this way, they would 
+realize their conversation was being
+overheard
+　
+$
+Kabutonuma took care to make as 
+little noise as possible.
+Sure enough, the two remained 
+oblivious to his presence
+　
+#g_fo
+#pic KY0320.BS
+#g_fi
+$
+Their conversation continued
+uninterrupted
+"Even so, I just can't see why our
+chairman himself needs to go.
+Lanky said.
+Contrary to his appearance, his 
+voice was remarkably deep
+　
+#g_fo
+#pic KY0330.BS
+#g_fi
+$
+The fat man stood firm.
+"I haven't been told the reason 
+either. All the president told me 
+was to pass that along to your side.
+If you're not happy with it, we can 
+call the whole thing off.
+　
+#g_fo
+#pic KY0340.BS
+#g_fi
+$
+"We can't have that."
+Lanky's voice tightened slightly.
+　
+$
+"Then do as you're told."
+"Understood."
+　
+#g_fo
+#pic KY0355.BS
+#g_fi_change 120 120 120
+$
+"Then tomorrow night at eight, at 
+Pier G.
+The fat man stood up.
+"Tomorrow night, eight o'clock. Pier
+G."
+　
+$
+Their conversation must have been 
+wrapping up, because that was all he
+managed to hear
+Still, for Kabutonuma, that was more
+than enough
+　
+#g_fo
+#pic KY0370.BS
+#g_fi
+$
+Tomorrow night at eight, at Pier G.
+With this, Kabutonuma's wish would
+finally be fulfilled.
+Behind the two men as they started
+to walk away, Kabutonuma was lost in
+deep emotion.
+　
+#seq_fo 1
+#seqclose
+#g_fo
+#pic KY0050.BS
+#g_fi
+#sevabon \KY\SND\KYS010.VAB;1
+#keyon 0 2 64 128 128
+$
+It was at that exact moment
+A child trying to dart past 
+Kabutonuma suddenly tripped over
+something and fell.
+And then the child began bawling at 
+the top of their lungs.
+　
+#keyoff 0 2 64
+#keyon 0 3 65 128 128
+$
+Kabutonuma was stunned.
+What the hell has this little brat
+gone and done?!
+To come all this way, only to be
+blindsided by an accident like this
+　
+$
+Kabutonuma prayed the men wouldn't
+turn around over something as 
+trivial as a crying child
+　
+#g_fo
+#pic KY0405.BS
+#g_fi
+$
+Of course, both of them turned back 
+at the exact same moment.
+　
+$
+If they realized someone might have 
+overheard their conversation, they
+would surely change their plans
+　
+#g_fo
+#pic KY0420.BS
+#g_fi
+$
+In an instant, the hopeless stretch 
+of time it would take to track them 
+down again flashed through his mind
+Just how rotten could his luck
+possibly get?
+　
+#g_fo
+#pic KY0430.BS
+#g_fi
+$
+That cursed memory from a few days
+ago surfaced once more.
+An unforeseen nightmare lying in
+wait at the final moment.
+It was no laughing matter
+　
+#keyoff 0 3 65
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+...Yet their reaction was completely
+unexpected.
+　
+#g_fo
+#pic KY0450.BS
+#seqrev studioB 5
+#vabon \KY\SND\SS008
+#seqon \KY\SND\SS008.SEQ;1
+#g_fi
+$
+The two men watched the child cry 
+for a moment, then exchanged a
+glance and let out a quiet chuckle.
+　
+#g_fo
+#pic KY0460.BS
+#g_fi
+$
+And with that, they strode briskly
+off in different directions
+　
+#g_fo
+#pic KY0470.BS
+#g_fi
+$
+Kabutonuma felt a rush of relief, 
+tinged with a strange sense of
+anticlimax.
+Judging from how they acted, neither
+of them had noticed Kabutonuma at 
+all
+　
+#g_fo
+#pic KY0370.BS
+#g_fi
+$
+They had been in the middle of a
+critical secret meeting
+Surely a real professional would pay
+meticulous attention to their 
+surroundings to keep from being 
+overheard
+　
+$
+Yet what the hell was wrong with
+those two
+Were they complete idiots, or had 
+his concealment simply been 
+flawless?
+　
+$
+Either way, one thing was certain:
+he had averted a crisis
+When it came down to it, it simply
+proved just how skilled Kabutonuma
+was
+　
+$
+And with that thought--his
+confidence in his own abilities 
+deepening further, paired with the
+knowledge that he had drawn far 
+closer to his goal--Kabutonuma felt 
+a surge of fulfillment so intense he
+wanted to shout
+　
+#seq_fo 2
+#seqclose
+#g_col_change 1 1 1
+$
+A few days earlier.
+　
+#g_col_change 1 1 1
+$
+What happened just a few days before
+had completely changed the rest of
+Kabutonuma's life
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#seqrev studioB 5
+#vabon \KY\SND\AU006
+#seqon \KY\SND\AU006.SEQ;1
+#pic KY0550.BS
+#g_fi
+$
+Kabutonuma belonged to the contract-
+killing firm "Margaret"
+as one of its elite operatives.
+Publicly, Margaret operated behind
+the front of "Kikka Trading
+--yet in reality, it was a notorious
+syndicate specializing in contracts 
+tied to international crime
+　
+$
+There, he had been trained since
+childhood as both a professional
+hitman and an intelligence
+operative
+　
+#g_fo
+#pic KY0570.BS
+#sevabon \KY\SND\KYS020.VAB;1
+#g_fi
+#keyon 0 0 60 90 90
+$
+That day, Kabutonuma received an
+urgent summons by phone from
+headquarters.
+　
+#keyoff 0 0 60
+#key1 0 1 62 128 128
+$
+"My daughter has caught a cold.
+%1With that single line, the call 
+disconnected.
+It was the code phrase meaning: 
+report to headquarters immediately.
+Kabutonuma changed into 
+inconspicuous clothes and headed for
+headquarters.
+　
+#keyoff 0 1 62
+#g_fo
+#pic KY0590.BS
+#g_fi
+$
+Headquarters occupied a single room 
+inside a multi-tenant building
+downtown.
+The neighborhood was packed with
+shady companies and offices
+Even so, no matter how shady the
+area looked, nobody would ever
+imagine a contract-killing
+enterprise existed there.
+　
+*#g_fo
+*#pic KY0610.BS
+*#g_fi
+#g_fo
+#pic KY0630.BS
+#g_fi
+$
+Kabutonuma was handed a single
+photograph by his boss, Shinta
+Kikyo
+It showed a young man wearing 
+glasses
+"I want you to keep watch on this 
+man's movements."
+　
+$
+According to Kikyo, they had
+received a background-investigation 
+contract on this man; after days of 
+digging, monitoring his activities
+for today alone would wrap up the 
+job
+　
+#g_fo
+#pic KY0650.BS
+#g_fi
+$
+However, the man was scheduled to 
+meet someone today, and every detail
+of that encounter had to be reported
+back to the client.
+Apparently, the man could be spotted
+by his brown shirt and clutch bag
+　
+#g_fo
+#pic KY0660.BS
+#g_fi
+$
+"Hyosuke, you aren't thinking a job 
+like this is going to be easy, are
+you?"
+Kikyo, the boss, spoke as if he 
+could see straight into Kabutonuma's
+mind.
+　
+$
+"Let me warn you--this time, even 
+you will get burned badly if you let
+your guard down. Be careful."
+It was an unusually stern warning 
+from the boss
+The other members standing around 
+were watching Kabutonuma with grim
+expressions as well
+　
+#g_fo
+#pic KY0680.BS
+#g_fi
+$
+Unusually, every single member of 
+the outfit was gathered in the
+office at that moment
+Margaret had a dozen or more
+professional hitmen on its roster
+At twenty-three, Kabutonuma was the 
+youngest among them
+　
+#g_fo
+#pic KY0550.BS
+#g_fi
+$
+Yet Kabutonuma was also the one 
+Kikyo trusted most.
+After all, back when ordinary kids
+were struggling to memorize their 
+multiplication tables, Kabutonuma 
+was already learning how to grip a
+knife
+His pedigree was in a completely
+different league from an ordinary 
+　
+$
+hitman's.
+　
+$
+As a result, any assignment that
+demanded guaranteed execution was 
+almost always entrusted to
+Kabutonuma.
+Even so, today's mission seemed 
+special even by those standards
+　
+*#g_fo
+*#pic KY0680.BS
+*#g_fi
+#g_fo
+#pic KY0715.BS
+#g_fi
+#keyon 0 3 67 128 128
+#key1 0 4 65 128 128
+$
+Sensing the gravity of the mission, 
+Kabutonuma flashed his colleagues a 
+quick fist pump and stepped out of
+the office.
+%1
+　
+#keyoff 0 3 67
+#g_fo
+#keyoff 0 4 65
+#sevabclose
+#seq_fo 2
+#seqclose
+*1111
+#pic KY0720.BS
+#sevabon \KY\SND\KYS030.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Outside, a stifling wave of heat
+reflected off the asphalt hit him 
+squarely in the face.
+　
+#g_fo
+#pic KY0730.BS
+#g_fi
+$
+About a three-minute walk from the
+office stood a department store,
+with a giant figure out front
+It served as an advertising landmark
+for the department store, and had 
+become a well-known meeting spot.
+The man was supposed to show up 
+here.
+　
+$
+About thirty minutes into his 
+stakeout under the sweltering heat, 
+the man appeared.
+　
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#pic KY0750.BS
+#seqrev studioB 5
+#vabon \KY\KY003
+#seqon \KY\KY003.SEQ;1
+#sevabon \KY\SND\KYS030.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+He was carrying a clutch bag in one 
+hand.
+He was a slight man with an 
+unremarkable face, yet on closer
+inspection, his eyes burned with a
+razor-sharp gleam
+And the very kind peculiar to 
+Kabutonuma's own line of work..
+　
+$
+Kabutonuma saw at a glance that this
+man was no ordinary civilian.
+If he didn't stay on his guard here,
+things could go seriously wrong
+　
+#keyon 0 1 60 128 128
+$
+The man loitered around the base of 
+the figure for a while, then glanced
+briefly at his wristwatch and set 
+off back the way he had come.
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#g_fo
+#sevabclose
+#pic KY0775.BS
+#sevabon \KY\SND\KYS032.VAB;1
+#g_fi
+#keyon 0 1 62 100 100
+$
+Kabutonuma hurried after him.
+　
+#g_fo
+#pic KY0790.BS
+#g_fi
+$
+The early summer sun beat down
+fiercely, sending trickles of sweat 
+down his back in miserable
+discomfort.
+It was far too brutal a day for a 
+job like tailing someone, which 
+demanded total concentration.
+Even an expert in surveillance like 
+Kabutonuma was prone to slip up on a
+　
+$
+day like this
+　
+$
+Still, the man didn't seem to have
+noticed him
+　
+#g_fo
+#pic KY0810.BS
+#g_fi
+$
+Perhaps the man's own focus was 
+slipping, too
+Clutching his bag close as if it
+held something precious, he walked
+silently onward with his head tilted
+down.
+　
+#keyoff 0 1 62
+#g_fo
+#sevabclose
+#pic KY0820.BS
+#sevabon \KY\SND\KYS031.VAB;1
+#g_fi
+#keyon 0 0 64 128 128
+$
+After walking for about ten minutes,
+the man pushed open the door of a 
+cafe.
+Was he meeting someone here
+　
+#keyoff 0 0 64
+$
+Peering in from outside, Kabutonuma 
+saw the man claim a corner seat in
+the cafe and begin reading a
+newspaper while puffing on a
+cigarette
+His contact didn't seem to have 
+arrived yet
+　
+$
+After much hesitation, Kabutonuma 
+decided to go inside the cafe as
+well and keep watch on the man.
+Normally, the ironclad rule was 
+never to enter the cafe, but to 
+watch the entire place from a spot
+outside with a clear view of the
+door.
+　
+$
+Today's heat, however, was
+oppressive enough to make him want
+to demote an ironclad rule to a mere
+guideline
+He couldn't resist the lure of air
+conditioning.
+Kabutonuma stepped inside the cafe.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Taking a seat with a clear view of
+the man's back, Kabutonuma ordered
+an iced coffee.
+　
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic KY0870.BS
+#seqrev studioB 4
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+#g_fi
+$
+Once the iced coffee arrived, he was
+finally able to catch his breath.
+Looking around again, the cafe left 
+a rather unremarkable impression.
+　
+#sevabon \KY\SND\KYS031.VAB;1
+#key1 0 1 65 128 128
+$
+It was somewhat spacious for a
+coffee shop, though otherwise there 
+was nothing remarkable about the
+place
+%1The iced coffee wasn't bad.
+Still, the sweltering heat
+beforehand was probably doing most
+of the heavy lifting, so he couldn't
+exactly praise it
+　
+#keyoff 0 1 65
+#g_fo
+#pic KY0890.BS
+#g_fi
+#keyon 0 2 67 70 70
+$
+Whoever the man was meeting still 
+hadn't shown up
+Perhaps growing impatient himself,
+the man kept glancing down at his 
+wristwatch.
+　
+$
+If the man stayed camped out here 
+much longer, it could get awkward
+Kabutonuma couldn't linger inside 
+the cafe for an unnaturally long
+time himself.
+　
+#g_fo
+#pic KY0910.BS
+#g_fi
+$
+If the contact didn't appear by the 
+time he finished one more glass, he 
+would have to figure out another
+plan.
+That was just what Kabutonuma was 
+thinking as he ordered his second 
+iced coffee--when it happened
+　
+#keyoff 0 2 67
+#sevabclose
+#sevabon \KY\SND\KYS032.VAB;1
+#keyon 0 0 69 128 128
+$
+The bell attached to the cafe door
+jingled
+Kabutonuma glanced toward the 
+entrance, and froze solid
+　
+#keyoff 0 0 69
+#sevabclose
+#g_fo
+#pic KY0930.BS
+#g_fi
+$
+There was no way he could forget the
+man who walked through that door, 
+wearing a cool, unbothered
+expression despite the miserable
+heat.
+　
+$
+The man's name was Dan.
+Kabutonuma had worked a job 
+alongside him once before
+In other words, Dan was in the same 
+"line of work."
+　
+$
+Having teamed up in the past, 
+however, was no reason to let his 
+guard down.
+In this profession, you never knew
+when someone might slit your throat 
+in your sleep
+For now, better to wait and see how 
+things played out
+　
+#g_fo
+#pic KY0950.BS
+#g_fi
+$
+Kabutonuma unfolded a nearby
+newspaper to hide his face and let
+Dan pass.
+Dan walked to the corner of the cafe
+and took a seat across from the man 
+in the brown shirt.
+　
+$
+What was going on here?
+Curiosity stirred in Kabutonuma's 
+chest
+Had that man been waiting for Dan
+What could their connection be?
+Things were getting interesting
+　
+#g_fo
+#pic KY0990.BS
+#g_fi
+$
+Unaware that Kabutonuma was watching
+them, Dan and the man leaned over 
+the clutch bag between them, talking
+about something
+　
+$
+He wanted to get a little closer and
+see what was inside that bag, though
+that was out of the question.
+Kabutonuma began to grow
+increasingly irritated.
+　
+#g_fo
+#pic KY1020.BS
+#g_fi
+$
+Just then, Dan suddenly stood up.
+Kabutonuma tensed for a moment, 
+thinking he was leaving, but it 
+seemed he was only heading to the 
+restroom.
+　
+$
+Seeing that, Kabutonuma made up his 
+mind.
+Sometimes, to get information, a man
+had to accept the risk and make a 
+move.
+That was how Kabutonuma rationalized
+his own curiosity
+　
+$
+All or nothing.
+He would make contact with Dan.
+Now, how would Dan react?
+　
+#g_fo
+*1112
+#pic KY1040.BS
+#sevabon \KY\SND\KYS035.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Following Dan into the restroom,
+Kabutonuma stepped up right behind
+him
+　
+#keyoff 0 0 60
+$
+The moment Dan finished and turned
+around, Kabutonuma spoke up
+"Well, well, what a rare sight. If
+it isn't Dan.
+　
+#g_fo
+*0001
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic KY1060.BS
+#seqrev studioB 4
+#vabon \KY\KY006
+#seqon \KY\KY006.SEQ;1
+#seqvol 90 90
+#sevabon \KY\SND\KYS035.VAB;1
+#g_fi
+#key1 0 1 62 128 128
+$
+Dan's head snapped up with a jolt
+His face twisted in shock
+"You bastard--what the hell are you 
+doing here?!"
+%1Dan shoved Kabutonuma aside and 
+bolted out of the restroom.
+Kabutonuma scrambled after him.
+　
+#keyoff 0 1 62
+#g_fo
+#pic KY1070.BS
+#g_fi
+#keyon 0 2 64 80 80
+$
+Stepping out of the restroom, the 
+first thing he saw was the brown- 
+shirted man hurriedly stuffing a
+plastic-wrapped package back into 
+his bag
+And beside him, what Dan was raising
+in his hand... was a sleek, black 
+pistol!
+　
+#keyoff 0 2 64
+#g_fo
+#pic KY1080.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+Damn it
+Kabutonuma ducked aside in an 
+instant, slipping out of Dan's line 
+of fire
+　
+#keyoff 0 3 65
+#g_fo
+#pic KY1090.BS
+#g_fi
+#keyon 0 4 64 128 128
+#key1 0 4 64 128 128
+#key2 0 4 64 128 128
+$
+A sharp crack tore through the air, 
+and something searing whistled past 
+Kabutonuma's ear.
+%1Then a second shot, and a third
+%2
+　
+#keyoff 0 4 64
+$
+Kabutonuma regained a measure of his
+composure
+If he remembered right, Dan had 
+always been terrible with a gun
+Sure enough, he was just firing 
+wildly without hitting a thing.
+　
+#g_fo
+#keyoff 0 4 64
+#keyoff 0 4 64
+#sevabclose
+*0020
+*殺し屋　分岐２
+#pic KY0910.BS
+#bunki #1-2 #6 #5
+$
+Kabutonuma grabbed the iced coffee
+glass from his table and
+1. popped the leftover ice into his 
+   mouth. 
+2. smashed it onto the floor. 
+3. hurled it straight at Dan. 
+　
+#1-2
+#seqrev studioB 4
+#vabon \KY\KY006
+#seqon \KY\KY006.SEQ;1
+#seqvol 90 90
+#sevabon \KY\SND\KYS035.VAB;1
+#keyon 0 5 69 128 128
+$start
+Kabutonuma grabbed the iced coffee
+glass from his table and popped the 
+leftover ice into his mouth
+　
+#keyoff 0 5 69
+#g_fo
+#pic KY1130.BS
+#g_fi
+$
+Then, facing Dan, he crunched the 
+ice in his mouth and spat it out
+with full force
+The shards shot from Kabutonuma's 
+pursed lips like bullets.
+　
+#g_fo
+#pic KY1140.BS
+#g_fi
+#keyon 0 6 71 128 128
+$
+With a dull thud, Dan toppled 
+backward.
+Blood welled up and poured from his 
+forehead.
+A clean hit
+He had never missed with this trick,
+not once in his life.
+　
+#keyoff 0 6 71
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Popping another piece of ice into 
+his mouth, he turned next toward the
+man in the shirt.
+　
+#g_fo
+#pic KY1155.BS
+#g_fi
+$
+Without him noticing, the man had 
+drawn a knife in his right hand
+　
+$
+He didn't know if he was supposed to
+kill this guy too, but it beat
+getting killed himself.
+He would just have to apologize to
+Kikyo afterward
+　
+#sevabclose
+#g_fo
+#pic KY1170.BS
+#sevabon \KY\SND\KYS035.VAB;1
+#g_fi
+#key1 0 7 72 128 128
+$
+The instant Kabutonuma pursed his 
+lips, the man's left hand flashed
+%1Snatching a pizza from a nearby 
+table, he whipped it at Kabutonuma
+like a Frisbee at blistering speed.
+　
+#pic BLACK.BS
+$
+The pizza slapped straight onto 
+Kabutonuma's face
+　
+#keyoff 0 7 72
+#g_fo
+#pic KY0820.BS
+#g_fi
+#keyon 0 8 74 128 128
+$
+Seizing the opening, the man tucked 
+his clutch bag under his arm and
+bolted out of the cafe.
+　
+#keyoff 0 8 74
+#sevabclose
+$
+Naturally, he hadn't paid his bill, 
+though under the circumstances, no
+one on the staff was brave enough to
+chase after him
+For the cafe, it was nothing short
+of a disaster
+Feeling a touch of sympathy,
+Kabutonuma naturally took advantage 
+of the commotion himself.
+　
+#g_fo
+#pic KY0775.BS
+#g_fi
+$
+The man was unusually fast on his 
+feet.
+Kabutonuma had plenty of confidence 
+in his own speed, yet the distance
+between them kept growing wider
+　
+#g_fo
+#pic KY1210.BS
+#g_fi
+$
+As he kept up the pursuit, they 
+entered a warehouse complex built on
+the former station site
+There, however, he finally lost 
+sight of him.
+　
+#seq_fo 2
+#seqclose
+#seqrev studioB 4
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+$
+Most of the warehouses in the 
+complex appeared to be out of use 
+now, and there was no sign of anyone
+around.
+Still, there was no doubt the man 
+had ducked into one of them
+Kabutonuma decided to check the 
+unlocked warehouses one by one.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+In front of one warehouse, he 
+spotted fresh footprints.
+This is it.
+He was about to charge inside, but
+right now, Kabutonuma was unarmed
+Better to have some kind of weapon.
+　
+*0030
+*殺し屋　分岐３
+#pic KY1230.BS
+#bunki #8 #9 #1-3
+$
+Reaching into his breast pocket,
+1. he found a handkerchief. 
+2. he found his wallet. 
+3. he found a ballpoint pen.
+　
+#1-3
+#g_fo
+#pic KY1250.BS
+#g_fi
+$start
+Reaching into his breast pocket, he 
+pulled out a ballpoint pen.
+This would do
+He gripped the pen lightly between
+his right thumb and middle finger,
+resting his index finger against the
+tip
+Even a ballpoint pen was something
+Kabutonuma could use as a throwing
+　
+$
+weapon.
+　
+#g_fo
+#pic KY1260.BS
+#g_fi
+$
+Kabutonuma stepped inside the 
+warehouse
+The air smelled of rusted metal
+From the outside it looked
+abandoned, yet in reality it still
+seemed to be in use
+Kabutonuma moved cautiously deeper
+into the warehouse.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+*1115
+#g_fi
+$
+Just then, a moving shadow caught 
+the corner of his eye
+　
+#g_fo
+#pic KY1270.BS
+#sevabon \KY\SND\SE\KYS040.VAB;1
+#g_fi
+#keyon 0 0 58 128 128
+$
+Instantly, Kabutonuma loosed the
+pen, aiming straight for the
+shadow's neck
+The ballpoint pen shot through the
+air at blinding speed, sharp point
+first
+But...!
+　
+#keyoff 0 0 58
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+A loud crash rang out as a mirror 
+shattered
+The moment regret hit him, it was 
+already too late.
+Kabutonuma had thrown the ballpoint 
+pen at the man's reflection in the
+mirror.
+　
+$
+Rattled by such an elementary 
+blunder, his mind faltered for a
+split second.
+　
+#keyoff 0 1 62
+#key1 0 2 64 128 128
+$
+At that instant
+%1A sudden, heavy impact struck his 
+head.
+　
+#g_fo
+#pic KY1290.BS
+#g_fi
+$
+And just like that, he collapsed
+onto the concrete floor
+The last thing Kabutonuma saw was a 
+handgun tossed onto the floor in
+front of him.
+　
+#keyoff 0 2 64
+#ov_lap BLACK.BS 80
+$
+.....
+　
+#g_fo
+#sevabclose
+#pic KY1310.BS
+#seqrev room 5
+#vabon \KY\SND\SE\KK011
+#seqon \KY\SND\SE\KK011.SEQ;1
+#g_fi
+$
+When he came to, he seemed to be in 
+a hospital room
+　
+$
+What happened to me
+Had I been struck with the butt of
+that handgun?
+　
+#g_fo
+#pic KY1330.BS
+#g_fi
+$
+Careless.
+The whole blunder had started back
+at that cafe.
+A sliver of idle curiosity had
+escalated into that whole mess.
+No, worse than that--the real 
+mistake was deciding to step inside 
+and catch a breather in the first 
+place
+　
+#g_fo
+#pic KY1340.BS
+#g_fi
+$
+I must have been struck with the
+gun, knocked unconscious, and hauled
+here.
+How am I ever going to explain this 
+to Kikyo?
+　
+#g_fo
+#pic KY1350.BS
+#g_fi
+$
+Even so, this is a strange hospital 
+room.
+At the very least, it doesn't look
+like a hospital tied to Margaret's
+organization.
+Which means the bastard who knocked 
+me out must have brought me here.
+So it's too soon to let my guard
+down.
+　
+#seq_fo 2
+#seqclose
+#sevabon \KY\SND\SE\KYS040.VAB;1
+#keyon 0 3 65 128 128
+$
+Kabutonuma sat up in bed.
+His body already seemed to have 
+recovered
+For now, I'll see how things stand.
+　
+#keyoff 0 3 65
+#keyon 0 4 67 128 128
+$
+Just then, footsteps echoed from the
+hallway
+He quickly slipped back under the 
+covers.
+　
+#keyoff 0 4 67
+$
+Two men walked in
+　
+#g_fo
+#sevabclose
+#pic KY1380.BS
+#seqrev room 5
+#vabon \KY\SND\UM005
+#seqon \KY\SND\UM005.SEQ;1
+#g_fi
+$
+"Has he been like this the whole
+time?
+"Yes, it seems he still hasn't
+regained consciousness.
+His pulse has gotten quite weak too 
+--he might not make it much longer.
+"Unfortunate, but it can't be 
+helped. Let's keep watching him a 
+little longer."
+　
+$
+Through half-open eyes, Kabutonuma
+studied the two men
+One was a large man wearing 
+sunglasses.
+The other was a young, energetic- 
+looking man
+Neither of them looked like a 
+doctor.
+　
+#g_fo
+#pic KY1350.BS
+#sevabon \KY\SND\SE\KYS040.VAB;1
+#g_fi
+#keyon 0 5 69 128 128
+$
+After exchanging a few words about
+Kabutonuma's condition, the two men 
+left.
+　
+#keyoff 0 5 69
+#sevabclose
+$
+What a joke
+Can't they even tell I've already 
+come back around?
+What a bunch of fools
+　
+$
+Still, where on earth is this place
+Kabutonuma pushed himself up once 
+more.
+　
+#g_fo
+#pic KY1440.BS
+#sevabon \KY\SND\SE\KYS045.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Stepping off the bed, his stride
+felt light.
+Nothing beats sleep as a cure-all 
+for restoring one's strength, after 
+all
+Kabutonuma turned his gaze toward 
+the clock hanging on the wall
+　
+$
+...
+　
+$
+The clock showed a time roughly two 
+hours earlier than when Kabutonuma
+had been struck down.
+Which meant a whole day--or worse,
+even longer--had passed since then.
+　
+$
+Damn it
+There was no time to lose
+The others were surely waiting, 
+worried sick.
+He had to get back at once.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KY1350.BS
+#g_fi
+$
+Stripping off the nightclothes, he
+changed into his own clothes, which 
+had been left folded beside the bed
+All set
+　
+#g_fo
+#pic KY1480.BS
+#seqrev studioB 4
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+#sevabon \KY\SND\SE\KYS045.VAB;1
+#g_fi
+#keyon 0 2 64 80 80
+$
+He cracked the door open just a 
+sliver and peered out into the
+corridor.
+Not a soul in sight
+Muffling his footsteps, he slipped
+out into the corridor
+The linoleum-coated floor gave the
+place a clean, sterile impression
+　
+#keyoff 0 2 64
+$
+The building did not seem all that
+large
+The noise from outside carried
+clearly inside.
+Yet there was none of that
+antiseptic smell peculiar to
+hospitals
+　
+#g_fo
+#sevabclose
+#pic KY1500.BS
+#sevabon \KY\SND\SE\KYS046.VAB;1
+#g_fi
+#keyon 0 0 65 80 80
+$
+He moved cautiously down the
+corridor.
+In a ward this narrow, if he ran
+into anyone along the way, there
+would be no talking his way out of
+it.
+　
+$
+About to turn a corner, he poked his
+head out just enough to peek around 
+the other side.
+And hurriedly pulled back
+　
+#keyoff 0 0 65
+#g_fo
+#pic KY1520.BS
+#g_fi
+$
+One of the doors facing the corridor
+was standing open
+Kabutonuma turned back from there 
+for the moment, intending to look 
+for another route to the exit
+　
+#g_fo
+#pic KY1530.BS
+#g_fi
+#keyon 0 1 67 128 128
+$
+Yet the instant he started to turn
+around, sharp footsteps--click, 
+click, click--echoed from behind him
+as well
+Now there was no turning back
+He had no choice; he would just have
+to brazen his way past the open 
+room.
+　
+$
+Maintaining as natural a bearing as 
+he could, yet keeping his footsteps 
+silent, Kabutonuma walked past the
+door.
+　
+#keyoff 0 1 67
+#g_fo
+#pic KY1550.BS
+#g_fi
+$
+Glancing inside through the doorway,
+he saw two men in white coats deep
+in conversation
+One of them was facing his way.
+However, he did not seem to have
+noticed anything.
+　
+#g_fo
+#pic KY1570.BS
+#g_fi
+$
+Before making it outside, he crossed
+paths with someone one more time--a 
+lone nurse.
+Having gained his confidence by 
+then, Kabutonuma did not flinch in
+the slightest, giving her a composed
+nod as he passed.
+　
+#g_fo
+#pic KY1480.BS
+#g_fi
+$
+The nurse walked right past without 
+cracking so much as a smile in
+return.
+As though Kabutonuma were not even
+there
+What a rude nurse
+　
+$
+Even so, Kabutonuma marveled to 
+himself
+Even for someone called an elite
+like him, this was the first time he
+had ever pulled off such a flawless 
+escape.
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KY1600.BS
+#g_fi
+#keyon 0 2 69 128 128
+$
+Stepping outside, he looked up at 
+the clinic's sign
+On the sign was written: "Asakura 
+Clinic -- Director: Tetsuji Asakura
+That was what it read
+A chill ran down his spine.
+Though he wore the public face of a 
+clinic director, Tetsuji Asakura's
+true identity was that of a crime 
+　
+$
+syndicate boss feared even in the 
+underworld.
+　
+$
+It looked as though Asakura was 
+involved in this job after all.
+At last he understood what Kikyo's
+warning had meant when he left the
+Margaret office
+No wonder the other members had worn
+such grim expressions
+　
+#g_fo
+#pic KY1610.BS
+#g_fi
+$
+Looking up at the sky, he saw the 
+same summer expanse as before
+Still, the afternoon sun had
+noticeably softened
+To confirm his current location,
+Kabutonuma headed out to the main 
+street to look for a street sign.
+　
+#g_fo
+#pic KY1620.BS
+#g_fi
+$
+Where he found himself was not far
+from the office
+At this distance, it would not be 
+much of a walk.
+Kabutonuma decided to walk back to
+the office.
+　
+#g_fo
+#pic KY1610.BS
+#g_fi
+$
+Still, just how much time had passed
+since then?
+Either way, he had to hurry back to 
+the office.
+Knowing Asakura..
+He had doubtless already dug up 
+everything about Kabutonuma's true
+identity.
+　
+#g_fo
+#pic KY1640.BS
+#g_fi
+$
+Passing a convenience store, he 
+checked the date on a newspaper
+　
+#keyoff 0 2 69
+#sevabclose
+*0002
+#seqrev studioB 4
+#vabon \KY\SND\AU004
+#seqon \KY\SND\AU004.SEQ;1
+$
+Just as he feared, more than a day
+had passed.
+A smoke-like dread began to swell 
+and billow inside his chest
+　
+$
+Half-running, he reached the office
+The window facing the street stood
+open.
+　
+#g_fo
+*1116
+#sevabon \KY\SND\SE\KYS060.VAB;1
+#pic KY0590.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+He sprinted up the stairs to the
+office and pushed the door.
+Something was caught against it, and
+it would not open easily.
+His dread closed in, turning
+horribly real
+　
+#keyoff 0 0 60
+#sevabclose
+$
+Giving up on the door, Kabutonuma 
+decided to slip in through the
+window.
+He climbed up the drainpipe to reach
+the window.
+He had already made sure there was
+no one in the street below.
+Peering inside through the window,
+his face froze.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KY1680.BS
+#seqrev studioB 4
+#vabon \KY\SND\SE\KK012
+#seqon \KY\SND\SE\KK012.SEQ;1
+#g_fi
+$
+What had been wedged against the
+door was Shinta Kikyo's corpse.
+All the other members lay sprawled
+on the floor as well, drenched in 
+blood
+　
+$
+...
+　
+$
+For a split second, he wondered if
+it were some sick prank meant to
+startle him
+But that was an empty wish.
+　
+#g_fo
+#pic KY1700.BS
+#g_fi
+$
+Something snapped inside Kabutonuma
+It was only much later that tears 
+began to trace down his cheeks.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \KY\KY002
+#seqon \KY\KY002.SEQ;1
+#pic KY1710.BS
+#g_fi
+$
+Several days had passed since then.
+At long last, Kabutonuma had found
+his chance to strike directly at
+Tetsuji Asakura, the boss of the
+organization that had wiped out 
+Margaret.
+　
+#g_fo
+#pic KY1720.BS
+#g_fi
+$
+Closing his eyes, he looked back
+over the past few days of lone
+pursuit--days that had felt both
+fleeting and interminable
+　
+$
+A hitman is fundamentally a lone
+wolf.
+Even when belonging to an 
+organization, that remained the rule
+whenever a job was underway
+Yet over these past few days, the 
+reality of being truly alone had
+sunk straight into his bones.
+　
+#g_fo
+#pic KY1740.BS
+#sevabon \KY\SND\SE\KYS060.VAB;1
+#g_fi
+#keyon 0 1 62 70 70
+$
+Pier G was already shrouded in
+darkness.
+A glance at his watch showed seven- 
+thirty.
+In another thirty minutes, the boss,
+Asakura, would arrive
+　
+$
+At Pier G, there was nothing but a
+small park and two large warehouses
+In all likelihood, Asakura and his
+men had arranged to meet up in this 
+park.
+There wasn't a soul in the park
+　
+#keyoff 0 1 62
+#g_fo
+#sevabclose
+#pic KY1760.BS
+#g_fi
+*0040
+*殺し屋　分岐４
+#pic KY1760.BS
+#bunki #12 #1-4 #11
+$
+Hiding in the bushes, Kabutonuma
+reached into his pocket and...
+1. Gripped a paperback book.
+2. Gripped a beer bottle cap. 
+3. Gripped a knife. 
+　
+#1-4
+#g_fo
+#seqrev studioB 4
+#vabon \KY\KY002
+#seqon \KY\KY002.SEQ;1
+#pic KY1770.BS
+#g_fi
+$start
+Hiding in the bushes, Kabutonuma
+gripped a beer bottle cap inside his
+pocket.
+　
+#g_fo
+#pic KY1775.BS
+#g_fi
+$
+He would send it spinning through 
+the air to sever his target's 
+carotid artery.
+　
+$
+He could have used a knife, of
+course, but his pride as a
+professional hitman refused to let
+him rely on such a ready-made 
+weapon.
+This fight in particular was, quite 
+literally, a battle to avenge 
+Margaret.
+He couldn't bring himself to finish 
+　
+$
+the job some cheap, easy way.
+　
+#g_fo
+#pic KY1760.BS
+#g_fi
+$
+The sea breeze was a little strong.
+If he wasn't careful with his 
+control, he might miss.
+He had never failed before, yet 
+caution was still essential
+　
+#seq_fo 2
+#seqclose
+#sevabon \KY\SND\SE\KYS060.VAB;1
+#keyon 0 2 64 128 128
+$
+The sound of several cars pulling up
+came from the road in front of the
+park.
+It looked like they had arrived
+　
+#keyoff 0 2 64
+#sevabclose
+#g_fo
+#pic KY1810.BS
+#seqrev studioB 4
+#vabon \KY\SND\AU004
+#seqon \KY\SND\AU004.SEQ;1
+#g_fi
+$
+Peering out to check, he spotted
+Lanky from earlier that day among 
+the men
+He appeared to be one of the top
+lieutenants
+Behind the wheel of the lead car was
+the man in the brown shirt from 
+before.
+Now, he was wearing navy blue work
+　
+$
+clothes
+　
+$
+Kabutonuma heard something snap 
+inside himself once more.
+Yet now, more than ever, was the
+time to stay calm
+He could not afford to repeat the 
+blunder from a few days ago
+　
+#g_fo
+#pic KY1830.BS
+#g_fi
+$
+The men were clustered around a 
+hulking figure in sunglasses.
+Tetsuji Asakura, the boss
+The target on whom Kabutonuma had 
+staked his entire life.
+　
+#g_fo
+#pic KY1840.BS
+#g_fi
+$
+Asakura alone was the mark.
+The rest of them didn't matter.
+Take down Asakura alone, and this 
+organization was sure to collapse
+　
+#g_fo
+#pic KY1770.BS
+#g_fi
+$
+He pinched the bottle cap between 
+his thumb and middle finger
+With a snap of his fingers like 
+this, the cap would fly spinning
+through the air and bite into 
+Asakura's neck.
+All that remained was to wait for 
+Asakura to step within range.
+　
+#g_fo
+#pic KY1760.BS
+#g_fi
+$
+Keeping in a tight group, the men 
+walked into the park.
+They were supposed to carry out the 
+deal with the handgun smugglers 
+right here.
+Judging from what he had overheard
+the men saying earlier that day, it 
+seemed to be a major deal
+　
+$
+The men came to a halt near the 
+middle of the park.
+It was the ideal distance to gouge a
+neck with a beer bottle cap
+However, Asakura was shielded behind
+Lanky, leaving no clean line of 
+sight from this angle
+　
+$
+Should he shift to a spot where he
+could get a clear shot at Asakura
+No, wait. Wait it out, and an 
+opening was bound to present itself 
+soon enough
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KY1810.BS
+#sevabon \KY\SND\SE\KYS063.VAB;1
+#g_fi
+#keyon 0 2 71 128 128
+$
+Just then, a man came running over
+from the direction of the cars.
+He whispered something into 
+Asakura's ear
+Asakura gave a slight nod, and the
+whole group started heading back
+toward the cars
+　
+#keyoff 0 2 71
+#sevabclose
+#seqrev studioB 4
+#vabon \KY\KY003
+#seqon \KY\KY003.SEQ;1
+$
+If they made it back to the cars
+like this, he was in trouble.
+He had planned to settle things here
+in the park; if they drove away from
+the park, he would have no way to 
+pursue them
+　
+$
+Yet the moment Asakura started
+walking, an opening had appeared as 
+well.
+Now was his chance.
+　
+#g_fo
+#pic KY1940.BS
+#sevabon \KY\SND\SE\KYS063.VAB;1
+#g_fi
+#keyon 0 3 72 128 128
+$
+Without hesitation, Kabutonuma sent 
+the bottle cap flying
+He felt the unmistakable sensation
+of a clean hit.
+　
+#keyoff 0 3 72
+#g_fo
+#pic KY1840.BS
+#g_fi
+$
+Yet nothing happened to Asakura at
+all
+Had he missed
+Perhaps he was a little too tense
+Fortunately, no one seemed to have
+noticed the botched shot.
+　
+#g_fo
+#pic KY1770.BS
+#g_fi
+$
+Loosening the tension in his
+shoulders, Kabutonuma pulled another
+bottle cap from his pocket and took 
+aim
+　
+#g_fo
+#pic KY1970.BS
+#g_fi
+#keyon 0 3 72 128 128
+$
+This time, he let it fly with even
+greater care than before.
+A flawless shot
+This one couldn't fail.
+　
+#keyoff 0 3 72
+#g_fo
+#pic KY1840.BS
+#g_fi
+$
+Yet once again, Asakura didn't seem 
+to feel a thing
+Calm-faced, he kept walking while 
+exchanging words with Lanky
+　
+$
+Why
+It should have caught Asakura square
+in the neck
+　
+$
+Still, agonizing over it now
+wouldn't get him anywhere
+No matter what it took, this
+vengeance had to be carried through
+　
+#g_fo
+#pic KY1760.BS
+#g_fi
+$
+Crawling low through the bushes to
+keep pace with Asakura, Kabutonuma
+waited for one more opening
+　
+$
+Asakura stopped
+He was giving some kind of order to 
+Lanky
+Better yet, both of them had their
+backs turned straight toward him.
+　
+#g_fo
+#pic KY1940.BS
+#g_fi
+#keyon 0 3 72 128 128
+$
+Half-praying, he drew out his third 
+bottle cap, lined up his aim
+carefully on Asakura mere paces 
+away, and let it fly.
+　
+#keyoff 0 3 72
+#sevabclose
+$
+Slicing through the night air damp
+with sea salt, the bottle cap lunged
+straight for Asakura's neck
+Got him
+　
+$
+The very instant he thought that, 
+Kabutonuma saw something impossible
+Just as it seemed poised to sever 
+Asakura's carotid artery, the bottle
+cap simply vanished into thin air
+(!?
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KY1770.BS
+#g_fi
+$
+It was a pier at night.
+Even with the moonlight, it was 
+still hard to see clearly
+Was it just an optical illusion
+No -- given his line of work, he
+trusted his eyesight.
+Then what on earth had that just
+been?
+　
+$
+Rattled as he was, Kabutonuma had 
+not forgotten his true objective.
+Now that he had run out of bottle 
+caps, even if it violated his code
+as a hitman, his only remaining 
+option was to settle things directly
+with a knife.
+　
+*1118
+#g_fo
+#pic KY1760.BS
+#g_fi
+#sevabon \KY\SND\SE\KYS065.VAB;1
+#keyon 0 0 60 128 128
+$
+The moment that thought crossed his 
+mind, the ring of a cell phone
+suddenly echoed across the park
+　
+#keyoff 0 0 60
+$
+Lanky pulled a phone from his suit
+pocket, exchanged a few brief words,
+and handed it over to the boss, 
+Asakura
+Asakura spoke on the line for a 
+while, wearing a grave expression
+　
+#g_fo
+#pic KY1840.BS
+#g_fi
+$
+Before long, he pulled the phone
+away from his ear, and only Asakura 
+and Lanky began heading back toward 
+the car
+The other men, however, remained in 
+the park.
+　
+$
+There was no telling what was going 
+on with the deal.
+At any rate, it looked like everyone
+except Asakura and Lanky was staying
+behind in the park.
+Still, there was no need to know
+anything about the deal
+　
+#g_fo
+#pic KY2080.BS
+#g_fi
+$
+Now was his chance.
+There was only one nuisance left
+around Asakura.
+　
+$
+Like this, he could pull it off
+Kabutonuma darted along the cover of
+the bushes toward the exit, then
+sprang out into the open.
+And charged straight for Asakura.
+　
+#g_fo
+#pic KY2090.BS
+#g_fi
+$
+When stabbing someone in the back 
+with a knife, an amateur rarely 
+manages to land a fatal blow
+cleanly
+Even an expert on Kabutonuma's level
+had to exercise caution when
+attacking from behind with a knife.
+　
+#g_fo
+#pic KY2080.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+Oblivious to everything, Asakura
+stood with his back turned, about to
+step into the car
+Kabutonuma calmly gauged the
+position of the heart and drove the 
+knife into his back
+　
+#ov_lap KY2100.BS 30
+$
+%1A clean, decisive strike.
+　
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Solid resistance... followed by the 
+satisfaction of a job well done.
+That was how it should have felt.
+Yet the blade met none of that
+unmistakable resistance of piercing 
+human flesh, and Kabutonuma nearly
+stumbled forward off balance.
+　
+#g_fo
+#pic KY2080.BS
+#g_fi
+$
+The knife had sliced through empty
+air
+No--to be exact, the knife, along 
+with Kabutonuma's hand gripping it, 
+had passed silently right through 
+Asakura's body.
+　
+$
+That was impossible
+This time, Kabutonuma truly lost his
+composure
+　
+#g_fo
+*1113
+#pic KY1155.BS
+#sevabon \KY\SND\SE\KYS050.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#key1 0 0 63 128 128
+#key2 0 0 66 128 128
+$
+He chased after Asakura and tried 
+again and again to plunge the knife 
+into him blindly.
+%1(Die! Die!)
+%2No matter how many times he tried,
+though, the result was the same
+　
+#keyoff 0 0 63
+#keyoff 0 0 60
+#g_fo
+#keyoff 0 0 66
+#pic KY1810.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+Asakura climbed into the car as if
+nothing had happened.
+The door closed, and the car drove
+away.
+Left behind in its wake, Kabutonuma 
+stood utterly stunned
+　
+#keyoff 0 1 62
+#sevabclose
+#g_fo
+#seqrev hall 5
+#vabon \KY\SND\SE\UM005
+#seqon \KY\SND\SE\UM005.SEQ;1
+#pic KY1770.BS
+#g_fi
+$
+What on earth was going on?
+Just now, Asakura had completely
+ignored Kabutonuma's existence.
+No--it went beyond ignoring him
+Kabutonuma's very existence had been
+negated
+　
+#g_fo
+#pic KY2180.BS
+#g_fi
+$
+Suddenly, a strange thought struck
+him
+A sharp ache pierced Kabutonuma's 
+chest
+No, wait--that was absurd
+　
+$
+Kabutonuma tried desperately to 
+reject his own conclusion
+Yet the more he thought about it, 
+the more everything fell into place
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KY2200.BS
+#seqrev hall 5
+#vabon \KY\SND\SE\SS005
+#seqon \KY\SND\SE\SS005.SEQ;1
+#g_fi
+$
+...Could it be that I actually died 
+back in that warehouse?
+　
+$
+I had thought I was only struck with
+the butt of a gun, but wasn't that
+impact really the shock of taking a 
+bullet?
+And without ever realizing I was
+dead, had I simply kept moving
+around all this time?
+　
+#g_fo
+#pic KY2210.BS
+#sevabon \KY\SND\SE\KYS050.VAB;1
+#g_fi
+$
+If that were true, it would explain 
+everything--how Kabutonuma had
+escaped Asakura's hospital far too
+easily, and even why Lanky and Fatty
+hadn't noticed him at the amusement 
+park.
+　
+#g_fo
+#pic KY2220.BS
+#g_fi
+$
+Come to think of it, neither the
+beer bottle cap nor the knife meant 
+to finish Asakura had been acquired 
+over the past few days--they were 
+weapons he had always kept on his 
+person, practically extensions of 
+himself
+　
+#g_fo
+#pic KY2240.BS
+#g_fi
+#keyon 0 2 64 128 128
+$
+...Was I a ghost?
+If he looked at it that way, then 
+terrifyingly, everything made sense
+　
+#keyoff 0 2 64
+#sevabclose
+$
+He had to make sure
+If what struck his forehead had been
+a bullet, there should still be a 
+scar.
+Kabutonuma raised a hand to feel his
+forehead.
+　
+#g_flash 1 220 220 220
+$
+Yet there wasn't even a forehead
+there
+　
+#g_fo
+#pic KYNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#pic KYEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+#2
+#g_fo
+#pic KY2280.BS
+#seqrev studioB 5
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+#g_fi
+$start
+Kabutonuma pulled out a telescope 
+and peered through it
+Just then, a window in an apartment 
+building far behind the men caught
+his eye
+　
+$
+Inside, a young girl was right in 
+the middle of changing her clothes!
+Kabutonuma became completely
+entranced by the sight.
+　
+#g_fo
+#pic KY2300.BS
+#sevabon \KY\SND\KYS015.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+By the time he snapped out of it, 
+the men were already long gone.
+　
+#keyoff 0 1 62
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END02.STR;1 95
+#end
+#3
+#g_fo
+#pic KY2310.BS
+#seqrev studioB 5
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+#g_fi
+$start
+Kabutonuma lowered his gaze to the
+ground.
+How was he supposed to get closer to
+those men
+Staring down at the ground, 
+Kabutonuma began to think
+　
+$
+Lying on the ground was a thousand- 
+yen bill.
+(Money lying around in a place like 
+this--)
+Kabutonuma stared fixedly at the
+thousand-yen bill, torn over what to
+do.
+　
+$
+(I can hardly turn it in at a police
+box, and my pride won't let me
+pocket it either. Then again, 
+leaving it just sitting here feels
+wrong too--
+　
+#g_fo
+#pic KY0470.BS
+#sevabon \KY\SND\KYS015.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+Startled back to his senses, he 
+looked up
+The men had already vanished.
+　
+#keyoff 0 1 62
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END28.STR;1 65
+#end
+#5
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \KY\KY006
+#seqon \KY\KY006.SEQ;1
+#sevabon \KY\SND\KYS035.VAB;1
+#pic KY0910.BS
+#g_fi
+#key1 0 4 60 128 128
+$start
+Kabutonuma grabbed the glass of iced
+coffee from his table and hurled it 
+at Dan.
+%1Dan dodged it, aimed at Kabutonuma, 
+and fired once more
+　
+#keyoff 0 4 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+This time the bullet found its mark,
+killing Kabutonuma instantly.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END14.STR;1 25
+#end
+#6
+#g_fo
+#pic KY0910.BS
+#seqrev studioB 4
+#vabon \KY\KY006
+#seqon \KY\KY006.SEQ;1
+#sevabon \KY\SND\KYS037.VAB;1
+#g_fi
+#key1 0 4 60 128 128
+$start
+Kabutonuma grabbed the glass of iced
+coffee from his table and smashed it
+against the floor
+%1He meant to use the shards as a 
+weapon.
+Kabutonuma reached down to pick up
+one of the larger shards.
+　
+#keyoff 0 4 60
+#sevabclose
+#g_fo
+#pic KY1080.BS
+#sevabon \KY\SND\KYS035.VAB;1
+#g_fi
+#keyon 0 4 60 128 128
+$
+The instant he crouched down, a 
+bullet fired by Dan tore straight 
+through Kabutonuma's neck
+　
+#g_fo
+#keyoff 0 4 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic BLACK.BS
+#g_fi
+$
+Kabutonuma died instantly
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END13.STR;1 103
+#end
+#8
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#seqrev studioB 4
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+#g_fi
+$start
+He reached into his breast pocket 
+and pulled out a handkerchief
+Along with it was a small vial
+packed with concentrated chloroform
+　
+$
+Good--now he could track down his 
+target and put him to sleep
+Kabutonuma uncapped the vial and
+smirked to himself.
+　
+$
+...At that exact moment, he took a
+deep breath
+Along with the vaporized chloroform
+Just like that, Kabutonuma drifted
+off into a deep sleep
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END25.STR;1 40
+#end
+#9
+#seq_fo 2
+#seqclose
+#g_fo
+#pic KY2400.BS
+#seqrev studioB 4
+#vabon \KY\SND\AU002
+#seqon \KY\SND\AU002.SEQ;1
+#g_fi
+$start
+He searched his breast pocket and 
+pulled out a wallet
+This looked like it might come in 
+handy
+Kabutonuma pulled two bills from his
+wallet and shouted as he waved them 
+in the air.
+　
+$
+"Come out quietly and this money is 
+yours."
+...But there was no response at all
+　
+$
+(Two thousand yen isn't enough after
+all...)
+Kabutonuma muttered to himself and
+began putting the bills back into 
+his wallet.
+Just then
+　
+#g_fo
+#pic KY2430.BS
+#g_fi
+#sevabon \KY\SND\KYS037.VAB;1
+#keyon 0 2 64 128 128
+$
+A sudden gust of wind blew, sending 
+the two bills fluttering into the 
+air
+"Ahh!
+Kabutonuma let out an involuntary 
+cry
+　
+#keyoff 0 2 64
+#g_fo
+#pic KY2435.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+At that moment, a man who had crept 
+up behind him unnoticed plunged a 
+knife deep into Kabutonuma's back
+　
+#keyoff 0 3 65 128 128
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END18.STR;1 120
+#end
+#11
+#g_fo
+#seqrev studioB 4
+#vabon \KY\KY002
+#seqon \KY\KY002.SEQ;1
+#pic BLACK.BS
+#g_fi
+$start
+Crouching hidden in the bushes, 
+Kabutonuma gripped the knife tightly
+inside his pocket
+Memories of the very first time he
+held it came flooding back.
+　
+$
+Memories of everything up to that 
+moment raced through Kabutonuma's 
+mind in a dizzying flash.
+The face of his boss, Kikyo, and the
+faces of his comrades surfaced one
+after another, only to fade away.
+　
+#g_fo
+#pic KY1760.BS
+#g_fi
+$
+...And so, Kabutonuma's taut grip on
+consciousness began to slip, sinking
+steadily into the depths of 
+darkness--.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END12.STR;1 80
+#end
+#12
+#g_fo
+#seqrev studioB 4
+#vabon \KY\KY002
+#seqon \KY\KY002.SEQ;1
+#pic KY2470.BS
+#g_fi
+$start
+Crouching hidden in the bushes, 
+Kabutonuma gripped the paperback
+book inside his pocket.
+He had decided to kill some time.
+　
+#g_fo
+#pic KY2480.BS
+#g_fi
+$
+Perhaps because of the line of work 
+he was in, Kabutonuma loved 
+mysteries--especially action novels
+　
+$
+The book he pulled out was Michio 
+Tsuzuki's "Ask the Slug."
+Once Kabutonuma started reading, he 
+couldn't bring himself to put it
+down.
+　
+#g_fo
+#pic KY2490.BS
+#g_fi
+$
+Before he knew it, morning had
+arrived at Pier G
+Only then did Kabutonuma finally
+realize he had forgotten to carry 
+out his revenge
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END27.STR;1 118
+#end
+

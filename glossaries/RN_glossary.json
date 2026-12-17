@@ -1,0 +1,121 @@
+{
+  "glossary": [
+    {
+      "en": "Kuro no Juusan (Black Thirteen)",
+      "jp": "黒の十三",
+      "note": "Game title; pure ASCII romanization without macrons."
+    },
+    {
+      "en": "RUNNER",
+      "jp": "ランナー",
+      "note": "Scenario title."
+    },
+    {
+      "en": "Yusuke Tanoue (short: Tanoue)",
+      "jp": "田上雄介（田上）",
+      "note": "Protagonist; 32-year-old single, impoverished door-to-door salesman plagued by bad luck. Western name order, no macrons."
+    },
+    {
+      "en": "Diner Lady (direct address: Ma'am / Lady)",
+      "jp": "おばちゃん",
+      "note": "Woman running the run-down diner on the outskirts of town; turns eerily forceful if complimented. Kept distinct from 'Old Woman' (roba)."
+    },
+    {
+      "en": "Man in a Suit (short: the Man)",
+      "jp": "スーツ姿の男（男）",
+      "note": "Supernatural pursuer with a flat, pure-white Noh-mask-like face and slit-like eyes who runs behind Tanoue's car."
+    },
+    {
+      "en": "Old Woman",
+      "jp": "老婆",
+      "note": "Supernatural crone on the mountain pass road who runs alongside Tanoue's car window grinning even after being hit."
+    },
+    {
+      "en": "Run-down diner on the outskirts of town (short: diner)",
+      "jp": "町はずれの定食屋（定食屋）",
+      "note": "Nearly bankrupt diner where Tanoue eats a fried oyster set meal alone before the pursuit."
+    },
+    {
+      "en": "Town",
+      "jp": "町",
+      "note": "The darkened town Tanoue drives into after finishing his failed sales rounds at dusk."
+    },
+    {
+      "en": "Mountain pass road",
+      "jp": "峠道",
+      "note": "Slow uphill mountain road where Tanoue encounters the grinning Old Woman."
+    },
+    {
+      "en": "Road / Street",
+      "jp": "路上 / 道路",
+      "note": "The roadway where Tanoue stops, collapses, or stands dazed after the chase."
+    },
+    {
+      "en": "Car / Passenger seat / Rearview mirror",
+      "jp": "車 / 助手席 / バックミラー",
+      "note": "Tanoue's vehicle and key recurring setting during the night pursuit."
+    },
+    {
+      "en": "Face as flat and pure white as a Noh mask",
+      "jp": "能面のように平板で真っ白な顔",
+      "note": "Key horror description of the Man in a Suit's visage."
+    },
+    {
+      "en": "Slit-like eyes",
+      "jp": "切れ長の目",
+      "note": "Narrow, elongated eyes of the Man in a Suit staring steadily at Tanoue."
+    },
+    {
+      "en": "Creepy grin",
+      "jp": "ニヤニヤ笑い",
+      "note": "Unnatural, eerie grin worn by the Old Woman while running beside the car window."
+    },
+    {
+      "en": "Terrifying chase",
+      "jp": "恐怖の追いかけっこ",
+      "note": "Literally 'terrifying game of tag'; refers to the relentless all-night pursuit Tanoue endures."
+    },
+    {
+      "en": "Vanish like smoke",
+      "jp": "煙のように消える",
+      "note": "Sudden supernatural disappearance of the Man in a Suit from behind the car."
+    },
+    {
+      "en": "Darkness",
+      "jp": "闇",
+      "note": "The night darkness that swallows up and hides the pursuing man."
+    },
+    {
+      "en": "The void / Empty air",
+      "jp": "虚空",
+      "note": "The empty night space echoed by the Old Woman's shriek."
+    },
+    {
+      "en": "KYOEEEEEEEEEEEEE!!",
+      "jp": "キョエエエエエエエエエエエエッッッ！",
+      "note": "Inhuman, ear-splitting shriek heard when Tanoue swerves at the Old Woman."
+    },
+    {
+      "en": "Sickeningly sweet voice",
+      "jp": "猫なで声",
+      "note": "Literally 'coaxing cat-like voice'; eerie tone used by the Diner Lady when grabbing Tanoue's hand."
+    },
+    {
+      "en": "Shadowy figure",
+      "jp": "人影",
+      "note": "Figure that silently appears behind Tanoue on the road at the end of the excerpt."
+    },
+    {
+      "en": "Something you should not have seen",
+      "jp": "見てはいけないもの",
+      "note": "Forbidden sight referenced by the figure behind Tanoue just before sharp pain strikes his heart."
+    },
+    {
+      "en": "Bad luck / Unlucky",
+      "jp": "悪運 / ツキのない",
+      "note": "Recurring motif characterizing Tanoue's life and 57 consecutive sales rejections."
+    }
+  ],
+  "narration_style": "Third-person narration centered on Yusuke Tanoue (referred to as Tanoue or 'he'), interspersed with spoken dialogue, parenthetical first-person inner thoughts, and [CHOICE] prompts.",
+  "synopsis": "Set in a darkened town, a run-down diner on its outskirts, and a mountain pass road, the story follows Yusuke Tanoue, a 32-year-old, single, impoverished door-to-door salesman plagued by relentless bad luck. Told in third-person narration (with brief parenthetical inner thoughts and choice prompts), the narrative turns into a nightmare when Tanoue is pursued along the night roads by unnatural, grinning figures and confronted over something he should not have seen."
+}

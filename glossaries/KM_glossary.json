@@ -1,0 +1,156 @@
+{
+  "glossary": [
+    {
+      "en": "Yuki",
+      "jp": "夕樹",
+      "note": "First-person protagonist, an elementary school boy who uses \"boku\" (no macrons, pure ASCII)."
+    },
+    {
+      "en": "Shotaro",
+      "jp": "彰太郎",
+      "note": "Yuki's friend whose house he visits in search of an ally, and whom he later suspects of being one of the Mask People (no macrons, pure ASCII)."
+    },
+    {
+      "en": "Mom",
+      "jp": "母さん",
+      "note": "Yuki's mother, who warns him about the Mask Person, disappears at night, and reappears wearing a cold silver mask."
+    },
+    {
+      "en": "Dad",
+      "jp": "父さん",
+      "note": "Yuki's father, who disappears from the bedroom alongside Mom and is later heard from the living room."
+    },
+    {
+      "en": "Papa",
+      "jp": "パパ",
+      "note": "Informal term used for Dad in spoken dialogue."
+    },
+    {
+      "en": "Police Officer",
+      "jp": "警察官",
+      "note": "Patrolling officer encountered at night whose returning footsteps cause Yuki to hide and suspect he may be a Mask Person."
+    },
+    {
+      "en": "Home",
+      "jp": "家",
+      "note": "Yuki's family house; translate contextually as \"home\" or \"the house\"."
+    },
+    {
+      "en": "Kitchen",
+      "jp": "台所",
+      "note": "Room in Yuki's house from which Mom calls out to him."
+    },
+    {
+      "en": "Living Room",
+      "jp": "リビング",
+      "note": "Room in Yuki's house containing the wall clock and where Dad's voice is heard in the morning."
+    },
+    {
+      "en": "Parents' Bedroom",
+      "jp": "父さんと母さんの寝室",
+      "note": "Bedroom Yuki checks after midnight only to find both parents missing."
+    },
+    {
+      "en": "Yuki's Room",
+      "jp": "自分の部屋",
+      "note": "Protagonist's bedroom, where he hides under his covers and watches the clock reach midnight."
+    },
+    {
+      "en": "Bathroom",
+      "jp": "トイレ",
+      "note": "Restroom in Yuki's house, separated from his bedroom by the ominous blue darkness."
+    },
+    {
+      "en": "Shotaro's House",
+      "jp": "彰太郎の家",
+      "note": "Friend's residence Yuki goes to for help, ringing the front doorbell and tapping on Shotaro's bedroom window."
+    },
+    {
+      "en": "Elementary School",
+      "jp": "小学校",
+      "note": "Local school (also referred to simply as \"school\" / 学校) that Yuki can enter or visit during the night."
+    },
+    {
+      "en": "Utility Pole",
+      "jp": "電柱",
+      "note": "Roadside pole behind which Yuki hides to observe the patrolling police officer."
+    },
+    {
+      "en": "The Mask",
+      "jp": "仮面",
+      "note": "Story title and central horror motif."
+    },
+    {
+      "en": "Mask Person",
+      "jp": "仮面人",
+      "note": "Plural \"Mask People\" for 仮面人たち; boogeyman-like entity from Yuki's childhood picture book that abducts late-night children and replaces people (never children)."
+    },
+    {
+      "en": "Cold Silver Mask",
+      "jp": "冷たい銀色の仮面",
+      "note": "Expressionless metallic mask seen in place of Mom's face, identical to Yuki's own mask."
+    },
+    {
+      "en": "Expressionless Mask",
+      "jp": "表情のない仮面",
+      "note": "Blank mask worn above ordinary human clothes by both Mom and Yuki."
+    },
+    {
+      "en": "Blue Darkness",
+      "jp": "青い闇",
+      "note": "Unnatural, eerie darkness inside the house harboring something sinister."
+    },
+    {
+      "en": "Darkness of Night",
+      "jp": "夜の闇",
+      "note": "Oppressive outdoor nighttime darkness that terrifies Yuki."
+    },
+    {
+      "en": "Something Sinister",
+      "jp": "まがまがしいもの",
+      "note": "Unseen, ominous presence lurking within the blue darkness."
+    },
+    {
+      "en": "Wall Clock",
+      "jp": "柱時計",
+      "note": "Loud chiming clock in the living room marking 11:00 PM and midnight."
+    },
+    {
+      "en": "Midnight",
+      "jp": "１２時",
+      "note": "Witching hour when the clock hands align and the Mask Person comes for children who stay up late."
+    },
+    {
+      "en": "Picture Book",
+      "jp": "絵本",
+      "note": "Childhood book from kindergarten in which Yuki first learned about the Mask Person."
+    },
+    {
+      "en": "Be Spirited Away",
+      "jp": "さらわれる",
+      "note": "What the Mask Person threatens to do to children who stay up late (alternatively \"be abducted\" or \"be taken away\")."
+    },
+    {
+      "en": "\"Normalcy\"",
+      "jp": "『当り前』",
+      "note": "Everyday reality that Yuki senses is subtly breaking down like seeping water."
+    },
+    {
+      "en": "Footsteps",
+      "jp": "靴音",
+      "note": "Sound of the police officer's shoes fading into the distance and ominously turning back."
+    },
+    {
+      "en": "Bad Dream",
+      "jp": "悪い夢",
+      "note": "Nightmare; Yuki desperately wishes the night's events were only a bad dream."
+    },
+    {
+      "en": "PlayStation",
+      "jp": "プレイステーション",
+      "note": "Video game console Yuki reluctantly switches off at 11:00 PM at the beginning of the story."
+    }
+  ],
+  "narration_style": "First-person narration by a young boy (Yuki, using \"boku\") combined with second-person-style interactive visual novel choice prompts ([CHOICE]).",
+  "synopsis": "Narrated in the first person (using the boyish pronoun \"boku\"), the story follows Yuki, an elementary school boy playing PlayStation late at night until his mother warns him that staying up past midnight will cause him to be spirited away by the \"Mask Person\" from a childhood picture book. Set across Yuki's home, neighborhood streets, his friend Shotaro's house, and an elementary school shrouded in an eerie blue darkness, his ordinary reality begins to unravel as his parents vanish and he confronts townspeople, and even his own mother, wearing cold, expressionless silver masks."
+}

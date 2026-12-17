@@ -1,0 +1,146 @@
+{
+  "glossary": [
+    {
+      "en": "Taeko Imanaka",
+      "jp": "今中 多恵子 (イマナカ / 今中サン)",
+      "note": "Protagonist; female student referred to by classmates and teachers as Imanaka or Imanaka-san, and by her mother as Taeko. Uses first-person pronoun 'atashi'."
+    },
+    {
+      "en": "Todo",
+      "jp": "籐堂",
+      "note": "Recurring strict male teacher (appears to teach PE around a vaulting box and later accuses Taeko of feigning illness). Standard ASCII without macrons (from Toudou)."
+    },
+    {
+      "en": "Kurumi Azuma",
+      "jp": "東 くるみ",
+      "note": "Recurring antagonist and ringleader of the three girls who bully Taeko."
+    },
+    {
+      "en": "Hiromi",
+      "jp": "裕美",
+      "note": "Member of Kurumi Azuma's clique of bullies."
+    },
+    {
+      "en": "Araki-sensei (Teacher Araki)",
+      "jp": "荒木先生",
+      "note": "Teacher who acts unusually cruel toward Taeko; gender is not specified in the excerpts."
+    },
+    {
+      "en": "Mother (Mom)",
+      "jp": "お母さん",
+      "note": "Taeko's mother; initially appears gentle and protective, but brutally stabs Taeko with a kitchen knife at dinner in one branch."
+    },
+    {
+      "en": "Female Ghost (Girl's Spirit)",
+      "jp": "女の霊 / 少女 (飛び降り自殺した女生徒)",
+      "note": "Recurring vengeful spirit of a schoolgirl who died by jumping from the rooftop; has white bone protruding from her arm, emerges from the ceiling, and cannot act during the daytime."
+    },
+    {
+      "en": "Honeybee / Queen Bee",
+      "jp": "ミツバチ / 女王蜂",
+      "note": "Hallucinatory or delusional figures in a branch where Taeko believes she is a worker bee who will be punished by the Queen Bee if she slacks off."
+    },
+    {
+      "en": "School",
+      "jp": "学校",
+      "note": "Primary daytime setting where Taeko is severely bullied and trapped."
+    },
+    {
+      "en": "Rooftop",
+      "jp": "屋上",
+      "note": "Off-limits area (出入り禁止 / 立入禁止) at school due to a past female student's fatal jump; where the bullies corner Taeko by a cracked tiled sink."
+    },
+    {
+      "en": "Classroom",
+      "jp": "教室",
+      "note": "School room where Taeko is isolated and harassed by Kurumi's group."
+    },
+    {
+      "en": "Nurse's Office (Infirmary)",
+      "jp": "保健室",
+      "note": "School infirmary mentioned as a place of refuge in a choice."
+    },
+    {
+      "en": "Hallway",
+      "jp": "廊下",
+      "note": "School corridor where Taeko rushes out past Kurumi when the chime freezes her in place."
+    },
+    {
+      "en": "Home / Taeko's Room",
+      "jp": "家 / あたしの部屋",
+      "note": "Taeko's house and bedroom redecorated with her mother; shifts from her perceived safe haven to a place of dread and violence."
+    },
+    {
+      "en": "Flower Field",
+      "jp": "お花畑",
+      "note": "Setting in the honeybee delusion branch where Taeko heads with her fellow bees."
+    },
+    {
+      "en": "Sound of Wings (Buzzing)",
+      "jp": "羽音",
+      "note": "Story title and recurring auditory horror motif that eventually drowns out everything else in Taeko's ears."
+    },
+    {
+      "en": "Wings (Feathers)",
+      "jp": "羽根",
+      "note": "Recurring motif appearing in Taeko's flying dreams, the thin wings that fail to lift her, and wings/winged shapes squirming inside her vomit."
+    },
+    {
+      "en": "Winged Insect (Gnat / Bug)",
+      "jp": "羽虫",
+      "note": "Key body-horror motif; forced into Taeko's mouth with scissors, then multiplies inside her chest and threatens to eat its way out."
+    },
+    {
+      "en": "Cockroach",
+      "jp": "ゴキブリ",
+      "note": "Recurring horror motif; bullies force Taeko toward eating one, and cockroaches later spill out of her mouth as she vomits."
+    },
+    {
+      "en": "Off-Limits / Restricted Area",
+      "jp": "出入り禁止 / 立入禁止",
+      "note": "Recurring restriction applied to the school rooftop."
+    },
+    {
+      "en": "Jumping Suicide (Fatal Leap)",
+      "jp": "飛び降り自殺",
+      "note": "Cause of death of the former female student whose ghost haunts the story."
+    },
+    {
+      "en": "School Chime (Bell)",
+      "jp": "チャイム",
+      "note": "Recurring auditory trigger that paralyzes Taeko as if bound by invisible threads."
+    },
+    {
+      "en": "Invisible Threads",
+      "jp": "見えない糸",
+      "note": "Supernatural restraint felt by Taeko when the school chime rings."
+    },
+    {
+      "en": "Scissors",
+      "jp": "ハサミ",
+      "note": "Tool used by the bullies to force Taeko's mouth open against her bleeding gums to feed her a winged insect."
+    },
+    {
+      "en": "Vomit / Filth",
+      "jp": "汚物",
+      "note": "Expelled stomach contents in which wings squirm and cockroaches emerge."
+    },
+    {
+      "en": "White Bone",
+      "jp": "白い骨",
+      "note": "Gruesome anatomical detail protruding from the clinging ghost girl's arm."
+    },
+    {
+      "en": "Kitchen Knife / Internal Organs",
+      "jp": "包丁 / 内臓",
+      "note": "Key gore terms from the scene where Taeko's mother stabs her in the abdomen and her viscera spill out."
+    },
+    {
+      "en": "Feigning Illness",
+      "jp": "仮病",
+      "note": "Accusation made by Todo against Taeko in the surreal/hallucinatory sequence."
+    }
+  ],
+  "narration_style": "First-person narration from the perspective of protagonist Taeko Imanaka using the feminine/casual pronoun 'atashi' (あたし), interspersed with parenthetical inner thoughts, player '[CHOICE]' prompts, and a mocking, disembodied voice rendered in erratic mixed katakana and hiragana.",
+  "synopsis": "Set across a claustrophobic Japanese school and her seemingly comforting home, the story follows bullied schoolgirl Taeko Imanaka as mundane torment escalates into body horror, surreal delusions, and haunting by a suicidal girl's spirit. Told in the first-person using the pronoun 'atashi' (interrupted by erratic katakana-mixed mocking voices), the narration immerses the reader directly in Taeko's escalating paranoia, physical terror, and fractured sense of reality."
+}

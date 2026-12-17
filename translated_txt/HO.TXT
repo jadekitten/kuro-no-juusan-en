@@ -1,0 +1,7036 @@
+#seqrev off 0
+#vabon \HO\HO001
+#seqon \HO\HO001.SEQ;1
+#g_fo
+#pic HO0005.BS
+#g_fi
+#wait 120
+*0010
+#g_fo
+#pic HO0010.BS
+#g_fi
+$start
+I dreamed I was flying through the
+sky
+My body feels impossibly light--what
+a wonderful feeling
+Having a 360-degree view stretching 
+out around me is an indescribable 
+thrill.
+　
+*0020
+#g_fo
+#pic HO0020.BS
+#g_fi
+$
+Right now, I am flying.
+The pleasant rush of wind across my 
+cheeks fills me with an excitement I
+can't contain
+With these wings, I can go anywhere 
+I want, completely free... right?
+　
+*0030
+#g_fo
+#pic HO0030.BS
+#g_fi
+$
+--Do you really think so?
+A tiny doubt took root inside me.
+　
+*0040
+#g_fo
+#pic HO0040.BS
+#g_fi
+$
+--Do you really think you're flying
+With nothing but wings like those
+Any wings can fly--look, see?
+　
+*0050
+#g_fo
+#pic HO0050.BS
+#g_fi
+$
+I tried to fly higher and higher, 
+desperate to drown out my unease.
+But I couldn't.
+Worse yet, the ground never left my 
+sight, and it felt as if my feet
+might touch down at any second.
+　
+*0060
+#g_fo
+#pic HO0060.BS
+#g_fi
+$
+--Just like I said, right
+You can't fly with those.
+Not with wings like that.
+No matter how frantically I beat my 
+wings, it's no use.
+Even as I strain to climb higher, 
+these thin wings refuse to carry me
+　
+*0070
+#g_fo
+#pic HO0070.BS
+#g_fi
+$
+Unable to fly properly, I begin to
+feel more and more helpless
+On my back, the dry, scraping rustle
+of wings.
+　
+*0080
+$
+What is this?
+These wings holding me up--what kind
+of wings are they, really
+　
+*0090
+#g_fo
+#pic HO0030.BS
+#g_fi
+$
+--Makes you wonder, doesn't it?
+Hear how they rustle and scrape
+　
+*0100
+*羽音　分岐１
+#pic HO0030.BS
+#bunki #1-1 #3 #2
+$
+1. Look back, unable to ignore it.
+2. Spot others with wings nearby. 
+3. Ignore it and keep flying. 
+　
+*0110
+#1-1
+#seq_fo 2
+#seqclose
+#g_fo
+#pic HO0110.BS
+#sevabon \HO\SND\SE\HOS010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+When I looked back, I saw dark- 
+brown, slick, glistening wings.
+I recognized them
+In the corner of the kitchen, right 
+around Mom's feet--those were..
+"Aaaah!
+　
+*0120
+#g_fo
+#pic HO0120.BS
+#g_fi
+$
+In that instant, the wings vanished,
+hurling me out into empty air
+　
+*0130
+#ov_lap HO0130.BS 40
+$
+With nothing left to support me, I
+plummeted
+I could no longer tell sky from 
+ground.
+Down to where I belonged... the 
+ground.
+　
+#keyoff 0 0 60
+*0140
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+"Taeko!
+Wake up, you're going to be late.
+A sudden jolt blurred dream and 
+reality together for a brief moment
+　
+#keyoff 0 1 60
+*0145
+#g_fo
+#pic HO0145.BS
+#g_fi
+$
+It didn't sink in right away that I 
+had been slapped across the cheek
+　
+*0150
+$
+I fell to the ground, and then...
+(No, wait--it was just some kind of 
+scary dream.)
+The pale hand that had struck my
+cheek rose up once more
+　
+*0160
+#g_fo
+#pic HO0160.BS
+#g_fi
+$
+Even looking straight at the woman
+standing over me, my head is still
+foggy
+Who is this again
+"Stop spacing out and get up
+already."
+　
+*0170
+#g_fo
+#pic HO0170.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+The sting in my cheek finally jolted
+me wide awake, and I bolted upright 
+in a panic.
+　
+#keyoff 0 2 60
+#sevabclose
+*0175
+#g_fo
+#pic HO0175.BS
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fi
+$
+"M-Mom... Good morning.
+　
+*0180
+#sevabon \HO\SND\SE\HOS010.VAB;1
+#key1 0 3 60 128 128
+$
+"Morning. You looked like you were
+having a nightmare, so I had to 
+force you awake. Sorry about that."
+%1Mom smiled brightly and slid open 
+the storm shutters.
+　
+#keyoff 0 3 60
+*0190
+#ov_lap WHITE.BS
+$
+The glare was blinding, and I 
+squeezed my eyes shut without 
+thinking.
+　
+*0200
+#ov_lap HO0190.BS 50
+$
+Lately, sunlight seems to hurt my 
+eyes.
+I hate it
+　
+*0210
+#ov_lap HO0210.BS 50
+$
+Is this what they call astigmatism, 
+I wonder?
+Even the room and the color of the
+carpet look somehow different from
+usual
+　
+*0220
+#g_fo
+#pic HO0220.BS
+#g_fi
+$
+When I rubbed my eyes hard, 
+everything came back into sharp 
+focus, and I breathed a sigh of 
+relief.
+It wasn't blinding anymore.
+　
+*0230
+#g_fo
+#pic HO0160.BS
+#g_fi
+$
+"Come on, take off your pajamas so I
+can wash them
+You're soaked in sweat.
+　
+*0235
+#g_fo
+#pic HO0235.BS
+#g_fi
+$
+Ugh, she's right.
+They're clammy with sweat--it feels 
+gross
+　
+*0240
+#keyon 0 4 60 128 128
+$
+I hurriedly pulled off my pajama
+top
+"Hurry up and get dressed, or you'll
+be late."
+　
+#keyoff 0 4 60
+*0250
+#g_fo
+#pic HO0250.BS
+#g_fi
+$
+In place of the pajamas I'd tossed
+aside, Mom handed me my school
+uniform, still on its hanger.
+For a split second, I hesitated to
+take it
+　
+*0260
+$
+"What's wrong?"
+As I stared at Mom's face, words
+began to rise to my lips.
+I wanted to blurt it all
+out--"Listen, Mom..."
+Every last tearful complaint.
+　
+*0270
+$
+If I did, maybe Mom would 
+understand.
+Maybe I wouldn't have to go to
+school.
+Just as I opened my mouth to say
+"Mom," a chill crept down my spine.
+　
+*0280
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic HO0280.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#sevabon \HO\SND\SE\HOS010.VAB;1
+#g_fi
+#keyon 0 5 60 128 128
+$
+Instead of words, something was 
+swarming-- (Don't say it)
+crawling its way up my throat
+...Rustle, rustle, with the sound of
+wings
+　
+#keyoff 0 5 60
+*0290
+#g_fo
+#pic HO0290.BS
+#g_fi
+$
+I can't tell her after all.
+　
+*0300
+$
+I'd only worry Mom--and if I
+couldn't explain it right, she might
+get angry with me
+　
+*0305
+#g_col_change 75 75 75
+$
+(And when Mom gets angry, she's 
+terrifying, isn't she?)
+　
+*0310
+#g_fo
+#pic HO0310.BS
+#g_fi
+#keyon 0 5 60 128 128
+$
+Sensing the faint rustle of winged
+insects squirming inside again, I 
+pressed my hand against my stomach.
+　
+#keyoff 0 5 60
+*0320
+#seq_fo 2
+#seqclose
+#g_fo
+#pic HO0175.BS
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fi
+$
+"What are you doing? What a strange 
+child."
+Mother's smile is gentle.
+　
+*0325
+#g_fo
+#pic HO0250.BS
+#g_fi
+$
+I silently took my uniform.
+All I could manage was a faint
+murmur of "It's nothing."
+　
+*0330
+#g_fo
+#pic HO0235.BS
+#g_fi
+#key1 0 6 60 128 128
+$
+I felt like my body temperature had 
+plunged below freezing.
+It must be from the night sweats
+after all
+"Come on downstairs soon, okay?
+%1Mother took my pajamas and hurried
+down the stairs, her footsteps
+pattering away.
+　
+#keyoff 0 6 60
+#sevabclose
+*0340
+#g_fo
+#pic HO0340.BS
+#g_fi
+$
+As if trying to shake off the heavy 
+dread, I changed into my uniform and
+began stuffing my tattered textbooks
+into my bag
+　
+*0350
+$
+This routine every morning only 
+deepens my gloom.
+I managed to patch the torn pages 
+with clear tape, but as for my
+heart..
+　
+#seq_fo 2
+#seqclose
+*0370
+#g_fo
+#pic HO0370.BS
+#vabon \HO\HO002
+#seqon \HO\HO002.SEQ;1
+#g_fi
+$
+Carrying my heavy bag down to the 
+kitchen, I found cold milk and
+cereal waiting on the table
+Mother leaves the house earlier than
+I do, so breakfast is always
+something light
+　
+*0380
+#g_fo
+#pic HO0380.BS
+#g_fi
+$
+I sat down in the chair, but somehow
+I had no appetite
+I could barely bring myself to put
+the glass to my lips.
+After having a dream like that, it's
+only natural.
+A dream like that..
+　
+*0390
+#g_fo
+#pic HO0390.BS
+#g_fi
+$
+Just then, Mother, having neatly
+finished her makeup, said, "I'm 
+heading out,"
+as she poked just her face into the 
+room.
+　
+*0400
+#g_fo
+#pic HO0370.BS
+#g_fi
+$
+Then, noticing I hadn't touched my
+breakfast, a puzzled look crossed 
+her face.
+"What's wrong? You haven't eaten
+anything at all?"
+　
+*0410
+$
+Not good.
+I can't make Mother worry right 
+before she leaves for work.
+　
+*0420
+#g_fo
+#pic HO0420.BS
+#sevabon \HO\SND\SE\HOS020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Trying somehow to play it off, I
+forced myself to take a bite of 
+cereal.
+"I'm eating it, so don't wor--"
+　
+#keyoff 0 0 60
+*0430
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Lesson learned.
+You must NOT talk with your mouth 
+full.
+I choked hard on it, and it totally 
+backfired
+　
+*0440
+#g_fo
+#pic HO0440.BS
+#g_fi
+$
+Looking worried, Mother walked right
+into the kitchen, set her bag on the
+floor, and stood beside me.
+"Listen, Taeko.
+　
+*0450
+#g_fo
+#pic HO0420.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Mother bent down, took the spoon
+from my hand, and scooped up some 
+milk-soaked cereal.
+　
+#keyoff 0 1 60
+*0460
+#g_fo
+#pic HO0390.BS
+#g_fi
+$
+"Those midterms the other day were
+your first exams in high school, so 
+of course you were nervous.
+Dwelling on the results and moping
+about them like this is the real
+problem..."
+　
+*0470
+$
+I see
+She thought I was feeling down
+because of the exams.
+　
+*0480
+#g_fo
+#pic HO0370.BS
+#g_fi
+$
+I started to say she was wrong, then
+clamped my mouth shut at once
+I could never tell her the truth.
+　
+*0490
+#g_fo
+#pic HO0390.BS
+#g_fi
+$
+"...You need to shake it off and
+keep trying
+And skipping breakfast won't help 
+with that
+It'll just sap your energy even 
+more.
+　
+*0500
+#g_fo
+#pic HO0420.BS
+#g_fi
+$
+Come on, eat this
+Otherwise, Mom will be too worried
+to go to work."
+When she puts it like that, I can't 
+refuse.
+　
+*0510
+#keyon 0 0 60 128 128
+$
+Prompted by her, I opened my mouth
+and ate the cereal she scooped up,
+like an animal being fed.
+　
+#keyoff 0 0 60
+*0515
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#sevabon \HO\SND\SE\HOS020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+With every clench of my jaw, the
+gritty crunching echoed loudly.
+　
+*0520
+$
+An unpleasant feeling crept over me
+It was because the texture of the 
+cereal reminded me of something
+What was it again
+It jabbed into my throat like fish
+bones
+　
+*0530
+$
+This is..
+　
+#keyoff 0 0 60
+*0540
+#sevabclose
+#g_fo
+#pic HO0540.BS
+#g_fi
+#sevabon \HO\SND\SE\HOS025.VAB;1
+#keyon 0 0 60 128 128
+$
+Suddenly, without even meaning to, I
+remembered this morning's dream
+Those dark brown wings, and that
+sound of wings.
+　
+*0550
+#g_fo
+#pic HO0550.BS
+#g_fi
+$
+The foil bag of cereal let out a
+sharp "crinkle,
+and at that sound, my thoughts slid 
+helplessly back down into the dream
+　
+*0560
+#g_fo
+#pic HO0280.BS
+#g_fi
+$
+(It's crawling up... my throat...
+(It's coming out... from INSIDE 
+me...
+(No way, there's no way that thing
+is alive, riiight?)
+　
+*0570
+$
+Yet I recalled with sickening 
+clarity the feel of that loathsome
+creature being tossed into my mouth
+　
+*0575
+#seq_fo 2
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Unable to hold it back, I threw up
+everything in my mouth along with a 
+surge of stomach acid
+　
+#keyoff 0 0 60
+#seqclose
+*0580
+$
+The warmth of Mother's hand 
+frantically rubbing my back 
+disgusted me so much that I retched 
+a second time right after
+　
+*0590
+#g_fo
+#pic HO0590.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+$
+A sea of white milk splattered
+across the floor.
+Undissolved grains of sugar
+Black wings floating on top
+　
+*0600
+#keyon 0 0 60 128 128
+$
+Ringing with the sound of wings,
+they come swimming toward me...
+　
+*0610
+$
+(They're still alive?!)
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0620
+#g_fo
+#pic HO0620.BS
+#g_fi
+$
+"Did you catch a cold or something?
+Do you have a fever?"
+Mother fetched a rag, wiped the 
+floor, yanked off the tablecloth, 
+and pressed that very hand against
+my forehead
+　
+*0630
+#g_fo
+#pic HO0630.BS
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fi
+$
+That touch snapped me back to 
+reality
+There were no wings anywhere in 
+sight
+What am I even saying
+Really, me...
+　
+*0640
+#g_fo
+#pic HO0390.BS
+#g_fi
+$
+"I'm... sorry."
+"If you're not feeling well, don't
+push yourself
+Oh, though it doesn't seem like you 
+have a fever.
+Thank goodness.
+Mother's voice sounded genuinely
+relieved.
+　
+*0650
+$
+Even though I'd secretly wished a 
+little that I did have a fever, so I
+could openly stay home from school.
+　
+*0660
+#g_fo
+#pic HO0660.BS
+#g_fi
+$
+"Imanaka-san is out sick today.
+If a teacher announced that, how
+would Kurumi Azuma react, I wonder?
+　
+*0670
+$
+No... not sick. What if I died?
+　
+*0680
+$
+Would she think it was because of 
+all the awful things she did to me?
+Maybe she'd feel responsible, turn
+pale, and fret over it all day long
+Just thinking about it makes my 
+chest feel lighter.
+　
+*0690
+#g_fo
+#pic HO0440.BS
+#g_fi
+$
+"Come on, I'll clean up the rest for
+you, so get going to school now."
+Mom's voice snapped me out of my
+daydream.
+　
+*0700
+$
+"But what about you, Mom?
+　
+*0710
+$
+"It's fine if I'm a little late
+You, on the other hand, can't be
+late, Taeko
+Otherwise there'd be no point in me 
+going in late
+Oh, and just in case, make sure you 
+take some stomach medicine before 
+you go.
+　
+*0720
+#g_fo
+#pic HO0630.BS
+#g_fi
+$
+I really do have to go after all, 
+huh
+　
+*0730
+#g_fo
+#pic HO0730.BS
+#sevabon \HO\SND\SE\HOS025.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+She handed me a glass of water and a
+tablet, and I swallowed it
+obediently.
+Because I'd thrown up earlier, my 
+throat was raw, and the water stung 
+going down.
+　
+#keyoff 0 1 60
+*0740
+#g_fo
+#pic HO0740.BS
+#g_fi
+$
+I don't want to go... I want to stay
+home from school.
+Handing back the glass, I glanced up
+from under my lashes to read Mom's
+expression.
+Won't she notice?
+　
+*0750
+#g_fo
+#pic HO0390.BS
+#g_fi
+$
+School is scary
+I want to stay here in this house 
+with Mom all day long
+　
+*0760
+$
+Mom, please notice.
+　
+*0770
+$
+I tried as hard as I could to send
+her telepathy, but it didn't get
+through at all.
+　
+*0775
+#g_fo
+#pic HO0775.BS
+#g_fi
+$
+Saying, "Come on, hurry up," Mom
+gave my back a brisk push
+　
+*0780
+$
+Mom, you're so dense.
+　
+*0785
+#g_col_change 75 75 75
+$
+--But you HAVE to go to school, 
+RIGHT
+--Because you've ALWAYS gone, after 
+ALL
+--Yesterday, tomorrow... you HAVE to
+go to SCHOOL.
+　
+*0790
+#g_fo
+#pic HO0775.BS
+#g_fi
+#key1 0 2 60 128 128
+$
+I hated it, but I resigned myself to
+the fact that it couldn't be helped
+Routine is only routine because you 
+repeat it, after all...
+Otherwise, there'd be no point in me
+being alive
+%1"I'm off," I called out, waving 
+goodbye
+　
+#keyoff 0 2 60
+#sevabclose
+*0800
+#g_fo
+#pic HO0800.BS
+#g_fi
+$
+In the end, I could never bring 
+myself to make Mom worry.
+My kind, pretty, wonderful Mom.
+Because I love Mom so much, and I 
+don't want to worry her
+　
+*0810
+$
+Mom is all I have in this world..
+　
+#seq_fo 2
+#seqclose
+*0820
+#g_fo
+#pic HO0820.BS
+#vabon \HO\HO002
+#seqon \HO\HO002.SEQ;1
+#sevabon \HO\SND\SE\HOS030.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+$
+Fourth period was PE.
+Vaulting box practice in the
+gymnasium
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*0830
+#g_fo
+#pic HO0830.BS
+#g_fi
+$
+I never used the locker room; I 
+always changed in secret in the 
+empty classroom after everyone else 
+left.
+　
+*0840
+$
+Because I waited for everyone to
+leave before changing, I inevitably 
+ended up late for the start of
+class
+Thanks to that, the PE teacher, 
+Todo, yelled at me every single 
+time.
+　
+*0850
+#g_fo
+#pic HO0850.BS
+#g_fi
+$
+"Imanaka, do you have a personal
+grudge against my class or
+something?"
+Todo barked at me for being late yet
+again, shouting loud enough to burst
+my eardrums
+　
+*0860
+#g_fo
+#pic HO0860.BS
+#g_fi
+$
+With his rugged, stern face, Todo 
+looks terrifying from the start
+There's no father in our house, so
+I'm not used to having a man bellow 
+at me like this, and just being 
+glared at makes me want to cry.
+　
+*0870
+$
+"Unlike other classes, PE is a group
+activity.
+When you're late by yourself, you 
+inconvenience everyone else."
+Todo swept his gaze across the faces
+of the whole class standing in
+formation
+　
+*0880
+#g_fo
+#pic HO0880.BS
+#g_fi
+$
+"Look! Everyone's been standing here
+waiting because of you.
+I kept my head down and bit my lip.
+It's always me who gets picked on
+Just then, a voice piped up from the
+line.
+　
+*0890
+#keyon 0 1 60 128 128
+$
+"Sir, Imanaka-san refuses to use the
+locker room
+That's why she's always late.
+"She ignores group discipline from
+the very staaart.
+Malicious snickering rippled through
+the entire line
+　
+*0900
+#g_fo
+#pic HO0860.BS
+#g_fi
+$
+"Is that true, Imanaka?
+Todo's questioning voice fell slowly
+from above my head.
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*0910
+#g_fo
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#pic HO0880.BS
+#g_fi
+$
+That voice just now--it was 
+definitely Kurumi Azuma
+What a nasty girl
+Tattling like that.
+　
+*0920
+$
+"Todo-sensei, why don't you take
+this chance to ask Imanaka-san why
+she won't use the locker room?"
+The first voice spoke up again.
+　
+*0930
+$
+I don't even have to look at her
+face to know.
+She just wants to watch me get
+scolded by Todo and burst into
+tears
+It's not like I want to be late,
+either.
+　
+*0940
+#g_fo
+#pic HO0660.BS
+#sevabon \HO\SND\SE\HOS033.VAB;1
+#g_fi
+$
+If I use the locker room, they throw
+my uniform in the trash or hide my
+shoes, so that's why...
+　
+*0950
+$
+(I can't take this anymore. I just
+want to die...)
+　
+*0960
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+The moment I thought that, clenching
+the hem of my tracksuit, a dry
+rustling sound of wings stirred deep
+inside my chest
+　
+*0965
+#g_fo
+#pic HO0280.BS
+#g_fi
+$
+The sensation of insects crawling 
+around was sickeningly real
+　
+*0970
+#g_fo
+#pic HO0880.BS
+#g_fi
+$
+"Honestly though, we're better off
+when Imanaka isn't around--
+"So true.
+Whenever Imanaka changes with us, it
+kind of stinks.
+　
+*0980
+$
+"Guess it's 'cause Roach-chan has 
+that smelly kitchen stench soaked 
+into her, huh?"
+At the none-too-quiet remark from 
+Kurumi Azuma's clique, everyone 
+burst out laughing.
+　
+*0990
+$
+My face burned bright red
+　
+*1000
+#g_fo
+#pic HO1000.BS
+#g_fi
+$
+Since Mom works a job, I'm the one
+who stops by the supermarket to shop
+on my way home from school.
+They saw me doing it and tease me,
+saying I "smell like an old 
+housewife."
+　
+*1010
+#g_fo
+#pic HO0860.BS
+#g_fi
+#keyon 0 1 61 128 128
+$
+"What's 'Roach-chan' supposed to
+mean?
+At Todo's question, everyone
+shrieked with laughter.
+　
+#seq_fo 2
+*1020
+#g_fo
+#pic HO1020.BS
+#keyon 0 1 62 128 128
+#g_fi
+$
+The dry rustling sound grew louder
+and louder.
+Please, stop laughing
+Stop it
+　
+#keyoff 0 1 61
+#keyoff 0 1 62
+#keyoff 0 1 60
+#sevabclose
+#seqclose
+*1040
+#g_fo
+#pic HO0850.BS
+#sevabon \HO\SND\SE\HOS030.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+"Fine, we can't fall any further
+behind because of Imanaka
+Let's get on with class."
+At Todo's single command, the others
+dispersed, letting out grumbles of
+dissatisfaction
+　
+*1050
+#keyoff 0 3 60
+#sevabclose
+#g_fo
+#pic HO1050.BS
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fi
+$
+I bowed my head to Todo and headed
+toward the vaulting box too
+Thank goodness... I managed to hold 
+back my tears
+Good job hanging in there, me
+　
+*1060
+#g_fo
+#pic HO0880.BS
+#g_fi
+$
+Kurumi Azuma stood in a circle with 
+her friends, watching me and
+whispering something to each other.
+When I glanced over, my eyes nearly 
+met Hiromi's in the circle, so I
+hurriedly looked away
+　
+*1070
+$
+None of the groups will let me join 
+them, so I practice all by myself
+Above all else, I hated the thought 
+of Hiromi seeing me look so 
+pathetic.
+　
+*1080
+$
+Even Hiromi was an outcast until
+half a month ago... Thinking about
+that only made it worse
+　
+#seq_fo 2
+#seqclose
+*1090
+#vabon \HO\HO002
+#seqon \HO\HO002.SEQ;1
+$
+Hiromi Tabuchi used to be my very 
+best friend
+Ever since we started school here,
+she had been my only ally, and I had
+been hers
+　
+*1100
+#g_fo
+#pic HO1100.BS
+#g_fi
+$
+Hiromi was cheerful and smart, but a
+little too proud for her own good,
+which made her the class pariah
+And yet, she betrayed me out of 
+nowhere
+　
+*1110
+$
+I'll never forget the shock of that 
+moment.
+　
+*1120
+*sigh
+*#g_fo
+*#pic HO1120.BS
+**#g_fi
+$
+"Sorry, starting today I'm eating 
+lunch with Azuma-san and her
+friends."
+Hiromi gave me a tight, apologetic
+smile, as if pitying me for being 
+left all alone.
+　
+*1130
+$
+"...Maybe you should try eating with
+someone else for a change, Taeko?
+That parting blow left me completely
+stunned
+　
+*1140
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Even though she knew full well I
+didn't have any other friends
+　
+*1150
+#g_fo
+#pic HO1150.BS
+#g_fi
+$
+Leaving me frozen where I stood,
+Hiromi briskly walked off toward
+Kurumi Azuma's desk
+　
+*1160
+$
+"Tabuchi-san, you don't need to 
+meddle where it isn't wanted.
+Kurumi Azuma's voice carried loudly,
+clearly meant for me to hear.
+　
+*1170
+$
+"Imanaka-san already has a friend up
+on the rooftop, doesn't she
+Shouldn't bullied kids just stick 
+together and get along with their 
+own kind?
+　
+*1175
+#g_fo
+#pic HO1175.BS
+#g_fi
+$
+Kurumi let out a sweet, enchanting
+little laugh.
+　
+*1180
+$
+"Maybe she should just follow that
+girl's lead, right off the
+rooftop..."
+　
+#seq_fo 2
+#seqclose
+*1190
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE\HOS030.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+"Imanaka! It's your turn!
+I snapped back to reality as someone
+yanked me hard by the collar of my
+tracksuit
+　
+*1195
+#g_fo
+#pic HO0860.BS
+#g_fi
+$
+Todo was glaring down at me with a
+stern scowl
+I'd completely zoned out.
+　
+*1200
+#g_fo
+#pic HO1050.BS
+#g_fi
+$
+"What's the matter? Still can't make
+the jump?
+It's only four tiers.
+Even if he says that...
+　
+*1210
+$
+Everyone else cleared that height 
+effortlessly, but to me it was
+utterly terrifying.
+　
+*1220
+#g_fo
+#pic HO1220.BS
+#g_fi
+$
+"What a hopeless case you are
+If you're afraid of the springboard,
+we won't get anywhere
+Come over here. I'll fix your 
+posture for you."
+　
+*1230
+#g_fo
+#pic HO1230.BS
+#g_fi
+$
+Ah.
+No.
+The thought hit me purely by reflex
+　
+#keyoff 0 3 60
+#sevabclose
+*1240
+#g_fo
+#pic HO1240.BS
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#sevabon \HO\SND\SE\HOS033.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Behind Todo, set flush into the 
+wall, was a huge full-length mirror
+Inside my ear, the winged insect
+beat its wings hard
+　
+*1250
+$
+"I'm... I'm fine just like this."
+My voice trembled
+Not the mirror. Anything but the
+mirror...
+　
+*1260
+#g_fo
+#pic HO1260.BS
+#g_fi
+$
+"No, you're not
+Come on, look properly.
+He grabbed my arm and forced me to
+stand in front of the mirror.
+Still, I couldn't bring myself to 
+lift my head.
+　
+*1270
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Because the mirror would show it.
+The real me will SHOW THROUGH, you
+KNOW.
+"Imanaka, everyone's waiting on 
+you."
+The dry, rustling sound of wings was
+deafening
+　
+*1280
+$
+--Don't look, the mirror IS 
+WATCHING, it SAW EVERYTHING from
+that DAY.
+　
+*1290
+$
+The rustling sound of wings deep
+inside my chest swelled until it
+felt ready to burst
+Can really nobody else hear this?
+　
+*1300
+$
+"Imanaka!
+Startled by his shout, I timidly
+raised my face.
+(Ah... the winged insect is 
+there...)
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*1310
+#g_fo
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+#pic HO1310.BS
+#sevabon \HO\SND\SE\HOS033.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Todo's voice, my classmates' voices 
+--I couldn't hear any of it anymore
+　
+*1320
+#keyon 0 1 61 128 128
+$
+The sound of wings roared so loudly 
+that I felt sure the winged insect
+lodged in my throat was about to
+chew its way out of my body at any
+second.
+　
+*1330
+$
+For a split second, the "me"
+reflected in the mirror looked not
+like human Taeko, but like
+"something else."
+　
+*1340
+#g_fo
+#pic HO1340.BS
+#g_fi
+$
+(It's going to eat me... the winged 
+insect is going to eat my body...
+　
+#keyoff 0 1 60
+#keyoff 0 1 61
+#seq_fo 2
+#seqclose
+#keyon 0 1 60 128 128
+#keyon 0 1 61 128 128
+*1350
+#g_fo
+#pic HO1350.BS
+#g_fi
+$
+Unable to stay on my feet, I slowly 
+collapsed onto the gymnasium floor.
+　
+*1355
+#g_fo
+#pic HO1355.BS
+#g_fi
+$
+For an instant, a deep green flashed
+behind my eyelids
+　
+*1357
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The moment my knees hit the floor, I
+threw up everything in my stomach
+　
+#keyoff 0 1 60
+#g_fo
+#keyoff 0 1 61
+#sevabclose
+*1360
+#pic HO1360.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fi
+$
+Mixed into the vomit was a tablet
+The round stomach pill I'd swallowed
+that morning.
+　
+*1370
+$
+(Oh, I see now. That's what was 
+stuck in my throat...
+　
+*1380
+#ov_lap HO1380.BS 40
+$
+A violent chill swept over me
+I couldn't breathe.
+Consciousness began slipping away..
+　
+*1390
+#ov_lap HO1390.BS 40
+$
+(It feels like I'm not me anymore.
+I'm scared, Mom
+Help me. Save Taeko...)
+　
+#seq_fo 2
+#seqclose
+*1400
+#sevabon \HO\SND\SE\HOS030.VAB;1
+#ov_lap HO1400.BS 50
+#keyon 0 1 60 128 128
+$
+"I was wondering where you kept 
+disappearing to at lunch lately-- 
+turns out you've been going to the
+rooftop?"
+It had happened three days ago, 
+after school during cleanup time.
+　
+*1410
+#g_fo
+#pic HO1410.BS
+#g_fi
+$
+The cleaning itself had gone
+smoothly, but just as I was putting 
+things away, Kurumi Azuma's clique
+walked in
+　
+#keyoff 0 1 60
+#sevabclose
+*1420
+#g_fo
+#pic HO1420.BS
+#sevabon \HO\SND\SE\HOS040.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Water kept splashing noisily from 
+the faucet that had been left wide
+open.
+With my back against the cracked
+tiled sink, the three of them 
+surrounded me, and the tallest one
+looked down at me and spoke
+　
+*1430
+#g_fo
+#pic HO1410.BS
+#g_fi
+$
+"The rooftop is off-limits, you 
+know.
+We figured maybe you didn't know
+that, Imanaka
+If you're just eating lunch, the
+classroom is fine, isn't it?"
+　
+*1440
+$
+"Yeah, yeah. Acting like you can't
+eat in the classroom with us around 
+really rubs us the wrong way.
+I kept my eyes turned away from 
+them.
+　
+#keyoff 0 0 60
+#sevabclose
+*1450
+#g_fo
+#pic HO1450.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+$
+I know the rooftop is a restricted
+area.
+They say it's because a female
+student jumped to her death from
+there years ago
+Thanks to that, everyone is creeped 
+out by it and stays away from the 
+rooftop
+　
+*1460
+$
+Precisely because it's a place like 
+that, I can eat my lunch there in 
+peace
+I've never once thought it was
+scary
+I understand how that girl felt when
+she was being bullied, after all.
+　
+*1470
+#g_fo
+#pic HO1470.BS
+#g_fi
+$
+Oh, and I remember hearing another
+rumor, too.
+About a charm saying that the girl
+is still on the rooftop, and that 
+she'll lend her strength to anyone
+being bullied
+　
+*1480
+$
+Maybe I should try it
+If doing that really means I'll 
+never be bullied again, then I...
+　
+#seq_fo 2
+#seqclose
+*1490
+#g_fo
+#pic HO1490.BS
+#g_fi
+$
+"Ugh, she's smirking. So creepy."
+Someone shoved my left shoulder and 
+yanked my hair.
+The pain was so sharp I nearly
+screamed, but I gritted my teeth and
+endured it.
+　
+*1500
+#g_fo
+#pic HO1410.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#sevabon \HO\SND\SE\HOS040.VAB;1
+#keyon 0 0 60 90 90
+#g_fi
+$
+As they did that, Kurumi Azuma
+pinched her nose and muttered, "Man,
+it stinks."
+"Even for a bathroom, this smell
+isn't normal, right?"
+Kurumi glanced around at the faces
+of her lackeys, laughing as if
+asking them to agree.
+　
+*1510
+$
+"Hey, Imanaka, you aren't eating
+something weird, are you?
+Like kitchen scraps or something?
+The one with the bleached hair
+chimed in
+　
+*1520
+$
+"Bet her lunchbox is full of that 
+stuff too, so she sneaks up to the
+rooftop because she can't let anyone
+see it.
+　
+*1530
+$
+"Ugh, it reeks.
+She's eaten so much rotten garbage
+that her insides are rotting too, 
+aren't they?"
+Ignoring me completely as if I
+weren't even there, they kept 
+spouting whatever they pleased and
+laughing.
+　
+*1540
+#g_fo
+#pic HO1540.BS
+#g_fi
+$
+It's cruel.
+If they're going to ignore me like
+this, it'd be a hundred times better
+if they just left me alone from the 
+start
+　
+*1550
+$
+"I feel sorry for Imanaka's parents,
+getting stuck with a kid like this.
+　
+*1560
+$
+"Nah, for all we know, her mother 
+might be rotten too."
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*1565
+#g_fo
+#pic HO1565.BS
+#keyon 0 0 60 90 90
+#g_fi
+$
+Rage flared inside me
+How dare they talk badly about Mom!
+　
+*1570
+#g_fo
+#pic HO1400.BS
+#g_fi
+$
+"Mom isn't like that...!"
+I meant it to be an angry shout
+　
+*1580
+$
+Yet what actually came out of my
+mouth was such a pathetic, thin 
+little voice.
+　
+*1590
+#g_fo
+#pic HO1410.BS
+#g_fi
+$
+They stopped laughing dead in their 
+tracks and all glared at me at once
+"Look at Imanaka getting all
+mouthy.
+"Maybe I should shut that mouth of
+hers.
+　
+*1600
+$
+As they slowly closed the distance
+between us, I staggered back.
+My back was already soaked from the 
+splashing of the faucet left
+running
+　
+*1610
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Azuma, look, I found something 
+good.
+Just then, the tall girl's voice
+jumped up a full octave
+　
+#keyoff 0 0 60
+*1620
+#g_fo
+#pic HO1620.BS
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#keyon 0 0 60 90 90
+#g_fi
+$
+"Ew, gross! Is that thing dead?
+"Looks alive. Pretty weak, though."
+"Isn't that right up Imanaka's
+alley?"
+Bleach-hair let out a whistle
+　
+*1630
+$
+"They're both stink-scrap eaters, 
+aren't they
+Why don't we just make little 
+Imanaka eat it?
+　
+*1640
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+W-what?
+　
+*1650
+#g_fo
+#pic HO1650.BS
+#g_fi
+$
+I looked at the scissors the tall 
+girl was holding.
+　
+*1660
+#g_fo
+#pic HO1660.BS
+#g_fi
+$
+The long metal scissors used to pick
+trash out of clogged drains
+Pinched between the tips, something 
+was wriggling
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+#keyon 0 0 60 90 90
+*1670
+#g_fo
+#pic HO1670.BS
+#g_fi
+$
+A brown-winged... a cockroach, the
+thing I hated most in this world.
+　
+*1680
+#g_fo
+#pic HO1175.BS
+#keyoff 0 0 60
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#keyon 0 0 60 90 90
+#g_fi
+$
+"Imanaka-san, want to try eating
+this?
+Kurumi Azuma smiled sweetly
+　
+*1690
+$
+"Come on, won't you eat it?
+I'd really love to watch.
+I'm curious what it tastes like,
+too."
+　
+*1695
+#g_fo
+#pic HO1670.BS
+#g_fi
+$
+Grinning, the tall girl stepped 
+closer and thrust the scissors
+toward me
+　
+*1700
+#keyon 0 2 60 128 128
+$
+Bleach-hair pinned my arms behind my
+back.
+Right before my eyes, the trapped 
+winged insect loomed closer
+　
+#keyoff 0 2 60
+#keyoff 0 0 60
+#sevabclose
+*1710
+*羽音　分岐２
+#pic HO1670.BS
+#bunki #5 #1-2 #4
+$
+1. Give up and eat the cockroach. 
+2. Shake them off and try to run. 
+3. Fight back and lunge at Kurumi.
+　
+*1720
+#1-2
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#g_fo
+#pic HO1720.BS
+#g_fi
+$start
+No.
+No, I won't
+　
+#seq_fo 2
+#seqclose
+*1740
+#g_fo
+#pic HO1740.BS
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+#sevabon \HO\SND\SE\HOS050.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Frantically wrenching my arms free, 
+I tried to bolt straight for the
+exit, only for someone to sweep my
+legs out from under me.
+It was Kurumi Azuma
+　
+#keyoff 0 0 60
+*1745
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+As I stumbled, Kurumi shoved me hard
+without holding back.
+　
+*1750
+#keyon 0 1 60 128 128
+$
+Then Bleach-hair dumped a bucket of 
+filthy water from washing the floor 
+rags straight over my head.
+　
+#keyoff 0 1 60
+*1760
+#g_fo
+#pic HO1760.BS
+#g_fi
+$
+Stripped of even the will to fight
+back, I collapsed right where I was
+　
+*1765
+#g_fo
+#pic HO1410.BS
+#g_fi
+$
+"This little freak scratched me!"
+Bleach-hair cursed venomously
+"Screw it, just teach Imanaka a 
+lesson already!
+　
+*1770
+#g_fo
+#pic HO1770.BS
+#g_fi
+$
+Yanking hard on my heavy, 
+waterlogged hair, the tall girl 
+forced me to my feet.
+　
+*1780
+#g_fo
+#pic HO1670.BS
+#g_fi
+$
+Taking the scissors from the tall 
+girl, Kurumi Azuma held them up 
+right in front of my eyes
+　
+*1785
+#g_fo
+#pic HO1175.BS
+#g_fi
+$
+"...You heard her
+What are you gonna do, Imanaka-san, 
+making everyone mad like that?"
+She said it in a tone as if she 
+couldn't help finding it hilarious.
+　
+*1790
+$
+"I guess the only thing left is to
+apologize with all your heart and 
+soul, ri-ight?"
+The tears streaming down my face
+only seemed to fuel the three of
+them's cruel delight.
+　
+#seq_fo 2
+#seqclose
+*1800
+#g_fo
+#pic BLACK.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+They forced my mouth open and shoved
+the scissors roughly inside
+　
+#keyoff 0 2 60
+#sevabclose
+*1810
+$
+The metal scraped hard against my 
+gums.
+I tasted blood.
+　
+*1820
+$
+The winged insect placed on my
+tongue thrashed wildly, but they
+clamped my jaw shut so hard I 
+couldn't spit it out.
+　
+*1830
+#sevabon \HO\SND\SE\HOS055.VAB;1
+#keyon 0 0 60 128 128
+$
+Crunch, crunch, went the gritty 
+sound
+　
+#keyoff 0 0 60
+*1840
+$
+Bits of the mangled insect--its 
+antennae, or maybe its wings--caught
+in my throat, surging back up along 
+with stomach acid
+　
+*1850
+#g_fo
+#pic HO1410.BS
+#g_fi
+$
+"Ugh. Did she seriously just eat
+it?
+"Imanaka's totally given up on being
+human, huh? I could never do that in
+a million years."
+　
+*1860
+$
+Demons dancing in wild ecstasy were 
+unmistakably right there before me.
+　
+#seq_fo 2
+#seqclose
+*1870
+#g_fo
+#pic HO1870.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Even after the school chime rang, I 
+couldn't stand up; left behind all
+alone, I stared at my remains in the
+mirror, chewed to scraps by those 
+demons.
+　
+#keyoff 0 1 60
+#sevabclose
+#vabon \HO\SND2\KT005
+#seqon \HO\SND2\KT005.SEQ;1
+*1880
+$
+--From inside the mirror, another me
+is watching you
+(I want to die...
+　
+*1900
+#g_fo
+#pic HO1900.BS
+#g_fi
+$
+I wept uncontrollably
+Why is this happening to me
+I haven't done anything wrong
+Why won't anyone help me?
+　
+*1930
+$
+I hate them all
+I hate them so much
+(Would it be easier if I just 
+died...?)
+　
+#seq_fo 2
+#seqclose
+*1950
+#g_fo
+#pic HO1950.BS
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#g_fi
+$
+Inside the mirror, before long, I 
+begin to rot.
+The me reflected in the mirror isn't
+me anymore.
+　
+*1960
+$
+Flesh peels away, laying the bone 
+bare.
+No matter who looks at it, they 
+won't be able to tell it's me
+　
+*1970
+$
+...No, Mom at least would surely...
+--Only Mom would... my corpse-- Amid
+the unceasing sound of wings, I was 
+left behind all alone
+　
+#seq_fo 2
+#seqclose
+*1980
+#ov_lap BLACK.BS
+#ov_lap HO1980.BS
+$
+At the end of a long, long dream, I 
+found myself on white sheets.
+The smell of antiseptic hangs in the
+air
+As I tried to sit up, I realized I
+was still wearing my sweaty 
+tracksuit
+　
+*1990
+$
+Right... I threw up again in the
+gym..
+　
+*2000
+#g_fo
+#pic HO2000.BS
+#g_fi
+#sevabon \HO\SND\SE\HOS060.VAB;1
+#keyon 0 0 60 128 128
+$
+Even in the quiet, I heard the
+rustle of pages turning
+I knew Araki-sensei was on the other
+side of the partition curtain
+　
+#keyoff 0 0 60
+*2010
+#key1 0 1 60 128 128
+$
+"Araki-sensei."
+%1When I called out through the 
+curtain, I heard someone rising from
+a swivel chair.
+The light tap of sandals drew 
+closer, and the curtain was pulled
+open.
+　
+#keyoff 0 1 60
+#sevabclose
+*2020
+#g_fo
+#pic HO2020.BS
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fi
+$
+"How are you feeling?
+Ever since that incident with the 
+cockroach, this is the fifth time 
+I've thrown up during class
+Everyone gives me a look like, "Not 
+again."
+　
+*2030
+$
+Even the teachers who don't know
+what's going on wear blatantly fed- 
+up expressions.
+Only Araki-sensei is a little 
+different, though
+　
+*2040
+$
+"You must be dealing with a lot of
+tough things.
+But this is a place to rest, so take
+it easy," Araki-sensei had told me.
+I can't even say how much those 
+words meant to me
+　
+*2050
+#g_fo
+#pic HO1980.BS
+#g_fi
+$
+"Think you can get up now?"
+Asked that, I nodded to show I was
+okay, and Araki-sensei gave my back 
+a gentle pat.
+　
+*2060
+#g_fo
+#pic HO2020.BS
+#g_fi
+$
+"There, there. That PE class right
+before lunch must have taken a toll 
+on your young body.
+Todo-sensei was worried about you 
+too, Imanaka-san.
+　
+*2070
+$
+"Todo-sensei brought me here?
+"Yes, and Hiromi Tabuchi came along 
+to look after you."
+Huh, Hiromi did
+Whoa, that actually makes me kind of
+happy
+　
+*2075
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Araki-sensei stood up and held out a
+class admission slip in front of me
+　
+*2080
+#g_fo
+#pic HO2080.BS
+#g_fi
+$
+So that was what Araki-sensei had 
+been writing earlier.
+It's a slip certifying the reason I 
+was late to class
+"Fifth period has already started,
+so take this with you."
+Araki-sensei says in a strangely
+businesslike tone
+　
+*2090
+$
+"I've already explained the 
+situation to your fifth-period
+teacher, so you'll be fine.
+Missing lunch might be a little 
+rough on you, though.
+　
+#seq_fo 2
+#seqclose
+*2100
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Huh
+　
+*2110
+#g_fo
+#pic HO1980.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#g_fi
+$
+Usually Araki-sensei tells me I can 
+keep resting a bit longer, yet today
+it sounded almost like I was being
+chased out.
+　
+*2120
+$
+Truth be told, I really don't want
+to go back to the classroom like
+this.
+"Sensei, I want to go home early.
+The atmosphere made it hard to bring
+up, yet I forced myself to ask
+timidly
+　
+*2130
+$
+"Are you still feeling unwell?"
+"No, I feel better now. It's
+just...
+I wasn't able to finish my sentence
+Because Araki-sensei practically
+snatched the rest of the words out
+of my mouth and said this: 
+　
+*2140
+#g_fo
+#pic HO2140.BS
+#g_fi
+$
+"Then you're fine, aren't you? I
+can't excuse you to go home early."
+Seeing the triumphant smile on
+Araki-sensei's face gave me a sudden
+jolt.
+　
+#seq_fo 2
+#seqclose
+*2150
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+$
+Being told "I can't excuse you" so
+harshly caught me completely off
+guard, too.
+At the very least, Araki-sensei had 
+never once spoken to me like that 
+before.
+　
+*2160
+#g_fo
+#pic HO2160.BS
+#g_fi
+$
+Araki-sensei pressed on even harder
+　
+*2170
+$
+"Tell me, what is there for you even
+if you go home?
+Imanaka-san, you need to put in much
+more effort
+If you keep acting so spoiled and 
+weak like that, you'll never survive
+in this world."
+The words pricked sharply at my 
+chest
+　
+*2180
+#g_col_change 75 75 75
+$
+--You'll never survive,    not like 
+that.
+　
+*2190
+$
+Araki-sensei is being so mean 
+today..
+Araki-sensei never used to say
+things like that.
+That's just awful
+　
+*2200
+#g_fo
+#pic HO1980.BS
+#g_fi_change 100 100 100
+$
+Tears well up in frustration.
+Once I go home, Mom is there.
+That's where I belong right now,
+after all
+　
+*2210
+#g_col_change 75 75 75
+$
+--You're getting backed further and 
+further into a corner, aren't you
+　
+*2220
+#g_fo
+#pic HO2220.BS
+#g_fi
+$
+My room, the one Mom and I
+redecorated together, floated into
+my mind
+　
+*2225
+$
+My room, where both the wallpaper 
+and the carpet were freshly replaced
+just this spring.
+That place alone is my sanctuary.
+A castle packed full of nothing but 
+happy memories.
+A deep, green image..
+　
+*2230
+$
+In that room, Mom is there, waiting 
+only for me..
+　
+#seq_fo 2
+#seqclose
+*2240
+#g_fo
+#pic BLACK.BS
+#g_fi
+#sevabon \HO\SND\SE\HOS060.VAB;1
+#keyon 0 2 60 100 100
+$
+The sound of wings, which had 
+stopped for a while, stirred up 
+loudly once again
+Clutching my throat, I desperately
+hold down the dry, rustling 
+something creeping up from within
+　
+*2250
+#g_fo
+#pic HO2140.BS
+#g_fi
+#keyon 0 2 61 110 110
+$
+Narrowing those thin eyes even more 
+sharply, Araki-sensei finally said
+this to me:
+　
+*2260
+#keyon 0 2 62 128 128
+$
+"You really are so weak, aren't you
+Why don't you just try that little
+charm you mentioned once, to get the
+ghost to help you out
+After all, you can't do a single
+thing on your own, can you?
+　
+#keyoff 0 2 60
+#keyoff 0 2 61
+#keyoff 0 2 62
+*2270
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+An electronic tone chimed: beep,
+beep, beep.
+　
+#keyoff 0 3 60
+#sevabclose
+*2280
+#g_fo
+#pic HO2280.BS
+#g_fi
+$
+Araki-sensei's hand suddenly reaches
+out toward me
+While I stare blankly, Araki-sensei 
+laughs and says, "Time's up. Let's
+see the thermometer."
+　
+*2290
+#g_fo
+#pic HO1980.BS
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fi
+$
+Thermometer
+About to say there's no such thing, 
+I bring my hand to my armpit.
+　
+*2300
+#g_fo
+#pic HO2300.BS
+#g_fi
+$
+"...Huh?"
+Why? Since when
+Startled, I end up staring intently 
+at the thermometer.
+　
+*2310
+#g_fo
+#pic HO2310.BS
+#g_fi
+$
+Araki-sensei deftly plucks it from
+my hand and glances over the digital
+display
+"Oopsie, maybe we measured wrong.
+Nothing's showing up on the screen.
+"Ahahaha," Araki-sensei laughed,
+scratching at the back of their 
+head.
+　
+*2320
+#g_fo
+#pic HO2020.BS
+#g_fi
+$
+"Well, fever or no fever, you did 
+throw up, and your color doesn't
+look good at all.
+What do you want to do? Leave early 
+today and take it easy resting at 
+home?
+　
+*2330
+#g_fo
+#pic HO2330.BS
+#sevabon \HO\SND\SE\HOS070.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Huh
+A sudden sense of wrongness washed
+over me
+It was as if a strip of film had
+abruptly cut to another scene
+　
+*2340
+$
+The stern-faced Araki-sensei
+vanished without leaving even an
+afterimage behind
+　
+#keyoff 0 0 60
+*2350
+#g_fo
+#pic HO1980.BS
+#g_fi
+$
+"But just a moment ago...
+Mid-sentence, I noticed
+The infirmary pass was nowhere to be
+found
+　
+*2360
+#g_fo
+#pic HO2360.BS
+#g_fi
+$
+Wondering if I'd dropped it, I felt 
+around over the bedsheet with my
+hand, and Araki-sensei asked
+cheerfully, "What's up, what's up?"
+　
+*2370
+$
+"My infirmary pass is missing,
+so...
+At once, Araki-sensei made a
+sheepish face
+"Sorry, I haven't written it out
+yet
+There's only one period left anyway,
+and I figured you'd probably say you
+were leaving early...
+　
+*2380
+#g_fo
+#pic HO1980.BS
+#g_fi
+$
+"Wait... is it really okay for me to
+leave early?"
+What a surprise
+This is totally different from how
+things were going a second ago!
+　
+*2390
+#g_fo
+#pic HO2020.BS
+#g_fi
+$
+"Hmm, I don't see why not
+You're just sleep-deprived after
+exams, right?
+In cases like this, getting a good, 
+deep sleep will get you back on your
+feet faster."
+Looking at that warm, beaming smile,
+I breathed a sigh of relief
+　
+*2400
+$
+Oh, so leaving early is totally fine
+after all
+That mean attitude earlier really 
+must have been a dream.
+　
+*2410
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+Not only am I having nightmares, now
+I'm spacing out half-asleep too
+%1Taking the drawstring bag holding my
+gym clothes, I left the nurse's 
+office feeling like I could dance 
+for joy
+　
+#keyoff 0 1 60
+*2420
+#g_fo
+#pic HO2420.BS
+#g_fi
+$
+Fifth period was music class, so
+everyone should have moved to the 
+music room, and without a second
+thought I laid my hand on the 
+classroom door.
+　
+*2430
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+"Oh my, it's Imanaka-chan."
+Thinking nobody was left inside had 
+been a mistake.
+　
+#keyoff 0 2 60
+#sevabclose
+*2440
+#g_fo
+#pic HO2440.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fi
+$
+Several people turned around to look
+at me as I opened the door.
+Kurumi Azuma's face was among them.
+Apparently they had skipped class 
+and were hanging around playing 
+cards
+　
+*2450
+$
+"Yoo-hoo, Roachy. How're you
+feelin'?"
+Jeering laughter erupted around the 
+room.
+　
+*2460
+*羽音　分岐３
+#pic HO2440.BS
+#bunki #6 #1-3 #7
+$
+1. I can't take it anymore. Punch 
+   Kurumi Azuma.
+2. Ignore them and pack up quickly
+   to go home.
+3. I can't stand this. Go back to 
+   the nurse's office.
+　
+*2470
+#1-3
+#g_fo
+#pic HO2470.BS
+#sevabon \HO\SND\SE\HOS080.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+Avoiding eye contact with Kurumi and
+the others as much as possible, I 
+returned to my desk
+I just need to get home
+　
+#keyoff 0 0 60
+*2480
+$
+Honestly, I wanted to change back 
+into my uniform, but staying in my
+tracksuit is fine
+　
+*2490
+#g_fo
+#pic HO2490.BS
+#g_fi
+$
+Seeing me start stuffing my 
+textbooks and notebooks into my bag,
+Kurumi Azuma got up from her seat 
+and walked over
+"Leaving already? When there's only 
+one period left?"
+　
+*2500
+#g_fo
+#pic HO2500.BS
+#g_fi
+$
+Kurumi Azuma rests her elbows on my 
+desk and peers up into my face.
+I press my lips tightly together.
+Don't answer. Don't look at her
+　
+#seq_fo 2
+#seqclose
+*2510
+#g_fo
+#pic HO1175.BS
+#g_fi
+#keyon 0 1 60 80 80
+$
+"Hey, Imanaka-san..."
+In sync with whatever Kurumi is 
+saying, the sound of wings vibrates 
+against my eardrums
+　
+#keyon 0 1 61 100 100
+#keyoff 0 1 60
+*2520
+$
+"Is there like, anything fun about
+being alive for you?"
+Flap-flap-flap...!!
+Shut up, shut up!
+　
+*2530
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 57 128 128
+$
+The winged insects deep in my chest 
+all stirred at once
+It was as if they were telling me to
+get out of the school, fast
+　
+*2535
+#g_fo
+#pic HO2535.BS
+#g_fi
+$
+That single winged insect wasn't the
+only one nesting inside me anymore.
+　
+*2540
+#keyon 0 1 58 128 128
+$
+Multiplying, swelling up, until one 
+day they'd chew right through me and
+burst out...!
+　
+*2545
+#g_fo
+#pic HO2545.BS
+#g_fi
+$
+I snatched up my bag roughly.
+　
+#keyoff 0 1 61
+#keyoff 0 1 57
+#keyoff 0 1 58
+#sevabclose
+*2550
+#g_fo
+#pic HO2550.BS
+#g_fi
+#sevabon \HO\SND\SE\HOS081.VAB;1
+#keyon 0 0 60 128 128
+$
+The instant I shoved past Kurumi
+Azuma and bolted into the hallway,
+the school chime rang out loud and
+shattered the silence inside the
+building.
+In that split second, my body froze,
+as if bound tight by invisible
+threads
+　
+#keyoff 0 0 60
+#sevabclose
+*2560
+$
+The chime was so deafening it felt
+like it was thrashing around inside 
+my skull.
+　
+*2570
+$
+My bag slipped from my hands and hit
+the floor
+I clapped both hands desperately
+over my ears, but that barely did 
+anything.
+　
+*2580
+#g_fo
+#pic HO2580.BS
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+#sevabon \HO\SND\SE\HOS080.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+All at once, the windows lining the 
+hallway rattled open, and countless 
+white arms thrust out from within
+To me, with my black wings, that
+whiteness was a threat.
+　
+#keyoff 0 1 60
+*2590
+$
+"What is this?! What on earth is
+going on?!"
+　
+*2595
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+As I tried to flee toward the main
+entrance, several of the arms 
+grabbed hold of me and wouldn't let 
+go.
+　
+*2600
+#g_fo
+#pic HO2600.BS
+#g_fi
+$
+No matter how hard I thrashed, they 
+wouldn't budge, and my body was 
+forced backward
+"Let me go home! Let me go home!"
+Screaming did no good
+　
+*2620
+#g_fo
+#pic HO2620.BS
+#g_fi
+$
+The chime had already rung, so why
+wasn't anyone coming out?
+　
+#seq_fo 2
+#seqclose
+*2630
+$
+When I clutched my head and crouched
+down on the spot, the white arms
+drew back
+　
+*2635
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Before long, they slowly turned to
+point in a single direction
+　
+*2640
+#g_fo
+#pic HO2640.BS
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The opposite way from the entrance.
+Becoming signposts, the white arms
+were beckoning me toward the
+rooftop
+　
+#keyoff 0 0 60
+*2650
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Your home is that way, isn't it?
+　
+*2565
+#g_fo
+#pic HO2650.BS
+#g_fi
+$
+The moment Kurumi Azuma's voice 
+sounded, the arms vanished as though
+they had never been there
+Left behind in the hallway were only
+me and Kurumi Azuma
+　
+*2660
+#g_fo
+#pic HO2660.BS
+#g_fi
+$
+Slowly, she stepped in front of me, 
+raised her arm to eye level, and
+pointed past my shoulder.
+　
+*2670
+#g_fo
+#pic HO1175.BS
+#g_fi
+$
+"Isn't she waiting up on the
+rooftop
+Another you--a weak, tiny, bullied
+little comrade just like you?
+　
+#sevabclose
+#seq_fo 2
+#seqclose
+*2680
+#g_fo
+#pic HO2680.BS
+#sevabon \HO\SND\SE\HOS083.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+A brisk, cheerful school chime rang 
+out
+　
+#keyoff 0 0 60
+*2690
+#g_fo
+#pic HO2690.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Right after, in several classrooms, 
+chairs scraped back as students 
+stood, and doors slid open.
+Thrown abruptly back into a 
+completely ordinary world, I sat
+there stunned
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+*2700
+#sevabclose
+#sevabon \HO\SND\SE\HOS085.VAB;1
+#keyon 0 0 60 128 128
+#key1 0 6 60 128 128
+$
+Students from other classes glanced 
+back with puzzled looks at me 
+slumped on the hallway floor, then
+walked right past
+%1(What on earth was that just now?
+　
+#keyoff 0 0 60
+*2720
+#g_fo
+#pic HO2690.BS
+#g_fi
+$
+Kurumi Azuma was gone too
+With trembling hands, I picked up my
+bag and bolted out of the school
+without looking back.
+　
+*2730
+#g_fo
+#pic BLACK.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fi
+$
+I'm scared.
+I'm so scared...!
+　
+*2740
+$
+It feels like some nameless malice
+is wrapping itself all around me...
+　
+#keyoff 0 6 60
+*2750
+#g_fo
+#pic HO2750.BS
+#g_fi
+#keyon 0 7 60 128 128
+#keyon 0 8 60 128 128
+$
+The moment I got home, I locked the 
+front door and shut myself inside my
+room.
+I should be safe here, yet for some 
+reason the dread refused to fade.
+　
+#keyoff 0 8 60
+#keyoff 0 7 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2760
+#g_fo
+#pic HO2760.BS
+#sevabon \HO\SND\SE\HOS090.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Praying only that Mom would come
+home soon, I pulled a blanket over
+my head and shivered.
+　
+#keyoff 0 0 60
+*2770
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 63 100 100
+$
+Before I knew it, I must have 
+drifted off to sleep.
+By the time I woke up, the room was 
+already pitch dark.
+　
+*2780
+#g_fo
+#pic HO2780.BS
+#g_fi
+$
+"Whoa... I slept for five whole 
+hours."
+I stared blankly at the clock
+Lately, it feels like I'm just doing
+the same things over and over
+　
+*2790
+$
+Sleep, wake up, eat, go to school-- 
+over and over again
+　
+*2800
+#g_col_change 100 100 100
+$
+--Living... that's ALL it is, isn't 
+it?
+　
+*2810
+#g_col_change 150 150 150
+$
+Yeah.
+That's all it is.
+　
+*2820
+#g_fo
+#pic HO2750.BS
+#g_fi
+$
+Sleeping calmed me down a little.
+Maybe that was just another one of
+the bad dreams I'd been having
+lately.
+...I could almost believe that.
+　
+#keyoff 0 1 63
+*2830
+#sevabclose
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+$
+"Come to think of it, I'm starving.
+Mom said she'd be getting home a
+little late today
+　
+*2835
+#g_fo
+#pic HO2835.BS
+#g_fi
+$
+Maybe I should go ahead and eat my
+leftover bento.
+Normally I wouldn't snack before Mom
+gets back, though
+　
+*2840
+#sevabon \HO\SND\SE\HOS090.VAB;1
+#key1 0 2 60 128 128
+$
+"Still, it wouldn't be good if she
+found out I left my bento uneaten."
+Yeah, that's right.
+All right, I'll eat it.
+%1Giving in to temptation, I popped 
+the lid open.
+　
+#keyoff 0 2 60
+*2850
+#g_fo
+#pic HO2850.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+"Huh... has it gone bad?"
+　
+#keyoff 0 3 60
+#sevabclose
+*2860
+$
+Caught by an indescribable stench 
+the moment I lifted the bento lid, I
+hurriedly leaned in for a closer
+sniff
+　
+*2870
+*羽音　分岐４
+#pic HO2850.BS
+#bunki #9 #8 #1-4
+$
+1. Don't eat it--it'll upset my 
+   stomach. 
+2. Drop some in the bowl to test on 
+   the goldfish.
+3. Probably just my imagination--try
+   eating it. 
+　
+*2880
+#1-4
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fo
+#pic HO2880.BS
+#g_fi
+$start
+"Maybe it's just my imagination?"
+That rotten smell had only lasted 
+for a split second.
+　
+*2890
+$
+Oh, it's just the smell of steamed
+rice sitting in the warmer weather.
+All right--time to dig in
+　
+*2900
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Once I started eating, it really hit
+me just how hungry I'd been
+　
+*2910
+$
+Come to think of it, I threw up 
+breakfast too
+Mmm, this food tastes so good
+"...You shouldn't eat without at
+least having some tea. It's bad for 
+you."
+　
+#seq_fo 2
+#seqclose
+*2920
+$
+Mom's voice came out of nowhere,
+making me choke on a bite of braised
+burdock root and cough violently.
+　
+*2930
+#g_fo
+#pic HO2930.BS
+#vabon \HO\HO002
+#seqon \HO\HO002.SEQ;1
+#g_fi
+$
+"See? Just like Mom said.
+Cough, cough.
+I whipped around in a panic toward
+Mom, who was standing and leaning 
+against the doorway
+　
+*2940
+$
+"Weren't you supposed to be home
+late today...?"
+"You didn't look well, Taeko, so I
+got worried and came home early."
+When she told me it was a busy time 
+for her, but she had no choice when 
+it came to Taeko, I felt a little 
+deflated.
+　
+*2950
+$
+"More importantly, what's going on?
+Were you really feeling too sick to 
+eat your lunch today?
+Uh-oh
+I'm busted.
+　
+*2960
+$
+With that accusing edge in Mom's
+voice, the food suddenly seemed to
+lose all its flavor
+　
+*2970
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE\HOS100.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Seeing me like that, Mom let out a
+small sigh. "I'll make some tea, so 
+come eat downstairs,"
+%1she said, and left the room
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2980
+#g_fo
+#pic HO2980.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#g_fi
+$
+Could she have gotten the wrong idea
+--thinking I left it untouched
+because I didn't want the lunch she 
+made?
+　
+*2990
+$
+(What do I do if even Mom starts
+hating me?)
+　
+*3000
+$
+The thought terrified me, and I 
+hastily called out to Mom as she
+headed downstairs
+"Mom, listen--"
+　
+*3005
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+But once she reached the bottom of
+the stairs, Mom walked straight into
+the kitchen without stopping.
+　
+*3010
+$
+...Nothing I can do about it now.
+I'll explain everything properly
+later
+I know Mom will understand.
+　
+#seq_fo 2
+#seqclose
+*3020
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+$
+Morning arrives as it always does,
+and I go to school.
+　
+*3030
+#g_fo
+#pic HO3030.BS
+#g_fi
+$
+Nothing but awful things are waiting
+for me there, so why do I keep going
+back to school?
+　
+*3040
+$
+--Because it's the RULE
+That's right.
+Going to school is basically just a 
+rule you follow
+Oh, though something different did
+happen today.
+　
+*3060
+#g_fo
+#pic HO3060.BS
+#sevabon \HO\SND\SE\HOS100.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+I actually got to talk with Hiromi
+for the first time in ages.
+In science class, we had to pair up 
+for an experiment, and "Baldy"
+happened to put Hiromi and me 
+together.
+　
+*3070
+$
+Thank you, teach.
+From today on, I'll call you Tanabe-
+sensei properly, so forgive me, 
+okay?
+　
+*3080
+#g_fo
+#pic HO3080.BS
+#g_fi
+$
+The classroom was noisy and chaotic,
+so I lowered my voice a bit and 
+spoke to Hiromi
+　
+*3090
+#g_fo
+#pic HO3060.BS
+#g_fi
+$
+"Thanks for yesterday."
+My heart pounded at the thought of
+being ignored, but Hiromi actually
+said, "What?"
+in response
+　
+*3100
+$
+"Araki-sensei told me you dropped 
+off my pouch and stuff at the 
+nurse's office yesterday.
+"Oh, right.
+　
+*3105
+#g_fo
+#pic HO3105.BS
+#g_fi
+$
+Her soft-looking cheeks relaxed as
+Hiromi broke into a smile
+　
+*3110
+$
+"Come on, it was no big deal or 
+anything.
+"No, it really made me happy.
+I left early, so I didn't get a 
+chance to thank you."
+　
+*3120
+$
+"Don't mention it. More importantly,
+I'm glad.
+You're feeling better now."
+Oh, wow
+Hiromi really hasn't changed at all
+　
+*3130
+$
+She doesn't hate me after all
+Somehow, all the awkwardness between
+us feels like it was all a lie.
+　
+*3140
+#g_fo
+#pic HO3140.BS
+#g_fi
+$
+For the rest of that class, it felt 
+like our old duo was back--we fooled
+around a bit, and the experiment
+went off without a hitch.
+It was like we'd gone right back to 
+how we were when we first started 
+school here, and I was having so
+much fun.
+　
+*3150
+$
+Partway through, I noticed Kurumi 
+Azuma staring over and glaring at 
+us, but I forced myself not to pay
+her any mind.
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*3160
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+(If only we could make up like
+this...
+　
+*3170
+#g_fo
+#pic HO3170.BS
+#vabon \HO\HO002
+#seqon \HO\HO002.SEQ;1
+#g_fi
+$
+During the next period, while the 
+teacher wasn't looking, I wrote a 
+letter to Hiromi.
+In it, I wrote that if there was
+anything wrong with me, I'd fix it, 
+because I just wanted to be friends 
+again
+　
+*3180
+$
+I wrote about Kurumi Azuma, too
+Hiromi surely had no idea how 
+unfairly and cruelly I was being
+bullied
+　
+*3190
+#g_fo
+#pic HO3190.BS
+#g_fi
+$
+Once I started writing, the words 
+just kept pouring out until two 
+sheets of loose-leaf were packed
+edge to edge.
+I folded the letter into the shape
+of a T-shirt and had the classmate
+behind me pass it along to Hiromi's 
+desk.
+　
+*3200
+#g_fo
+#pic HO3200.BS
+#g_fi
+$
+Passing notes like this during class
+was something everybody did
+I wondered what Hiromi would think.
+I hoped she'd write back right away
+　
+*3210
+$
+I couldn't focus on the lecture at
+all anymore
+My heart raced imagining all the
+things we could do--maybe if we made
+up today, we could walk home
+together and grab burgers or
+something
+　
+*3220
+#g_fo
+#pic HO3220.BS
+#g_fi
+$
+Still, no reply came.
+The school chime was going to ring
+any moment now.
+　
+*3230
+$
+Maybe that was a mistake... Hiromi's
+the smartest kid in class, after
+all, so maybe she hates messing 
+around with notes during lessons.
+　
+*3240
+$
+Still, once break starts, Kurumi
+Azuma's bound to get in the way, and
+the two of us won't be able to talk 
+at all.
+(That's the whole reason I wrote a
+letter...
+　
+#seq_fo 2
+#seqclose
+*3260
+#g_fo
+#pic HO3270.BS
+#sevabon \HO\SND\SE\HOS105.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Just then, at the desk right in 
+front of me, Kurumi Azuma dropped 
+something
+　
+#keyoff 0 0 60
+*3270
+$
+It was a crumpled-up ball of paper, 
+so maybe a page she'd messed up in
+her notebook.
+Kurumi didn't even seem to notice 
+she'd dropped it, and just kept 
+copying off the blackboard.
+　
+*3280
+$
+(Ugh, whenever there's trash lying
+on the floor, it just bugs me.)
+　
+*3290
+$
+The fact that it had rolled right up
+to my feet made me even more
+restless.
+　
+*3300
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Figuring I could just leave it on 
+her desk later, I finally reached 
+down and picked it up--and then my
+hands froze
+I could feel the color draining 
+straight out of my face
+　
+*3310
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#keyon 0 1 60 128 128
+$
+No matter how carefully I tried to
+stay quiet, the crumpled sheet still
+crackled loudly as I unfolded it.
+　
+#keyoff 0 1 60
+*3320
+#g_fo
+#pic HO3320.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+...There was no mistaking it. This
+was the letter I'd written to 
+Hiromi.
+The shoe prints ground into it could
+only have been put there on purpose
+　
+*3330
+$
+Every scrap of margin, right over my
+own handwriting, was covered in 
+scrawled graffiti
+Starting with "Idiot, go home," 
+there were words like "cockroach
+girl" and "you stink," and even one 
+that said, "Go die on the rooftop 
+already."
+　
+*3340
+$
+Almost everyone in the class had
+probably read this, and laughed at
+me over it.
+My pain meant nothing at all to any 
+of them
+　
+*3350
+#g_fo
+#pic HO3350.BS
+#g_fi
+$
+It felt like a gaping hole had
+opened up in my heart
+　
+*3360
+$
+Nobody looks at me. Nobody talks to 
+me.
+　
+*3370
+#g_fo
+#pic HO3370.BS
+#g_fi
+$
+Even the teacher's gaze passes
+straight through me, aimed at the 
+desk behind mine.
+Come to think of it, I haven't even 
+been called on in ages.
+　
+*3380
+*#g_fo
+*#pic HO3420.BS
+*#g_fi
+$
+Am I really even here
+Whether I'm here or not, it's all 
+the same.
+　
+*3390
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The moment I felt stomach acid
+surging up my throat, I had already 
+thrown up onto my desk.
+　
+*3400
+#g_fo
+#pic HO3400.BS
+#g_fi
+$
+The red and yellow bits of simmered 
+burdock root from yesterday's lunch 
+went splattering everywhere
+The murmurs around me, the cold 
+laughter--all of it felt like 
+something from a distant world.
+　
+*3410
+$
+(It's cruel. Being this alone...
+it's just too cruel...)
+　
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*3420
+#g_fo
+#pic HO3420.BS
+#vabon \HO\SND2\KT005
+#seqon \HO\SND2\KT005.SEQ;1
+#g_fi
+$
+That night, I went home and broke 
+down crying
+Mom seemed to notice my swollen 
+eyes, yet she didn't say a word and 
+quietly left me alone
+　
+*3430
+#g_fo
+#pic HO2750.BS
+#g_fi
+$
+I finished dinner having barely 
+touched my food, then locked myself 
+in my room and cried while staring
+at photos from middle school.
+　
+*3440
+$
+More than anything, I wished I could
+go back to the way things used to 
+be.
+Unable to bear the reminder of
+school, I shoved my uniform, my bag,
+everything, deep inside the closet.
+Ah, I just want to throw everything 
+away--every last bit of it.
+　
+*3450
+#g_fo
+#pic HO3450.BS
+#g_fi
+$
+Once I started thinking like that,
+even the floral wallpaper and the 
+color of the beige carpet began to
+sicken me
+It didn't even feel like my own room
+anymore, and I couldn't settle down
+　
+*3460
+$
+Maybe this is what people call
+taking it out on the wrong thing.
+For some reason, I just felt so 
+anxious, and so sad..
+　
+*3470
+#g_fo
+#pic HO2760.BS
+#g_fi
+$
+All sorts of thoughts crossed my
+mind, and even after getting under
+the covers, I couldn't fall asleep.
+I even wondered if I should just
+die
+If I died, would everyone cry for 
+me?
+　
+*3480
+#sevabon \HO\SND\SE\HOS110.VAB;1
+#keyon 0 0 60 80 80
+$
+(They wouldn't CRY, right?)
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*3490
+#keyon 0 0 60 128 128
+$
+As if laughing at my self-pity, the 
+sound of wings grew louder and
+louder...
+Stupid ME
+　
+#keyoff 0 0 60
+*3500
+#g_fo
+#pic BLACK.BS
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Suddenly, a sickening ripping sound 
+echoed out, and the skin on my arm
+peeled right off in a limp sheet.
+Before I even had time to scream, my
+left leg tore clean off
+There was no pain
+　
+#keyoff 0 1 60
+*3510
+$
+What is happening to me
+Is this a dream too
+　
+*3520
+#g_fo
+#pic HO3520.BS
+#g_fi
+$
+I thought for sure that bright red
+blood would come gushing out of the 
+gaping wounds
+　
+*3530
+#ov_lap HO3530.BS
+#keyon 0 0 60 80 80
+$
+Yet what poured out from inside me
+(you should have KNOWN, right?) were
+those loathsome, brown-winged 
+insects
+Wave after wave of winged insect
+larvae kept emerging from me.
+　
+*3540
+#g_fo
+#pic HO3540.BS
+#g_fi
+#keyon 0 0 61 128 128
+$
+Then they slipped past my pillow, 
+crept down the blanket, dropped off 
+the bed, and vanished into the
+darkness.
+Inside the body left behind, nothing
+remained at all
+　
+#keyoff 0 0 60
+#keyoff 0 0 61
+#sevabclose
+#seq_fo 2
+#seqclose
+*3550
+#g_fo
+#pic HO3550.BS
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#g_fi
+$
+Hollow.
+Everything inside had been devoured 
+as nourishment for the winged 
+insects
+　
+*3560
+$
+(It's just a dream--I know it's a 
+dream--so why do I feel so terribly 
+sad?)
+　
+*3570
+$
+Through the gaps between the only 
+bones left behind, the winged 
+insects went skittering past...
+　
+#seq_fo 2
+#seqclose
+*3580
+#g_fo
+#pic HO3580.BS
+#g_fi
+$
+I slipped my hand out from under the
+covers and stretched it straight up 
+toward the ceiling.
+It's okay. Nothing's wrong with it.
+　
+#vabon \HO\SND2\KT005
+#seqon \HO\SND2\KT005.SEQ;1
+*3590
+$
+Nothing but strange dreams lately
+Something's really wrong with me
+these days.
+I just want to be happy at least in 
+my dreams--why do I have to suffer
+like this even when I'm asleep?
+　
+*3600
+$
+It isn't fair, I think.
+(For only me to have to suffer like 
+this--this world is way too unfair.
+　
+*3620
+#g_fo
+#pic HO2760.BS
+#sevabon \HO\SND\SE\HOS110.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+I tossed and turned over and over
+Even when I pressed my palms over my
+ears and curled my knees up like a
+fetus to sleep, it brought me no
+sense of comfort.
+　
+#keyoff 0 2 60
+*3630
+#keyon 0 0 60 128 128
+$
+Each time a stifling, shallow sleep 
+washed over me, a writhing mass of
+winged insects surged up into my
+throat.
+　
+*3640
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+(Don't come out... please, just let 
+me stay here like this.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*3650
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+$
+Suddenly, I sensed a presence
+　
+*3655
+#g_fo
+#pic HO3655.BS
+#g_fi
+$
+Cracking my eyes open, I saw Mom
+standing beside my bed.
+Her slender, pale arm was moving, 
+gently stroking my chest.
+　
+*3660
+$
+Seeing that thin silhouette standing
+in the pitch darkness startled me 
+badly
+Still hovering on the threshold of
+sleep, though, I couldn't make a
+sound
+　
+*3670
+#g_fo
+#pic HO3670.BS
+#g_fi
+$
+My eyes were drawn to the cuff of 
+Mom's sleeve.
+A floral-print blouse
+Oh... so that's why she blended into
+the wallpaper behind her, making it 
+even harder to tell she was standing
+there
+　
+*3680
+#g_fo
+#pic HO3680.BS
+#g_fi
+$
+Why was Mom in my room at this hour
+　
+*3685
+#g_fo
+#pic HO3685.BS
+#g_fi
+$
+I wanted to ask her, but the next 
+time I woke up, Mom was already 
+gone.
+　
+*3690
+$
+I must have been having a nightmare 
+again
+And she came to check on me because 
+she was worried..
+　
+*3700
+#g_fo
+#pic HO0170.BS
+#g_fi
+$
+Truly, it was a very strange night.
+My sleep stayed just as shallow as
+ever, and I woke up over and over 
+during the night.
+　
+*3710
+$
+It was a long, long night
+I think I had all kinds of dreams
+I can't remember all of them.
+　
+*3720
+#g_fo
+#pic HO3720.BS
+#g_fi
+$
+Among all those dreams, though, the 
+heartless cruelty of Kurumi Azuma 
+and my classmates tormented me most 
+relentlessly.
+　
+*3730
+$
+It's all their fault.
+If only they didn't exist, I
+wouldn't have to dream at all--I
+could just sleep...
+　
+#seq_fo 2
+#seqclose
+*3740
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE\HOS115.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The next day, I was shut away inside
+the pitch dark.
+By the time I noticed the metallic
+clack of the lock, it was already 
+too late.
+　
+#keyoff 0 0 60
+*3750
+#g_fo
+#pic HO3750.BS
+#g_fi
+$
+I had been locked all alone inside
+the janitor's storage room, which 
+could only be opened from the 
+outside
+　
+*3760
+#keyon 0 1 60 128 128
+$
+"Open the door!
+Kurumi Azuma and her friends were 
+right outside
+The very ringleaders who had set me 
+up to be locked inside.
+　
+#keyoff 0 1 60
+*3770
+#g_fo
+#pic HO3770.BS
+#g_fi
+$
+"Little Miss Cockroach loves dark 
+places, doesn't she?"
+"Once school's out, a teacher doing 
+rounds will let you out,
+supposedly.
+　
+*3780
+$
+"Relax, relax. We'll be nice and
+tell them Imanaka-san went home 
+early again."
+A chorus of shrill laughter echoed
+from the other side of the door
+　
+*3790
+$
+"You know, Imanaka really gets on my
+nerves.
+A voice spat the words out in 
+disgust
+　
+*3800
+$
+"Always puking your guts out, 
+ditching class, and camping out in
+the nurse's office--it's obvious you
+aren't even trying. Don't bother
+coming to school anymore.
+　
+*3810
+#g_fo
+#pic HO3750.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+Pushing or pulling the door from the
+inside was useless.
+%1I pounded desperately on the door 
+with my fists, but the girls outside
+seemed dead set on locking me in
+here.
+　
+#keyoff 0 1 60
+*3820
+$
+"It's because everyone keeps doing
+such awful things to me..
+I--I'm doing everything right, and
+yet everyone...!"
+　
+*3830
+$
+As if they couldn't hear my voice at
+all, their voices gradually faded 
+into the distance
+　
+*3840
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 2 60 60 60
+$
+Far away, the school chime rang
+For a while I kept screaming, hoping
+someone might hear me, but before 
+long I stopped caring and slumped 
+down against the door
+　
+#keyoff 0 2 60
+#sevabclose
+*3850
+#g_fo
+#pic HO3850.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+$
+After a little while, my eyes 
+adjusted to the darkness.
+Looking around, there was junk
+everywhere--banners and vases only
+brought out for ceremonies, archway 
+decorations for the culture festival
+and sports day--nothing but worn-out
+old things piled up in a mess
+　
+*3860
+$
+(I'm just like these things, aren't 
+I...)
+　
+*3870
+#g_fo
+#pic HO3870.BS
+#sevabon \HO\SND\SE\HOS110.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The darkness was even thicker in the
+corners
+The sound of wings came drifting
+from over there
+Or maybe it was just echoing inside 
+my head again
+I sat down on the floor where winged
+insects were crawling around.
+　
+#keyoff 0 0 60
+#sevabclose
+*3880
+$
+My skirt fanned out, kicking up 
+clouds of white dust.
+At this point, whatever happens,
+happens
+　
+*3890
+#g_fo
+#pic HO3890.BS
+#g_fi
+$
+(Still... I'll never forgive Kurumi 
+Azuma.)
+　
+*3900
+#g_fo
+#pic HO3850.BS
+#g_fi
+$
+Tell a teacher... Oh, no, no good
+What could a teacher possibly do for
+me anyway
+Teachers are useless. It has to be
+someone who'll really listen to me, 
+someone who actually understands how
+I feel.
+　
+*3910
+$
+In that case... who
+　
+#seq_fo 2
+#seqclose
+*3920
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+What came to me then could only be
+called a sudden flash of insight.
+I remembered.
+　
+*3930
+$
+(There is someone. A girl who'd 
+understand me better than anyone...
+　
+*3940
+#g_fo
+#sevabon \HO\SND\SE\HOS120.VAB;1
+#pic HO3940.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Night fell before a teacher making
+rounds finally unlocked the door and
+let me out.
+The sun had already set completely, 
+and even as the teacher nagged at 
+me, I was secretly thinking this was
+my chance
+　
+#keyoff 0 0 60
+#sevabclose
+*3950
+$
+"Alright, get home safe," he said,
+releasing me from the lecture, and I
+immediately pretended to head back
+to the classroom for my bag
+　
+*3960
+#g_fo
+#pic HO3960.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fi
+$
+A single resolve had taken root in
+my heart.
+　
+*3970
+$
+Mother was away in Kansai on an 
+overnight business trip tonight and 
+wouldn't be coming home
+So getting home a little late 
+wouldn't be a problem
+　
+*3980
+$
+(...I have to go. Tonight's my only 
+chance...
+　
+#seq_fo 2
+#seqclose
+*3990
+#g_fo
+#pic HO3990.BS
+#sevabon \HO\SND\SE\HOS120.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+The school building was dead silent
+The north hallway facing the
+schoolyard was still lit by the 
+outdoor lamps, but the south hallway
+connecting my classroom to the
+stairs leading up to the rooftop was
+pitch black
+　
+#keyoff 0 1 60
+*4000
+#key1 0 1 60 128 128
+$
+I was terrified
+Still, I couldn't turn back now
+%1Trembling, I slowly climbed the 
+stairs up to the rooftop.
+　
+#keyoff 0 1 60
+*4010
+#keyon 0 2 60 90 90
+$
+Pull yourself together, Taeko
+You don't want to be bullied
+anymore, do you
+You're going to get back at Kurumi
+Azuma, aren't you
+　
+#keyoff 0 2 60
+#sevabclose
+*4020
+#g_fo
+#pic HO4020.BS
+#sevabon \HO\SND\SE\HOS125.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+The wind was fierce on the rooftop.
+On a moonless night like this, the
+air was bitingly cold
+It felt as though something 
+completely different from the 
+daytime was waiting for me up here.
+　
+*4030
+#g_fo
+#pic HO4030.BS
+#g_fi
+#key1 0 0 60 128 128
+$
+My legs froze
+But I had to go
+I was going to be reborn.
+%1Summoning every last shred of 
+courage I had, I scrambled up the 
+chain-link fence and climbed over
+　
+#keyoff 0 0 60
+#keyoff 0 3 60
+*4040
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#keyon 0 3 60 128 128
+#keyon 0 1 60 128 128
+$
+Here is how the charm works
+Once over the fence, close your eyes
+and slowly take five steps toward 
+the edge.
+It's a battle against the terror of 
+missing your footing and falling.
+　
+*4050
+#g_fo
+#pic HO4050.BS
+#g_fi
+$
+(Maybe it's just a simple charm like
+that--if you have enough courage to 
+do this, you can stand up to
+bullies, or something.)
+　
+*4060
+$
+Even if that were all it was, I was 
+desperate enough to believe in it 
+and cling to it
+I closed my eyes.
+　
+*4070
+#g_fo
+#pic HO4070.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+One step... two steps
+As I counted, I called out to that
+someone in my mind.
+(Please, lend me your strength.
+　
+*4090
+$
+(I haven't done anything wrong at 
+all. And yet everyone keeps treating
+me so horribly.
+(What on earth am I supposed to do?
+　
+*4110
+#g_fo
+#pic HO4110.BS
+#g_fi
+#keyon 0 2 61 128 128
+$
+Three steps..
+The rustling sound of wings grew
+louder, vying against the howling 
+wind.
+It sounded as if the winged insects 
+weren't just inside me anymore, but 
+actually swarming and buzzing right 
+around my ears.
+　
+#keyoff 0 2 61
+*4120
+$
+Four steps.
+...It wasn't my imagination
+Something brushed past my cheek in
+flight.
+Then two, three more came colliding 
+into me
+　
+#keyoff 0 2 60
+*4130
+$
+Combined with the force of the wind,
+it made me stagger and stop in my 
+tracks.
+　
+#keyoff 0 3 60
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+*4140
+*羽音　分岐５
+#pic BLACK.BS
+#bunki #1-5 #10 #11
+$
+1. It bothers me. Open my eyes. 
+2. It's nothing. Take one more step.
+3. Get scared and turn back.
+　
+*4150
+#1-5
+#seq_fo 2
+#seqclose
+#sevabon \HO\SND\SE\HOS130.VAB;1
+#keyon 0 0 60 100 100
+$start
+And so, I opened my eyes.
+　
+#keyoff 0 0 60
+*4160
+#g_fo
+#pic HO4160.BS
+#vabon \HO\SND\HO010
+#seqon \HO\SND\HO010.SEQ;1
+#g_fi
+#keyon 0 0 60 100 100
+$
+It--was right in front of me--!
+"YoU hATe thEm, rIGhT--hATe thEm, 
+DoN'T YoU--
+That was what it said
+Baring the peeled-back remnants of
+lips where its mouth should have
+been.
+　
+*4170
+#g_fo
+#pic HO4170.BS
+#g_fi
+$
+"I haTE thEM, evERyonE--"
+It was a girl
+Something that had once been a girl
+Right before my eyes, she hung
+clinging to me, half-torn arms
+wrapped around my neck and legs 
+coiled tightly around my waist.
+　
+*4180
+$
+Her face was far too different from 
+that of any living human.
+　
+*4190
+#g_fo
+#pic HO4190.BS
+#g_fi
+$
+One eye socket was a hollow void, 
+while from the other, an eyeball
+dangled out, attached only by its 
+optic nerve
+Her nose was caved in, and the lips 
+meant to shield her exposed gums had
+already rotted away completely.
+And yet, the raw stench of fresh
+blood
+　
+*4200
+$
+I froze in sheer terror
+The girl was clinging tightly to me
+　
+*4210
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I couldn't feel her weight at all-- 
+so what was this terrible strength?
+　
+*4215
+#g_fo
+#pic HO4215.BS
+#g_fi
+$
+Every hair on my body stood on end
+the instant I saw white bone jutting
+straight out of the girl's arm.
+　
+*4220
+#g_fo
+#pic HO4020.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+I screamed as if my throat would
+tear apart, and the woman's 
+beastlike laughter assaulted me
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*4230
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 2 60 80 80
+$
+Beep, beep, beep, beep, beep...
+The digital alarm jolted me awake
+　
+*4235
+#g_fo
+#pic HO4235.BS
+#g_fi
+$
+Before I knew it, the analog alarm
+clock I'd used since middle school
+was clutched in my hand
+　
+*4240
+$
+Without doing anything, I sat half- 
+upright in bed, gripping the ringing
+clock tightly
+(What am I doing...
+　
+*4260
+#keyoff 0 2 60
+#sevabclose
+$
+Before long, the electronic beeping 
+stopped, almost as if it had given
+up.
+The time: 7:20.
+　
+*4270
+#g_fo
+#pic HO2750.BS
+#g_fi
+$
+"Nothing's... wrong, right...?"
+Timidly, I checked myself over to be
+sure.
+My voice still works, too, right?
+　
+*4280
+#g_fo
+#pic HO3450.BS
+#g_fi
+$
+Looking around, there was nothing 
+unusual anywhere.
+This was my home, my room
+The palm clutching the clock was
+drenched in sweat
+　
+*4290
+#g_fo
+#pic HO4290.BS
+#vabon \HO\HO001
+#seqon \HO\HO001.SEQ;1
+#g_fi
+$
+Outside, it was already completely
+bright, and I could hear the voices 
+of neighborhood women taking out the
+trash
+　
+*4300
+$
+Just a morning like any other
+When did I even get back home
+Getting into bed still in my
+uniform, without even changing...
+　
+*4310
+$
+Something about this... feels...
+off
+　
+*4320
+#g_fo
+#pic HO4320.BS
+#g_fi
+#sevabon \HO\SND\SE\HOS135.VAB;1
+#key1 0 0 60 128 128
+$
+"Taeko.
+Mother had come upstairs to wake me,
+so I hurriedly scrambled out of bed
+%1"Good morning, Mother."
+　
+#keyoff 0 0 60
+*4330
+#g_fo
+#pic HO4330.BS
+#g_fi
+$
+"Good morning."
+As she answered, Mother's lips
+peeled back into a wide, sinister 
+grin.
+"Good night, forever.
+Huh
+　
+*4340
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I couldn't even dodge
+　
+*4345
+#g_fo
+#pic HO4345.BS
+#g_fi
+$
+Not from the moment the kitchen 
+knife in Mother's hand plunged
+straight into my neck
+　
+#seq_fo 2
+#seqclose
+*4350
+#g_fo
+#pic HO4350.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+"N--... NOOOOOO!!
+My head goes rolling across the 
+beige (That's WRONG
+%1carpet-- (It was GREEN, wasn't it?) 
+--rolling away.
+　
+*4355
+#g_fo
+#pic HO4355.BS
+#g_fi
+$
+Mother reverently scooped it up in
+both hands and pressed it tenderly
+to her chest.
+　
+#keyoff 0 1 60
+#sevabclose
+*4360
+#g_fo
+#pic HO4360.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+$
+The exact same gesture as a new 
+mother I'd seen on TV
+Just like cradling a newborn baby 
+with tender affection, Mother lifted
+my severed head in her arms and 
+smiled.
+　
+*4370
+$
+On her face was the expression of a 
+saintly Madonna, a look I had never 
+seen once in my life.
+　
+*4380
+$
+WRONG
+No, this... this isn't real
+(In TRUTH, it was a deep, dark
+green...)
+Because I'm right here!
+I'm still alive
+　
+*4390
+$
+"It's a dream, this is just a dream!
+I--I'm alive... right, Mother?
+Moth--...!"
+　
+#seq_fo 2
+#seqclose
+*4400
+#g_fo
+#pic BLACK.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fi
+$
+Startled by the loudness of my own
+voice, I woke up the very next
+instant
+　
+*4405
+#g_fo
+#pic HO0170.BS
+#g_fi_change 30 30 60
+$
+2:25.
+The dead of night, with dawn still
+far away.
+My face was soaked and slimy with 
+sweat, tears, and snot.
+　
+*4410
+$
+Thank goodness there wasn't a mirror
+in this room.
+I must have looked awful.
+It had been far too vivid
+I couldn't tell where the dream 
+began or where it ended
+　
+*4420
+#g_fo
+#pic HO2760.BS
+#g_fi
+$
+When did I even get into bed?
+When did I fall asleep, and when did
+I wake up
+"Water...
+Staggering slightly, I swung my feet
+down to the floor, searching for my 
+slippers.
+　
+*4430
+$
+My voice was hoarse and raspy. I
+thought I'd go to the kitchen and 
+get a drink of water.
+Maybe I hadn't just been screaming
+in my dream--maybe I had actually 
+screamed out loud
+But my feet never reached the floor
+　
+#seq_fo 2
+#seqclose
+*4440
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE\HOS140.VAB;1
+#g_fi
+#key1 0 1 60 128 128
+$
+Instead of my slippers, I felt
+something else--something strange
+%1I had stepped on something and
+crushed it.
+Its thick, sticky fluid wet the 
+soles of my feet.
+　
+#keyoff 0 1 60
+#sevabclose
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#sevabon \HO\SND\SE\HOS150.VAB;1
+#keyon 0 0 60 100 100
+*4450
+$
+(No... please...)
+I had to turn on the light.
+I knew I had to, yet my body locked 
+up and refused to move.
+　
+*4460
+$
+Something was climbing up my pajama 
+pants, crawling onto the bed.
+More and more of them kept coming,
+their numbers multiplying by the
+second.
+　
+*4470
+$
+(The sound of wings...)
+As my eyes adjusted to the dark,
+they gradually began to make out
+their exact shapes.
+　
+*4480
+#g_fo
+#pic HO4480.BS
+#g_fi
+$
+"Ah... ah, ah."
+Things blanketing the entire floor.
+No, not just the floor--the darkness
+filling the room wasn't just because
+it was night.
+　
+*4490
+#g_fo
+#pic HO4490.BS
+#g_fi
+$
+"Aah...
+My scream was swallowed whole by the
+sound of wings.
+Countless, swarming black 
+cockroaches
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*4500
+#vabon \HO\SND\HO010
+#seqon \HO\SND\HO010.SEQ;1
+#sevabon \HO\SND\SE\HOS150.VAB;1
+#keyon 0 0 60 128 128
+$
+On the desk, inside the glass doors 
+of the bookshelf, swarming around 
+the ceiling bulb--a mass of winged
+insects turning everything pitch
+black
+I kept screaming one long, unbroken 
+scream.
+　
+*4510
+#g_fo
+#pic HO4510.BS
+#g_fi
+$
+Something sour surged up from deep
+in my throat, and before I could
+stop myself, I threw up down the
+front of my pajamas
+Two or three wings squirm within the
+vomit
+　
+*4520
+$
+Just as I retched up the udon I'd 
+eaten last night--(it isn't even
+digested yet...
+cockroaches came spilling, plop 
+after plop, right out of my mouth
+Out of, my, mouth--OUT OF MY MOUTH!
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*4530
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE\HOS150.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+"There's no saving you. You're going
+to die, going to die, oh yes you
+will.
+A raspy giggle--"hehehe"--floated 
+down from right above my head
+　
+#keyoff 0 2 60
+#sevabclose
+*4540
+#g_fo
+#pic HO4540.BS
+#g_fi
+$
+An upside-down head slid slowly into
+view right before my eyes
+It was that female ghost, slithering
+smoothly down out of the ceiling.
+　
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+*4550
+$
+It wasn't a dream
+The charm had failed.
+Because I opened my eyes before 
+counting five steps
+Or because I acted out of nothing 
+but hatred?
+　
+*4560
+#g_fo
+#pic HO4560.BS
+#sevabon \HO\SND\SE\HOS150.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+No longer caring even about crushing
+the bugs underfoot, I lunged for the
+door and fled, practically tumbling 
+down the stairs in blind panic.
+　
+#keyoff 0 1 60
+*4570
+$
+And yet, even though there were 
+barely fifteen steps, I couldn't
+reach the first floor
+No matter how hard I ran. No matter 
+how far
+　
+*4580
+#key1 0 2 60 128 128
+$
+The girl's breath pressed right up
+against my ear.
+"You hated everything, didn't you
+You called for me, didn't you?"
+%1The girl laughed.
+　
+#keyoff 0 2 60
+#sevabclose
+*4590
+#g_fo
+#pic HO4590.BS
+#sevabon \HO\SND\SE\HOS155.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Her words didn't come from her
+mouth, but leaked out in sprays of
+blood from her wide-split throat.
+　
+#keyoff 0 0 60
+*4600
+$
+The sight went far beyond mere fear 
+--it was simply sickening
+Unable to look straight at her, I 
+covered my eyes
+Softly, the girl's breath washed
+over my face.
+　
+*4610
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+The next instant, the floor gave out
+beneath my feet; I lost my balance
+and fell, slamming down hard onto my
+back.
+　
+#keyoff 0 1 60
+#sevabclose
+*4620
+#g_fo
+#pic HO4620.BS
+#g_fi
+$
+"Ngh...
+No good--I'd hurt my back
+Unable to get up, I watched the girl
+drop onto all fours and crawl round 
+and round me like a four-legged 
+beast
+　
+*4630
+$
+I struggled to drag myself away on
+my elbows
+The girl just watched, laughing
+　
+*4640
+$
+"Pointless, isn't it? There's 
+nowhere left to run."
+Shut up, shut up, shut up
+(If I make it into the kitchen, I 
+can lock the door.)
+　
+#seq_fo 2
+#seqclose
+*4650
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE\HOS155.VAB;1
+#g_fi
+#key1 0 2 60 128 128
+$
+I was desperate
+　
+#g_fo
+#pic HO4655.BS
+#g_fi
+$
+%1Somehow I reached the kitchen and 
+slammed the door shut with all my 
+strength, pinching the fingers of 
+the girl as she tried to follow me
+in.
+　
+#keyoff 0 2 60
+*4660
+$
+Caught in the crack, the girl's 
+rotting index finger crumbled away
+in chunks right before my eyes.
+　
+*4670
+$
+Silence returned on the other side
+of the door
+Leaning my agonizing back against 
+the inside of the door, I fought
+desperately to catch my ragged
+breath.
+　
+*4680
+#g_fo
+#pic HO4680.BS
+#g_fi
+$
+Why? Tears spilled over once again.
+I couldn't believe something like 
+this was happening inside this
+house
+This home--Mom's and mine--was
+supposed to be the one place that 
+would never hurt me
+　
+*4690
+$
+So why are you ruining my happiness
+　
+*4695
+$
+"I used to think that too, you
+know.
+Without a sound, the girl appeared
+inside the locked room.
+　
+*4700
+$
+It was driven home to me that locks 
+meant nothing to a ghost.
+　
+*4705
+#g_fo
+#pic HO4705.BS
+#vabon \HO\SND\HO010
+#seqon \HO\SND\HO010.SEQ;1
+#g_fi
+#keyon 0 3 60 128 128
+#keyon 0 4 60 128 128
+$
+In sheer desperation, I threw open
+the cabinet beneath the sink and
+pulled out one of the kitchen knives
+wedged inside
+　
+#keyoff 0 4 60
+#keyoff 0 3 60
+#sevabclose
+*4710
+#g_fo
+#pic HO4710.BS
+#g_fi
+$
+My hands were shaking
+Even so, I interlaced my fingers
+around the handle and aimed the 
+blade's tip straight at the girl.
+　
+*4720
+#g_fo
+#pic HO4160.BS
+#sevabon \HO\SND\SE\HOS150.VAB;1
+#g_fi
+$
+The girl's eyes--assuming they even 
+functioned at all--fixed straight on
+me.
+　
+*4730
+$
+A voice barely loud enough to hear
+spoke
+"...But you mustn't believe in it,
+okay? There is no sanctuary 
+anywhere.
+　
+*4740
+#key1 0 2 60 128 128
+$
+The pain never changes, you see
+No matter where you go.
+%1Laughing mockingly, the girl slowly 
+drew closer
+　
+#keyoff 0 2 60
+#sevabclose
+*4750
+#g_fo
+#pic HO4710.BS
+#g_fi
+$
+I knew I had to run, yet my body
+wouldn't move anymore
+I could barely even keep holding the
+kitchen knife
+　
+*4760
+#g_fo
+#pic HO4160.BS
+#sevabon \HO\SND\SE2\HOS160.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Before long, the girl stood right in
+front of me
+%1And then, with that warped smile
+still plastered on her face, she
+threw her weight straight onto the
+tip of my kitchen knife
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*4770
+#g_fo
+#pic HO4770.BS
+#sevabon \HO\SND\SE\HOS155.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+My fingers wouldn't let go, as if 
+they had fused with the kitchen 
+knife's handle, and the blade tore
+through the internal organs of her
+half-rotted body, piercing clean out
+through her back, knife and all
+　
+*4780
+#keyon 0 0 61 128 128
+$
+I thought I heard a wet, squelching 
+sound
+My arm sank deep into the flesh
+With the kitchen knife still buried 
+in her belly, the girl whispered
+right against my ear.
+　
+*4790
+#g_fo
+#pic HO4160.BS
+#g_fi
+$
+"You and I are the same kind. That's
+why you called me, isn't it?"
+　
+*4795
+#keyoff 0 0 60
+#keyoff 0 0 61
+#sevabclose
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE\HOS130.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+絶叫が、あたしの喉を切り裂いた。
+　
+#keyoff 0 1 60
+#sevabclose
+#sevabon \HO\SND\SE\HOS150.VAB;1
+#keyon 0 0 60 128 128
+*4800
+$
+I can't remember everything from
+that night swallowed up by hellish
+horror.
+I don't even know how much of it
+actually happened
+Only one sentence stays with me
+　
+#keyon 0 0 61 128 128
+*4810
+$
+"You are me. So I'll let you off the
+hook. For today, at least."
+　
+#keyoff 0 0 60
+#keyoff 0 0 61
+#sevabclose
+*4820
+#g_fo
+#pic HO4820.BS
+#g_fi
+$
+Completely unaware that I had wet 
+myself, I sat in a daze, staring up 
+at the brightening window
+In the morning light, the girl had
+vanished, taking the kitchen knife
+with her.
+　
+*4830
+#g_fo
+#pic HO3030.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+$
+The bruise on my back throbbed worse
+with every passing hour, forcing me 
+to accept that what happened had
+been real
+Unable to bear staying home alone, I
+ended up going to school that day 
+after all
+　
+*4840
+$
+It didn't have to be school--so why 
+did my feet keep carrying me there?
+It felt as if some unseen force were
+at work, and I had no power to
+resist it
+Even though my own will wasn't in 
+it.
+　
+*4850
+#g_fo
+#pic HO2680.BS
+#g_fi
+$
+Paranoid about every presence behind
+me, I drew even more derisive 
+snickers than usual, and every time 
+the rooftop crossed my mind, I threw
+up.
+　
+*4860
+$
+By now, it felt like anything I ate 
+passed straight through my stomach.
+Nothing I brought back up was 
+digested at all
+It was so pathetic it was almost
+funny
+　
+*4870
+#g_fo
+#pic HO4870.BS
+#sevabon \HO\SND\SE2\HOS160.VAB;1
+#g_fi
+#key1 0 1 60 128 128
+$
+%1Teachers wearing openly annoyed 
+scowls, the accusing voices of my 
+classmates.
+Hiromi's cold stare
+If there was one small mercy, maybe 
+it was that... that my ears couldn't
+hear anymore.
+　
+#keyoff 0 1 60
+#sevabclose
+*4880
+#sevabon \HO\SND\SE\HOS150.VAB;1
+#keyon 0 0 60 128 128
+$
+Apart from the ear-splitting sound
+of wings, nothing else reached my 
+ears anymore.
+Even after classes ended, I was 
+terrified to go home.
+　
+*4890
+#g_fo
+#pic HO4890.BS
+#g_fi
+$
+Spirits can't act during the day, so
+this morning I was spared
+But what about tonight?
+This time, I might really be killed
+　
+*4900
+#g_fo
+#pic HO4900.BS
+#g_fi
+$
+"Did something happen?"
+As we sat across from each other
+having dinner, Mom set down her 
+chopsticks and looked at me
+　
+*4910
+$
+"...Nothing."
+I shook my head
+Why was that?
+I couldn't hear anyone else's voice,
+yet Mom's voice alone still came
+through
+Even though the sound of wings was
+so deafeningly loud
+　
+#keyon 0 0 61 128 128
+*4920
+$
+And more than just hearing it--how
+was it that Mom's voice alone was 
+all I could hear?
+Everything terrified me
+It even felt as though malice 
+dwelled in everything surrounding 
+me.
+　
+*4930
+#g_fo
+#pic HO4930.BS
+#g_fi
+$
+The sound of wings inside me had
+already gone far beyond mere
+hallucinations.
+Not just cockroaches--something even
+more repulsive.
+Like, yes... maggots, for instance.
+　
+#keyon 0 0 62 128 128
+*4940
+$
+To even start feeling as if things
+like that were squirming all around 
+inside my body... it wasn't normal.
+　
+*4950
+$
+I shut myself up in my room,
+cowering before the creeping night.
+　
+#keyoff 0 0 60
+#keyoff 0 0 61
+#keyoff 0 0 62
+#sevabclose
+*4960
+#g_fo
+#pic HO4960_1.BS
+#sevabon \HO\SND\SE2\HOS170.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#ov_lap HO4960_2.BS 30
+#ov_lap HO4960_3.BS 30
+$
+Then, before I knew it, the floral
+wallpaper began peeling off and 
+falling away here and there
+Was this another dream too, I 
+wondered?
+As I stared without even blinking,
+all sorts of memories came back to
+me.
+　
+#keyoff 0 0 60
+*4970
+$
+This wallpaper was still new--Mom 
+and I had neatly repapered the room 
+together just this year, during 
+spring break before I started high
+school.
+　
+*4980
+#g_fo
+#pic HO4980.BS
+#g_fi
+$
+A print of tiny flowers on a white
+background.
+I was supposed to have loved that 
+pattern so much, and yet...
+Looking at it now, I have no idea 
+what I ever saw in it
+　
+*4990
+$
+What was I thinking when I picked 
+this out?
+Maybe it's turning yellow because 
+the paste we used wasn't very good.
+　
+*5000
+#keyon 0 0 60 128 128
+$
+Still, it seems way too soon for
+that.
+Cheap stuff always peels right off
+before long, doesn't it..
+　
+#keyoff 0 0 60
+*5010
+#g_fo
+#pic HO2760.BS
+#sevabclose
+#g_fi
+$
+Wrapped in a light blanket on the 
+bed with my knees pulled to my
+chest, I watched until the bare wall
+finally showed through.
+　
+#seq_fo 2
+#seqclose
+*5020
+#g_fo
+#pic HO5020.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fi
+$
+Spotting a black stain, a deeply
+sickening feeling came over me.
+What was this feeling
+　
+*5030
+$
+The stains were splattered all over 
+the wall, yet there was one spot
+that had been completely spared
+It wasn't even sun-faded--had I kept
+something there
+　
+*5040
+$
+It was too low down for a poster, so
+what was it... oh, right, I 
+remember.
+A full-length mirror.
+Back in middle school, I begged to
+have a custom recessed mirror built 
+right into the wall
+　
+*5050
+#g_fo
+#pic HO5050.BS
+#g_fi
+$
+But wait.
+That's strange, isn't it?
+　
+*5060
+$
+Why would we go out of our way to 
+remove a mirror I treasured so much,
+just to put up new wallpaper?
+　
+*5070
+$
+Because I was afraid of mirrors...
+no, no, that only started after they
+forced me to eat a cockroach.
+There was no reason to take down the
+mirror.
+　
+*5080
+$
+Yeah, that's right--even after I
+started high school, the mirror was 
+still right there
+I remember standing in front of it, 
+thrilled to see myself in my brand- 
+new uniform, so there's no mistake.
+　
+*5090
+$
+Which means... the memory of putting
+up new wallpaper before high school 
+is the one that's wrong
+　
+*5100
+#g_fo
+#pic HO5100.BS
+#g_fi
+$
+Things were gradually becoming
+clearer
+Just as I thought, that wallpaper 
+wasn't put up before I started
+school.
+In fact, I wasn't even the one who
+chose it.
+　
+*5110
+$
+I always hated floral patterns.
+"'Always hated'--using the past 
+tense... is kind of weird, isn't
+it?
+　
+*5120
+#g_fo
+#pic HO2760.BS
+#sevabon \HO\SND\SE2\HOS170.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Yet it feels like something from a
+long time ago
+God, what on earth is even happening
+anymore
+　
+#keyoff 0 1 60
+#seq_fo 2
+#seqclose
+*5130
+#g_fo
+#pic HO4980.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+--Rustle, rustle, rustle... it's
+crEEping up on yOu.
+Why did we put up that wallpaper
+again
+　
+*5140
+$
+--Because it HAD to be hIdden,
+rIght
+No, wait--why did I ever convince 
+myself we'd put it up before high 
+school in the first place
+　
+*5150
+$
+--Because humans are creatures that 
+try to fOrget unpleasant thIngs
+　
+*5160
+#g_fo
+#pic HO5020.BS
+#g_fi
+$
+Questions welled up one after 
+another, and at the exact same
+moment, I realized I already knew 
+the answers to every single one
+　
+#keyoff 0 1 60
+#sevabclose
+*5170
+#g_fo
+#pic HO5100.BS
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#g_fi
+$
+Mom was the one who put up that 
+wallpaper
+I remember watching her do it
+I wasn't helping or anything--I was 
+just watching
+　
+*5180
+$
+Yes... oh, that's right
+I was looking up at her from the
+floor
+As red blood soaked into the green
+carpet, staining it anew...
+　
+#seq_fo 2
+#seqclose
+*5190
+#g_fo
+#pic BLACK.BS
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+#sevabon \HO\SND\SE2\HOS170.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Shhk.
+I thought I heard a sound like that
+In reality, it might have sounded 
+different
+　
+#keyoff 0 2 60
+*5200
+$
+It had all happened so suddenly that
+I couldn't react at all to what was 
+done to me.
+　
+*5210
+#g_fo
+#pic HO5210.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+A forceful spray of blood erupted 
+upward, painting everything before
+my eyes bright red.
+　
+#keyoff 0 3 60
+*5220
+$
+By comparison, the pain arrived much
+later
+I clutched at my neck
+　
+*5230
+$
+There was a distinct, jagged ridge
+at the seam where my skin had 
+parted.
+From that gash, warm flesh and blood
+were spilling out freely.
+Mom was standing right in front of
+me.
+　
+*5240
+#g_fo
+#pic HO5240.BS
+#g_fi
+$
+I had seen this sight before, too
+Mom was holding a butcher knife,
+gleaming as it drank in the red 
+fluid
+　
+*5250
+$
+I could already tell how that hand
+would move next
+　
+*5255
+#g_fo
+#pic HO5255.BS
+#g_fi
+$
+Once again, the knife was brought 
+straight down onto my neck.
+　
+*5260
+#keyon 0 4 60 128 128
+$
+With a motion no different from 
+swinging a baseball bat
+　
+#keyoff 0 4 60
+#sevabclose
+*5270
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE2\HOS175.VAB;1
+#g_fi
+$
+(My voice... won't come out
+　
+*5280
+#keyon 0 0 60 128 128
+$
+The instant I thought my vocal cords
+might have been crushed, an 
+unspeakable agony seized me, and I
+pitched forward onto the floor.
+　
+#keyoff 0 0 60
+*5290
+#g_fo
+#pic HO5290.BS
+#g_fi
+$
+Looking down at me sprawled on my 
+back at her feet, Mother drove the
+blade down even deeper.
+　
+*5300
+#keyon 0 1 60 128 128
+$
+Before long, I felt my internal 
+organs pushing out and spilling from
+the abdominal wound where the 
+kitchen knife had been pulled free.
+　
+#keyoff 0 1 60
+#sevabclose
+*5310
+#g_fo
+#pic HO5310.BS
+#g_fi
+$
+(Why, why, why?
+　
+*5320
+$
+My consciousness grew dim from the
+rapid blood loss.
+And yet, the pain seemed as though
+it would never end.
+　
+*5330
+$
+(Why is this happening? Mother... 
+why?)
+　
+*5340
+$
+(Why is it always only the painful
+things that drag on so long? It 
+hurts, it hurts
+　
+#seq_fo 2
+#seqclose
+*5350
+#g_fo
+#pic HO5350.BS
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#g_fi
+$
+When I worked my voiceless mouth, 
+Mother--perhaps reading my unspoken 
+words--slowly knelt beside me
+　
+*5360
+$
+"You can't die.
+Her tone of voice remained utterly
+gentle.
+That voice told me Mother was real.
+　
+*5370
+$
+That this was no dream.
+"Because you're already..
+long since dead."
+　
+*5380
+#g_fo
+#pic HO5020.BS
+#g_fi
+$
+"Look," Mother said, raising her
+face.
+Following her gaze, I turned my neck
+as far as I could, and there, I saw 
+myself.
+MY trUe, REAL fOrm.
+　
+*5390
+#sevabon \HO\SND\SE2\HOS180.VAB;1
+#keyon 0 0 60 128 128
+$
+My blood, splattered across the 
+wall.
+　
+#keyoff 0 0 60
+#sevabclose
+*5400
+#g_fo
+#pic HO5400.BS
+#g_fi
+$
+And a full-length mirror stood
+watching over my final moments.
+This scene was familiar
+I knEW of MY own death!
+I. JUST. FOR. GOT
+　
+#seq_fo 2
+#seqclose
+*5420
+#g_fo
+#pic BLACK.BS
+#vabon \HO\SND\HO010
+#seqon \HO\SND\HO010.SEQ;1
+#g_fi
+$
+A deaD person--(the sound of
+wings...)--has nowhere to belOng, 
+dOes she?
+　
+*5425
+#g_fo
+#pic HO5425.BS
+#g_fi
+$
+--I tOld you, didN'T I?
+That you were ME.
+(...The medicine that never 
+dissolved
+That was... was that me
+　
+*5450
+#g_fo
+#pic HO5450.BS
+#g_fi
+$
+My weakness
+My dependence, always leaning on
+others.
+The me who cried that I'd be better 
+off dead.
+　
+*5460
+$
+Yet in truth, I couldn't even muster
+the resolve to end my own life--I 
+was only crying, intoxicated by my
+own pitiable self
+　
+*5470
+$
+Mother had been watching me like
+that.
+And then.
+　
+*5480
+#g_fo
+#pic HO5350.BS
+#g_fi
+$
+"Yes, Mother killed Taeko for you
+So that pain will last forever.
+　
+#seq_fo 2
+#seqclose
+*5490
+#g_fo
+#pic HO5490.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#sevabon \HO\SND\SE2\HOS180.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+#key1 0 2 60 128 128
+$
+I was swallowed up in a dizzying
+torrent of memories
+%1The wallpaper, the carpet--every
+piece of the illusion collapsed all 
+at once
+　
+*5500
+#g_fo
+#pic HO5500.BS
+#g_fi
+$
+I died right here, at this very 
+moment...
+Picking up the memories of the
+living one by one, over and over, 
+dreaming them--that was all I was 
+doing
+　
+*5510
+$
+Then that sound of wings wasn't 
+dragging me into a nightmare at 
+all... it was trying to wake me from
+my sleep?
+　
+*5520
+#g_fo
+#pic HO5520.BS
+#g_fi
+$
+(I was forced to EAT a winged 
+insect)
+The winged insect died inside me, 
+and right nOw, I'm dying inside the 
+winged insect
+(That memory was EATEN by the winged
+insect)
+　
+*5550
+#g_fo
+#pic HO5500.BS
+#g_fi
+$
+When tomorrow morning comes, a new
+Taeko will be the one dreaming.
+A dream of when she was alive
+A dream of death that became reality
+for me.
+　
+*5560
+$
+I tried to look up at Mother, but I 
+had no strength left in my eyelids.
+Sleep closed in on me swiftly
+　
+*5570
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I watched as the winged insect ate
+its way out through the body of 
+'Taeko Imanaka' in the mirror and 
+spread its wings.
+　
+#keyoff 0 1 60
+#keyoff 0 2 60
+#sevabclose
+*5580
+$
+Ah, so that's why
+Are insects still feeding on me 
+beneath the earth, even now
+Are they being born from inside me?
+　
+*5590
+$
+So that's why--
+　
+#seq_fo 2
+#seqclose
+*5600
+#g_fo
+#pic HO0010.BS
+#vabon \HO\HO001
+#seqon \HO\HO001.SEQ;1
+#sevabon \HO\SND\SE2\HOS185.VAB;1
+#g_fi
+$
+(I had... a dream... of flying
+through the sky
+(WhAt a wondERful feeling
+How WONDERFUL...)
+　
+*5620
+#keyon 0 0 60 128 128
+$
+With a dry rustle, in the gaps
+between my hollowed-out bones--there
+was the sound of wings.
+　
+*5630
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic HONAME.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#pic HOEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+*5650
+#2
+#vabon \HO\HO001
+#seqon \HO\HO001.SEQ;1
+#g_fo
+#pic HO0070.BS
+#g_fi
+$start
+Pay it no mind, pay it no mind.
+I whisper softly inside my chest.
+　
+*5660
+#g_fo
+#pic HO5660.BS
+#g_fi
+$
+(The reason my wings are so thin is 
+because I'm a butterfly
+A pretty butterfly...
+　
+*5670
+$
+When I think of it that way, nothing
+scares me anymore
+Even if I can't fly high, as long as
+I can flit from flower to flower, 
+that's enough for me.
+　
+*5680
+$
+I flutter lightly along
+　
+#seq_fo 2
+#seqclose
+#vabon \HO\HO002
+#seqon \HO\HO002.SEQ;1
+*5690
+$
+...But.
+Is this really alright, I wonder...
+　
+*5700
+$
+Wasn't there a story like this?
+　
+*5710
+#g_fo
+#pic HO5710.BS
+#g_fi
+$
+There was a man who became a
+butterfly in his dream.
+And before long, he couldn't tell 
+whether the waking self was real, or
+the butterfly he was in his sleep 
+was the real one--a story like that
+　
+*5720
+$
+Little by little, my ability to 
+think was slipping away
+(PerhAps, I was never even hUman to 
+begIn with...
+　
+*5740
+#g_fo
+#pic HO5740.BS
+#g_fi
+$
+FOR-EVER, AND EV-ER, I WILL KEEP
+FLYING THROUGH THE SKY INSIDE A 
+DREAM
+INSIDE THE BUTTERFLY DREAM--.
+　
+*5750
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END28.STR;1 65
+#end
+*5770
+#3
+#vabon \HO\HO001
+#seqon \HO\HO001.SEQ;1
+#g_fo
+#pic HO5770.BS
+#sevabon \HO\SND\SE2\HOS200.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$start
+Glancing beside me, I see a single
+honeybee flying there
+"Hey there, that won't do at all-- 
+If you don't hurry up, winter's 
+gonna be here before ya know it!"
+Are you talking to me
+　
+*5780
+$
+Seemingly oblivious to how startled 
+I am, the honeybee bustles on,
+talking
+"A bug's life is short, y'know.
+If ya don't work hard, the Queen
+Bee's gonna smack ya good."
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*5800
+#g_fo
+#pic HO5800.BS
+#vabon \HO\HO002
+#seqon \HO\HO002.SEQ;1
+#sevabon \HO\SND\SE2\HOS200.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+That's right.
+I'm a honeybee.
+Oh no
+If I slack off, I'll get a terrible 
+punishment.
+　
+*5810
+$
+I head toward the flower field with 
+my fellow bees.
+...
+　
+*5820
+$
+Winter comes in the blink of an eye
+And so my life ends like this
+Ah, though sometimes, I also find 
+myself thinking..
+　
+*5830
+#g_fo
+#pic HO5830.BS
+#g_fi
+$
+If only I had looked back then, 
+maybe I could have met a very 
+different version of myself..
+　
+#keyoff 0 0 60
+#sevabclose
+*5840
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END05.STR;1 75
+#end
+*5890
+#4
+#seq_fo 2
+#seqclose
+#g_fo
+#pic HO5890.BS
+#sevabon \HO\SND\SE2\HOS210.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$start
+"Like hell I'll do that!"
+I shook off Bleach and lunged at
+Kurumi Azuma.
+　
+#keyoff 0 0 60
+*5900
+#g_fo
+#pic BLACK.BS
+#vabon \HO\HO005
+#seqon \HO\HO005.SEQ;1
+#g_fi
+#key1 0 1 60 128 128
+$
+Never having expected me to fight 
+back, Kurumi Azuma let out a shriek 
+and tried to run.
+%1I grabbed her by the collar, dragged
+her down to the floor, and slapped
+her hard across the cheek
+The tables had turned
+　
+#keyoff 0 1 60
+*5920
+#sevabclose
+#g_fo
+#pic HO5920.BS
+#g_fi
+$
+Lanky and Bleach stared at me 
+straddling Kurumi, looking
+completely stunned.
+Catching my ragged breath, I slowly 
+asked Kurumi Azuma,
+　
+*5930
+#g_fo
+#pic HO5930.BS
+#g_fi
+$
+"Are you still planning to keep 
+bullying me?"
+Sobbing uncontrollably, Kurumi shook
+her head.
+　
+*5940
+$
+"You're only saying that for now, 
+aren't you?
+Unless you know how I feel, you'll
+just start bullying me again.
+　
+*5945
+#g_fo
+#pic HO1620.BS
+#g_fi
+$
+I called out to Lanky, standing 
+frozen against the wall, telling her
+to come over.
+　
+$
+"Hand me those scissors."
+　
+*5950
+$
+Lanky still didn't seem to know how 
+to react.
+　
+*5960
+#g_fo
+#pic HO1650.BS
+#g_fi
+$
+When I barked, "Hurry up!", she 
+finally held out the scissors at a
+crawl
+Taking them, I held the scissors
+right above Kurumi Azuma's face
+　
+*5970
+#g_fo
+#pic HO1670.BS
+#g_fi
+$
+Kurumi couldn't even speak.
+Between sobs, she stared up at the
+winged insect at the tip of the 
+scissors.
+　
+*5980
+$
+"I'm going to make you understand 
+how it feels to be bullied.
+And what a winged insect tastes 
+like, since you were so curious
+From now on, you can live as the one
+getting bullied..."
+　
+#seq_fo 2
+#seqclose
+*5990
+#g_fo
+#pic HO5990.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#g_fi
+$
+Ever since then, I became the center
+of the class.
+At every turn, everyone calls Kurumi
+Azuma a cockroach and bullies her
+　
+*6000
+$
+This is how it should be.
+Might makes right
+Weaklings can just get bullied and
+live cowering in the shadows...
+　
+*6020
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END26.STR;1 56
+#end
+*6070
+#5
+#seq_fo 2
+#seqclose
+#g_fo
+#pic HO1670.BS
+#sevabon \HO\SND\SE2\HOS220.VAB;1
+#keyon 0 0 60 80 80
+#keyon 0 1 60 128 128
+#g_fi
+$start
+Resigning myself, I obediently
+opened my mouth and swallowed the 
+winged insect
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+*6080
+#g_fo
+#pic HO6080.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+#keyon 0 0 60 80 80
+$
+Instantly, Kurumi Azuma and the 
+others let out a sound somewhere
+between a shriek and a jeer
+"Gross, look, look!
+She actually ate it!"
+"Imanaka-chan, go on and say it's 
+delicious."
+　
+*6090
+$
+The more you fight back, the more it
+hurts
+In that case, it's obviously better 
+to just obey quietly.
+　
+*6100
+$
+Even on TV they're always saying how
+important it is to know how to get
+along in the world.
+"It's... delicious...
+The three of them burst into raucous
+laughter--and I laughed right along 
+with them
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*6110
+#g_fo
+#pic BLACK.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#g_fi
+$
+Ever since then, I've been
+everyone's pet.
+　
+$
+Whether I'm kicked or hit, I never
+complain.
+As long as I stay obedient, I get a 
+treat
+　
+*6120
+#g_fo
+#pic HO6120.BS
+#g_fi
+$
+Yes, ever since that day, winged
+insects really have started tasting 
+delicious to me
+In fact, nothing other than winged
+insects will even go down my throat 
+anymore
+　
+*6130
+$
+Still, this is how it should be
+After all, sometimes not even the 
+person themselves knows what true 
+happiness is...
+　
+*6140
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END15.STR;1 40
+#end
+*6190
+#6
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fo
+#pic HO2420.BS
+#g_fi
+$start
+Of all people, why are they still 
+here?
+I froze in the doorway.
+　
+*6200
+#g_fo
+#pic HO2440.BS
+#g_fi
+$
+Kurumi Azuma pointed at me and
+cackled, "Standing in front of the
+mirror going 'blech', she says.
+Throwing up just from looking at
+your own face--isn't that 
+hilarious?"
+Everyone else was laughing too.
+Listening to them, anger slowly 
+began to boil inside me
+　
+*6210
+$
+"Must be tough being ugly
+At least the mirror didn't crack, so
+you got lucky there!"
+Kurumi Azuma stood up from her seat 
+and walked over to me
+　
+*6220
+#g_fo
+#pic HO1175.BS
+#g_fi
+$
+The moment she stopped right in 
+front of me, my anger reached its 
+breaking point.
+　
+#seq_fo 2
+#seqclose
+*6230
+#g_fo
+#pic HO6230.BS
+#g_fi
+$
+"Knock it off already!"
+I didn't mean to put that much force
+into it... I only shoved her
+shoulder away... At the very least, 
+I never meant to kill her
+　
+*6240
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+$
+And yet
+　
+*6250
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE2\HOS230.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+Kurumi Azuma toppled straight 
+backward like a stiff doll.
+　
+#keyoff 0 0 60
+#sevabclose
+*6260
+$
+Thud--a dull sound echoed as the
+back of Kurumi's head struck the
+teacher's podium.
+Kurumi Azuma never got back up.
+　
+*6270
+$
+I had become a murderer..
+　
+*6280
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END18.STR;1 120
+#end
+*6310
+#7
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fo
+#pic HO6310.BS
+#sevabon \HO\SND\SE2\HOS240.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$start
+I bolted out into the hallway and 
+slammed the door shut
+Why are they still here
+　
+#keyoff 0 0 60
+*6320
+$
+No, none of that matters.
+With them around, there's no way I
+can leave school early.
+　
+*6330
+#g_fo
+#pic HO2690.BS
+#g_fi
+$
+From inside the classroom came
+jeering laughter: "Puke-face Imanaka
+is a moron!
+　
+*6335
+#g_fo
+#pic HO2680.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+%1Clutching my drawstring pouch 
+tightly, I broke into a run toward
+the nurse's office.
+　
+#keyoff 0 1 60
+#seq_fo 2
+#seqclose
+*6340
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+The instant I rounded the corner, I 
+crashed head-on into someone.
+　
+#keyoff 0 2 60
+#sevabclose
+*6350
+#g_fo
+#pic HO6350.BS
+#vabon \HO\HO004
+#seqon \HO\HO004.SEQ;1
+#g_fi
+$
+"Imanaka, what are you doing out
+here?
+This is bad
+It's Todo
+　
+*6360
+$
+Todo looked me up and down and
+muttered, "Aha.
+"I knew something didn't add up
+You were feigning illness, weren't
+you."
+　
+*6370
+$
+"N-No, I wasn't!"
+"Don't lie to me.
+You were running around full of 
+energy just now, weren't you?
+"I really was feeling sick--if you
+ask Araki-sensei, you'll see!
+　
+*6390
+#g_fo
+#pic HO6390.BS
+#g_fi
+$
+As I pleaded desperately, just at 
+that moment, I saw Araki-sensei 
+stepping out of the Nurse's Office.
+Thank goodness--now I'll be cleared 
+of suspicion.
+　
+*6400
+#g_fo
+#pic HO6400.BS
+#g_fi
+$
+"Araki-sensei!"
+Noticing Todo and me, Araki-sensei
+walked over with a smile.
+　
+*6410
+$
+"Is something the matter?
+"Well, this one here claims she 
+skipped PE to lie down in the 
+Nurse's Office.
+And it looks like she skipped fifth 
+period too.
+　
+#seq_fo 2
+#seqclose
+*6420
+#sevabon \HO\SND\SE2\HOS240.VAB;1
+#keyon 0 3 60 128 128
+$
+Araki-sensei stared straight at me.
+Then, tilting their head, Araki-
+sensei spoke with a puzzled look.
+　
+*6425
+#g_fo
+#pic HO6425.BS
+#g_fi
+$
+"How strange... Nobody has come to
+the Nurse's Office at all today, 
+Todo-sensei."
+　
+#keyoff 0 3 60
+#sevabclose
+*6430
+#g_fo
+#pic HO6430.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#g_fi
+$
+...I was brought before a faculty 
+meeting and given a one-week
+suspension.
+Even the times I had thrown up
+during class were held against me as
+behavioral issues
+Mother wept
+　
+*6440
+#g_fo
+#pic HO0175.BS
+#g_fi
+$
+Ever since then, she hasn't spoken a
+single word to me
+"I can't trust a word you say 
+anymore, Taeko," she told me...
+　
+*6450
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+I don't have a single ally left 
+anymore
+From now on, no matter how badly
+they bully me, who am I supposed to 
+tell?
+　
+*6460
+$
+For the rest of my life, I'll be
+completely alone...
+　
+*6470
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END20.STR;1 80
+#end
+*6490
+#8
+#seq_fo 2
+#seqclose
+#g_fo
+#pic HO2880.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#sevabon \HO\SND\SE\HOS090.VAB;1
+#keyon 0 3 60 128 128
+#g_fi
+$start
+Something's wrong
+This definitely smells off.
+Suddenly, a thought struck me
+　
+*6500
+#g_fo
+#pic HO6500.BS
+#g_fi
+$
+Why was Kurumi Azuma in the 
+classroom during fifth period today
+If she'd wanted to tamper with my 
+bag, she easily could have.
+　
+*6505
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Wait... then could this bento be--?
+　
+#keyoff 0 3 60
+#sevabclose
+*6510
+#g_fo
+#pic HO6510.BS
+#sevabon \HO\SND\SE2\HOS250.VAB;1
+#key1 0 0 60 128 128
+#g_fi
+$
+Carefully picking up a grain of rice
+with the tips of my chopsticks, I 
+dropped it gently into the goldfish 
+bowl on my desk
+I keep two red goldfish in there.
+%1Since I hadn't fed them yet today,
+the goldfish eagerly pecked at the
+grain of rice
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*6520
+#g_fo
+#pic HO6520.BS
+#g_fi
+$
+Then, before my eyes, their behavior
+changed in an instant
+　
+*6530
+#g_fo
+#pic HO6530.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Both red goldfish suddenly began
+writhing in agony, and in less than 
+a minute, floated belly-up to the 
+surface
+I stared at them, stunned
+　
+#keyoff 0 1 60
+*6540
+#keyon 0 2 60 128 128
+$
+How could she..
+Kurumi Azuma is trying to kill me
+Once that certainty took hold, I
+couldn't stop trembling
+　
+*6560
+#g_fo
+#pic HO2545.BS
+#g_fi
+$
+The next day, I slipped a survival
+knife into my bag and went to 
+school.
+　
+*6570
+$
+(Kill or be killed...
+It was always fated to come to this
+Killing Kurumi Azuma is the only way
+left...
+　
+#keyoff 0 2 60
+#sevabclose
+*6590
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END17.STR;1 76
+#end
+*6610
+#9
+#vabon \HO\SND\HO007
+#seqon \HO\SND\HO007.SEQ;1
+#g_fo
+#pic HO2880.BS
+#g_fi
+$start
+"Ugh, this has gone bad..."
+I screwed up my face in disgust
+　
+*6620
+#g_fo
+#pic HO3450.BS
+#sevabon \HO\SND\SE2\HOS260.VAB;1
+#g_fi
+$
+A terrible stench spread through the
+room.
+"Aww, what a waste.
+Still, nothing I can do about it.
+　
+*6625
+#g_fo
+#pic HO6625.BS
+#g_fi
+#key1 0 0 60 128 128
+$
+%1I tipped the bento box upside down
+over the trash can and dumped out 
+the contents.
+At that very moment
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*6630
+#g_fo
+#pic HO0440.BS
+#g_fi
+$
+"Taeko, what on earth are you 
+doing?!
+Startled, I spun around to see
+Mother standing in the doorway, 
+staring as if she couldn't believe
+her eyes.
+　
+*6640
+$
+"Oh, Mom. Look, it spoiled in the 
+heat today, so...
+　
+*6645
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE2\HOS260.VAB;1
+#g_fi
+#key1 0 1 60 128 128
+$
+%1Before I could explain, Mother
+marched into the room and slapped me
+hard across the cheek
+"Mom, why...?
+　
+#keyoff 0 1 60
+*6650
+#g_fo
+#pic HO0390.BS
+#vabon \HO\SND\HO011
+#seqon \HO\SND\HO011.SEQ;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+"Oh, yes, I understand completely 
+now
+So this is how you've been throwing 
+away the lunches I wake up early
+every morning to make for you,
+Taeko?"
+　
+*6660
+$
+I was stunned
+　
+*6670
+$
+At a loss as to where such a
+misunderstanding could have come
+from, I froze, unable to answer
+Then Mother held out a single letter
+in front of me.
+　
+*6680
+#g_fo
+#pic HO6680.BS
+#g_fi
+$
+"Your friend was kind enough to let 
+me know
+About how you've been throwing away 
+your lunches at school and skipping 
+all your classes...
+　
+*6690
+$
+Kurumi Azuma!
+　
+*6700
+$
+Mother had read a letter packed with
+Kurumi's lies and actually believed 
+it!
+　
+*6710
+#g_fo
+#pic HO0390.BS
+#g_fi
+$
+I pleaded desperately that it wasn't
+true, but Mother only looked down at
+me coldly and spoke
+"It seems I've spoiled you far too
+much.
+I'm going to teach you a lesson so
+you'll never do anything like this
+again..."
+　
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*6720
+#g_fo
+#pic HO6625.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#sevabon \HO\SND\SE2\HOS260.VAB;1
+#keyon 0 2 60 128 128
+#g_fi
+$
+...After that, I was forced to eat
+the bento I had dumped into the 
+trash can
+I wept and begged her not to make 
+me, telling her it was spoiled, but 
+Mother wouldn't relent.
+　
+*6730
+$
+Ever since that day, I've been
+forced to eat leftover scraps every 
+single day.
+Just as Kurumi Azuma and the others 
+once said..
+　
+#keyoff 0 2 60
+#sevabclose
+*6740
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END27.STR;1 118
+#end
+*6790
+#10
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#g_fo
+#pic HO6790.BS
+#sevabon \HO\SND\SE2\HOS270.VAB;1
+#g_fi
+#keyon 0 0 60 100 100
+$start
+Oh, what am I doing
+Why am I cowering like this, after
+coming this far
+Pull yourself together, Taeko
+If I turn back now, all of this will
+have been for nothing, won't it
+　
+*6800
+$
+I steadied my breathing and steeled 
+myself.
+And then, one last step
+　
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*6810
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+...The instant I stepped forward, a 
+miracle happened.
+"No way?!
+Not only did my feet grow light, my 
+whole body was swept up in a gentle 
+floating sensation, and I couldn't
+help opening my eyes.
+　
+*6820
+#keyoff 0 1 60
+#g_fo
+#pic HO6820.BS
+#vabon \HO\HO001
+#seqon \HO\HO001.SEQ;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+What could this be if not a miracle
+I was flying through the sky.
+　
+*6830
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+And it was nothing like that dream
+I'd had once before
+The feathers sprouting from my back 
+had formed huge, powerful, pure-
+white wings
+　
+*6840
+$
+I wheeled through the night sky
+It wasn't a dream, it wasn't a
+dream
+The charm had been answered
+　
+*6850
+#g_fo
+#pic HO6850.BS
+#g_fi
+$
+When I rested my wings and came down
+to the ground, a man dressed in 
+white stood before me
+He smiled pleasantly and asked me: 
+　
+*6860
+$
+"Are you still flying through the 
+sky?"
+In high spirits, I answered him
+"Yes.
+I became a bird, after all.
+"But you're a human being
+You don't have any wings.
+　
+*6870
+$
+What a strange thing to say, I
+thought
+"I do have wings. Look, right on my 
+back.
+　
+*6880
+$
+The man stared intently at me, then 
+shook his head and spoke to the 
+woman standing beside him
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*6890
+#g_fo
+#pic HO0160.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#sevabon \HO\SND\SE2\HOS270.VAB;1
+#keyon 0 1 60 128 128
+#g_fi
+$
+"It seems she hit her head when she 
+fell from the rooftop... Let's take 
+our time with her treatment..."
+　
+*6900
+#g_fo
+#pic HO6900.BS
+#g_fi
+$
+The woman crying, the man in white
+standing up--none of it had anything
+to do with me
+Because I had already won my
+freedom, where no one could ever
+bully me again...
+　
+#keyoff 0 1 60
+#sevabclose
+*6905
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END24.STR;1 75
+#end
+*6910
+#11
+#vabon \HO\SND\HO006
+#seqon \HO\SND\HO006.SEQ;1
+#g_fo
+#pic BLACK.BS
+#sevabon \HO\SND\SE2\HOS280.VAB;1
+#keyon 0 0 60 100 100
+#g_fi
+$start
+I'm scared after all...
+I can't stop shaking from head to 
+toe
+　
+*6920
+$
+(No, I can't do this.
+The wind is so strong, and it's 
+pitch-dark--today just wasn't the 
+right day for the charm
+(I should turn back.)
+　
+*6950
+$
+I thought that and turned around, 
+yet--
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*6960
+#g_fo
+#pic HO6960.BS
+#vabon \HO\SND2\KT008
+#seqon \HO\SND2\KT008.SEQ;1
+#sevabon \HO\SND\SE2\HOS280.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+"Aaaah!
+There was nothing beneath my feet
+Stepping into empty air, I let out a
+scream...
+　
+#keyoff 0 1 60
+*6965
+#g_fo
+#pic HO6965.BS
+#g_fi
+$
+And just like that, I plummeted 
+toward the ground
+Just like in the dream I'd had once 
+before...
+　
+#sevabclose
+*6970
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END06.STR;1 150
+#end
+

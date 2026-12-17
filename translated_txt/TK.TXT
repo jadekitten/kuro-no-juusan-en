@@ -1,0 +1,2645 @@
+#g_fo
+#pic TK0010.BS
+#sevabon \TK\SND\TKS010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+"About thirty minutes left, I think,
+until the Megamigawa Iron Bridge.
+...Yeah. Right around that.
+　
+$
+I murmured, glancing down at my 
+wristwatch.
+That broke the silence that had 
+settled after a lively round of 
+conversation, and everyone turned 
+their eyes toward me at once.
+　
+#g_fo
+#pic TK0030.BS
+#g_fi
+$
+A sparsely populated night train.
+For a while now, the train's side-
+to-side swaying had been growing
+noticeably stronger
+In this train car, it seemed the
+four of us were the only ones awake
+　
+$
+It was the height of summer
+Yet because we had entered a fairly 
+high-elevation inland region, short 
+sleeves left us feeling a little
+chilly.
+　
+#g_fo
+#pic TK0050.BS
+#g_fi
+$
+"What's that about, Koizumi-kun?"
+asked Kazumi Yabe
+"Oh... no, nothing really."
+I hesitated for a moment. "It's 
+nothing important,"
+I answered.
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Hey now. If you start saying 
+something, don't just trail off."
+Kiichiro Aida said, leaning his 
+burly frame forward
+"What about the Megamigawa Iron 
+Bridge?
+　
+$
+Only moments ago, he had been 
+putting on exaggerated gestures and 
+theatrics to regale us with a run-
+of-the-mill ghost story
+Making the girls shriek like that 
+seemed to amuse him to no end
+　
+#g_fo
+#pic TK0080.BS
+#g_fi
+$
+"You've got me in a spot,
+I said, scratching my head.
+　
+#g_fo
+#pic TK0085.BS
+#g_fi
+$
+Yui, sitting beside me, smoothed
+down her long hair. "Hey, Shuichi-
+kun,"
+she murmured uneasily
+　
+#keyoff 0 0 60
+#g_fo
+#pic TK0090.BS
+#seqrev studioB 4
+#vabon \TK\SND\KM001
+#seqon \TK\SND\KM001.SEQ;1
+#g_fi
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+$
+"I don't want to hear anything scary
+anymore."
+Yui... Yui Sakitani
+She and Kazumi Yabe were cousins of 
+the same age.
+And she had also been my--Shuichi 
+Koizumi's--girlfriend ever since
+high school
+　
+#keyoff 0 1 60
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+This spring, we had all happily 
+become university students.
+Though we went on to different
+universities, we all came from the
+same high school.
+　
+$
+Only Aida was a year older than the 
+other three
+Having spent an extra year studying 
+for entrance exams, he had ended up 
+enrolling the same year as us
+　
+#g_fo
+#pic TK0110.BS
+#g_fi
+$
+Our first summer break since
+starting university
+Someone had suggested the four of us
+take a trip to a highland summer
+resort.
+We were on our way there right now.
+Aida and Kazumi, too, had been a
+couple since high school.
+　
+#g_fo
+#pic TK0120.BS
+#g_fi
+$
+"Honestly, Yui, you're as timid as
+ever.
+Kazumi said with a wry smile.
+"You're already completely spooked
+by Aida-san's kaidan from earlier."
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Seriously.
+Aida chimed in.
+"When it comes to kaidan, the 
+night's only just getting started.
+I've still got my best one saved up,
+so don't go throwing in the towel on
+me so easily.
+　
+#g_fo
+#pic TK0140.BS
+#g_fi
+$
+"Come on...
+Yui slowly smoothed down her hair 
+once more
+"I'm not even that timid. I read
+scary books too, you know--like 
+Yukito Ayatsuji and all."
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Ayatsuji writes mystery novels,
+doesn't he? That's a whole different
+kind of scare from a kaidan."
+Aida said in a teasing tone
+　
+#g_fo
+#pic TK0090.BS
+#g_fi
+$
+Yui looked over at me with a
+pleading gaze
+　
+#g_fo
+#pic TK0160.BS
+#g_fi
+$
+"Honestly..."
+I muttered under my breath, then
+turned to Aida.
+"It's not like Yui just gets scared 
+at random, you know."
+"Oh-ho?
+　
+$
+"At the very least, with the kind of
+story you just told us, Aida-san, 
+she wouldn't be all that...
+　
+#g_fo
+#pic TK0175.BS
+#g_fi
+$
+"What do you mean by that?"
+Kazumi tilted her head.
+　
+#g_fo
+#pic TK0180.BS
+#g_fi
+$
+"I mean that, at the end of the day,
+Aida-san's kaidan earlier was 
+nothing more than a made-up story."
+I said.
+"If you listen to it knowing that,
+there's no real reason to be scared 
+of it."
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+Aida snorted through his nose and 
+fixed me with a sharp glare
+"So what, Koizumi--are you saying 
+you know the real thing?"
+　
+$
+Without hesitation, I nodded. "I
+do.
+"Yeah, right.
+"It's true.
+　
+#g_fo
+#pic TK0090.BS
+#g_fi
+$
+"It really is,"
+Yui interjected
+"When Shuichi-kun tells a story,
+it's the real deal--for real.
+Yui spoke in a voice that sounded 
+oddly tense
+　
+$
+"I've heard two of Shuichi-kun's
+scary stories before, and both
+times..."
+　
+#g_fo
+#pic TK0120.BS
+#g_fi
+$
+"Both times, what?"
+Kazumi asked dubiously.
+　
+#g_fo
+#pic TK0140.BS
+#g_fi
+$
+After hesitating for a split second,
+Yui answered in a low voice
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic TK0240.BS
+#sevabon \TK\SND\02020.VAB;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+"Something strange happened 
+afterward."
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic TK0250.BS
+#sevabon \TK\SND\TKS010.VAB;1
+#keyon 0 0 60 90 90
+#g_fi
+$
+Kazumi and Aida exchanged a glance
+and let out a quiet chuckle
+"It's true,
+Yui raised her voice. "It really is 
+true!
+　
+#g_fo
+#pic TK0260.BS
+#g_fi
+$
+"Yes. It really is.
+I said, letting my gaze drift out 
+into the darkness beyond the window
+"Which is why I'd rather not tell 
+the story about the Megamigawa Iron 
+Bridge, either.
+　
+#g_fo
+#pic TK0175.BS
+#g_fi
+$
+"Sounds interesting,"
+Kazumi laughed.
+"Tell us the story right now, and 
+we'll see if it's true or not."
+"But...
+　
+$
+"Look, apparitions and ghosts and 
+things like that don't actually 
+exist in real life.
+Right, Aida-san?"
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Exactly.
+Aida gave a big nod
+　
+$
+"To begin with, a kaidan--a 
+supernatural horror tale--is
+something you enjoy knowing full
+well it's made up, getting a good 
+scare and scaring others just 
+enough.
+Isn't that right? Come on, tell us. 
+Please?
+　
+#g_fo
+#pic TK0180.BS
+#g_fi
+*0010
+*鉄橋　分岐１
+#pic TK0180.BS
+#bunki #3 #2 #1-1
+$
+1. "...Ah! Something strange is 
+   outside the window!" 
+2. "I'd better not, after all." 
+3. "If you insist that much, shall I
+   tell it?"
+　
+#1-1
+#keyoff 0 0 60
+#sevabclose
+#sevabon \TK\SND\TKS020.VAB;1
+#keyon 0 0 60 128 128
+$start
+"If you insist that much, shall I 
+tell it?"
+I clicked my tongue lightly and 
+answered.
+"A little while after the story 
+ends, though, we'll be approaching
+the Iron Bridge in question."
+　
+#g_fo
+#pic TK0140.BS
+#g_fi
+$
+I glanced over at Yui. "Is that 
+okay, Yui?"
+I asked
+"...No, I'd still rather not.
+Yui gave a shudder and shook her
+head.
+　
+$
+"I don't want to hear it.
+"I see.
+"...I'll go sit in an empty seat
+over there. I brought a book with 
+me. Come get me when the story's
+over.
+　
+#g_fo
+#pic TK0340.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+Taking a pouch out of the bag 
+resting on the overhead rack, she 
+quietly got up from her seat.
+　
+#keyoff 0 2 60
+#g_fo
+#pic TK0345.BS
+#g_fi
+$
+Her airy white dress left a faint 
+breeze trailing in her wake
+　
+#g_fo
+#pic TK0260.BS
+#g_fi
+$
+"To tell you the truth, I used to 
+live around here until middle 
+school. I moved away when I started 
+high school."
+　
+$
+I began my story.
+"Well, this is an incident that 
+actually happened back then
+I wonder how long ago that was now.
+...It's been almost ten years 
+already
+It happened when I was still in 
+elementary school
+　
+#keyoff 0 0 60
+#seqrev room 5
+#vabon \TK\TK004
+#seqon \TK\TK004.SEQ;1
+#keyon 0 0 60 80 80
+$
+It was in July, right around this 
+time of year.
+School had already let out for
+summer break.
+A wide grassy field overgrown with
+deep green, and a setting sun so
+huge and red it was almost
+frightening..."
+　
+#keyoff 0 0 60
+#ov_lap TK0380.BS
+#keyon 0 3 60 128 128
+$
+...As the sun was beginning to sink,
+the boy quickly packed away his 
+fishing gear.
+The river flowing before him gleamed
+crimson in the setting sun.
+It was breathtakingly beautiful, yet
+somehow a little frightening too.
+　
+$
+I need to hurry home.
+The boy's thoughts turned toward
+home.
+　
+#keyoff 0 3 60
+#g_fo
+#pic TK0395.BS
+#g_fi
+$
+His younger brother was laid up in
+bed
+Right as summer break began, he had 
+caught a cold that took a turn for
+the worse
+　
+$
+He was the boy's twin brother
+Will he be okay
+...He'll be fine, I'm sure.
+After all, he's always been way 
+tougher than me
+　
+#g_fo
+#pic TK0410.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+He slung his tackle box over his
+shoulder and held his fishing rod 
+and creel in his hands.
+The boy ran up the embankment
+　
+#keyoff 0 4 60
+#g_fo
+#pic TK0420.BS
+#g_fi
+#keyon 0 5 60 128 128
+#key1 0 5 60 128 128
+$
+A field stained red stretched out as
+far as the eye could see.
+%1Further along the path by the 
+embankment ran a set of train 
+tracks.
+He could see the weathered iron 
+bridge spanning the Megamigawa.
+　
+#keyoff 0 5 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic TK0430.BS
+#sevabon \TK\SND\TKS030.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+#key2 0 1 60 128 128
+$
+%1He had only taken a few hurried 
+steps toward home when the boy
+stopped dead in his tracks.
+　
+#keyoff 0 0 60
+$
+%2What is that?
+Out in the middle of the wide field,
+something white..
+　
+#keyoff 0 1 60
+#g_fo
+#seq_fo 2
+#seqclose
+#pic TK0440.BS
+#keyon 0 3 60 50 50
+#g_fi
+$
+...A girl
+A girl dressed in white was standing
+all alone out there
+　
+#g_fo
+#pic TK0450.BS
+#g_fi
+#key1 0 2 60 80 80
+$
+%1There came the sound of a fish
+thrashing
+His grip on the creel had gone
+slack
+Yet the boy's eyes remained riveted 
+on the girl, unable to look away.
+　
+#keyoff 0 2 60
+#g_fo
+#pic TK0460.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+Caught by the breeze blowing up from
+the river, her white dress, 
+reflecting the sunset, fluttered
+softly.
+Oh, what a pretty girl... the boy 
+thought
+　
+#keyoff 0 4 60
+#keyoff 0 3 60
+#sevabclose
+#seqrev studioB 4
+#vabon \TK\SND\KM001
+#seqon \TK\SND\KM001.SEQ;1
+$
+The long hair cascading from her
+shoulders over her chest swayed in
+the wind, almost as if beckoning to 
+him: "Come over here.
+A lovely face tinted crimson by the 
+sunset.
+Large eyes stared straight back at
+him
+　
+#g_fo
+#pic TK0450.BS
+#g_fi
+$
+For a moment, the boy stood there 
+completely entranced.
+　
+#g_fo
+#pic TK0490.BS
+#g_fi
+$
+Still facing him, the girl in white 
+began to drift smoothly away.
+　
+#g_fo
+#pic TK0495.BS
+#g_fi
+$
+Drawn after the faint, exquisite
+smile that touched her lips the 
+instant she began to move, the boy
+started walking too
+　
+#g_fo
+#pic TK0500.BS
+#sevabon \TK\SND\TKS030.VAB;1
+#g_fi
+#key1 0 5 60 128 128
+$
+"Hey!" the boy called out for the 
+first time.
+The girl did not react in the 
+slightest, continuing to glide away 
+at the exact same pace.
+　
+#keyoff 0 5 60
+#sevabclose
+#sevabon \TK\SND\TKS035.VAB;1
+#keyon 0 0 60 128 128
+#g_fo
+#pic TK0510.BS
+#g_fi
+#keyoff 0 0 60
+#keyon 0 1 60 128 128
+#keyon 0 2 60 128 128
+$
+%1"Hey, who are you?" The boy 
+quickened his step.
+Before he knew it, he had dropped 
+both his fishing rod and his creel.
+　
+#keyoff 0 1 60
+#g_fo
+#pic TK0440.BS
+#g_fi
+$
+"Hey, wait up a second!" No matter
+how much he picked up his pace, the 
+distance between him and the girl 
+never shrank.
+No matter how relentlessly he chased
+her, the girl kept slipping 
+effortlessly away
+　
+$
+Her face still turned toward him the
+whole time, as if she were floating 
+through the air..
+　
+#g_fo
+#pic TK0530.BS
+#g_fi
+$
+Yet the boy could not stop his feet
+Some unseen force gripped him with
+terrible strength and refused to let
+go.
+　
+#keyoff 0 2 60
+#g_fo
+#pic TK0540.BS
+#g_fi_change 100 100 100
+$
+Time slipped quietly away
+　
+#ov_lap BLACK.BS
+$
+By the time he came to his senses,
+the crimson glow in the western sky 
+had vanished completely
+　
+#g_fo
+#pic TK0550.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+The boy was bewildered.
+Before he realized it, the sun had
+set, and when he looked around, 
+everything was pitch black.
+He had no idea what was happening
+That was the only way to describe 
+what he felt.
+　
+#keyoff 0 3 60
+$
+What should I do?
+How far have I wandered
+It's gotten so dark
+I'm going to be in so much trouble
+when I get home..
+The boy was at a complete loss.
+...But then
+　
+#sevabclose
+#seq_fo 2
+#g_fo
+#seqclose
+#pic BLACK.BS
+#g_fi
+$
+Glancing ahead, the boy started in
+surprise.
+　
+#g_fo
+#pic TK0575.BS
+#seqrev studioB 4
+#vabon \TK\TK003
+#seqon \TK\TK003.SEQ;1
+#sevabon \TK\SND\TKS035.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+The girl from earlier was there
+She was standing only two or three
+meters away
+　
+#keyoff 0 3 60
+#sevabclose
+$
+What a pretty girl... the boy 
+thought once again.
+There was no longer any trace of the
+setting sun tinting her white dress
+　
+$
+Her face, and the arms bared below
+her short sleeves, were a literally 
+translucent white
+　
+#g_fo
+#pic TK0580.BS
+#g_fi
+$
+"Who on earth are you?" the boy 
+asked, his uneasiness forgotten
+　
+#g_fo
+#pic TK0590.BS
+#g_fi
+$
+"Where did you come from? Why 
+wouldn't you stop?" The girl gave no
+answer, returning only a lovely 
+smile
+Then, as if to say, "Come a little
+closer," she stroked her long hair
+with her right hand
+　
+#g_fo
+#pic TK0580.BS
+#g_fi
+*0020
+*鉄橋　分岐２
+#pic TK0580.BS
+#bunki #5 #1-2 #6
+$
+1. A clever idea suddenly came to 
+   the boy. 
+2. The boy stepped forward in a 
+   daze.
+3. Fear suddenly washed over the
+   boy. 
+　
+#1-2
+#seqrev studioB 4
+#vabon \TK\TK003
+#seqon \TK\TK003.SEQ;1
+#sevabon \TK\SND\TKS040.VAB;1
+#keyon 0 0 60 40 40
+$start
+The boy stepped forward in a daze
+From somewhere came a deep, heavy 
+rumbling sound...
+　
+#g_fo
+#pic TK0620.BS
+#g_fi
+$
+Yet the boy made no effort to think 
+too hard about what the sound meant
+Or perhaps the truth was that he was
+no longer able to think at all.
+One step, then another... he drifted
+closer toward the girl.
+　
+#g_fo
+#pic TK0630.BS
+#g_fi
+$
+"Hey, who are you? What's your
+name?" At last, the boy reached the 
+slightly raised ground where the
+girl was standing
+　
+#g_fo
+#keyoff 0 0 60
+#pic BLACK.BS
+#keyon 0 0 60 80 80
+#g_fi
+$
+The heavy rumbling echoed closer.
+It grew louder and louder
+　
+#g_fo
+#pic TK0630.BS
+#g_fi
+$
+Even so, the boy paid it no mind.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+This time, the girl did not back
+away.
+　
+#g_fo
+#pic TK0655.BS
+#g_fi
+$
+Instead, she silently turned her
+back to him
+The hem of her white dress fluttered
+in a graceful arc
+　
+#g_fo
+#pic TK0660.BS
+#g_fi
+$
+"Hey, who are you? Why won't you say
+anything? Say something, please!" 
+The sound was bearing down right
+upon them
+　
+#g_fo
+#keyoff 0 0 60
+#pic BLACK.BS
+#keyon 0 0 60 128 128
+#g_fi
+$
+And along with it, a blinding glare 
+of light...
+　
+#seq_fo 2
+#g_fo
+#seqclose
+#pic WHITE.BS
+*#pic TK0630.BS
+#g_fi
+$
+...At that moment, the girl slowly
+turned back around.
+Yet the sweet, charming smile the 
+boy had hoped for was gone.
+　
+#g_fo
+#keyoff 0 0 60
+#pic TK0685.BS
+#seqrev studioB 4
+#vabon \TK\TK007
+#seqon \TK\TK007.SEQ;1
+#g_fi
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+$
+Eyes slanted sharply upward
+A face with a lurid, crimson mouth
+split wide in a demented grin..
+　
+#g_fo
+#pic TK0690.BS
+#g_fi
+$
+The boy let out a shriek and tried
+to leap clear of the spot
+But it was already too late
+　
+#keyoff 0 1 60
+#keyon 0 2 60 128 128
+#g_fo
+#pic WHITE.BS
+#seq_fo 2
+#keyoff 0 2 60
+#g_fi
+#keyoff 0 0 60
+#sevabclose
+#sevabon \TK\SND\TKS045.VAB;1
+#keyon 0 0 60 128 128
+$
+A surging roar.
+A blaring horn.
+A searing white light
+...A split second later, the boy's
+blood stained the tracks.
+　
+#g_col_change 130 100 100
+#wait 10
+#g_col_change 150 90 90
+#wait 10
+#g_col_change 170 80 80
+#wait 10
+#g_col_change 190 70 70
+#wait 10
+#g_col_change 210 60 60
+#wait 10
+#g_col_change 230 50 50
+#wait 10
+#g_col_change 240 40 40
+#wait 10
+#g_col_change 250 30 30
+#wait 120
+#keyoff 0 0 60
+#g_fo
+#seqclose
+#pic TK0030.BS
+#g_fi
+#keyon 0 1 60 128 128
+#gakugaku 60
+$
+The train suddenly gave a violent 
+lurch, making Aida and Kazumi flinch
+in fright
+I cleared my throat softly and fixed
+the two of them with a cold stare
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Is that the end?
+Aida asked.
+"Yes, that's it."
+　
+#g_fo
+#pic TK0175.BS
+#g_fi
+$
+Giving a nod, I turned my gaze
+toward Kazumi
+Her lips pressed shut, she looked 
+back up at my face from beneath her 
+lashes.
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Wait a second, something doesn't 
+add up here."
+Aida said in his gruff, booming 
+voice
+"Yeah, yeah. I'll admit, Koizumi, 
+your delivery was pretty polished,
+and that ending even gave me a bit
+of a chill...
+　
+$
+Still, that has to be a made-up 
+story, doesn't it?"
+　
+#g_fo
+#pic TK0745.BS
+#g_fi
+$
+"What... how do you mean?
+"I mean, if you're going to insist
+that what you just told us actually 
+happened in real life..."
+　
+#g_fo
+#pic TK0750.BS
+#g_fi
+$
+Aida ran his tongue over his lips.
+"That 'boy' ended up dying, didn't
+he?
+"...Yes."
+　
+$
+"As for the 'girl,' maybe there's 
+some tragic backstory about a girl
+getting hit by a train there long 
+ago or something, but basically she 
+was a kind of grim reaper, right?
+"...I suppose so.
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Well then,
+Aida continued with a smug look
+"The very fact that you know about
+it... no, that anyone in this world 
+could know about it at all, makes it
+completely impossible, doesn't it?"
+　
+$
+Aida glared at me with an expression
+that said, "Try arguing your way out
+of that one."
+Without changing my expression in 
+the slightest, I answered him
+　
+#g_fo
+#pic TK0180.BS
+#g_fi
+*0030
+*鉄橋　分岐３
+#pic TK0180.BS
+#bunki #9 #8 #1-3
+$
+1. "I'm no match for you, Aida-san."
+2. "Actually, I've had psychic
+   ability since I was a kid."
+3. "So the question is how I know 
+   about it, right?"
+　
+#1-3
+#keyoff 0 1 60
+#sevabclose
+#sevabon \TK\SND\TKS050.VAB;1
+#keyon 0 0 60 100 100
+$start
+"So the question is how I know about
+it, right?"
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Exactly.
+Don't tell me you're going to claim 
+you're the ghost of that 'boy'?
+　
+#g_fo
+#pic TK0160.BS
+#g_fi
+$
+"Of course not.
+I shook my head and replied in a
+flat, emotionless tone.
+"You see, I experienced what
+happened in a dream. As the 'boy' 
+myself...
+　
+$
+"Huh?
+"And at that very same hour, in 
+reality, the 'boy' died
+Struck by a train just before the 
+Megamigawa Iron Bridge...
+　
+#g_fo
+#keyoff 0 0 60
+#pic TK0010.BS
+#g_fi
+$
+...That boy's name was Shuji
+Koizumi, you see.
+"Shuji?
+　
+#g_fo
+#pic TK0840.BS
+#keyon 0 0 60 128 128
+#g_fi
+$
+"I'm his twin brother--the one who
+was sick in bed at home with a bad
+cold. Shuichi Koizumi."
+　
+#g_fo
+#keyoff 0 0 60
+#pic TK0745.BS
+#keyon 0 0 60 100 100
+#g_fi
+$
+A dead silence fell over the train
+car
+All the other passengers were fast
+asleep.
+For a while, silence lingered among 
+the three of us who were awake.
+　
+#g_fo
+#pic TK0120.BS
+#g_fi
+$
+"I wonder where Yui went.
+Kazumi said, as if the thought had
+just crossed her mind
+　
+#g_fo
+#pic TK0030.BS
+#g_fi
+$
+I rose from my seat and looked
+around the train car.
+　
+$
+"That's strange. She doesn't seem to
+be in here.
+"Maybe the restroom?"
+"Who knows.
+　
+#g_fo
+#pic TK0175.BS
+#g_fi
+$
+"Oh, no. After just hearing a story 
+like that, I'm starting to get
+worried
+　
+#g_fo
+#pic TK0050.BS
+#g_fi
+$
+...Huh?
+Letting out a small gasp, Kazumi
+cupped a hand behind her ear.
+　
+#g_fo
+#pic TK0250.BS
+#g_fi
+$
+"What's wrong?"
+Aida asked.
+"Hey, didn't you just hear
+something?"
+　
+$
+"Hm?"
+Aida frowned.
+"Hear something? Like what?
+"A voice.
+Kazumi answered
+　
+#g_fo
+#pic TK0175.BS
+#g_fi
+$
+"That sounded like Yui's voice just 
+now..
+Like a sharp shriek or something.
+"Come on now. I didn't hear a 
+thing."
+　
+#g_fo
+#pic TK0180.BS
+#g_fi
+$
+"No, I heard it too,"
+I said.
+　
+$
+"I can't be sure it was Yui's voice,
+but it definitely sounded like a
+woman screaming..."
+I looked at Kazumi, and the two of
+us exchanged a hesitant nod
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Good grief."
+Aida gave an exaggerated shrug.
+"Seriously. Even you're letting 
+Koizumi's story get to you, Kazumi.
+　
+#g_fo
+#pic TK0030.BS
+#g_fi
+$
+Neither of us said a word
+We kept our eyes fixed toward the 
+front train car, straining our ears 
+to listen
+"Stay here. I'll go check it out.
+　
+#g_fo
+#pic TK0935.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+With that, Aida lumbered to his 
+feet.
+　
+#keyoff 0 3 60
+$
+"If what Yui said earlier is true,
+then this 'something strange' of
+hers is about to happen next, right
+I'm looking forward to it, Koizumi.
+　
+#g_fo
+#pic TK0260.BS
+#g_fi
+$
+Just as Aida stepped into the aisle,
+"Almost at the Iron Bridge, huh?"
+I murmured in a low voice
+　
+#keyoff 0 0 60
+#g_fo
+#pic TK0960.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+Kiichiro Aida stepped out onto the
+vestibule alone
+Beneath the dim lights, the clatter 
+of the wheels amplified many times
+over, reverberating in his ears
+　
+#g_fo
+#pic TK0970.BS
+#g_fi
+$
+He looked left and right, but no one
+was there
+Only the glass panes in the boarding
+doors remained, dyed black by the 
+midnight darkness
+　
+#keyoff 0 4 60
+#sevabclose
+#g_fo
+#pic TK0980.BS
+*0001
+#sevabon \TK\SND\TKS060.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+"Yui.
+He called out, but there was no 
+answer from her
+　
+$
+"Are you out here, Yui?
+Calling out again, Aida walked
+further down the passage.
+"Yui.
+Every footstep was drowned out by 
+the heavy roar of the wheels.
+　
+#keyon 0 1 60 40 40
+$
+To the right of the passage would be
+the restroom, and to the left, the
+washroom.
+He could faintly hear water running 
+from a tap...
+"Yui?
+　
+#g_fo
+#pic TK1010.BS
+#g_fi
+$
+Stepping up to the washroom, Aida 
+peered inside through a gap in the
+drawn curtain
+"Ah, thought so."
+A figure in a white one-piece dress 
+stood there, facing away from him
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#seqrev room 5
+#vabon \TK\TK003
+#seqon \TK\TK003.SEQ;1
+#keyon 0 0 60 128 128
+#keyon 0 1 60 40 40
+$
+"Kazumi and Koizumi are worried 
+about you. Saying they heard you
+scream or something..
+Koizumi's done with his story now,
+so come on back."
+She gave no reply, remaining turned 
+toward the washbasin.
+　
+#g_fo
+#pic TK1030.BS
+#g_fi
+$
+"Hey, Yui."
+Could she not hear him?
+"Yui?
+　
+*0040
+*鉄橋　分岐４
+#pic TK1030.BS
+#bunki #1-4 #11 #12
+$
+1. Growing suspicious, Aida pulled
+   back the curtain.
+2. Aida suddenly felt the urge to 
+   use the restroom.
+3. Thinking he had the wrong person,
+   he walked past.
+　
+#1-4
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#seqrev room 5
+#vabon \TK\TK003
+#seqon \TK\TK003.SEQ;1
+#pic TK1050.BS
+#sevabon \TK\SND\TKS060.VAB;1
+#g_fi
+#keyon 0 0 60 100 100
+#keyon 0 1 60 100 100
+$start
+Growing suspicious, Aida pulled back
+the curtain
+"Is something wrong? Hey...
+　
+$
+Aida took a step closer
+Only then did she slowly turn around
+to face him
+In that instant..
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic TK0960.BS
+#sevabon \TK\SND\TKS070.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+$
+...a scream burst from Aida's 
+throat.
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#g_fo
+#pic TK0030.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+"Looks like it worked."
+When what sounded like Aida's scream
+drifted in from the vestibule,
+Kazumi said that with a mischievous 
+smile
+　
+#keyoff 0 2 60
+#g_fo
+#pic TK0180.BS
+#seqrev room 5
+#vabon \TK\SND\ON003
+#seqon \TK\SND\ON003.SEQ;1
+#keyon 0 2 60 128 128
+#g_fi
+$
+"Got him good, didn't we?
+I let a grin spread across my face. 
+"Our little plan worked like a
+charm,"
+I boasted, puffing out my chest
+"He'd never suspect that even you 
+were in on it, Kazumi-san."
+　
+#g_fo
+#pic TK0050.BS
+#g_fi
+$
+"Seriously.
+Kazumi nodded, letting out a quiet
+giggle.
+"I've been dying to get one over on 
+Aida-san. I'm going to tease him
+mercilessly later."
+　
+$
+"You don't think Aida-san will be 
+mad, do you?"
+"He'll be fine, he'll be fine. If my
+boyfriend couldn't take a joke like 
+this, I wouldn't want him anyway.
+　
+#seq_fo 2
+#pic TK1110.BS
+#keyon 0 3 60 128 128
+$
+Pale, bluish-white skin
+Sharply upturned eyes
+A garishly crimson mouth, splitting 
+wide like a crescent moon..
+　
+#keyoff 0 3 60
+#g_fo
+#pic TK1120.BS
+#g_fi
+$
+...and when she pulled off that 
+rubber mask, beneath it was Yui's 
+familiar face, just as Aida knew it
+　
+#seq_fi 2
+$
+"You fell for it hook, line, and
+sinker.
+Yui laughed, brimming with mischief
+"You're surprisingly faint-hearted, 
+Aida-san.
+　
+#g_fo
+#pic TK1140.BS
+#g_fi
+$
+Having slumped limply onto the
+floor, Aida sat for a moment with 
+his mouth hanging open.
+He looked as though he didn't even
+have the energy to get angry.
+　
+$
+"That's harsh, man. So you all
+ganged up and planned to scare me 
+from the start?
+"That's right."
+With a sulky scowl, Aida hoisted
+himself to his feet with a grunt.
+　
+#g_fo
+#pic TK0980.BS
+#g_fi
+$
+Rolling up the rubber mask and
+tucking it into her pouch, Yui
+stepped out of the washroom into the
+passageway.
+"Come on, let's head back."
+　
+#g_fo
+#pic TK1165.BS
+#g_fi
+$
+"H-Hold on a second."
+Aida rubbed the back of his neck
+sheepishly.
+　
+$
+"Going back right now is, well, how 
+should I put it..."
+"Awkward?
+"Yeah, that's the word.
+　
+$
+"Huh. You're a lot more sensitive 
+than you look, Aida-san."
+"There's no telling how they'll 
+tease me about this
+　
+$
+Let's kill some time in another 
+train car first... Please, Yui? Do
+me a favor and keep me company.
+　
+#g_fo
+#pic TK1195.BS
+#g_fi
+$
+"Oh, all right, if you insist."
+Yui said with a smile
+　
+#seq_fo 2
+#seqclose
+#ov_lap TK1200.BS 80
+$
+"Hey, Koizumi-kun."
+Kazumi said, pressing her forehead
+against the train window as she 
+gazed outside
+　
+#keyoff 0 2 60
+#seqrev room 5
+#vabon \TK\SND\KM001
+#seqon \TK\SND\KM001.SEQ;1
+#keyon 0 2 60 128 128
+$
+"That story about the Iron Bridge 
+just now... could it actually be
+true?
+"Come on. Don't tell me you're
+actually scared?"
+I answered with a light laugh
+　
+#g_fo
+#pic TK0160.BS
+#g_fi
+$
+"That bit about strange things
+happening whenever I tell a kaidan--
+Yui just made that up."
+"Still, the way you told that story 
+felt eerily real.
+　
+#g_fo
+#pic TK1230.BS
+#g_fi
+$
+"Really
+For one thing, I've never lived 
+anywhere near here, and I certainly 
+don't have a twin brother..
+　
+#g_fo
+#pic TK0180.BS
+#g_fi
+$
+That story actually came from a 
+friend at my old high school who'd
+moved from around here. I just heard
+it from him."
+"Hmm. Is that so?
+　
+$
+"I don't believe in apparitions or
+ghosts at all myself.
+Yui feels the same way, I'm sure.
+...Those two are taking a while,
+aren't they?"
+　
+#g_fo
+#pic TK0030.BS
+#g_fi
+$
+I cast a glance toward the
+vestibule
+"I'll go check on them.
+　
+#g_fo
+#pic TK1260.BS
+#g_fi
+$
+"They're fine, trust me."
+Kazumi said
+"Aida-san's probably just so
+embarrassed that he asked Yui to
+stall with him in another train 
+car."
+　
+#g_fo
+#pic TK0160.BS
+#g_fi
+*0050
+*鉄橋　分岐５
+#pic TK0160.BS
+#bunki #14 #1-5 #15
+$
+1. "I suppose so," I nodded.
+2. "No, I'd better go check," I 
+   said, standing up. 
+3. "Listen, actually..." I began in 
+   a serious tone.
+　
+#1-5
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#seqrev room 5
+#vabon \TK\SND\KM001
+#seqon \TK\SND\KM001.SEQ;1
+#pic TK1280.BS
+#sevabon \TK\SND\TKS080.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+"No, I'd better go check on them
+after all."
+I said, getting to my feet.
+"It'd be trouble if the two of them 
+were plotting to scare us next.
+　
+#g_fo
+#pic TK0175.BS
+#g_fi
+$
+"Yeah, right.
+Kazumi gave a low chuckle
+"Truth is, you're just worried sick 
+about Yui, aren't you?"
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic TK0960.BS
+#g_fi
+#gakugaku 10
+$
+The train pressed tirelessly onward 
+through the dead of night
+　
+#keyoff 0 0 60
+#keyon 0 2 60 128 128
+$
+The side-to-side swaying had grown
+more violent than before.
+Stumbling slightly, I stepped out 
+into the vestibule.
+　
+#g_fo
+#pic TK1320.BS
+#g_fi
+#gakugaku 10
+$
+The heavy rumble of the wheels, 
+vibrating deep in my gut, and a 
+sharper chill enveloped me all at 
+once.
+The overhead light, perhaps nearing 
+the end of its life, flickered so 
+feebly it looked ready to die at any
+moment.
+　
+$
+In the dimness, not a single figure 
+was in sight.
+Where could the two of them have
+gone?
+Just as the thought crossed my
+mind...
+　
+#g_fo
+#pic TK1340.BS
+#g_fi
+#keyon 0 3 60 128 128
+#gakugaku 30
+$
+With a violent jolt, the train car
+lurched hard.
+In that instant, I lost my sense of 
+balance completely.
+　
+#keyoff 0 3 60
+#g_fo
+#seqrev room 5
+#keyoff 0 2 60
+#sevabclose
+#vabon \TK\SND\KK007
+#seqon \TK\SND\KK007.SEQ;1
+#sevabon \TK\SND\TKS080.VAB;1
+#keyon 0 3 60 128 128
+#pic TK1350.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Before I could even reach out to
+steady myself against the wall, I 
+dropped hard onto the floor
+At the same time, an uncanny
+dizziness washed over me.
+　
+#keyoff 0 1 60
+#keyoff 0 3 60
+#g_fo
+#pic TK1360.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+Everything inside my head sloshed 
+and tilted.
+The world spun in a slow, wide arc
+as a prickling numbness spread
+through my entire body...
+　
+#keyoff 0 2 60
+#g_fo
+#pic BLACK.BS
+#wait 120
+#g_fi
+#keyon 0 3 60 128 128
+$
+Perhaps, for a few seconds, I 
+actually blacked out.
+Nothing registered before my eyes; I
+could only feel the train's roar
+echoing deep inside my ears
+　
+$
+As the vertigo faded and my mind
+cleared, I was struck--for some 
+reason--by a chill as bitter as 
+midwinter
+What's going on
+Shaking my head with a shiver, I
+braced both hands on the floor and
+tried to push myself up
+　
+#g_fo
+#pic TK1390.BS
+#g_fi
+$
+Damn, that was rough.
+Did I just have a dizzy spell or
+something...?
+I wonder if Yui and Aida-san really 
+did go into the front train car
+As I wondered that, I happened to 
+lift my eyes ahead--and there..
+　
+#seq_fo 2
+#keyoff 0 3 60
+#seqclose
+#keyon 0 3 60 128 128
+#g_fo
+#pic TK1400.BS
+#g_fi
+$
+"Oh, Yui. There you are."
+The door right in front of me stood 
+wide open
+And just beyond it...
+　
+#seqrev room 5
+#keyoff 0 3 60
+#sevabclose
+#vabon \TK\TK003
+#seqon \TK\TK003.SEQ;1
+#sevabon \TK\SND\TKS085.VAB;1
+*runnerジングル
+#keyon 0 0 60 128 128
+#keyon 0 1 60 128 128
+#ov_lap TK1410.BS
+$
+There she stood, wearing her white
+one-piece dress
+Her long black hair fluttered in the
+draft, blending subtly into the 
+darkness behind her
+　
+#keyoff 0 0 60
+$
+"Where's Aida-san
+He must have gotten quite a shock
+We could hear him yelling all the 
+way back there.
+My vision swims in a haze, and I
+cannot clearly make out her 
+expression.
+　
+#g_fo
+#pic TK1430.BS
+#g_fi
+$
+"Yui.
+"...Heeeey..." A boy's innocent 
+voice echoes from somewhere beyond
+time and space.
+"Yui?
+"Heeeey..."
+　
+#g_fo
+#pic TK1440.BS
+#g_fi
+$
+Believing it to be the doorway
+leading to the adjacent train car, I
+staggered forward
+"Hey, Yui."
+Calling out my girlfriend's name
+over and over
+"Yui.
+　
+#g_fo
+#pic TK1450.BS
+#g_fi
+$
+I stepped boldly into the darkness
+where she stood
+At that very instant...
+　
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic TK1460.BS
+#sevabon \TK\SND\TKS090.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Her face twisted into a terrifying, 
+demented grin
+　
+#keyoff 0 0 60
+#g_fo
+#pic TK1465.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Letting out a long, drawn-out 
+scream, I was swallowed up into the 
+pitch-black void.
+　
+#keyoff 0 1 60
+#sebabclose
+#g_fo
+#pic TK1475.BS
+#sevabon \TK\SND\TKS080.VAB;1
+#keyon 0 0 60 128 128
+#wait 100
+#g_fi
+$
+Even now, the train is about to roll
+onto the Megamigawa Iron Bridge,
+crouching darkly ahead.
+　
+#g_fo
+#pic TKNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#pic TKEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+#2
+#keyoff 0 0 60
+#sevabclose
+#sevabon \TK\SND\TKS020.VAB;1
+#keyon 0 0 60 128 128
+#g_fo
+#pic TK0130.BS
+#g_fi
+$start
+"On second thought, I'll pass."
+When I answered that, Aida gave 
+another derisive snort and leaned 
+back smugly in his seat
+"Well then, I suppose I'll tell you 
+my best one."
+And what he proceeded to tell us
+was..
+　
+#g_fo
+#keyoff 0 0 60
+#pic TK1520.BS
+#seqrev room 5
+#vabon \TK\SND\KK007
+#seqon \TK\SND\KK007.SEQ;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+There is a mountain called Mount
+Futaba.
+A string of horrific murders that 
+took place there in the past...
+　
+#g_fo
+#pic TK1525.BS
+#g_fi
+$
+The culprit was said to be an 
+unidentified hulking giant living on
+the mountain, feared as the "Mount
+Futaba Killer."
+　
+$
+"Word is, that killer recently
+turned up in the highlands we're
+heading to.
+　
+#g_fo
+#pic TK0120.BS
+#g_fi
+$
+"No way, that's awful."
+Kazumi said in a frightened voice
+"A ghost would be better than that.
+　
+#g_fo
+#pic TK0250.BS
+#g_fi
+$
+"Aw, don't worry.
+Aida said with a broad grin
+"If the bastard shows up, I'll take 
+him down myself."
+"Really?"
+"Leave it to me."
+　
+#g_fo
+#pic TK1550.BS
+#g_fi
+$
+Ah, the Mount Futaba Killer..
+Tormented by an indescribably bad 
+feeling, I let my gaze drift back 
+out into the darkness beyond the
+window.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END23.STR;1 78
+#end
+#3
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#seqrev room 5
+#vabon \TK\SND\KK007
+#seqon \TK\SND\KK007.SEQ;1
+#sevabon \TK\SND\TKS020.VAB;1
+#keyon 0 0 60 128 128
+#pic TK0260.BS
+#g_fi
+$start
+"...Ah! There's something strange 
+outside the window!
+I cried out softly and pointed.
+Out in the darkness, I saw an eerie 
+red light--what could it be
+　
+$
+"What is it?"
+"What's that?
+The other three turned their eyes 
+toward the window and gasped at the 
+exact same moment
+"What the heck is that?
+　
+#g_fo
+#pic TK1580.BS
+#g_fi
+$
+A forest fire
+...No, that wasn't it
+It didn't look anything like that
+Just what on earth was that...?
+　
+#keyoff 0 0 60
+#sevabclose
+#ov_lap TK1590.BS
+#sevabon \TK\SND\TKS100.VAB;1
+#keyon 0 0 60 128 128
+$
+The eerie red light grew larger by
+the second.
+It was hurtling toward us at a
+terrifying speed.
+　
+#keyoff 0 0 60
+#g_fo
+#pic TK1600.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Moments later, our entire field of
+vision was completely engulfed by 
+that red light.
+What in the world is this
+With nowhere to run, all we could do
+was panic helplessly.
+　
+#keyoff 0 1 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+The train slammed to an emergency 
+stop, nearly flinging us from our 
+seats
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic TK0030.BS
+#g_fi
+$
+The jolt woke the other sleeping
+passengers as well, and an uproar 
+began to spread through the train 
+car
+By then, however, the red light had 
+already vanished from sight
+　
+#g_fo
+#pic TK0110.BS
+#g_fi
+$
+"Please remain calm."
+The train's intercom announcement 
+echoed through the car.
+"Some kind of unknown thing has 
+appeared. I repeat: it is some kind 
+of unknown thing.
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Oh, I see.
+Aida nodded
+"So it was just some kind of unknown
+thing."
+"Oh, is that all?
+　
+#g_fo
+#pic TK0120.BS
+#g_fi
+$
+Kazumi looked relieved as well.
+"It's just some kind of unknown 
+thing, then."
+　
+#g_fo
+#pic TK1640.BS
+#g_fi
+$
+I looked over at Yui.
+Her face had gone chillingly pale
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END06.STR;1 150
+#end
+#5
+#seq_fo 2
+#seqclose
+#g_fo
+#pic TK0580.BS
+#seqrev room 5
+#vabon \TK\TK004
+#seqon \TK\TK004.SEQ;1
+#g_fi
+$start
+Suddenly, a bright idea struck the
+boy
+"Hey, you." Calling out to her, the 
+boy shoved his hand into his trouser
+pocket.
+　
+#g_fo
+#pic TK1660.BS
+#g_fi
+$
+"...Here... you can have this." What
+the boy pulled out of his pocket as 
+he said that...
+　
+#g_fo
+#pic TK1665.BS
+#g_fi
+$
+It was a single old silver coin
+　
+#g_fo
+#pic TK1670.BS
+#g_fi
+$
+"I'll give this to you. Unusual 
+coin, isn't it? So come play with 
+me, okay...?"
+The girl accepted the silver coin,
+agreeing to the bargain
+　
+#g_fo
+#pic TK0550.BS
+#g_fi
+$
+And then, all through the night, the
+two of them played Red Light, Green 
+Light
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic TK0130.BS
+#seqrev room 5
+#vabon \TK\TK008
+#sevabon \TK\SND\TKS110.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+"And that's the end?"
+Aida said, eyeing me suspiciously
+"Er, well, yes.
+I nodded.
+　
+#seqon \TK\TK008.SEQ;1
+$
+"How boring."
+Aida spat out dismissively.
+"How is that supposed to be a 
+kaidan?
+I was left completely at a loss for 
+a reply
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic TK0110.BS
+#g_fi
+$
+A little while later, Aida let out a
+huge yawn and fell fast asleep.
+Both Kazumi and Yui fell asleep too
+All three of them together were 
+snoring up a storm.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END01.STR;1 150
+#end
+#6
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \TK\SND\KK007
+#seqon \TK\SND\KK007.SEQ;1
+#pic TK0590.BS
+#g_fi
+$start
+Suddenly, the boy began to feel 
+afraid.
+In the sight of the girl before him,
+he sensed something unspeakably 
+abominable.
+　
+#g_fo
+#pic TK1730.BS
+#g_fi
+$
+No sooner had he spun on his heel 
+than the boy bolted headlong from 
+that place...
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+...As soon as I got that far in the 
+story, I thought, "Oh no.
+　
+#g_fo
+#pic TK0080.BS
+#seqrev studioB 4
+#vabon \TK\TK008
+#seqon \TK\TK008.SEQ;1
+#g_fi
+$
+I got it wrong.
+This wasn't how the story went.
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"So? What happened next?"
+Aida urged me on.
+"Oh, right. Um...
+Somehow I had to steer the story
+back on track, but I had no idea
+how
+　
+#g_fo
+#pic TK1760.BS
+#g_fi
+$
+Stammering, I glanced over to gauge 
+Kazumi's and Yui's expressions.
+Their gazes were ice-cold
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END16.STR;1 28
+#end
+#8
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#seqrev studioB 4
+#vabon \TK\SND\ON003
+#seqon \TK\SND\ON003.SEQ;1
+#pic TK0160.BS
+#sevabon \TK\SND\TKS110.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+"Actually, I've had psychic ability 
+ever since I was a kid.
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Seriously?
+Aida fixed me with a skeptical
+stare
+　
+$
+"If that's really true, show me some
+proof."
+"Proof?
+"Yeah. Right here, right now.
+　
+#g_fo
+#pic TK0080.BS
+#g_fi
+$
+"...Even if you put me on the spot
+like that, I don't know what to 
+say."
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"Hah. Just as I thought--you're 
+lying."
+"I'm not lying.
+"Then show me some proof.
+"How am I supposed to prove it?
+"Figure that out yourself."
+　
+#g_fo
+#pic TK1795.BS
+#g_fi
+$
+"Hmm...
+　
+$
+Crossing my arms, I stole a glance
+toward Yui.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic TK0090.BS
+#g_fi
+$
+She narrowed her eyes coolly. "Why
+don't you show him? Levitation?
+she said.
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END14.STR;1 25
+#end
+#9
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic TK0080.BS
+#seqrev studioB 4
+#vabon \TK\SND\ON003
+#seqon \TK\SND\ON003.SEQ;1
+#sevabon \TK\SND\TKS110.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+"I'm no match for you, Aida-san."
+I scratched my head and laughed
+"Ouch, you've really got me cornered
+there."
+　
+#g_fo
+#pic TK0130.BS
+#g_fi
+$
+"See? It really was just a made-up
+story."
+"Heheh...
+　
+#g_fo
+#pic TK1760.BS
+#g_fi
+$
+Both Kazumi and Yui wore expressions
+of pure exasperation.
+　
+#g_fo
+#pic TK0110.BS
+#g_fi
+$
+After that, we had no choice but to 
+sit endlessly through Aida's dull 
+kaidan tales.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END18.STR;1 120
+#end
+#11
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \TK\SND\ON003
+#seqon \TK\SND\ON003.SEQ;1
+#pic TK1840.BS
+#sevabon \TK\SND\TKS120.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+Suddenly, Aida felt the urge to use 
+the restroom.
+He turned toward the restroom door
+on his right.
+However, the sign on it read
+"OCCUPIED."
+　
+#key1 0 1 65 128 128
+$
+Even after waiting a while, whoever 
+was inside didn't come out.
+%1Unable to wait any longer, he 
+knocked, and a voice--neither 
+clearly male nor female--answered 
+irritably, "Someone's in here."
+　
+#keyoff 0 1 65
+#g_fo
+#pic TK1860.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+Having no other choice, he cut
+through the train car ahead toward
+another restroom.
+　
+#keyoff 0 3 60
+#g_fo
+#pic TK1840.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+...Unfortunately, that one was
+occupied too.
+　
+#keyoff 0 4 60
+#g_fo
+#pic TK1860.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+On to the next train car ahead.
+　
+#keyoff 0 2 60
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic TK1840.BS
+#sevabon \TK\SND\TKS130.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Yet once again, it was occupied
+　
+#g_fo
+#pic TK1860.BS
+#g_fi
+$
+Further ahead, into the next train
+car
+And yet..
+　
+#keyoff 0 0 60
+#g_fo
+#pic TK1840.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+He tried every restroom on the
+entire train, yet not a single stall
+would have him.
+Clutching his lower belly with both 
+hands, Aida let out a gasp of 
+despair
+%1
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END12.STR;1 80
+#end
+#12
+#keyoff 0 1 60
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev room 5
+#vabon \TK\SND\KK007
+#pic TK1890.BS
+#sevabon \TK\SND\TKS140.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+#key2 0 1 60 128 128
+$start
+%1Figuring he had mistaken who it was,
+he walked on past
+%2But then...
+　
+#keyoff 0 1 60
+#keyoff 0 0 60
+#g_fo
+#seqon \TK\SND\KK007.SEQ;1
+#pic TK1900.BS
+#g_fi
+#key1 0 2 60 128 128
+#key2 0 3 60 128 128
+$
+%1Stepping into the next train car, 
+Aida froze in astonishment.
+%2While the other train car had been
+so empty, this one was packed with
+passengers.
+　
+$
+Worse still, nearly all of them were
+old women dressed in filthy kimonos
+　
+#keyoff 0 2 60
+$
+What the hell is this
+Aida shook his head violently,
+shivering
+Just who are all these old hags...?
+　
+#g_fo
+#pic TK1920.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Amidst the crowd of old women, there
+was Yui, wearing her white dress.
+She was sitting in a seat near the
+middle, reading a book.
+　
+$
+"Oh... Yui.
+Relieved, Aida called out to her.
+"Hey, Yui!"
+At that moment-- 
+　
+#keyoff 0 0 60
+#keyoff 0 3 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 4 60 128 128
+$
+Every single one of the old women 
+turned to look at Aida in unison.
+And then...
+　
+#keyoff 0 4 60
+#sevabclose
+#g_fo
+#pic TK1940.BS
+#g_fi
+$
+Their mouths opened at the exact
+same instant and uttered the exact
+same words:
+"Did you want something?"
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END27.STR;1 118
+#end
+#14
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \TK\SND\KM001
+#seqon \TK\SND\KM001.SEQ;1
+#pic TK0160.BS
+#sevabon \TK\SND\TKS110.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+"I suppose so."
+I nodded.
+Truthfully, I was worried about Yui,
+though I didn't want to let it show 
+too much and have Kazumi tease me 
+over it
+　
+$
+"They'll be back before long, 
+right?"
+Saying it as though it were nothing,
+I folded my arms and closed my eyes
+　
+#g_fo
+#keyoff 0 0 60
+#pic BLACK.BS
+#g_fi
+$
+And then... before I knew it, I had 
+carelessly drifted off to sleep
+　
+#g_fo
+#pic TK1970.BS
+#keyon 0 0 60 128 128
+#g_fi
+$
+...When I woke up, dawn was already 
+beginning to break.
+Yui and Aida still hadn't come back
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END13.STR;1 103
+#end
+#15
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \TK\SND\KM001
+#seqon \TK\SND\KM001.SEQ;1
+#pic TK0160.BS
+#sevabon \TK\SND\TKS110.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+"Um, actually..."
+I spoke in a serious tone
+"There's something I need to ask
+your advice about."
+"Advice... from me?
+Kazumi tilted her head.
+"What is it?"
+　
+$
+I steeled myself and asked.
+"Don't you think she's been acting a
+bit strange lately?
+　
+#g_fo
+#pic TK1260.BS
+#g_fi
+$
+"By 'she,' do you mean Yui?
+"Yes.
+"Strange how? What's wrong with 
+her?"
+　
+$
+"Like wanting to eat nothing but
+bizarre things...
+"A grotesque appetite, huh.
+"Or regrowing severed fingers..."
+"Regeneration, huh.
+　
+#g_fo
+#pic TK0840.BS
+#g_fi
+$
+"What on earth has happened to her?
+"Are you all right, Koizumi-kun?"
+　
+#g_fo
+#pic TK2015.BS
+#g_fi
+$
+Puzzled, Kazumi fixed her gaze on my
+face.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic TK2020.BS
+#g_fi
+$
+"Yui's always been like that, hasn't
+she?"
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END24.STR;1 75
+#end
+

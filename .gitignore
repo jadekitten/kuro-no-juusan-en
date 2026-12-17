@@ -1,0 +1,31 @@
+# Disc images & binary patches (attach .xdelta to GitHub Releases)
+*.bin
+*.chd
+*.iso
+*.img
+*.xdelta
+*.xdelta3
+*.idx
+
+# Extracted/working game data
+extracted/
+video_frames/
+video_frames_out/
+videos_avi/
+videos_mp4/
+verify_decode/
+preview_sheets/
+patch_build/
+jpsxdec/
+screenshots*/
+tim_preview/
+script_chunks/
+translated_chunks/
+
+# Generated XMLs with local paths
+*_replace.xml
+
+# Python
+__pycache__/
+*.pyc
+.venv/

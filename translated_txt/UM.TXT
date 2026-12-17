@@ -1,0 +1,9520 @@
+#sevabon \UM\SND\01051.VAB;1
+#pic UM0005.BS
+#g_fi
+#wait 120
+#g_fo
+*0010
+#pic BLACK.BS
+#g_fi
+$start
+Let none with an evil heart open
+this door
+Should the door open, fate shall
+turn, like a round dance.
+Fate turns endlessly on and on.
+Sealing fate within the ring.
+　
+*0020
+#ov_lap GATE.BS
+$
+Now, let the Door of Fate be opened
+　
+*0030
+$
+
+
+
+Chapter I
+　
+#keyon 0 0 60 128 128
+*0040
+#wipe8 UM0030.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+$
+"Give it back! I said give it back!
+Beneath the heavy, overcast clouds, 
+the voice of a girl carrying a
+bright red randoseru echoed through 
+the air
+　
+*0050
+*#g_fo
+*#pic UM0050.BS
+*#g_fi
+$
+Yet the boys walking in a tight 
+huddle ahead seemed completely deaf 
+to her cries.
+　
+*0060
+#g_fo
+#pic UM0060.BS
+#g_fi
+$
+"Whoa, it's so pretty."
+The boy wearing a Tigers cap held 
+the palm-sized object up to the sky 
+in his right hand, gazing at it
+　
+*0070
+#g_fo
+#pic UM0070.BS
+#g_fi
+$
+"Hey, let me see too! Let me see!
+Walking close beside him, the boy in
+the Giants cap was captivated by its
+intricate craftsmanship and reached 
+out without thinking.
+　
+*0080
+#g_fo
+#pic UM0340.BS
+#g_fi
+$
+Before his fingers could touch it,
+however, another hand snatched the
+gleaming gold object away
+　
+*0090
+#g_fo
+#pic UM0090.BS
+#g_fi
+$
+"Huh, you think so? Looks kinda 
+weird to me."
+The boy with his hair slicked neatly
+back with pomade gripped the chain
+and swung it slowly side to side
+like a pendulum
+　
+*0100
+$
+Despite his dismissive words, 
+though, his eyes were completely
+riveted to it
+　
+*0110
+#g_fo
+#pic UM0110.BS
+#g_fi
+$
+"Hey, come on, let me see it too! Me
+too!"
+Chubby Giants Cap reached out 
+desperately, his eyes sparkling
+The very next instant, however, it
+was snatched away by yet another
+hand.
+　
+*0120
+#g_fo
+#pic UM0120.BS
+#g_fi
+$
+"Hey, isn't this a lid?
+Tigers Cap placed his fingers on its
+circular rim.
+It seemed designed to flip open like
+a compact
+Yet it would not budge an inch.
+　
+*0130
+#g_fo
+#pic UM0070.BS
+#g_fi
+$
+"Hey, let me see it too! Let me 
+see!" pleaded Giants Cap.
+Once again, he reached out.
+Only for another hand to beat him to
+it yet again.
+　
+*0140
+#g_fo
+#pic UM0140.BS
+#g_fi
+$
+"Leave it to me."
+This time Pomade took it and tried
+to pry it open by brute force
+Still, the lid refused to move, as
+if fused shut to the body
+　
+*0150
+#g_fo
+#pic UM0150.BS
+#g_fi
+$
+Beneath the murky sky, the girl's 
+voice chased after them once more
+"Hey, you said just for a second! 
+Give it back already!
+　
+*0160
+$
+The boys huddled together up ahead
+seemed not to hear her desperate
+plea at all
+　
+*0180
+#g_fo
+#pic UM0180.BS
+#g_fi
+$
+They were utterly entranced
+Their hearts were completely stolen 
+away by the tiny, tiny golden 
+pendant, gleaming with an eerie 
+luster.
+　
+#seq_fo 2
+#seqclose
+*0190
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 1
+　
+#keyon 0 0 60 128 128
+*0200
+#wipe8 BLACK.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\01015.VAB;1
+#keyon 0 0 60 100 100
+$
+Turning. Turning. The wheels keep 
+turning
+　
+#g_fo
+#pic UM0215.BS
+#g_fi
+$
+Inside the black car gliding
+smoothly over the asphalt sat three 
+men dressed entirely in black
+　
+*0210
+$
+From the sweat beading on their 
+faces, it was clear every one of
+them was wound tight with tension
+　
+*0220
+#g_fo
+#pic UM0220.BS
+#g_fi
+$
+Without uttering a single word, they
+drove on into the heart of town, and
+upon reaching the main avenue,
+quietly pulled over to the curb
+The short man in the back seat
+leaned forward.
+　
+#keyoff 0 0 60
+*0230
+#g_fo
+#pic UM0230.BS
+#g_fi
+$
+He pointed to the digital display on
+his wristwatch--2:50--showing it to 
+the two men in the driver's and 
+passenger seats
+　
+*0250
+#g_fo
+#pic UM0250.BS
+#g_fi
+$
+The heavyset man gripping the 
+steering wheel gave a slight nod, 
+trembling faintly
+　
+*0255
+#g_fo
+#pic UM0255.BS
+#g_fi
+$
+Beside him, the gaunt man chewed
+loudly on his gum and cracked a 
+stiff, twitching smile.
+　
+*0260
+#g_fo
+#pic UM0260.BS
+#g_fi
+#key1 0 2 64 128 128
+$
+With a single bead of sweat tracing 
+his forehead, the short man nodded
+in silence.
+He reset his watch to 0:00 and
+gently pressed the start button
+%1
+　
+#keyoff 0 2 64
+#seq_fo 2
+*0270
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter II 
+　
+#keyon 0 0 60 128 128
+*0280
+#wipe8 UM0280.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\01015.VAB;1
+#key1 0 3 65 128 128
+$
+%1"Give it back!"
+Just as they reached the top of the 
+pedestrian overpass, the girl threw 
+her weight into the boys from 
+behind.
+From below the pedestrian overpass, 
+exhaust fumes rose from the passing 
+stream of cars.
+　
+#keyoff 0 3 65
+#sevabclose
+*0290
+#g_fo
+#pic UM0290.BS
+#g_fi
+$
+"Ow, damn it! What's your problem?!
+"Y-Yeah! That hurt!
+"I'll knock you flat, hey!"
+　
+*0300
+#g_fo
+#pic UM0150.BS
+#g_fi
+$
+Unflinching, the girl shouted back.
+"You promised just for a second!"
+"We are just looking at it!
+Tigers Cap argued back.
+"How many minutes has it been since 
+we left the school gate?!
+　
+*0310
+#g_fo
+#pic UM0090.BS
+#sevabon \UM\SND\01020.VAB;1
+#g_fi
+$
+"Oh yeah? How many hours, minutes,
+and seconds?"
+Pomade swung the pendant back and 
+forth right in front of the girl's
+eyes.
+　
+*0320
+#g_fo
+#pic UM0320.BS
+#g_fi
+$
+"Please, give it back..."
+When the girl reached for it
+desperately, Pomade jerked the
+pendant smoothly out of reach
+"I'm telling the teacher!
+The girl cried out.
+　
+*0330
+#g_fo
+#pic UM0070.BS
+#g_fi
+$
+At that, Giants Cap suddenly lost 
+his nerve and muttered,
+"Hey, come on, that's enough. Let's 
+just give it back to her.
+　
+*0340
+#g_fo
+#pic UM0140.BS
+#g_fi
+$
+"Shut up! Whose side are you on 
+anyway, the girl's?
+Pomade shoved Giants Cap.
+"I-It's not like that, it's just...
+"Then keep your mouth shut. I want
+to see what's inside this thing."
+　
+*0350
+#g_fo
+#pic UM0060.BS
+#g_fi
+$
+Tigers Cap placed a gentle hand on
+the agitated Pomade's shoulder and
+took the pendant from him
+Then he turned a wheedling smile
+toward the girl
+"Come on, show us how to open the 
+lid."
+　
+*0360
+#g_fo
+#pic UM0090.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+Holding the pendant up before her 
+eyes, he began swinging it slowly 
+from side to side
+"Once we see inside, we'll give it
+right back.
+Come on, please? I'm begging you.
+　
+#keyoff 0 3 65
+#sevabclose
+*0370
+#g_fo
+#pic UM0370.BS
+#g_fi
+$
+The girl let out a sigh and slowly
+closed her eyes
+As though sealing her own fate.
+　
+#seq_fo 2
+#seqclose
+*0380
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 2
+　
+#keyon 0 0 60 128 128
+*0390
+#wipe8 UM0390.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\01021.VAB;1
+#keyon 0 0 60 80 80
+#key2 0 1 62 128 128
+#key3 0 2 64 128 128
+$
+%2A gunshot rang out.
+Immediately after, the emergency
+alarm echoed through the bank
+%3Some fled in panic, while others
+stood rooted to the spot in shock
+　
+#keyoff 0 2 64
+#keyoff 0 1 62
+*0400
+#g_fo
+#pic UM0400.BS
+#g_fi
+$
+Amid the panic, the short Ebisu Mask
+ignored the blaring alarm and 
+shouted his first order
+"Quiet! Don't move!
+He swept his gun arm back and forth 
+once, freezing everyone in place.
+　
+*0410
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The tall Daikoku Mask hunched down
+like an ape, let out a shrill 
+screech, and scrambled up onto the
+counter
+Then he hurled two Boston bags at 
+the bank tellers.
+　
+*0420
+#g_fo
+#pic UM0420.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+With the fixed grin of his mask,
+Ebisu Mask aimed the barrel at the
+ceiling and pulled the trigger
+again
+　
+#keyoff 0 3 65
+*0430
+$
+"Put the money in the bags. Hurry 
+up.
+That was enough to get the terrified
+people moving
+　
+*0440
+#g_fo
+#pic UM0440.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+In the suffocating tension, the 
+female tellers in blue uniforms 
+timidly tossed bundles of bills into
+the bags.
+Daikoku Mask kept shrieking wildly
+to hurry them along
+　
+#keyoff 0 4 67
+*0450
+#g_fo
+#pic UM0450.BS
+#g_fi
+#key1 0 5 69 100 100
+#key2 0 6 71 128 128
+$
+%1A wristwatch alarm gave a short 
+beep.
+Ebisu Mask shouted.
+"One minute left! Hurry!"
+%2Daikoku Mask kicked a teller.
+Tucking the two bulging bags under
+his arms, he vaulted back over the
+counter
+　
+#keyoff 0 5 69
+#keyoff 0 6 71
+#sevabclose
+*0460
+#g_fo
+#pic UM0220.BS
+#sevabon \UM\SND\01030.VAB;1
+#g_fi
+#key1 0 1 62 128 128
+#key2 0 0 60 128 128
+$
+%1Just then, with a screech of slammed
+brakes, a black car jumped the curb 
+onto the sidewalk before the main 
+entrance.
+%2Its horn sounded twice.
+Ebisu Mask and Daikoku Mask started 
+rushing toward the car.
+　
+#keyoff 0 1 62
+#keyoff 0 0 60
+*0470
+$
+At that moment...
+　
+#seq_fo 2
+#seqclose
+*0480
+#ov_lap GATE.BS
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter III
+　
+#keyon 0 0 60 128 128
+*0490
+#wipe8 UM0490.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\01030.VAB;1
+$
+After a long silence, the girl
+suddenly opened her eyes.
+"No. I can't tell you."
+"Don't you want it back?"
+Tigers Cap swung the pendant back 
+and forth in irritation
+　
+*0500
+#g_fo
+#pic UM0110.BS
+#g_fi
+$
+The girl shook her head violently 
+from side to side as well
+Giants Cap spoke up again
+"Hey, let's just give it back to her
+already."
+"Shut up! Keep your mouth shut.
+Pomade yelled
+　
+*0510
+#g_fo
+#pic UM0060.BS
+#g_fi
+$
+Tigers Cap put on a coaxing smile 
+again
+"Come on, please. It's simple, isn't
+it?
+　
+*0520
+#g_fo
+#pic UM0150.BS
+#g_fi
+$
+Still, the girl's answer did not
+change.
+"No. I can't tell you."
+"Why not? We only need to open it 
+for a second. It's no big deal, 
+right?"
+　
+*0530
+#g_fo
+#pic UM0530.BS
+#g_fi
+$
+Tears welled in the girl's eyes
+"Someone with evil in their heart 
+must never open the Door of Fate.
+"What did you say?"
+Pomade muttered under his breath.
+　
+*0540
+$
+With a look of anguish, the girl
+went on
+"If you open the Door of Fate 
+recklessly, you'll be trapped inside
+the wheel of fate."
+　
+*0550
+#g_fo
+#pic UM0550.BS
+#g_fi
+#g_flash 3 220 220 220
+#key1 0 2 64 128 128
+$
+The instant she spoke those words,
+the sky suddenly flashed.
+Moments later, a peal of thunder
+rumbled in the distance
+%1
+　
+#ov_lap UM0030.BS 30
+*0560
+$
+The sky was growing murkier by the
+minute.
+　
+#keyoff 0 2 64
+#sevabclose
+*0570
+#g_fo
+#pic UM0570.BS
+#g_fi
+$
+Pomade stood there in a daze, while 
+Giants Cap looked on the verge of 
+tears
+　
+*0580
+#g_fo
+#pic UM0070.BS
+#g_fi
+$
+"Hey, let's give it back. Let's just
+give it back to her. Enough already,
+okay?
+Giants Cap cried out.
+　
+*0590
+#g_fo
+#pic UM0060.BS
+#g_fi
+$
+A loud burst of laughter rang out
+Tigers Cap had his mouth thrown wide
+open, clutching his stomach as he 
+laughed
+"'Someone with evil in their heart
+opens the Door of Fate and gets 
+trapped inside the wheel of fate'?! 
+...Are you an idiot?"
+　
+*0600
+#g_fo
+#pic UM0090.BS
+#g_fi
+$
+Still laughing, Tigers Cap began
+swinging the pendant back and forth 
+before the girl's eyes again.
+"If you're going to lie, at least 
+come up with a better one."
+　
+*0610
+#g_fo
+#pic UM0150.BS
+#sevabon \UM\SND\01040.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+The girl lunged at once for the 
+pendant
+Once again, though, Tigers Cap was a
+split second faster and yanked his
+hand back
+%1Then he tossed the pendant to 
+Pomade.
+　
+#keyoff 0 0 60
+*0620
+#g_fo
+#pic UM0140.BS
+#g_fi
+$
+"Y-Yeah, that's right. All we're
+doing is opening the lid--what are
+you even talking about?
+Pomade caught the pendant
+　
+*0630
+#keyon 0 0 60 128 128
+#g_fo
+#pic UM0070.BS
+#g_fi
+$
+Then he threw it over to Giants Cap 
+next.
+"I was thinking the same thing. 
+Obviously."
+Giants Cap muttered
+　
+#keyoff 0 0 60
+#sevabclose
+*0640
+#g_fo
+#pic UM0640.BS
+#g_fi
+$
+Chasing the pendant as it sailed
+through the air, the girl sobbed and
+screamed.
+"Give it back! Give it back already,
+my pendant! Give it back, give it 
+back!
+　
+#seq_fo 2
+#seqclose
+*0650
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 3
+　
+*0660
+#keyon 0 0 60 128 128
+#wipe8 UM0660.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+$
+A man in a gray suit made a move.
+All of a sudden, he lunged at Ebisu 
+Mask's arm.
+Ebisu Mask's handgun swung wildly 
+from side to side
+The man was desperately trying to 
+wrench the gun away
+　
+*0670
+#sevabon \UM\SND\01041.VAB;1
+#key1 0 0 60 128 128
+$
+Both Daikoku Mask and everyone
+around them stood frozen, unable to 
+react to the sudden struggle.
+%1The car horn blared again
+　
+#keyoff 0 0 60
+*0680
+#g_fo
+#pic UM0680.BS
+#g_fi
+#key1 0 2 64 128 128
+#key2 0 3 65 128 128
+$
+%1The instant the onlookers came to 
+their senses, a dull gunshot shook
+the air
+%2A head streaked with gray sank
+slowly to the floor
+　
+#keyoff 0 2 64
+#keyoff 0 3 65
+#sevabclose
+*0690
+#ov_lap UM0690.BS
+#sevabon \UM\SND\01042.VAB;1
+#keyon 0 0 60 128 128
+$
+A small red dot appeared on the gray
+suit, rapidly blooming wider and
+wider
+Everyone froze once more.
+　
+#keyoff 0 0 60
+*0700
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Ebisu Mask simply stood there,
+stunned
+　
+#g_fo
+#pic UM0700.BS
+#g_fi
+#key1 0 1 62 100 100
+$
+%1Just then, however, Ebisu Mask's
+alarm sounded again
+　
+#keyoff 0 1 62
+#sevabclose
+*0710
+#g_fo
+#pic BLACK.BS
+#sevabon \UM\SND\01041.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$
+Urged on by the sound, Ebisu Mask 
+and Daikoku Mask scrambled hurriedly
+into the car.
+　
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+#seqclose
+*0720
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter IV 
+　
+#keyon 0 0 60 128 128
+*0730
+#wipe8 UM0030.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\01050.VAB;1
+#keyon 0 0 60 128 128
+$
+"Give it back! Give it back already,
+my pendant! It's my pendant!"
+How many times had the girl cried 
+out those words by now?
+　
+*0740
+#g_fo
+#pic UM0180.BS
+#g_fi
+$
+Every time the girl approached
+whichever boy was holding it, the 
+gleaming golden pendant soared
+through the air, tossed to the next 
+boy
+Beneath the pedestrian overpass,
+oblivious to the commotion above, 
+cars occasionally swept past with a 
+rumble of engines
+　
+#keyoff 0 0 60
+#sevabclose
+#sevabon \UM\SND\01040.VAB;1
+*0750
+#g_fo
+#pic UM0340.BS
+#g_fi
+#keyon 0 0 60 128 128
+#key1 0 0 61 128 128
+$
+"Hey, look, it's over here.
+Over here, over here!
+"Give it back! I said give it back!
+%1"Watch out, now it's over here!
+Over here, over here!
+　
+#keyoff 0 0 60
+#keyoff 0 0 61
+#sevabclose
+*0760
+#g_fo
+#pic BLACK.BS
+#sevabon \UM\SND\01050.VAB;1
+#g_fi
+#keyon 0 3 65 128 128
+$
+Yet even this game came to an end
+Pomade fumbled the catch when Giants
+Cap threw him the pendant
+"Aah!
+All four of them cried out at once.
+　
+#keyoff 0 3 65
+*0770
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+The pendant sailed over Pomade's
+head and bounced hard off the 
+railing
+Every one of them thought the 
+pendant was going to fall off the 
+bridge.
+　
+#keyoff 0 1 62
+*0780
+$
+Instead, the pendant spun across the
+top of the railing like a rolling 
+wheel, then tipped flat with a light
+clack and stopped
+Sighs of relief escaped them.
+　
+*0790
+#ov_lap UM0790.BS 40
+$
+At once, the girl bolted toward the 
+pendant
+Tigers Cap, on pure reflex, chased
+right after her
+Both of their hands reached the 
+pendant at almost the exact same
+instant
+　
+#seq_fo 2
+#seqclose
+*0800
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 2 64 128 128
+$
+And then, the pendant... fell
+　
+#keyoff 0 2 64
+*0810
+#g_fo
+#pic UM0810.BS
+#g_fi
+$
+Neither could tell who had nudged 
+it.
+Yet if Tigers Cap had not reached 
+out from behind her, it never would 
+have fallen
+　
+*0820
+$
+The instant it dropped, the girl
+leaned out over the railing and 
+stretched both hands after it
+There was no way she could catch it 
+in time
+　
+*0830
+#g_fo
+#pic UM0830.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+Bouncing again and again upon the 
+hard, unforgiving asphalt, the
+pendant let out a shriek as it pried
+loose the sealed lid--the Door of 
+Fate...
+　
+#keyoff 0 1 62
+#sevabclose
+#sevabon \UM\SND\02010.VAB;1
+*0835
+#ov_lap UM0835.BS
+#keyon 0 3 65 128 128
+$
+And swung it open
+　
+*0840
+#keyoff 0 3 65
+#sevabclose
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 4
+　
+#keyon 0 0 60 128 128
+*0850
+#wipe8 UM0850.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\02010.VAB;1
+#key1 0 0 60 128 128
+$
+"Whoo-hoo! That was a breeze!
+Son of a bitch!
+%1Kikuo shouted as he hurled the
+Daikoku mask out the passenger-side 
+window.
+　
+#keyoff 0 0 60
+*0860
+#g_fo
+#pic UM0860.BS
+#g_fi
+$
+The mask tumbled spinning through 
+the air behind them
+The Ebisu mask went fluttering back 
+after the Daikoku mask as well.
+　
+*0870
+#g_fo
+#pic UM0870.BS
+#g_fi
+$
+"Not yet.
+From the back seat, Riichi cut him
+short with a warning.
+Perhaps it was only imagination, yet
+his voice trembled slightly
+　
+*0880
+#g_fo
+#pic UM0880.BS
+#g_fi
+$
+For the past few moments, he had
+been frantically trying to pry the
+handgun loose from where it seemed
+glued to his right hand
+His right hand refused to obey, as
+though it were no longer part of his
+own body.
+　
+*0890
+#g_fo
+#pic UM0890.BS
+#g_fi
+$
+Kikuo, looking even more keyed up,
+rattled on without a pause.
+"They were all scared shitless of 
+us! Heh heh. Hey, look at this! All 
+this cash
+Whoo-hoo!
+　
+*0900
+$
+He pulled a thick bundle of bills 
+from one of the Boston bags and,
+unable to help himself, began 
+rubbing it against his cheek.
+　
+*0910
+#g_fo
+#pic UM0910.BS
+#g_fi
+$
+With finely trembling fingers,
+Riichi somehow pried the handgun
+free and let out a long breath.
+Then he carefully wedged the pistol 
+into his waistband, between his belt
+and trousers.
+　
+*0920
+#g_fo
+#pic UM0920.BS
+#g_fi
+$
+Kikuo pressed his lips to the wad of
+bills clutched in both hands.
+"Heh, smooth sailing. Right, Non?
+He draped an arm around Non's 
+shoulders as Non gripped the
+steering wheel.
+　
+*0930
+#g_fo
+#pic UM0930.BS
+#g_fi
+$
+Non gave a small nod.
+"Y-yeah... Hey, do you think that 
+guy back there is gonna be okay?"
+"That guy back there?
+Kikuo asked back.
+"The man Rii-chan shot.
+　
+*0940
+#g_fo
+#pic UM0940.BS
+#g_fi
+$
+Non said anxiously.
+"How the hell should I know?"
+Kikuo scowled and looked down
+　
+*0950
+$
+"He's not gonna die, is he? He'll be
+alright, right?
+"Shut up already! Who gives a damn?
+"B-but--"
+"I told you to shut the hell up!"
+Kikuo snapped, raising his voice.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Knock it off, both of you.
+Having finally regained his 
+composure, Riichi spoke in a firm,
+resolute tone
+　
+*0960
+#g_fo
+#pic UM0960.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+%1Not Kikuo, but Non was the one
+startled by his voice, and he 
+botched a turn of the wheel
+The car skidded sideways.
+　
+#keyoff 0 1 62
+*0970
+#g_fo
+#pic UM0940.BS
+#g_fi
+$
+"S-sorry!
+Non hastily wrestled the car back on
+course.
+Kikuo spoke up as if making excuses
+　
+*0980
+$
+"I-I only got mad 'cause Non's over 
+here acting like some goody-two-
+shoes!"
+"That's not what I'm talking about.
+Riichi scolded him.
+　
+*0985
+#g_fo
+#pic UM0910.BS
+#g_fi
+$
+"We haven't made a clean getaway
+yet."
+　
+*0990
+#g_fo
+#pic UM0920.BS
+#g_fi
+$
+Kikuo let out a relieved-sounding 
+reply
+"Yeah, yeah, I know. We just gotta
+get out of town before the pigs 
+finish setting up roadblocks, right?
+Piece of cake."
+　
+*1000
+#g_fo
+#pic UM0700.BS
+#g_fi
+$
+Riichi leaned forward and thrust his
+wristwatch's digital display toward 
+the two of them
+"We're three minutes behind 
+schedule.
+"What's three minutes gonna change?
+Easy, totally easy.
+　
+*1010
+#g_fo
+#pic UM0920.BS
+#g_fi
+$
+Kikuo blew a big bubble with his gum
+and grinned smugly.
+Non glanced sideways at Kikuo,
+looking worried
+　
+*1020
+$
+"Still, Kiku-chan... Rii-chan's 
+right. It's too soon to celebrate."
+　
+*1030
+#g_fo
+#pic UM1030.BS
+#g_fi
+$
+"Give it a rest, Non. Feast your
+eyes on this. Come on, smell that 
+ink--man, it's intoxicating!"
+As he spoke, Kikuo pressed a bundle 
+of bills right up against Non's 
+cheek
+Unable to bear it any longer, Non 
+cried out
+　
+*1040
+#key1 0 1 62 128 128
+$
+"Stop it, Kiku-chan! Stop, I can't
+see where I'm going!"
+%1The car began swerving left and 
+right
+　
+#keyoff 0 1 62
+*1050
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Hey, Kikuo, cut it out! Stop it!
+The very moment Riichi reached from 
+the back seat to pin Kikuo's arms..
+　
+#seq_fo 2
+#seqclose
+*1060
+#ov_lap GATE.BS
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter V
+　
+*1070
+#keyon 0 0 60 128 128
+#wipe8 UM1070.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#sevabon \UM\SND\02010.VAB;1
+#keyon 0 3 65 128 128
+$
+The lid swings slowly open, and out 
+pop the bean-sized dolls.
+They stretch both arms out wide, and
+happily join hands in a ring.
+They dip their tiny heads down low, 
+and make a proper little bow.
+　
+#keyoff 0 3 65
+#sevabclose
+*1080
+$
+Now all they wait for is the melody
+　
+*1085
+#g_fo
+#pic UM1085.BS
+*0002
+#g_fi
+$
+Matching the five of them, the band 
+strikes up: oom-pah-pah
+Slowly, gently, they play the 
+melody.
+Tottering, staggering, the dolls
+begin to dance.
+Spinning, whirling, round and round 
+they go
+　
+*1090
+$
+Soon the band gets carried away, and
+before you know it: oom-pah-pah,
+oom-oom-pah-pah, oom-pah-pah.
+Repeating the very same melody.
+A melody you might have heard, or 
+maybe not, somewhere, sometime ago.
+　
+*1100
+$
+Soon the dolls get carried away, and
+before you know it: oom-pah-pah,
+oom-da-pah-pah, oom-pah-pah
+Repeating the very same dance
+With steps you might have seen, or
+maybe not, somewhere, sometime ago.
+　
+*1110
+#g_fo
+#pic UM1110.BS
+#g_fi
+$
+All together, endlessly: oom-pah- 
+pah, oom-oom-pah-pah, oom-pah-pah
+To the ends of the earth: oom-pah-
+pah, oom-oom-pah-pah, oom-pah-pah
+　
+*1120
+$
+Round and round and round: oom-pah- 
+pah, oom-oom-pah-pah, oom-pah-pah
+All around the skull: oom-pah-pah,
+oom-oom-pah-pah, oom-pah-pah.
+　
+*1130
+#g_fo
+#pic UM1130.BS
+#g_fi
+$
+Before long, the melody drifting
+from the pendant began to quicken 
+its tempo
+Over and over, it repeated the same 
+tune as if driven mad
+　
+*1140
+$
+Keeping pace with it, the dolls'
+round dance accelerated to a
+terrifying speed.
+Faster than the eye could follow, 
+spinning round and round and round.
+　
+*1150
+#g_fo
+#pic UM1150.BS
+#sevabon \UM\SND\SE\03010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#keyon 0 1 62 128 128
+$
+The girl bolted down the stairs,
+taking them several steps at a time
+Standing on the pedestrian overpass 
+with that eerie melody ringing in 
+their ears, the boys watched her
+blankly
+　
+*1160
+$
+One after another, the boys muttered
+under their breath.
+"It's not my fault, okay? Not my
+fault."
+"You're the one who brought it up 
+first!"
+"I don't know anything about it. Not
+me.
+　
+*1170
+#g_fo
+#pic UM1170.BS
+#g_fi
+$
+Reaching the bottom, the girl dashed
+straight out into the roadway
+Determined that no one would take 
+her pendant again, she had bolted 
+out without thinking.
+　
+#keyoff 0 0 60
+*1180
+#ov_lap UM1180.BS
+#keyon 0 2 64 128 128
+$
+And so, the girl never noticed.
+Not the car hurtling toward her,
+swerving violently from side to 
+side.
+　
+#keyoff 0 2 64
+*1190
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The very instant the girl clutched
+the pendant, her fate..
+A violent impact struck the girl.
+At that exact moment, the melody
+stopped
+　
+#keyoff 0 1 62
+#seq_fo 2
+*1200
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 5
+　
+*1210
+#keyon 0 0 60 128 128
+#wipe8 UM1210.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\SE\03010.VAB;1
+#keyon 0 3 65 128 128
+$
+A dull thud shuddered through the 
+car's frame
+The next instant, something was 
+flung up against the windshield
+Non slammed on the brakes in a
+panic
+The jolt pitched all three of their 
+bodies forward.
+　
+#keyoff 0 3 65
+*1220
+#g_fo
+#pic BLACK.BS
+#g_fi
+#key1 0 4 67 128 128
+#key2 0 5 69 128 128
+$
+%1Non slumped forward onto the wheel, 
+his weight setting off a blaring
+horn.
+%2The shape resting on the hood rolled
+over and dropped onto the road.
+　
+#keyoff 0 4 67
+#keyoff 0 5 69
+*1230
+#keyon 0 1 62 80 80
+$
+Shaking their heads clear and 
+looking ahead, the three saw
+passersby staring from a cautious 
+distance, stunned by the sudden 
+accident.
+　
+*1240
+#g_fo
+#pic UM0940.BS
+#g_fi
+$
+"What do we do?
+Non's voice trembled on the verge of
+tears
+"This is your fault! All on you!"
+Kikuo seized Non by the collar, 
+lunging close as if ready to strike 
+him
+　
+*1250
+#g_fo
+#pic UM0910.BS
+#g_fi
+$
+Once again, it was Riichi who 
+stepped between them.
+"Cut it out!"
+"But man--"
+　
+#keyoff 0 1 62
+*1260
+$
+"Shut up! Keep your mouth shut!
+"Yeah, but--"
+As they argued, the stunned 
+onlookers snapped out of their shock
+and began approaching the car
+　
+*1270
+#g_fo
+#pic UM0220.BS
+#g_fi
+#keyon 0 7 72 128 128
+#key1 0 6 72 128 128
+$
+Ignoring Kikuo, Riichi pushed open
+the door.
+"Hide the money, Kikuo. Non, check
+if the car still runs."
+%1Leaving them with those orders, 
+Riichi vaulted out into the street.
+　
+#keyoff 0 6 72
+#keyoff 0 7 72
+#sevabclose
+#seq_fo 2
+#seqclose
+*1280
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM004
+#seqon \UM\UM004.SEQ;1
+#pic UM1280.BS
+*0003
+#g_fi
+$
+It was a girl
+A green sweatshirt, a white culotte 
+skirt, black tights, and white
+sneakers.
+　
+*1290
+$
+If she had merely been lying there
+like that, she might have looked
+like a girl who had fainted from
+lightheadedness
+Yet her slender left leg, extending 
+out from beneath her skirt, was 
+twisted at a sickening angle from 
+the impact.
+　
+*1300
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Riichi was shaken
+Perhaps because the girl stirred a
+memory in him
+　
+*1310
+#g_fo
+#pic UM1310.BS
+#g_fi
+$
+Dropping to his knees beside the
+limp girl on the asphalt, Riichi
+cradled her upper body up with one
+arm
+A thin trickle of bright red blood
+ran down from her forehead.
+　
+*1320
+$
+He hesitated for a fraction of a
+second, then pressed his ear against
+the left side of the girl's chest,
+barely beginning to bud
+A steady heartbeat pulsed against 
+his ear
+　
+*1330
+#g_fo
+#pic UM1330.BS
+#g_fi
+$
+She was alive
+Riichi looked closely at the girl's 
+face once more.
+　
+*1340
+#ov_lap UM1340.BS
+$
+Just then, the girl slowly opened 
+her eyes.
+And forced out a faint whisper.
+"Help me... Please, help me."
+　
+#ov_lap UM1345.BS
+$
+The girl slipped back into sleep.
+In her, Riichi saw a memory
+　
+#seq_fo 2
+#seqclose
+*1350
+#g_fo
+#pic UM1350.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\SE\04010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Around them, several curious
+onlookers were beginning to gather.
+　
+#g_fo
+#pic UM1355.BS
+#g_fi
+$
+Before they could utter a word, 
+Riichi scooped the girl into his
+arms, stood up, and spoke in a
+resolute tone
+　
+#keyoff 0 0 60
+#sevabclose
+*1360
+*運命　分岐１
+#pic UM1355.BS
+#bunki #3 #1-1 #2
+$
+1. "She's going to be fine."
+2. "I'll take her to the hospital 
+   right away." 
+3. "Someone call an ambulance!
+   Hurry!"
+　
+*1380
+#1-1
+#g_fo
+#pic UM0220.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\SE\04010.VAB;1
+#g_fi
+#keyon 0 1 62 128 128
+$start
+"I'll take her to the hospital right
+away. Please step aside."
+　
+$
+Kikuo scrambled out of the passenger
+seat and yanked open the rear door.
+Someone shouted, 
+"I think the ambulance will be here 
+any minute!
+Still cradling the girl in his arms,
+Riichi climbed into the car
+　
+*1390
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Kikuo hopped back in.
+"Drive.
+At Riichi's command, Non hastily
+floored the accelerator
+　
+*1400
+#keyoff 0 1 62
+#g_fo
+#pic UM0215.BS
+#g_fi
+$
+The car shuddered once like a cough,
+then lurched forward into motion.
+It happened so fast the onlookers 
+could only stand helplessly and 
+watch them go
+　
+*1410
+#g_fo
+#pic UM1355.BS
+#g_fi
+#key1 0 2 64 128 128
+#key2 0 3 65 128 128
+$
+%1The ambulance arrived four minutes
+later
+%2Two minutes after that, a patrol car
+pulled up
+　
+#keyoff 0 2 64
+#keyoff 0 3 65
+*1420
+#seq_fo 2
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter VI 
+　
+*1430
+#keyon 0 0 60 128 128
+#wipe8 UM0800.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\04010.VAB;1
+#keyon 0 4 67 128 128
+$
+A loud thud echoed directly below 
+them, cutting off that eerie melody,
+followed by the long blare of a car 
+horn.
+Startled, the boys leaned out over
+the railing
+　
+#keyoff 0 4 67
+*1440
+#g_fo
+#pic UM1440.BS
+#g_fi
+$
+Looking down, they caught the girl
+at the exact moment she slammed onto
+the hood of a car
+　
+*1450
+#g_fo
+#pic UM0280.BS
+#g_fi
+$
+After a split-second pause, the boys
+started to sprint down the stairs
+Before they could, though, a slight 
+figure with long hair jumped out of 
+the car
+Instinctively, the three of them
+ducked behind the railing
+　
+*1460
+#g_fo
+#pic UM0800.BS
+#g_fi
+$
+"Help me. Please, help me."
+The girl's faint voice carried up to
+them.
+　
+*1470
+$
+The figure from the car hastily 
+gathered the girl up and shouted, 
+"I'll take her to the hospital!
+　
+*1480
+#g_fo
+#pic UM0215.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+With that, they climbed straight
+back into the car
+By the time the boys scrambled down 
+the stairs and burst out onto the 
+street, the car was already pulling 
+away.
+A pitch-black sedan slipped beneath 
+the pedestrian overpass and sped off
+into the distance
+　
+*1490
+#g_fo
+#pic UM0830.BS
+#g_fi
+$
+"H-Hey...
+Pomade murmured
+"W-Wait..."
+Giants Cap piped up
+Unable to answer either of them,
+Tigers Cap hung his head.
+　
+#keyoff 0 1 62
+*1500
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 9 76 128 128
+$
+Just then, Tigers Cap noticed 
+something
+At his feet, right where the girl 
+had been lying, rested a small scrap
+of metal...
+　
+#keyoff 0 9 76
+#sevabclose
+*1510
+#g_fo
+#pic UM1510.BS
+#g_fi
+$
+"Huh...?"
+Tigers Cap crouched down and picked 
+it up from where it lay on a manhole
+cover
+It was a lapel pin shaped like the
+letters E and W
+Far off, the murky sky flashed with 
+lightning
+　
+#seq_fo 2
+#seqclose
+*1520
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter Six
+　
+*1530
+#keyon 0 0 60 128 128
+#wipe8 UM1530.BS
+#keyoff 0 0 60
+#sevabclose
+*0004
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\02020.VAB;1
+#keyon 0 0 60 80 80
+$
+Because of the unforeseen accident, 
+their schedule had slipped badly.
+They were already well over ten 
+minutes behind.
+"What are we supposed to do now?"
+Kikuo was the first to break the
+silence
+　
+*1540
+#g_fo
+#pic UM1540.BS
+#g_fi
+$
+Beyond the windshield, all four 
+lanes in both directions were packed
+bumper to bumper, not moving an 
+inch.
+At first, they wondered if it was 
+caused by the roadwork blocking the 
+far-left lane
+　
+*1550
+$
+Soon enough, though, there was no 
+mistaking the real reason: a police 
+checkpoint.
+　
+*1560
+#g_fo
+#pic UM1330.BS
+#g_fi
+$
+In the back seat, the girl lay
+stretched out with her head resting 
+on Riichi's lap
+Whether from her broken leg or
+internal injuries, she was sweating 
+profusely and letting out occasional
+groans as if suddenly remembering 
+the pain.
+　
+*1570
+$
+Non kept glancing back over his 
+shoulder, gazing anxiously at the 
+girl.
+　
+*1580
+$
+"What are we gonna do?!
+Kikuo barked for the second time.
+Riichi had been gently stroking the 
+girl's hair
+He kept his eyes shut, saying 
+nothing
+　
+*1590
+#g_fo
+#pic UM1590.BS
+#g_fi
+$
+From the car radio they had left
+running, a news bulletin began to 
+play.
+"...A heavy rain and flood advisory 
+has been issued. Drivers are urged
+to exercise extreme caution
+　
+*1600
+$
+Now for breaking news: around three 
+o'clock, an armed trio stormed the
+Senriyama branch of Tozai Bank, 
+stole roughly 150 million yen in
+cash, and fled.
+　
+*1610
+$
+During the heist, one of the
+perpetrators... branch manager
+Kabuto...
+　
+*1620
+#g_fo
+#pic UM0920.BS
+#g_fi
+$
+Unable to hold back any longer, 
+Kikuo shouted at the top of his 
+lungs
+"What are we gonna do?!
+"Keep your voice down."
+Riichi snapped his eyes open and
+rebuked him
+　
+*1630
+$
+"We should've just left this little 
+brat back there! Damn it!
+Kikuo whipped around and glared at
+the girl.
+　
+*1640
+#g_fo
+#pic UM1640.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+"I told you to shut up!
+Finally losing his patience, Riichi 
+grabbed Kikuo's shoulder with one 
+hand and snapped at him
+%1Kikuo clicked his tongue and spat on
+the floor
+　
+#keyoff 0 1 62
+*1650
+$
+Riichi let go of Kikuo's jacket
+"We didn't have any other choice
+back there. Or would you rather have
+been reported for a hit-and-run?"
+　
+*1660
+#g_fo
+#pic UM1590.BS
+#g_fi
+$
+The radio droned on incessantly 
+about the bank robbers in the Ebisu 
+Mask and Daikoku Mask
+"Police headquarters has set up 
+checkpoints across all major transit
+routes as they search for the 
+suspects...
+　
+*1670
+#g_fo
+#pic UM0920.BS
+#g_fi
+$
+"Either way, we're screwed just the 
+same, damn it!"
+Kikuo yelled.
+　
+*1680
+#g_fo
+#pic UM0930.BS
+#g_fi
+$
+"Hey, let's get out of here, quick.
+They're gonna catch us. They're 
+gonna catch us.
+Non whimpered, on the verge of
+tears
+　
+*1690
+#g_fo
+#pic UM1030.BS
+#g_fi
+$
+"Shut up! We're only in this mess 
+because you caused the damn wreck!"
+Kikuo's fist slammed into Non's 
+face.
+　
+*1700
+$
+The impact snapped Non's head to the
+side.
+"Stop it! Will you cut it out!"
+Riichi shouted.
+　
+*1710
+#g_fo
+#pic UM1590.BS
+#g_fi
+$
+The radio kept broadcasting the 
+news.
+　
+*1720
+$
+"...Branch Manager Koji Kabuto was
+rushed to a hospital immediately, 
+but died shortly afterward from 
+severe blood loss
+Police have reclassified the
+investigation as a robbery-murder 
+case...
+　
+*1730
+#g_fo
+#pic UM0930.BS
+#g_fi
+$
+"He's dead...
+Non muttered.
+　
+*1740
+#g_fo
+#pic UM0920.BS
+#g_fi
+$
+Kikuo turned to face Riichi
+"Come on, let's get out of here!
+Let's kill this brat and run for
+it!
+"I know."
+Riichi said, keeping him in check
+　
+*1750
+#g_fo
+#pic UM0910.BS
+#g_fi
+$
+Riichi exhaled slowly as if to ease 
+the tension, then spoke
+"Still, there's no need to kill this
+girl, is there?
+"Why not?!"
+Kikuo demanded immediately.
+　
+*1760
+$
+Riichi continued in an even, matter-
+of-fact tone.
+"Ever since the crash, she's been 
+out cold. We can just leave her in
+the car
+It's not like she's seen our faces.
+　
+*1770
+#g_fo
+#pic UM1780.BS
+#g_fi
+$
+"Then let's get moving, right now!"
+Kikuo urged
+Riichi shook his head
+"No good. The streets outside are 
+already crawling with cops.
+　
+*1790
+$
+"Then what the hell do we do?!"
+Kikuo yelled.
+"I know! I know, so shut up!"
+At last, Riichi snapped
+　
+*1800
+#g_fo
+#pic UM1530.BS
+#g_fi
+$
+An uneasy silence stretched inside
+the car
+The gridlocked traffic still hadn't 
+budged an inch.
+　
+*1805
+#keyoff 0 0 60
+#ov_lap UM1805.BS 50
+#keyon 0 2 64 128 128
+$
+Raindrops began tapping lightly 
+against the windows, steadily 
+picking up speed.
+The radio played the news bulletin
+over and over
+　
+*1810
+#g_fo
+#pic UM1810.BS
+#g_fi
+$
+Suddenly, Riichi muttered
+"There.
+Slowly, he pointed toward the far 
+left edge of the windshield
+　
+*1820
+#keyoff 0 2 64
+#sevabclose
+#seq_fo 2
+#seqclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\02020.VAB;1
+#keyon 0 2 64 128 128
+#keyon 0 0 60 80 80
+$
+There, cordoning off a square 
+section on the left side of the 
+road, stood a yellow-and-black
+checkered barricade
+A sign beside it read in large
+letters: 
+　
+*1830
+$
+"SEWER CONSTRUCTION
+　
+*1840
+$
+"We're escaping through there."
+　
+#keyoff 0 2 64
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+*1850
+#g_fo
+#pic UM1850.BS
+#g_fi
+#key1 0 3 65 128 128
+$
+Just then
+The girl slowly sat up.
+Then she swiveled her head from side
+to side, her eyes slowly grazing
+over each of their faces.
+%1Somewhere in the distance, thunder
+rumbled
+　
+#keyoff 0 3 65
+#sevabclose
+*1860
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter VII
+　
+*1870
+#keyon 0 0 60 128 128
+#wipe8 UM1870.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\SND\UM008
+#seqon \UM\SND\UM008.SEQ;1
+#sevabon \UM\SND\02025.VAB;1
+#keyon 0 0 60 60 60
+$
+Before they knew it, the boys had 
+made their way to the park.
+The three of them sat side by side
+on a bench.
+The rain that had just started was
+dripping from the small roof
+overhead.
+　
+*1880
+#g_fo
+#pic UM1880.BS
+#g_fi
+$
+"What should we do?
+Giants Cap was the first to whimper
+"What do you mean, what should we 
+do...
+Pomade muttered weakly and glanced
+over at Tigers Cap.
+　
+#keyoff 0 0 60
+*1890
+#g_fo
+#pic UM1870.BS
+#g_fi
+#keyon 0 1 62 80 80
+#keyon 0 2 64 80 80
+$
+The boy in the Tigers cap stared
+blankly up at the murky sky
+The rain beat down harder and harder
+as thunder crashed overhead
+　
+*1900
+#keyoff 0 2 64
+#keyoff 0 1 62
+#seq_fo 2
+#seqclose
+#ov_lap GATE.BS
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter Seven
+　
+*1910
+#keyon 0 0 60 128 128
+#wipe8 UM1910.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\02025.VAB;1
+#keyon 0 0 60 80 80
+$
+"Stop it!
+Non's shrill voice echoed inside the
+cramped car
+　
+*1920
+$
+"Shut up! She saw our faces
+We got no choice but to kill her!
+Kikuo's voice trembled as he
+desperately held Non back
+　
+*1930
+#g_fo
+#pic UM1930.BS
+#g_fi
+$
+Turning his face away, Riichi 
+tightened his grip around the girl's
+throat, squeezing harder and harder
+Blood surged into the girl's face,
+turning it dark red
+　
+*1940
+$
+"Stop it! Are you going to kill 
+again? Are you going to kill
+again?!
+Non kept screaming.
+Gradually, the color of the girl's
+face shifted from red to deathly
+pale.
+　
+*1950
+#g_fo
+#pic UM1950.BS
+#g_fi
+$
+"Shut up! I said shut up!
+Kikuo frantically clapped a hand
+over Non's mouth.
+But Non knocked his hand away,
+sobbing and screaming
+"I can't take this anymore! I can't 
+take this anymore!"
+　
+*1960
+#key1 0 3 65 128 128
+$
+A look of torment crossed Riichi's
+face as well.
+Just then
+%1A car behind them blared its horn 
+sharply
+　
+#keyoff 0 3 65
+*1970
+#g_fo
+#pic UM1805.BS
+#g_fi
+#key1 0 4 67 128 128
+$
+Before they realized it, the jam had
+cleared and traffic was starting to 
+move.
+The strength drained from Riichi's
+hands
+%1Panicking, Non stomped on the gas
+The car began to roll forward 
+slowly.
+　
+#keyoff 0 4 67
+*1980
+#g_fo
+#pic UM1980.BS
+#g_fi
+#keyon 0 5 69 128 128
+$
+Up ahead, the tiny red lights of a
+checkpoint came into view
+They had no choice left
+Careful not to draw attention, they 
+turned into a side alley.
+　
+#keyoff 0 5 69
+*1990
+#keyon 0 6 71 128 128
+$
+Then the three of them rummaged 
+through the trunk for flashlights,
+grabbed the cash-stuffed bags, and
+stepped out of the car.
+　
+#seq_fo 2
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+The pouring rain lashed against 
+them.
+They decided to take the girl along 
+as a hostage.
+　
+#keyoff 0 6 71
+#keyoff 0 0 60
+#sevabclose
+#seqclose
+*2000
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter VIII 
+　
+*2010
+#keyon 0 0 60 128 128
+#wipe8 UM1870.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\SND\UM008
+#seqon \UM\SND\UM008.SEQ;1
+#sevabon \UM\SND\SE\04010.VAB;1
+#keyon 0 7 72 60 60
+$
+Darkness was quietly beginning to 
+envelop the park.
+The downpour showed no sign of
+letting up, and thunder shook the 
+air
+The boys did not go home; they
+stayed sitting on the bench, on and 
+on.
+　
+*2020
+$
+Giants Cap and Pomade kept saying 
+the same things over and over again
+　
+*2030
+#g_fo
+#pic UM1880.BS
+#g_fi
+$
+"Maybe that girl's mom and dad are
+over at our houses right now.
+"Idiot, they'd be at the hospital.
+After a hit that hard, she's
+definitely been admitted.
+　
+*2040
+$
+"Then maybe the cops are coming to
+arrest us..."
+"Are you stupid? We weren't the ones
+who hit her, so why would we get
+arrested?
+　
+*2050
+#g_fo
+#pic UM1870.BS
+#g_fi
+$
+"Really? You mean it?
+"...Probably.
+"What do you mean, 'probably'? Don't
+say 'probably'!
+　
+*2060
+$
+"How should I know? Still, it was 
+because we... because we did that,
+that all of it happened..."
+"N-No way... B-But we..."
+　
+*2070
+$
+They went through this same exchange
+over and over again
+　
+*2080
+#g_fo
+#pic UM2080.BS
+#g_fi
+$
+Tigers Cap, who had stayed dead 
+silent, abruptly stood up
+"Let's go home.
+"B-But...
+Giants Cap said
+　
+*2090
+#g_fo
+#pic UM0030.BS
+#g_fi
+$
+"Look how late it is already. We
+have to go home..."
+"Yeah, but what if...
+Pomade protested.
+　
+*2100
+$
+"We can't stay here forever, can
+we?
+Tigers Cap urged them
+The other two slowly nodded
+　
+*2110
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Pomade stood up, forcing a smile
+onto his face as he spoke
+"Yeah, that's right. For all we 
+know, maybe she died right there. 
+And if she did, nobody will know
+about us...
+He trailed off mid-sentence
+　
+#seq_fo 2
+#seqclose
+*2120
+#g_fo
+#pic UM5495.BS
+#g_fi_change 80 80 80
+#key1 0 8 74 128 128
+$
+%1The boys dashed out into the rain
+　
+#keyoff 0 7 72
+#keyoff 0 8 74
+#sevabclose
+*2130
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter VIII 
+　
+*2140
+#keyon 0 0 60 128 128
+#wipe8 BLACK.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\04020.VAB;1
+#key2 0 1 60 128 128
+#key1 0 8 74 128 128
+#keyon 0 0 65 100 100
+#keyon 0 0 62 80 80
+$
+%1How long had they been wandering
+around down here?
+%2The foul stench and pitch darkness, 
+the roar of rushing water, and their
+own exhaustion and hunger were
+steadily warping their sense of 
+time.
+　
+*2150
+$
+There was no doubt about it: they 
+were lost
+The sewers twisted like a labyrinth,
+and before long they had no idea
+which way they were heading
+　
+#keyoff 0 8 74
+*2160
+#g_fo
+#pic UM2160.BS
+#g_fi
+$
+"How about this one?"
+Kikuo's voice echoed.
+The flashlight in his hand lit up 
+the ceiling
+　
+*2170
+#g_fo
+#pic BLACK.BS
+#g_fi
+#key1 0 2 64 128 128
+$
+Riichi was up there
+%1Perched on a narrow iron ladder 
+running up the side wall, he was
+straining with all his might to push
+open a manhole cover.
+"No good! It won't budge at all
+Damn it, it's too heavy."
+　
+#keyoff 0 2 64
+*2180
+#keyon 0 3 65 128 128
+$
+Riichi slowly climbed down the
+ladder.
+"What are we gonna do now?"
+Kikuo barked in fury.
+They had tried this countless times 
+already, and not a single cover had 
+lifted even slightly.
+　
+#keyoff 0 3 65
+*2190
+#g_fo
+#pic UM2160.BS
+#g_fi
+$
+"What if we call for help, real 
+loud?
+Non muttered.
+　
+*2200
+#g_fo
+#pic UM2200.BS
+#g_fi
+#keyon 0 9 76 128 128
+$
+"Are you an idiot?"
+Kikuo kicked up a spray of filthy 
+water
+"You trying to lead the cops
+straight to us?
+　
+#keyoff 0 9 76
+*2210
+#g_fo
+#pic UM2210.BS
+#g_fi
+$
+Stepping off the ladder, Riichi took
+the flashlight from Kikuo
+The beam picked out Kikuo's and 
+Non's exhausted faces
+Two large bags hung from Kikuo's
+arms.
+　
+*2220
+#g_fo
+#pic UM2220.BS
+#g_fi
+$
+A small girl was carried on Non's 
+back.
+"Forget about escaping through a
+manhole."
+Riichi announced.
+　
+*2230
+#g_fo
+#pic UM2230.BS
+#g_fi
+$
+Overhead, there were any number of
+manholes leading up to the street
+Yet knowing that every one of them
+was useless only sharpened their
+frustration
+　
+*2240
+$
+"We follow the current. Do that, and
+we ought to reach the end of the
+line--the sewage treatment plant out
+in the suburbs.
+Riichi said
+"Can we get out from there?
+Kikuo asked
+　
+*2250
+#g_fo
+#pic UM2250.BS
+#g_fi
+$
+Ignoring him, Riichi aimed the beam 
+downstream and stepped forward.
+　
+*2260
+#g_fo
+#pic UM2260.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+"Can we really get out of here?!"
+Kikuo's voice echoed.
+Riichi kept his eyes fixed straight 
+ahead and walked on
+Left behind, the other two sighed 
+and followed after him.
+　
+*2270
+$
+They had no other choice.
+"Damn it, I need some water
+Son of a bitch!
+Kikuo's shout echoed.
+　
+*2280
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+They had been trapped deep inside a 
+cold, narrow darkness
+　
+#keyoff 0 1 62
+#keyoff 0 1 60
+#keyoff 0 0 65
+#keyoff 0 0 62
+*2290
+#sevabclose
+#seq_fo 2
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+#ov_lap GATE.BS
+$
+
+
+
+Chapter IX 
+　
+*2300
+#keyon 0 0 60 128 128
+#wipe8 UM2300.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\04020.VAB;1
+#keyon 0 4 67 128 128
+$
+The telephone was ringing
+Its grating electronic tone kept
+ringing on and on
+　
+*2310
+#g_fo
+#pic UM2310.BS
+#g_fi
+$
+"Hey, come on. Answer the phone."
+His mother's voice carried from the 
+kitchen into the living room.
+"I've got my hands full right now.
+Please.
+　
+*2320
+#g_fo
+#pic UM2300.BS
+#g_fi
+$
+The phone kept ringing, maddeningly 
+persistent.
+　
+*2330
+#g_fo
+#pic UM2310.BS
+#g_fi
+$
+"Come on, hurry up, get the..."
+It wasn't that he couldn't hear it.
+He could hear both his mother's 
+voice and the electronic ring all 
+too clearly -- sickeningly so
+　
+*2340
+$
+Yet he stood frozen in front of the 
+telephone, unable to move
+The boy who had worn the Tigers Cap 
+stared at the phone without moving a
+muscle.
+　
+*2350
+#g_fo
+#pic UM2300.BS
+#g_fi
+$
+Could it be from the girl's parents
+Could it be from the police
+At the thought, he couldn't move.
+　
+*2360
+#g_fo
+#pic UM2360.BS
+#g_fi
+$
+"Not here? ...Honestly, where did 
+that boy go?"
+Wiping her wet hands on her apron,
+his mother walked from the kitchen
+into the living room.
+　
+*2370
+$
+"You're right here... Why didn't you
+answer it?"
+His mother reached for the receiver
+　
+*2380
+#g_fo
+#pic UM2380.BS
+#g_fi
+$
+"Waaah!
+The boy threw himself in front of 
+the phone, blocking her way
+　
+*2390
+$
+"It's fine! The call's for me!"
+"What a strange child. You've been
+acting odd today. Hurry up and
+answer the phone.
+　
+*2400
+$
+"I know. Just go back over there.
+He shooed his mother away
+　
+#keyoff 0 4 67
+*2410
+#g_fo
+#pic UM2410.BS
+#g_fi
+#keyon 0 5 69 128 128
+$
+Once his mother retreated to the
+kitchen, he let out a long breath,
+steeled himself, and picked up the
+receiver.
+"Hello...?"
+　
+#keyoff 0 5 69
+#seq_fo 2
+*2420
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter IX 
+　
+*2430
+#keyon 0 0 60 128 128
+#wipe8 UM2430.BS
+#keyoff 0 0 60
+#sevabclose
+#sevabon \UM\SND\SE\04020.VAB;1
+#key1 0 0 60 128 128
+#key2 0 1 62 128 128
+$
+%1Perhaps it was a fever from her 
+broken bone
+%2Atop Non's broad back, the girl was 
+drenched in sweat
+Non picked his way carefully through
+the filthy water flowing steadily 
+from behind them toward the front
+　
+*2440
+$
+It must have been from the rain
+The foul water was already nearly up
+to Non's knees, and the current was 
+fierce.
+Non lost his footing and stumbled
+The girl let out a small shriek
+　
+*2450
+#g_fo
+#pic UM2450.BS
+#keyoff 0 0 60
+#keyoff 0 1 62
+#seqrev studioB 4
+#vabon \UM\SND\UM008
+#seqon \UM\SND\UM008.SEQ;1
+#keyon 0 0 60 128 128
+#keyon 0 1 62 128 128
+#g_fi
+$
+"It's all right."
+Non spoke gently to the girl.
+Throughout this long trek, Non had
+murmured words of encouragement to
+her over and over
+Yet, whether from the pain of her 
+injuries or sheer terror, the girl
+refused to say a word
+　
+*2460
+$
+"What's your name? What should I
+call you?
+I'm Non -- well, my real name is
+Yasuke. Written with 'No' for field 
+and 'Suke' for lend-a-hand.
+Everyone just takes the 'No' and
+calls me Non. How about you?"
+　
+#keyoff 0 1 62
+#keyoff 0 0 60
+#sevabclose
+*2470
+*0005
+#g_fo
+#pic UM2160.BS
+#g_fi
+#sevabon \UM\SND\SE\04020.VAB;1
+#keyon 0 0 60 90 90
+#keyon 0 1 62 90 90
+$
+The girl remained silent, just as 
+before.
+"Leave the damn brat alone!
+Kikuo barked, spitting out the
+words
+　
+*2480
+#g_fo
+#pic UM2480.BS
+#g_fi
+$
+"It's Kou."
+Unable to watch any longer, Riichi
+called back from ahead.
+"Kaori Kou. I saw her name tag
+earlier."
+　
+*2490
+#g_fo
+#pic UM2430.BS
+#g_fi
+$
+Non broke into a smile.
+"I see. Kaori Kou, huh? What a cute 
+name.
+　
+*2500
+$
+Overwhelmed, perhaps, by Non's
+unexpected kindness in the dark, the
+girl answered in a frail voice.
+"Thank you.
+Non's round face crumpled with
+delight
+　
+*2510
+#g_fo
+#pic UM1340.BS
+#g_fi
+$
+Pressing her head against Non's 
+cheek, the girl asked in a tiny,
+barely audible voice,
+"Hey... are you guys really bank
+robbers?"
+　
+#keyoff 0 0 60
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+#seqclose
+*2520
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM004
+#seqon \UM\UM004.SEQ;1
+#pic UM2230.BS
+#sevabon \UM\SND\SE\04020.VAB;1
+#keyon 0 0 60 90 90
+#keyon 0 1 62 90 90
+#g_fi
+$
+Non was startled that the silent
+girl had suddenly asked a question.
+Yet he was so overjoyed that he gave
+a big nod without thinking.
+He scrambled to cover it up, but it 
+was already too late.
+　
+*2530
+#g_fo
+#pic UM2450.BS
+#g_fi
+$
+"Hey... is it true you shot someone 
+there? Are you murderers?
+This time, it was Non who fell
+silent.
+"You're going to kill me too, aren't
+you?"
+Breathing faintly against his ear,
+the girl whispered.
+Non shook his head hard from side to
+　
+$
+side.
+　
+*2540
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Why not?
+The girl sounded bewildered
+Non shifted his heavy frame and 
+answered sorrowfully.
+"I don't want to suffer from any
+more memories."
+In the darkness, the girl smiled...
+　
+#keyoff 0 1 62
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2550
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter X
+　
+*2560
+#keyon 0 0 60 128 128
+#wipe8 UM2410.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+*0006
+$
+"It's me. Me.
+A familiar voice echoed through the 
+receiver.
+It was Pomade
+　
+*2570
+#g_fo
+#pic UM2570.BS
+#g_fi
+$
+Tigers Cap let out an involuntary 
+sigh of relief.
+"Did something happen?"
+Pulling himself together, Tigers Cap
+asked
+"Yeah."
+A listless voice came through the 
+line.
+　
+*2580
+#g_fo
+#pic UM2580.BS
+#g_fi
+$
+"What's wrong?"
+After a moment of silence, the voice
+finally spoke again
+"Yeah..
+I've been... watching TV the whole
+time, and..
+...it doesn't look like it's on the 
+news yet.
+　
+*2590
+#g_fo
+#pic UM2570.BS
+#g_fi
+$
+"Right, probably not yet. If it 
+makes the news, it'll be tomorrow 
+morning."
+"Yeah..."
+"What's the matter with you? Pull 
+yourself together."
+　
+*2600
+#g_fo
+#pic UM2580.BS
+#g_fi
+$
+On the other end of the line, he
+seemed to hesitate over whether to
+say it.
+A moment later, though, his hushed
+voice came through.
+　
+*2610
+$
+"Has anyone contacted you?"
+"Who from?"
+"You know who. Like... from that
+girl's family... or the cops.
+　
+*2620
+#g_fo
+#pic UM2570.BS
+#g_fi
+$
+"Did they call your place?"
+Tigers Cap asked back, flustered.
+"No, no, no, no!"
+A frantic denial came back over the 
+line.
+　
+*2630
+$
+"Don't scare me like that."
+"Still, why haven't they? They
+should've figured it out right away.
+That we..
+...that what we did is why she ended
+up like that.
+　
+*2640
+#g_fo
+#pic UM2640.BS
+#g_fi
+$
+Tigers Cap checked once more that 
+his mother was in the kitchen, then 
+spoke in a low voice.
+　
+*2650
+$
+"Maybe that just means she's
+critically injured.
+"Critically injured..."
+"Yeah."
+Both of them fell silent before they
+knew it
+　
+*2660
+#g_fo
+#pic UM2570.BS
+#g_fi
+$
+"You're going to school tomorrow, 
+right?"
+Pomade said
+"Yeah, of course.
+Tigers Cap answered weakly.
+"All right, see you at school 
+tomorrow.
+"Yeah, at school.
+　
+*2670
+$
+"Night.
+"Yeah, good night."
+　
+#seq_fo 2
+#seqclose
+*2680
+#g_fo
+#pic UM2300.BS
+#g_fi
+#sevabon \UM\SND\01060.VAB;1
+#key1 0 0 60 128 128
+$
+%1He slowly set the receiver down
+He let out another sigh
+　
+#keyoff 0 0 60
+*2690
+#g_fo
+#pic UM2570.BS
+#g_fi
+#key2 0 1 62 128 128
+#key1 0 2 64 128 128
+$
+%2At that exact moment, the electronic
+ring sounded again.
+%1This time, he picked up the receiver
+at once
+"Hello?
+He caught his breath and waited for 
+a reply
+　
+#keyoff 0 2 64
+#keyoff 0 1 62
+#sevabclose
+*2700
+$
+"It's me. Me.
+It was Giants Cap
+　
+*2710
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter X
+　
+*2720
+#keyon 0 0 60 128 128
+#wipe8 BLACK.BS
+#keyoff 0 0 60
+#sevabclose
+#sevabon \UM\SND\SE\04020.VAB;1
+#keyon 0 1 62 128 128
+#key2 0 0 60 128 128
+#key1 0 8 74 128 128
+#keyon 0 6 71 128 128
+$
+%1Out in the darkness, there was a
+strange sound
+%2Apart from the sloshing footsteps of
+the three men wading through the
+water, something else was making a
+noise
+It was a quicker, staccato sound.
+A faint, scraping sound, like 
+something scratching.
+　
+#keyoff 0 6 71
+#keyoff 0 8 74
+*2730
+#key1 0 6 71 128 128
+$
+Something was writhing.
+%1Along the pipes running across the
+wall like veins in a leaf, something
+was..
+　
+#keyoff 0 6 71
+*2740
+#g_fo
+#pic UM2260.BS
+#g_fi
+$
+"What is that?"
+Riichi swung his flashlight toward
+the sound
+Everyone's eyes followed the beam
+　
+*2750
+#g_fo
+#pic UM2750.BS
+#g_fi
+$
+"Aaaah!
+The girl's shriek echoed.
+At the same instant, all three men
+shouted in unison
+　
+*2760
+#g_fo
+#pic UM2760.BS
+#keyoff 0 1 62
+#keyoff 0 0 60
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#keyon 0 1 62 128 128
+#keyon 0 0 60 128 128
+#g_fi
+#keyon 0 6 71 128 128
+$
+"R-A-T-S!
+Plump, bloated rats were marching in
+a swarm along the rows of metal 
+pipes
+Like the four of them, the rats were
+heading deeper and deeper into the
+sewer
+　
+#keyoff 0 6 71
+*2770
+#g_fo
+#pic UM2180.BS
+#g_fi
+$
+"A parade of sewer rats, huh?
+Riichi muttered
+The corners of Kikuo's lips peeled
+back in a grin.
+"A parade of sewer humans."
+　
+*2780
+#g_fo
+#pic UM2260.BS
+#g_fi
+#keyon 0 6 71 128 128
+$
+Ignoring him, Riichi said, "As long 
+as we don't provoke them, we'll be
+fine.
+Then, aiming the flashlight forward,
+"Let's move."
+He spoke resolutely
+　
+#keyoff 0 6 71
+*2790
+#g_fo
+#pic UM2430.BS
+#g_fi
+$
+"It's going to be okay, all right?"
+Non told the girl in a trembling
+voice, trying to reassure her
+　
+*2800
+#g_fo
+#pic UM2800.BS
+#g_fi
+#keyon 0 7 72 128 128
+$
+Kikuo clicked his tongue and kicked 
+the pipe.
+A metallic clang rang out
+　
+#keyoff 0 7 72
+*2810
+#g_fo
+#pic UM2760.BS
+#g_fi
+#keyon 0 6 71 128 128
+$
+Several of the rats leaped in 
+fright.
+Their fur bristled, and all at once 
+they began to snarl
+　
+#keyoff 0 6 71
+#keyoff 0 0 60
+*2820
+$
+"Eeek!"
+The girl's scream echoed through the
+tunnel once more.
+Non shrank back in terror
+He could not move a single step from
+the spot.
+　
+*2830
+#g_fo
+#pic UM2800.BS
+#g_fi
+#keyon 0 7 72 128 128
+#key1 0 7 72 128 128
+$
+Amused, Kikuo kept kicking the pipe
+%1Dull metallic clangs rang out one 
+after another
+　
+#keyoff 0 7 72
+#keyoff 0 7 72
+*2840
+#g_fo
+#pic UM2840.BS
+#g_fi
+#keyon 0 6 71 128 128
+$
+Before long, the rats' snarls filled
+the sewer, swelling into a deafening
+chorus that made them want to clap
+their hands over their ears
+Out of the darkness, dozens of eyes 
+gleamed fiercely, glaring down at 
+Kikuo and the others.
+　
+*2850
+#g_fo
+#pic UM2850.BS
+#g_fi_change 90 90 90
+$
+"Stop it! Knock it off!
+Riichi grabbed Kikuo by the upper 
+arm
+"What, are you scared, Riichi?"
+Kikuo taunted him
+　
+*2860
+$
+"You idiot!
+Riichi roared in fury
+"That's a gas pipe you're kicking!"
+Kikuo hastily pulled his foot back
+from the pipe
+　
+*2870
+#g_fo
+#pic UM2260.BS
+#g_fi
+#keyon 0 0 62 128 128
+$
+Aiming the narrow beam of light 
+deeper into the sewer once more,
+Riichi began to walk.
+Clicking his tongue, Kikuo hoisted
+the two bags back onto his shoulder 
+and followed.
+Non hurried after the two of them as
+well.
+　
+*2880
+#g_fo
+#pic UM2430.BS
+#g_fi
+$
+Swaying on his back, the girl seemed
+intently lost in thought.
+The rats were still snarling.
+　
+#keyoff 0 0 62
+#keyoff 0 1 62
+#keyoff 0 6 71
+#sevabclose
+#seq_fo 2
+#seqclose
+*2890
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XI 
+　
+*2900
+#keyon 0 0 60 128 128
+#wipe8 UM2900.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\05010.VAB;1
+#keyon 0 0 60 128 128
+$
+"Good morning."
+"Good morning."
+The cheerful voices of the children 
+echoed through the classroom.
+Yet inside the three boys' hearts, a
+downpour raged just like the weather
+outside
+　
+*2910
+$
+They hadn't slept a wink all night.
+Their faces were pale, their eyelids
+swollen
+Huddled together in a corner of the 
+classroom, they stared fixedly at a 
+single spot
+　
+*2915
+#g_fo
+#pic UM2915.BS
+#g_fi
+$
+At the absent girl's desk..
+　
+*2920
+$
+"She's out today after all.
+"Yeah."
+"..."
+"It wasn't on the news, was it?
+"No."
+"..."
+　
+*2930
+$
+"Her injuries... they aren't that 
+bad, right?
+"..."
+"How should I know?
+"What happened wasn't our fault,
+right?"
+　
+*2940
+$
+"Of course not... Right?"
+"..."
+In hushed voices, they repeated the 
+exact same exchange they had gone 
+through yesterday, over and over
+again
+　
+*2950
+#g_fo
+#pic UM2900.BS
+#g_fi
+$
+Suddenly, the classroom grew noisy.
+"The teacher's coming!"
+Someone shouted
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*2960
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 11 
+　
+*2970
+#keyon 0 0 60 128 128
+#wipe8 UM2230.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\05010.VAB;1
+#keyon 0 1 62 128 128
+#keyon 0 2 64 128 128
+#key1 0 9 76 128 128
+$
+%1The scurrying footsteps of the rats 
+never once ceased
+Ordinarily, plugging their ears 
+might have been enough to block it
+out
+　
+#keyoff 0 9 76
+*2980
+$
+But after wandering through the dark
+for well over ten hours, it wore
+mercilessly on the frayed nerves of 
+the three cornered men.
+　
+#keyoff 0 2 64
+*2990
+#g_fo
+#pic UM2990.BS
+#g_fi
+$
+Even Non, who had been talking to 
+the girl only a little while ago, 
+had fallen completely silent.
+Riichi knitted his brow and simply
+kept trudging forward, step after 
+step.
+Kikuo kept chomping loudly on his 
+gum
+　
+*3000
+$
+Their breaking point arrived soon 
+enough.
+It came the very moment they
+realized the 324th corner they had
+turned was the exact same corner
+they had rounded roughly three hours
+earlier
+　
+*3010
+#g_fo
+#pic UM3010.BS
+#g_fi
+#keyon 0 12 81 128 128
+$
+Kikuo was the first to snap
+"Shut up! Shut up! Shut up!
+He kicked furiously at the murky
+sewage again and again.
+　
+#keyoff 0 12 81
+*3020
+#g_fo
+#pic UM2230.BS
+#g_fi
+$
+His screams and the splashing water 
+echoed through the sewer.
+Even so, that faint, rapid
+scratching sound kept right on.
+No--if anything, it was growing 
+louder.
+　
+*3030
+#g_fo
+#pic UM3030.BS
+#g_col
+#g_fi_change 90 90 90
+#key1 0 2 64 128 128
+$
+"Shut up, shut up, shut up!!"
+Kikuo swung his bag wildly.
+He slammed it against the wall over 
+and over.
+%1Their ranks thrown into chaos, the
+rats let out shrill squeaks
+　
+*3040
+#g_fo
+#pic UM3040.BS
+#g_fi
+$
+Riichi and the others rushed in to
+stop Kikuo.
+But the rats bristled every hair on 
+their bodies, bared their fangs, and
+immediately launched a
+counterattack
+　
+#keyoff 0 2 64
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+#seqclose
+*3050
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#pic UM2840.BS
+#sevabon \UM\SND\SE\05010.VAB;1
+#keyon 0 1 62 128 128
+#keyon 0 2 64 128 128
+#g_fi
+$
+"Aaaah!
+The girl's shriek shook the sewer
+The rats swarmed all over their 
+bodies, sinking their sharp teeth 
+into hands, legs, and every inch
+they could reach.
+　
+*3060
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Startled, Riichi dropped his
+flashlight into the sewage.
+In an instant, pitch blackness
+swallowed them.
+They thrashed desperately, trying to
+brush the rats off.
+There were simply too many of them.
+　
+#keyoff 0 2 64
+*3070
+#keyon 0 2 67 128 128
+$
+The angry shouts and sobs of all
+four tangled together
+"Aaargh..."
+　
+#keyoff 0 2 67
+#keyoff 0 2 64
+#keyoff 0 1 62
+#sevabclose
+*3080
+*運命　分岐２
+#pic BLACK.BS
+#bunki #1-2 #5 #4
+$
+1. "Give me the money--the money!"
+2. "Give me a cat--a cat!"
+3. "Give me the gun--the gun!"
+　
+*3100
+#1-2
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#pic UM2160.BS
+#sevabon \UM\SND\SE\05010.VAB;1
+#g_fi_change 100 100 100
+#keyon 0 1 62 70 70
+#keyon 0 2 64 70 70
+$start
+"Give me the money--the money!"
+Riichi reached blindly through the
+dark toward Kikuo
+"What? What did you say?"
+Kikuo couldn't make out his words
+　
+*3110
+#key1 0 3 65 128 128
+$
+"Hand it over!"
+Riichi wrenched one of the Boston 
+bags from Kikuo's grip.
+%1Shaking off the rats clinging even
+to the bag, he tore the zipper open
+　
+#keyoff 0 3 65
+*3120
+#g_fo
+#pic UM3120.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+He grabbed a thick bundle of ten- 
+thousand-yen bills, pulled out his
+lighter, and set them ablaze.
+　
+#keyoff 0 4 67
+*3130
+#ov_lap UM3130.BS
+#key1 0 2 64 128 128
+$
+A dim, flickering glow illuminated
+their surroundings.
+Riichi thrust the flames at the 
+rats.
+%1This time it was the rats that
+squealed in terror and scattered.
+　
+*3140
+#g_fo
+#pic UM3140.BS
+#g_fi
+$
+Riichi pulled out bundle after
+bundle of cash, built up the flames,
+and passed them to Kikuo and Non.
+They, too, shoved the burning bills 
+at the rats
+Startled by the searing heat, the 
+rats shrieked
+　
+*3150
+#ov_lap BLACK.BS
+$
+For a while, they glared back at the
+four of them with gleaming, 
+resentful eyes.
+Before long, however, they scattered
+and fled.
+　
+#keyoff 0 2 64
+#keyoff 0 2 64
+#keyoff 0 1 62
+#seq_fo 2
+*3160
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XII
+　
+*3170
+#keyon 0 0 60 128 128
+#wipe8 UM2915.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\05010.VAB;1
+#keyon 0 6 71 128 128
+#keyon 0 5 69 128 128
+$
+"Kanzawa.
+"Here."
+"Takinaka."
+"Heeere."
+"Tezuka."
+　
+*3180
+$
+The teacher was taking attendance,
+just as on any ordinary day
+　
+*3190
+$
+The windowpanes rattle violently.
+Outside, it wasn't just rain--a 
+fierce wind was raging as well.
+　
+*3200
+#g_fo
+#pic UM2900.BS
+#g_fi
+$
+At last, it was the girl's turn
+The boys swallowed hard
+Clammy sweat oozed from every inch
+of their bodies
+　
+*3210
+$
+Yet the teacher did not call the
+girl's name
+Instead, the teacher told the class
+"Well, it seems she'll be out sick
+from school for a while."
+　
+*3220
+#g_fo
+#pic BLACK.BS
+#g_fi
+#g_flash 1 220 220 220
+$
+The boys looked at one another.
+They froze on the spot at the 
+unexpected words.
+Their thoughts stopped dead in an 
+instant
+　
+*3230
+#g_fo
+#pic UM3230.BS
+#g_fi
+$
+Yet in the next moment, a flood of
+questions surged through their
+minds
+Why? Why?
+Why is she out sick
+　
+#keyoff 0 5 69
+#keyoff 0 6 71
+#sevabclose
+#seq_fo 2
+#seqclose
+*3240
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XII
+　
+*3250
+#keyon 0 0 60 128 128
+#wipe8 UM2280.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\06010.VAB;1
+#keyon 0 0 60 70 70
+#keyon 0 8 74 70 70
+$
+All strength drained from their 
+bodies.
+The three of them slumped down, 
+paying no mind to getting soaked.
+They slowly lowered the girl down as
+well.
+Unseen by any of them, the girl 
+plunged her hand into the filthy
+water
+　
+#keyoff 0 8 74
+*3260
+$
+"We did it. We did it!"
+"Yeahhh!"
+"Woohoo!"
+Their cries of joy echoed
+　
+*3270
+#g_fo
+#pic UM2230.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+Almost immediately, however, the
+four of them realized their mistake
+True, that first swarm had fled down
+the passage ahead
+Yet that rapid patter of tiny feet
+showed no sign of stopping.
+　
+*3280
+#g_fo
+#pic UM3280.BS
+#g_fi
+$
+An even louder sound than before was
+closing in from behind.
+A terrifyingly massive roar..
+　
+*3290
+$
+They froze in sheer terror.
+A swarm beyond anything before... 
+was surging... straight toward
+them!
+They had to move.
+Yet they could not move
+　
+#keyoff 0 1 62
+#keyoff 0 0 60
+#seq_fo 2
+#seqclose
+#keyon 0 1 62 128 128
+#keyon 0 0 60 70 70
+*3300
+#g_fo
+#pic UM3300.BS
+#g_fi
+$
+"Get up! Get up and run
+Get uuuup!"
+The girl's voice rang out with
+startling force
+　
+*3310
+#keyoff 0 1 62
+#keyoff 0 0 60
+#g_fo
+#pic BLACK.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#g_fi
+#keyon 0 1 62 128 128
+#keyon 0 0 60 70 70
+#keyon 0 9 76 128 128
+$
+Hearing her, Non was the first to 
+spring to his feet as if jolted
+　
+#g_fo
+#pic UM2480.BS
+#g_fi
+$
+He hoisted the girl onto his back at
+once and bolted into the darkness
+　
+#keyoff 0 9 76
+*3320
+#g_fo
+#pic UM3320.BS
+#g_fi
+#key1 0 9 76 128 128
+#key2 0 3 65 128 128
+$
+%1Next, Riichi scrambled to his feet.
+%2He pulled out another wad of bills, 
+lit it, and held it aloft like a
+torch
+Then he grabbed Kikuo by the collar,
+hauled him up, and shoved the bags
+into his arms
+　
+#keyoff 0 9 76
+#keyoff 0 3 65
+*3330
+#g_fo
+#pic UM3330.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+"You're carrying these.
+With that, Riichi broke into a run
+deeper down the passage
+Clutching the two bags tight to his 
+chest, Kikuo immediately chased 
+after Riichi.
+　
+#keyoff 0 4 67
+*3340
+#g_fo
+#pic UM3340.BS
+#g_fi
+$
+Riichi and Kikuo caught up with Non 
+and the girl right where the sewer
+split into two branches
+　
+*3350
+$
+From the left sewer tunnel, foul
+water came rushing fiercely toward
+them.
+The sewage from the left merged with
+the stream they had walked through
+and poured down into the right
+tunnel.
+　
+*3360
+$
+Which way
+Left, or right?
+　
+*3370
+#g_fo
+#pic UM2990.BS
+#g_fi
+$
+Hesitating, they stood paralyzed on 
+the spot.
+The rats were almost upon them.
+Dozens--no, hundreds of scampering
+footsteps drove them on
+　
+#keyoff 0 0 60
+#keyoff 0 1 62
+#sevabclose
+*3380
+*運命　分岐３
+#pic UM2990.BS
+#bunki #6 #7 #1-3
+$
+1. This time Kikuo shouted, "Left,
+   go left!"
+2. Voice trembling, Non yelled, "Go 
+   back, turn back!"
+3. Once again the girl shouted, 
+   "Right, go right!" 
+　
+*3390
+#1-3
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#g_fo
+#pic UM3390.BS
+#sevabon \UM\SND\SE\06010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#keyon 0 1 62 128 128
+$start
+Non dashed in
+The other two chased after him.
+Turning right, they spotted a square
+opening on the left just ahead in 
+the torchlight.
+The upper half of the wall had been 
+hollowed out from the middle up
+　
+*3400
+$
+"In there!"
+The girl let out a shrill scream.
+They all scrambled into the opening 
+at once
+　
+*3410
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Just as Riichi blew out the flame,
+the walls, the ceiling, and even the
+filthy water below were blanketed by
+swarming rats
+Hundreds--thousands--of rats surged 
+past like an avalanche.
+　
+*3420
+$
+With countless eyes glinting wildly,
+they raced past as if possessed
+Crouching inside the alcove with
+their heads in their arms, the four 
+could only wait for the horde to
+pass.
+As though fleeing in terror from
+something, the rats plunged deeper
+and deeper into the dark...
+　
+#keyoff 0 0 60
+#keyoff 0 1 62
+#seq_fo 2
+*3430
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XIII 
+　
+*3440
+#keyon 0 0 60 128 128
+#wipe8 UM3440.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\06010.VAB;1
+#keyon 0 5 69 128 128
+$
+"I think we really ought to tell the
+truth now."
+Giants Cap's eyes welled with tears
+Once first period ended, the boys 
+gathered again in the corner of the 
+classroom
+　
+*3450
+#g_fo
+#pic UM2915.BS
+#g_fi
+$
+"What are you talking about?"
+Pomade scolded him in a low voice
+"Something happened to her!
+"Just what are you saying?"
+Pomade sharpened his tone
+　
+*3460
+$
+"Isn't it weird?! Saying she's sick 
+like that!"
+Tears were on the verge of spilling 
+from Giants Cap's eyes.
+"W-Well, that's..."
+Pomade choked on his words.
+　
+*3470
+$
+"How could she be sick? Why? Why?
+Giants Cap's voice grew louder.
+Startled, Tigers Cap clamped a hand 
+over Giants Cap's mouth
+　
+*3480
+#g_fo
+#pic UM2900.BS
+#g_fi
+$
+He looked around.
+None of their classmates seemed to
+be paying them any attention.
+　
+*3490
+#g_fo
+#pic UM2915.BS
+#g_fi
+$
+Tigers Cap spoke in a hushed voice.
+"Keep your voice down. ...Listen to 
+me.
+We don't even know what's going on.
+So for now, we're better off not
+saying anything."
+"But...
+　
+*3500
+$
+"She really might just be sick, 
+right?"
+"Yeah, that's right."
+Pomade said
+　
+*3510
+$
+"Even so...
+Giants Cap refused to back down
+"But what if something terrible 
+happened...
+Tigers Cap glared at him, eyes wide
+"What do you mean, 'something 
+terrible'?!
+　
+*3520
+#keyoff 0 5 69
+#seq_fo 2
+#seqclose
+#g_fo
+#pic UM3440.BS
+#g_fi
+#keyon 0 5 69 128 128
+#key1 0 6 71 128 128
+$
+Suddenly, he raised his voice
+Everyone in the classroom turned to 
+look at them.
+%1Just then, the bell for second
+period rang
+　
+#keyoff 0 5 69
+*3530
+#ov_lap GATE.BS
+#keyoff 0 6 71
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 13 
+　
+*3540
+#keyon 0 0 60 128 128
+#wipe8 BLACK.BS
+#keyoff 0 0 60
+#sevabclose
+#sevabon \UM\SND\SE\06010.VAB;1
+#keyon 0 0 60 128 128
+#keyon 0 8 74 128 128
+$
+Silence finally returned to the 
+darkness.
+"Did they leave? Those bastards..."
+Riichi raised his head cautiously
+　
+#keyoff 0 8 74
+*3550
+$
+"We made it."
+Kikuo slowly pushed himself up.
+　
+*3560
+#g_fo
+#pic UM3120.BS
+#g_fi
+#key1 0 2 64 128 128
+#key2 0 3 65 128 128
+$
+%1"We owe that to Kou."
+%2Riichi pulled out his lighter and 
+set fire to another wad of bills.
+The small, flickering flame 
+illuminated the cramped, shelf-like 
+hollow.
+　
+#keyoff 0 3 65
+#keyoff 0 2 64
+*3570
+#g_fo
+#pic UM3280.BS
+#g_fi
+$
+Clutching the bag protectively, 
+Kikuo sat down beside Riichi.
+Yet deep inside the dim hollow, Non 
+showed no sign of getting up.
+　
+*3580
+$
+"The rats are gone already.
+Kikuo called out to him
+Yet Non gave no response at all
+"Non.
+Kikuo called out once more, but Non 
+didn't even answer.
+Riichi held the flame closer to Non
+　
+*3590
+#ov_lap BLACK.BS
+#ov_lap UM3590.BS
+$
+Non's faint silhouette emerged from 
+the dark.
+"Aagh!"
+Suddenly, Kikuo cried out
+　
+*3600
+#g_fo
+#keyoff 0 0 60
+#pic UM2180.BS
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#keyon 0 0 60 90 90
+#g_fi
+$
+Startled, Riichi looked back.
+"Kaori... Kaori is...
+Kikuo kept muttering as if in a 
+delirium.
+　
+*3610
+#g_fo
+#pic UM3280.BS
+#g_fi
+$
+With a trembling index finger, he 
+pointed deeper into the hollow.
+Riichi turned his gaze back toward
+where Kikuo was pointing, deep in 
+the darkness.
+　
+*3620
+#g_fo
+#pic UM3590.BS
+#g_fi
+$
+The girl sprawled on her back, and
+Non's broad back draped over her.
+The girl's face, revealed in the
+faint glow--her eyes snapped wide 
+open--was..
+　
+*3625
+#g_fo
+#pic UM3625.BS
+#g_fi
+$
+drenched in blood
+　
+*3630
+#g_fo
+#pic UM3635.BS
+#g_fi
+$
+Riichi clapped a hand over his
+mouth
+He fought desperately to keep from
+throwing up
+　
+*3635
+$
+Then he forced himself to take a
+deep breath
+And he stared at the girl once more
+　
+*3640
+#g_fo
+#pic UM3640.BS
+#g_fi
+$
+The girl's small chest was rising 
+and falling
+The girl was breathing steadily
+　
+*3650
+#g_fo
+#pic UM3650.BS
+#g_fi
+$
+"It's okay. ...She's alive. Kou is
+alive."
+Riichi said, visibly relieved
+　
+*3660
+#g_fo
+#pic UM3330.BS
+#g_fi
+$
+Yet Kikuo snapped back at once.
+"Then... that blood... what is...
+...all that blood?!
+"Blood? That blood is..."
+Riichi brought the flame even closer
+to the girl
+　
+*3670
+#g_fo
+#pic UM3625.BS
+#g_fi
+$
+The light drove back the darkness 
+completely.
+The girl's bloodstained face was
+clearly illuminated
+　
+*3675
+#g_fo
+#pic UM3675.BS
+#g_fi
+$
+And lying atop her was Non, his 
+entire body drenched in blood..
+　
+*3680
+#g_fo
+#pic UM3635.BS
+#g_fi
+$
+"Non!
+At once, Riichi lifted Non up from
+where he lay face down.
+"Non? ...Non! ...Non?!"
+Non's face was twisted in a hideous 
+grimace
+He wasn't breathing at all.
+　
+*3690
+#g_fo
+#pic UM2180.BS
+#g_fi
+$
+"What is it?! What happened to
+Non?!
+Kikuo shouted
+Riichi turned his face toward Kikuo
+And in a quiet voice, he told him
+　
+*3700
+$
+"He's dead...
+"What?! It wasn't Kaori...? Not 
+Kaori..."
+　
+*3710
+#g_fo
+#pic UM3710.BS
+#g_fi
+$
+Riichi laid Non onto his back and 
+pointed at his throat
+"Look. His neck... it's been torn 
+off."
+"His neck...?!"
+　
+*3720
+$
+"The wound is small, but it bit him 
+in the worst spot. His carotid
+artery's torn..."
+Riichi continued, spitting out the
+words
+"Those damned rats.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*3730
+#g_fo
+#pic UM3010.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\SE\06010.VAB;1
+#keyon 0 0 60 128 128
+#g_fi
+$
+"Rats?!
+Kikuo roared in fury.
+"There's no way it was rats! After
+all of them ran right past us,
+you're telling me one lone rat tore 
+Non's throat out?!"
+　
+*3740
+#g_fo
+#pic UM3740.BS
+#g_fi
+$
+Raising his voice even louder, Kikuo
+grabbed the still-dazed girl by the 
+collar.
+"It's this girl! Kaori definitely 
+killed him! Isn't that right?!
+Confess, damn it!
+　
+*3750
+#g_fo
+#pic UM3625.BS
+#g_fi
+#keyon 0 9 76 128 128
+$
+The girl's blood-stained face jerked
+violently back and forth two or 
+three times
+"Confess, you little brat!"
+　
+#keyoff 0 9 76
+*3760
+#g_fo
+#pic UM2850.BS
+#g_fi
+$
+"Stop it!
+Riichi pried Kikuo's arm away and 
+laid the girl down.
+"You're defending her?!
+"I'm not defending her.
+　
+*3770
+#g_fo
+#pic UM2180.BS
+#g_fi
+$
+Riichi continued, speaking as if
+trying to reason with him
+"Listen, think about it. Why would
+the girl have to kill Non?"
+"Shut up!
+　
+*3780
+$
+"I could understand if it were me or
+you, but why would she bite Non to
+death
+Non is the only one she can rely on 
+in this situation
+Why would she sink her teeth into 
+Non's neck?
+　
+*3790
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Shut up!
+Quit running your mouth!"
+　
+#g_fo
+#pic UM3010.BS
+#g_fi
+$
+Kikuo clung to Non's body and began 
+to cry.
+He wept aloud, wailing
+uncontrollably.
+　
+#keyoff 0 0 60
+#seq_fo 2
+*3800
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XIV
+　
+*3810
+#keyon 0 0 60 128 128
+#wipe8 UM2900.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\06010.VAB;1
+#keyon 0 5 69 128 128
+$
+Tigers Cap snapped back to his
+senses.
+Snickers were leaking out from all
+around the classroom.
+The teacher was looking straight at 
+him, saying something
+　
+*3820
+#keyon 0 7 72 128 128
+$
+Tigers Cap sprang to his feet as if 
+jolted.
+"I'm sorry. I wasn't listening.
+More snickers broke out around the
+room.
+　
+#keyoff 0 7 72
+*3830
+#g_fo
+#pic UM2915.BS
+#g_fi
+$
+It was already fourth period.
+Yet he couldn't focus on the lesson 
+at all; his mind was elsewhere.
+"Page forty-four, line twelve."
+The teacher shrugged in 
+exasperation.
+"Y-yes!
+　
+*3840
+#key1 0 7 72 128 128
+$
+He frantically flipped through his
+textbook.
+It was at that very moment.
+%1Suddenly, someone stood up.
+　
+#keyoff 0 7 72
+*3850
+#g_fo
+#pic UM3440.BS
+#g_fi
+$
+"Teacher!
+It was Giants Cap
+Head bowed, he forced out a loud
+shout
+"Teacher!
+"What is it?"
+　
+*3860
+$
+"Teacher!
+　
+*3870
+$
+Startled, Pomade dropped his pencil
+Tigers Cap's eyes went wide, and he 
+stood frozen in shock
+　
+*3880
+#g_fo
+#pic UM2915.BS
+#g_fi
+$
+"Teacher! I... I...
+"Well, what is it?"
+Giants Cap raised his head and
+looked straight into the teacher's
+eyes.
+　
+*3890
+$
+"Yesterday, I..."
+At the very moment he was about to
+confess everything, a knock sounded 
+at the classroom door
+Everyone's eyes shifted toward the
+door.
+The boys let out a long breath.
+　
+*3900
+$
+"Yes, come in."
+The teacher answered with a puzzled 
+look.
+The door slowly opened.
+　
+*3910
+$
+Standing there was the vice 
+principal, with a fox-like face
+　
+#keyoff 0 5 69
+#sevabclose
+#seq_fo 2
+#seqclose
+*3920
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 14 
+　
+*3930
+#keyon 0 0 60 128 128
+#wipe8 UM3710.BS
+#keyoff 0 0 60 128 128
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\SND\UM008
+#seqon \UM\SND\UM008.SEQ;1
+#sevabon \UM\SND\SE\06020.VAB;1
+#keyon 0 3 65 128 128
+#keyon 0 5 69 128 128
+$
+Riichi placed his hand over Non's 
+face.
+Gently, he closed the staring eyes.
+Inside the hollow, stacks of bills
+were piled up, still burning.
+　
+#keyoff 0 5 69
+*3940
+$
+"Even a fortune is just scraps of 
+paper..."
+Murmuring that, Riichi turned his 
+eyes toward the girl.
+　
+*3945
+#g_fo
+#pic UM3945.BS
+#g_fi
+$
+The girl lay quietly with vacant
+eyes, making no move to wipe Non's
+blood from her wet face
+　
+*3950
+$
+Riichi stroked the girl's hair.
+At that, the girl murmured in a 
+faint voice
+"Papa..."
+A pained expression crossed Riichi's
+face.
+Once more, he gently stroked the
+girl's hair
+　
+*3960
+#g_fo
+#pic UM3960.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+"Hm?"
+In the darkness, something glinted
+against the girl's neck
+　
+#keyoff 0 4 67
+#keyoff 0 3 65
+#sevabclose
+#seq_fo 2
+#seqclose
+*3970
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\06020.VAB;1
+#keyon 0 3 65 128 128
+$
+What is that?
+Some kind of chain... Is she wearing
+something around her neck...?
+The end of the chain disappeared
+down beneath the girl's shirt
+　
+*3980
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Just as Riichi leaned in to get a 
+closer look, the sewer suddenly 
+dimmed.
+The flames on the stacks of bills 
+were dying out.
+　
+*3990
+$
+Riichi called out to Kikuo.
+"Hey, hand me a stack of bills.
+　
+*3995
+#g_fo
+#pic UM3995.BS
+#g_fi
+$
+But Kikuo didn't answer, staying
+curled up with his arms wrapped 
+around his bag and his knees.
+He was trembling in tight, spasmodic
+shivers
+　
+*4000
+$
+"Kikuo, we need fire. The bills..."
+Riichi called out to him once more.
+　
+*4010
+$
+Kikuo's jaw bobbed up and down from 
+his trembling
+His teeth chattered together, clack,
+clack, clack, clack
+Riichi's voice no longer seemed to
+reach Kikuo at all.
+　
+*4020
+#g_fo
+#pic UM4020.BS
+#g_fi
+$
+"Hey, Kikuo. What's wrong?"
+Riichi placed a hand on Kikuo's 
+shoulder.
+　
+*4030
+#g_fo
+#pic UM4030.BS
+#g_fi
+$
+Kikuo finally seemed to notice
+Riichi's presence
+"It's okay now.
+Kikuo murmured blankly.
+　
+*4040
+$
+"It's all right now."
+He muttered as if trying to convince
+himself, his voice on the verge of
+tears
+　
+*4050
+#g_fo
+#pic UM4020.BS
+#g_fi
+$
+"What's wrong with you?
+Riichi shook Kikuo's shoulder back
+and forth
+"It's all right to go back up to the
+surface now."
+"What are you talking about?"
+　
+*4060
+#g_fo
+#pic UM4030.BS
+#g_fi
+$
+"If we all shout at the top of our
+lungs, someone's bound to hear us."
+　
+*4070
+#g_fo
+#pic UM4020.BS
+#g_fi
+$
+Riichi spoke as though reasoning
+with a child.
+"Wait, calm down. It's crawling with
+cops up there. Do you want to get 
+caught? Of course you don't."
+　
+#keyoff 0 3 65
+#sevabclose
+#seq_fo 2
+#seqclose
+*4080
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#pic UM3030.BS
+#sevabon \UM\SND\SE\06020.VAB;1
+#g_fi
+#keyon 0 3 65 128 128
+$
+"Shut up! Don't order me around!"
+Suddenly, Kikuo raised his voice.
+He knocked Riichi's hand aside.
+"I'm getting out of here.
+　
+*4090
+#g_fo
+#pic UM2280.BS
+#g_fi
+#keyon 0 2 64 128 128
+$
+Still clutching the bags in both
+arms, he jumped down into the sewer
+Filthy water splashed up.
+　
+#keyoff 0 2 64
+*4100
+$
+Kikuo staggered unsteadily and fell 
+to his knees in the water
+　
+*4110
+#keyon 0 3 65 128 128
+#keyon 0 2 64 128 128
+$
+"Kikuo!
+Riichi dropped down into the sewer
+as well
+Water splashed up
+The current had grown even stronger
+The filthy water had risen all the
+way up to Riichi's thighs
+　
+#keyoff 0 2 64
+*4120
+$
+Riichi chased after Kikuo, who was
+heading for the ladder.
+　
+#keyoff 0 3 65
+#keyoff 0 3 65
+#sevabclose
+#seq_fo 2
+#seqclose
+*4130
+#g_fo
+#pic UM2230.BS
+*0009
+#seqrev studioB 4
+#vabon \UM\SND\UM007
+#seqon \UM\SND\UM007.SEQ;1
+#sevabon \UM\SND\SE\07010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+It was at that moment
+Suddenly, the girl began to sing.
+She began humming that melody from
+back then
+A gentle singing voice drifted
+through the sewer
+　
+*4140
+#g_fo
+#pic UM4140.BS
+#g_fi
+$
+Kikuo turned back
+The faint glow of flames leaking
+from the hole in the wall lit up his
+face.
+His face was pale with terror
+　
+*4150
+#g_fo
+#pic UM4150.BS
+#g_fi
+$
+"It really was her. Kaori killed
+Non."
+Kikuo screamed, his voice trembling
+　
+*4160
+#g_fo
+#pic UM4140.BS
+#g_fi
+$
+"It's a coincidence. Just a 
+coincidence. There's no way Kou 
+could know about that."
+Yet Riichi's voice was trembling
+too
+　
+*4170
+#g_fo
+#pic UM4170.BS
+#g_fi
+$
+"Then what is it? What is this
+melody? How does she know it?
+Kikuo grabbed Riichi by the collar.
+　
+*4180
+#g_fo
+#pic UM4180.BS
+#g_fi
+$
+"Th-That's...
+Even Riichi faltered for words.
+　
+#ov_lap UM2210.BS
+$
+"I'll kill her!
+Letting go of Riichi, Kikuo 
+staggered toward the girl
+　
+*4190
+#g_fo
+#pic UM4020.BS
+#g_fi
+$
+"S-Stop."
+Riichi stepped in front of Kikuo to 
+block his path.
+Kikuo tried to shove him aside.
+　
+*4200
+#g_fo
+#pic UM4200.BS
+#g_fi
+$
+The singing never stopped
+The girl kept on humming the melody
+The shadows of the two struggling 
+men kept swaying across the wall.
+　
+*4210
+$
+Kikuo, weighed down with two bags in
+his arms, against empty-handed
+Riichi.
+Riichi clearly had the upper hand
+However..
+　
+#seq_fo 2
+#seqclose
+*4220
+#g_fo
+#pic UM4220.BS
+#g_fi
+$
+Seizing an opening, Kikuo snatched
+the handgun tucked into Riichi's
+belt.
+"Get out of the way! I said move!
+Kikuo shouted, pointing the barrel
+at Riichi
+　
+*4230
+#g_fo
+#pic UM4180.BS
+#g_fi
+$
+"Put the gun down, Kikuo. Lower the 
+gun."
+Riichi said in a tight, suppressed
+voice
+　
+*4240
+#g_fo
+#pic UM4170.BS
+#g_fi
+$
+"Shut up! If I don't kill her, I'll 
+get killed! If I don't kill her,
+I'll get killed!"
+The look on Kikuo's face was
+terrifying.
+His features were contorted 
+hideously with fear
+　
+*4250
+#g_fo
+#pic UM3280.BS
+#g_fi
+#keyon 0 0 65 100 100
+$
+Then, they heard it
+It came from deep, deep inside the
+sewer tunnel they had walked
+through
+　
+*4260
+#g_fo
+#pic UM4260.BS
+#g_fi
+$
+What is that?
+What on earth is it
+Forgetting both their struggle and
+the song, the three of them listened
+intently to the sound
+　
+*4270
+#g_fo
+#pic UM3280.BS
+#g_fi
+$
+It was completely different from the
+sound of the rats earlier
+It was a much deeper, heavier sound
+The three of them shrank back and 
+strained their ears
+　
+*4280
+$
+The sound grew louder and louder, 
+drawing closer toward them.
+It closed in faster and faster.
+It was coming at tremendous speed
+　
+*4290
+$
+Is that... the sound of water
+The sound... of a massive rush of 
+water?!
+　
+*4300
+$
+Riichi shouted.
+"R-Run!
+　
+*4305
+#g_fo
+#pic UM4305.BS
+#g_fi
+$
+It was already too late
+A monstrous muddy torrent crashed 
+down upon them.
+In an instant, it swallowed them
+whole
+　
+*4310
+$
+At last, they understood.
+Why the rats had fled in such a 
+frenzy...
+　
+#keyoff 0 0 65
+#keyoff 0 0 60
+*4320
+#ov_lap GATE.BS
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XV 
+　
+*4330
+#keyon 0 0 60 128 128
+#wipe8 UM4330.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\07010.VAB;1
+#keyon 0 1 62 128 128
+#keyon 0 2 64 128 128
+$
+"Excuse us.
+Led by the fox-faced vice principal,
+the three boys were shown into the
+principal's office.
+Outside the window, whipped by wind 
+and rain, the trees swayed back and 
+forth
+　
+#keyoff 0 2 64
+*4340
+#g_fo
+#pic UM4340.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+Inside the room with its large
+grandfather clock sat the raccoon-
+faced principal and three unfamiliar
+figures
+According to the vice principal, the
+middle-aged man and woman were the
+girl's parents, and the last person 
+was a police officer dressed neatly 
+in a navy uniform
+　
+*4350
+#g_fo
+#pic UM4350.BS
+#g_fi
+$
+The principal was the first to
+speak, his tone grave
+"The truth is, well... Ah, you
+mustn't breathe a word of this to 
+anyone else
+...She isn't out sick today...
+That's not why she missed school.
+　
+*4360
+$
+The principal continued
+"In fact... she hasn't come home
+since yesterday."
+"Hasn't come home...?
+　
+*4365
+#g_fo
+#pic UM4365.BS
+#g_fi
+少年たちは、お互いに顔を見合わせた。
+校長がゆっくりとうなずいた。
+　
+*4370
+#g_fo
+#pic UM4350.BS
+#g_fi
+$
+"That's right. Since leaving school 
+yesterday, no one has any idea where
+she went.
+　
+*4375
+#g_fo
+#pic UM4375.BS
+#g_fi
+少女の母親は、ウサギのように真っ赤
+にはらした目に涙をいっぱい浮かべて
+いた。
+　
+*4380
+$
+The father had been puffing 
+impatiently on a cigarette for some 
+time, clearly on edge
+　
+*4390
+#g_fo
+#pic UM4350.BS
+#g_fi
+$
+The principal went on, trying to
+sound casual.
+"And you see, someone actually
+spotted her yesterday with boys 
+matching your description."
+　
+*4400
+#g_fo
+#pic UM4365.BS
+#g_fi
+$
+Giants Cap's eyes darted nervously, 
+and Pomade hung his head.
+Tigers Cap clenched his fists tight
+　
+*4410
+#keyoff 0 3 65
+#keyoff 0 1 62
+#seq_fo 2
+#seqclose
+#g_fo
+#pic UM4350.BS
+#keyon 0 3 65 128 128
+#keyon 0 1 62 128 128
+#g_fi
+$
+"We called you in hoping you might
+know something... Well? Do you?
+The principal wore a stiff, forced
+smile
+　
+*4420
+$
+The boys exchanged another glance
+All three of their hearts were
+pounding so hard they felt ready to 
+leap out of their throats
+　
+*4430
+#g_fo
+#pic UM4430.BS
+#g_fi
+$
+The mother's voice trembled
+"Please. If you know anything at all
+--no matter how small--tell us.
+　
+*4440
+#g_fo
+#pic UM4365.BS
+#g_fi
+$
+A cold, clammy sweat broke out
+across the boys' skin
+The adults' sharp gazes pierced 
+right through them.
+　
+#keyoff 0 3 65
+#keyoff 0 1 62
+*4450
+#ov_lap GATE.BS
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 15 
+　
+*4460
+#keyon 0 0 60 128 128
+#wipe8 UM2280.BS
+#keyoff 0 0 60
+#sevabclose
+#sevabon \UM\SND\SE\07010.VAB;1
+#keyon 0 0 60 128 128
+$
+The sound of water washed past
+Riichi's ears
+Water flowed over his body.
+Flowing down, washing away.
+　
+*4470
+#ov_lap UM4470.BS
+$
+Riichi felt completely at ease.
+He felt all the heaviness draining
+from his body
+He felt as though everything were 
+being washed utterly clean.
+As though every last sin were being 
+washed away
+　
+*4480
+#ov_lap UM4480.BS
+$
+Yet in truth, it was not so
+Looking closely at his own body, he 
+saw it was growing ever darker and
+filthier.
+Blacker, blacker, blacker..
+　
+*4490
+#ov_lap UM4490.BS
+$
+The filth grew thicker and more 
+violent by the second
+Soon the black stain seeped beyond
+his body, spreading outward and 
+dyeing everything around him black.
+Until the entire world was swallowed
+by the black filth...
+　
+*4500
+#g_fo
+#pic UM4140.BS
+#g_fi
+$
+"Aaaagh!"
+Riichi's eyes snapped open in panic
+He had woken from a dream
+Yet even here, a pitch-black world
+stretched out before him.
+　
+*4510
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+$
+It took him a little while to grasp 
+what had happened
+Right
+I was swept away by that muddy
+torrent..
+　
+*4520
+#g_fo
+#pic UM2280.BS
+#g_fi
+$
+Cold water flowed slowly past Riichi
+from the neck down.
+Behind him echoed a deafening roar, 
+like a waterfall.
+Riichi turned his head to look
+behind him.
+　
+*4530
+$
+Water rushed forcefully through an
+iron grate, plunging down the other 
+side.
+It was quite deep
+　
+*4540
+#g_fo
+*#pic UM2480.BS
+#g_fi
+$
+In the darkness, Riichi was slumped 
+sitting against the iron grate
+installed across the sewer.
+　
+*4550
+$
+After that, the muddy torrent had 
+carried him deeper and deeper into
+the sewer
+Swept along, he had slammed again 
+and again against the walls of the
+winding tunnel.
+　
+*4560
+$
+At last, he had caught against an 
+iron debris grate and come to a 
+stop.
+　
+*4570
+#g_fo
+#pic UM3710.BS
+#g_fi
+$
+Submerged from the neck down, Riichi
+cautiously tried to move his body
+"Ow! Damn, that hurts!"
+He froze for a moment
+"Son of a bitch..
+Pretty sure I broke a rib."
+　
+*4580
+$
+Wincing in pain, he reached down
+into his pants pocket
+　
+#ov_lap UM4590.BS
+#keyon 0 4 67 128 128
+$
+He pulled out a lighter and struck
+the flint over and over above the 
+water
+　
+#keyoff 0 4 67
+*4590
+#key1 0 5 69 128 128
+$
+But it was soaked, and wouldn't even
+throw a spark
+"Damn it. No good."
+%1He hurled the lighter into the
+darkness.
+　
+#keyoff 0 5 69
+*4600
+#g_fo
+#pic UM2170.BS
+#g_fi
+$
+Bracing a hand against the concrete 
+wall, Riichi managed to haul himself
+up out of the filthy water.
+Though the water level had dropped
+since earlier, it still reached 
+nearly to his knees
+　
+*4610
+#ov_lap UM2260.BS
+$
+Careful not to lose his footing in
+the current, he turned back the way 
+he had come
+Then he shouted into the depths of
+the dark.
+"Kikuo!
+He yelled at the top of his lungs
+　
+*4620
+$
+"Kikuo, are you okay?! Kikuo!
+　
+#ov_lap UM2230.BS
+$
+Yet his voice only echoed hollowly
+through the sewer; no answer came
+　
+*4630
+$
+"Kikuo!
+He called out once more
+Still, there was no answer.
+　
+*4635
+#g_fo
+#pic UM4635.BS
+#g_fi
+「くそぉ」
+リイチは、痛む体をかがめると、水の
+中に手を突っ込んだ。
+　
+*4640
+$
+Holding that posture, he forced his 
+way forward against the current
+Non's death was already more than 
+enough.
+　
+#keyoff 0 0 60
+#seq_fo 2
+*4650
+#ov_lap GATE.BS
+#sevabclose
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XVI
+　
+*4660
+#keyon 0 0 60 128 128
+#wipe8 UM4330.BS
+#keyoff 0 0 60
+#sevabclose
+#sevabon \UM\SND\SE\07010.VAB;1
+#keyon 0 1 62 128 128
+#keyon 0 3 65 128 128
+$
+Only the ticking of the large 
+grandfather clock echoed through the
+room.
+How many seconds--no, how many
+minutes had passed?
+For the boys, time crept by, at once
+endless and fleeting.
+　
+*4670
+$
+"Uh... ah..."
+It was Pomade
+He had finally made up his mind
+He was trying to force the truth up 
+from the back of his parched throat
+　
+*4680
+#g_fo
+#pic UM4680.BS
+#g_fi
+#keyon 0 6 71 128 128
+$
+Just then, however, a fist slammed
+down onto the desk.
+The loud bang reverberated through
+the principal's office.
+"Tell the truth! I know what you
+boys did!
+　
+#keyoff 0 6 71
+*4690
+#keyoff 0 1 62
+#keyoff 0 3 65
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#keyon 0 1 62 128 128
+#keyon 0 3 65 128 128
+$
+The girl's father flung his 
+cigarette onto the floor and roared 
+at the boys
+The veins in his forehead bulged as 
+if ready to burst
+　
+*4700
+#g_fo
+#pic UM4365.BS
+#g_fi
+$
+The boys shrank back.
+Pomade snapped his half-open mouth
+shut like a clam.
+　
+*4710
+#g_fo
+#pic UM4350.BS
+#g_fi
+$
+"Please calm down, sir.
+Nothing has been proven yet..."
+Flustered, the principal tried to 
+soothe him somehow.
+　
+*4720
+#g_fo
+#pic UM4680.BS
+#g_fi
+$
+"Are you still saying that?
+My daughter was with them yesterday,
+wasn't she? They must have done 
+something to her!
+The father kept shouting.
+　
+*4730
+#g_fo
+#pic UM4340.BS
+#g_fi
+$
+"Someone only said she looked like
+her--that doesn't make it certain."
+"What did you say? Enough of this
+This is a waste of time. You're the 
+one who..."
+　
+*4740
+#g_fo
+#pic UM4330.BS
+#g_fi
+$
+Consumed by worry, anxiety, and 
+rage, the father seemed beside
+himself
+In the end, he grabbed the principal
+by the lapels and dragged him around
+the room.
+　
+*4750
+$
+The mother was screaming and
+sobbing, while the vice principal 
+and the police officer scrambled
+frantically to pry the two men
+apart
+Before anyone noticed, the boys had 
+been completely forgotten
+　
+#keyoff 0 3 65
+#keyoff 0 1 62
+#seq_fo 2
+#seqclose
+*4760
+#ov_lap GATE.BS
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter Sixteen
+　
+*4770
+#keyon 0 0 60 128 128
+#wipe8 BLACK.BS
+#keyoff 0 0 60
+#sevabclose
+#sevabon \UM\SND\SE\07010.VAB;1
+#keyon 0 0 60 128 128
+$
+He was in darkness.
+A deep, closed-in darkness.
+　
+*4780
+#g_fo
+#pic UM4635.BS
+#g_fi
+$
+Again and again, the current swept
+Riichi's feet out from under him, 
+sending him crashing down to swallow
+filthy water.
+Barely managing to struggle back to 
+his feet, he plunged both hands back
+in and pushed forward
+　
+*4790
+$
+He was searching for his partners
+From head to toe, Riichi was caked
+in filth.
+　
+*4800
+#g_fo
+#pic UM2280.BS
+#g_fi
+$
+In the viscous black water, the 
+first thing his hand brushed against
+was a small, bloated mass of fur.
+　
+*4810
+$
+Wh-what is this
+By the time he realized, a sound not
+even worthy of a scream escaped his 
+throat.
+　
+*4820
+#key1 0 5 69 128 128
+$
+It was a rat... the carcass of a rat
+that hadn't escaped in time
+%1Riichi hurled the rat deep into the 
+darkness.
+He was sick to death of it.
+　
+#keyoff 0 5 69
+*4830
+#g_fo
+#pic UM3710.BS
+#g_fi
+$
+A slightly larger wave of sewage
+surged from ahead, knocking Riichi's
+legs out from under him
+He pitched forward and sank beneath 
+the filthy water.
+"Damn it.
+Something bumped against Riichi's 
+right hand.
+　
+*4840
+#keyoff 0 0 60
+#seqrev studioB 4
+#vabon \UM\SND\SE\UM010
+#seqon \UM\SND\SE\UM010.SEQ;1
+#keyon 0 0 60 128 128
+$
+This feel... another mass of fur.
+Countless strands swayed like 
+seaweed, wrapping around his hand
+A rat
+A dead rat?
+　
+*4850
+#g_fo
+#pic UM4850.BS
+#g_fi
+$
+Riichi carefully pushed himself up
+and pulled the mass closer.
+　
+*4860
+$
+This rat was too large to fit in
+both hands.
+And it was round.
+　
+*4870
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Tentatively, he kept feeling around 
+it.
+There was a protrusion on each side
+Beyond a shadow of a doubt, they
+were ears
+　
+*4875
+#ov_lap UM4875.BS
+「キクオォー」
+リイチは叫んでいた。
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+*4880
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XVII 
+　
+*4890
+#keyon 0 0 60 128 128
+#wipe8 UM4890.BS
+#keyoff 0 0 60
+#sevabclose
+#seq_fi 2
+#sevabon \UM\SND\SE\08010.VAB;1
+#keyon 0 0 60 128 128
+#keyon 0 1 62 128 128
+$
+The dismissal bell rang throughout
+the school.
+One after another, children holding 
+red, blue, and yellow umbrellas 
+burst out through the main gate
+The rain had eased to a light 
+drizzle
+　
+#keyoff 0 1 62
+#keyoff 0 0 60
+#sevabclose
+*0011
+#sevabon \UM\SND\SE\08010.VAB;1
+#keyon 0 0 60 80 80
+*4900
+$
+The three boys walked out too, each 
+under his own small umbrella, 
+huddling close together
+　
+*4910
+#g_fo
+#pic UM4910.BS
+#g_fi
+$
+"That man... he didn't take her to
+the hospital, did he.
+Once their classmates were out of 
+earshot, Pomade spoke up.
+　
+*4920
+$
+"Yeah."
+Tigers Cap answered
+"Where... where do you think he 
+went?
+Giants Cap asked.
+None of them could answer
+There was no way they could
+　
+*4930
+#g_fo
+#pic UM4890.BS
+#g_fi
+$
+Tigers Cap pulled something out of
+his pants pocket.
+"Oh, that's--
+Pomade pointed.
+"The thing we found on the road 
+yesterday."
+Giants Cap said
+　
+*4940
+#g_fo
+#pic UM1510.BS
+#g_fi
+$
+"Yeah."
+Tigers Cap gazed down at the small
+metal lapel pin shaped like the 
+letters E and W
+"With this, we can find out who that
+man is, right?"
+Pomade says
+　
+*4950
+$
+"Yeah. We'd know.
+Giants Cap says
+　
+*4960
+#g_fo
+#pic UM4910.BS
+#g_fi
+$
+Tigers Cap, however, shook his head
+"We don't even know if he's the one 
+who dropped it. It might've already 
+been lying in the street before 
+that...
+　
+*4970
+$
+"B-But...
+Pomade says
+　
+*4980
+$
+"Then you guys tell them. I'm not 
+doing it.
+Saying that, Tigers Cap thrust the
+lapel pin out in front of the two of
+them.
+　
+*4990
+#g_fo
+#pic UM1510.BS
+#g_fi
+$
+"Huh...? Well, that's..."
+Pomade and Giants Cap hesitated, at 
+a loss for an answer.
+　
+*5000
+$
+"Then keep your mouths shut."
+Tigers Cap glared at the two of 
+them.
+"Still, though, what if something 
+happens to that girl...?"
+Giants Cap says worriedly
+Silence hung heavy over them.
+　
+*5010
+#g_fo
+#pic UM4910.BS
+#g_fi
+$
+Before long, though, Tigers Cap 
+opened his mouth.
+"If something happens... what do we 
+do if they find out about us...?
+That old man will kill us."
+Tigers Cap drew his right arm back.
+　
+*5020
+#g_fo
+#pic UM0030.BS
+#g_fi
+$
+Ready to hurl the lapel pin with all
+his might up into the murky sky..
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+At that exact moment, a voice 
+suddenly called out from behind 
+them.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*5030
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XVII 
+　
+*5040
+#keyon 0 0 60 128 128
+#wipe8 UM5040.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\SND\UM007
+#seqon \UM\SND\UM007.SEQ;1
+#sevabon \UM\SND\SE\07010.VAB;1
+#keyon 0 0 60 128 128
+$
+Through the darkness, Riichi walked 
+on, cradling Kikuo's stone-cold body
+in his arms
+With tears streaming from both eyes,
+he walked toward that hole in the 
+wall.
+Over and over again, Riichi kept
+screaming his dead friend's name.
+　
+*5050
+$
+After a while, as if answering
+Riichi's cries, a singing voice 
+drifted out from deep within the
+dark.
+　
+#keyoff 0 0 60
+*5060
+#g_fo
+#pic UM3280.BS
+*0012
+#g_fi
+#keyon 0 0 60 128 128
+$
+The girl was humming that melody.
+From the depths of the sewer, a soft
+singing voice flowed quietly toward 
+him
+　
+*5070
+#g_fo
+#pic UM5040.BS
+#g_fi
+$
+Just a little farther, just a little
+farther, they had been so close
+And yet Non had been chewed to death
+by rats, and now even Kikuo had 
+drowned
+　
+*5080
+$
+If only the accident hadn't 
+happened.
+If only that girl hadn't darted out 
+into the road, none of this would 
+have...
+　
+*5090
+#g_fo
+#pic UM2280.BS
+#g_fi
+$
+Riichi pulled Kikuo tight against 
+him once more
+That was when he noticed it..
+　
+*5100
+#g_fo
+#pic UM5100.BS
+#g_fi
+#keyon 0 7 72 128 128
+$
+What is this?! This slimy wetness...
+what is it?
+Is this... filth caked onto him...?
+No, it's not!
+This is... b-blood.
+　
+#keyoff 0 7 72
+*5110
+#g_fo
+#pic UM5110.BS
+#g_fi
+$
+Gently propping Kikuo up in a 
+sitting position against the wall,
+Riichi reached out and felt his 
+neck.
+A gaping wound lay split open along 
+the nape of his neck, just like 
+Non's
+　
+*5120
+$
+I knew it... Then it happened 
+again..
+Wait, wait... Where's the gun?
+...It's gone. It's not here
+Did it get swept away...?
+　
+*5130
+#g_fo
+#pic UM2280.BS
+#g_fi
+$
+What about the bags
+The two Boston bags he'd slung over 
+his shoulder... gone, they're gone
+too... Swept away as well? ...Calm
+down.
+　
+*5140
+$
+Think carefully
+Calm down and think it through...
+　
+*5150
+#g_fo
+#pic UM3710.BS
+#g_fi
+$
+I'm sure I felt carefully through 
+the filthy water with my hands all
+the way from the iron grating..
+That's right.
+I did
+　
+*5160
+$
+I searched carefully through the
+water
+Never mind the gun, how could I 
+possibly have missed two huge Boston
+bags like those...?
+　
+*5170
+$
+Where could the bags have gone?
+How could two Boston bags that big
+just vanish like that...?
+"Impossible. That's impossible...
+　
+*5175
+#g_fo
+#pic UM2280.BS
+#g_fi
+$
+There was only one possibility.
+　
+#keyoff 0 0 60
+#sevabclose
+*5180
+*運命　分岐４
+#pic UM2280.BS
+#bunki #1-4 #9 #8
+$
+1. The girl. But wasn't her leg 
+   supposed to be broken...?
+2. Non. But wasn't Non supposed to
+   be dead...?
+3. The rats. But how could rats take
+   the bags...? 
+　
+*5200
+#1-4
+#seq_fo 2
+#seqclose
+#ov_lap BLACK.BS
+$start
+Just then, the singing abruptly 
+stopped
+　
+*5210
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XVIII
+　
+*5220
+#keyon 0 0 60 128 128
+#wipe8 UM5220.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\SND\UM008
+#seqon \UM\SND\UM008.SEQ;1
+*0013
+#sevabon \UM\SND\SE\08010.VAB;1
+#keyon 0 0 60 100 100
+$
+"Excuse me. Do you have a moment?
+Standing there in the light rain was
+the girl's mother
+Her tear-swollen eyes were even 
+redder than before.
+　
+*5230
+$
+Tigers Cap quietly slipped the lapel
+pin he had gripped tightly in his 
+right hand into his pocket.
+Then, like the other two, he hung 
+his head.
+　
+*5240
+$
+"I'm sorry for startling you
+earlier."
+The mother said with a stiff smile.
+　
+*5250
+$
+"If you know anything, please tell
+me. Please, I'm begging you."
+The mother bowed her head politely.
+The father didn't seem to be nearby
+　
+#seq_fo 2
+#keyoff 0 0 60
+#seqclose
+#keyon 0 0 60 60 60
+*5260
+#g_fo
+#pic UM5690.BS
+#g_fi
+#keyon 0 5 69 128 128
+$
+The boys' hearts began to pound 
+violently
+What will you do?
+What will you do?
+What will you do?
+Their pulses hammered wildly.
+　
+*5270
+$
+If you're going to talk, it's now or
+never
+Only now.
+If you're going to talk, it's now or
+never
+Only now.
+　
+#keyoff 0 5 69
+#keyoff 0 0 60
+#sevabclose
+*5275
+*運命　分岐５
+#pic UM1880.BS
+#bunki #10 #11 #1-5
+$
+1. Tell the truth.
+2. What will you do?
+3. Keep quiet.
+　
+*5280
+#1-5
+#g_fo
+#pic UM5280.BS
+#sevabon \UM\SND\SE\08010.VAB;1
+#g_fi
+#keyon 0 0 60 60 60
+#keyon 0 5 69 128 128
+$start
+Tigers Cap slowly raised his head
+"Do you know anything?"
+he asked Pomade casually.
+Eyes fixed on the ground, Pomade
+shook his head.
+"No... I don't know anything...
+　
+*5290
+$
+"What about you?"
+he said to Giants Cap
+"I don't... know anything."
+he managed to answer.
+　
+*5300
+#g_fo
+#pic UM5220.BS
+#g_fi
+$
+Once Tigers Cap heard both of their 
+answers, he turned back to the
+mother.
+"It doesn't seem like either of them
+knows."
+Strangely, the pounding of his heart
+had grown quieter
+　
+#keyoff 0 5 69
+*5305
+#g_fo
+#pic UM5280.BS
+#g_fi
+$
+For some reason, everything around
+them was quiet.
+　
+*5310
+$
+He pressed on in one breath
+"I have no idea whatsoever either."
+　
+*5320
+#g_fo
+#keyoff 0 0 60
+#pic UM0550.BS
+#g_fi
+#g_flash 3 220 220 220
+#key1 0 0 60 100 100
+#keyon 0 3 65 128 128
+$
+Lightning flashed
+It lit up the entire sky.
+Almost at the same instant, a 
+deafening crash of thunder slammed
+down onto the earth
+%1Raindrops heavy as lead began 
+drumming against their umbrellas.
+　
+#keyoff 0 3 65
+*5330
+#g_fo
+#pic UM4910.BS
+#g_fi
+$
+The three boys gave a bow and turned
+on their heels,
+shaking off the mother's pleading 
+gaze...
+　
+*5340
+#g_fo
+#pic UM5340.BS
+#g_fi
+#key1 0 4 67 128 128
+$
+The mother's heartbroken voice rang 
+out
+"If you remember anything, please 
+tell me. Anything about Remi... 
+about my Remi."
+%1Through the lashing rain, the boys
+hurried away as if fleeing.
+　
+#keyoff 0 4 67
+*5350
+#ov_lap BLACK.BS
+$
+And so, they abandoned the girl
+　
+#keyoff 0 0 60
+#sevabclose
+*5360
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 18 
+　
+*5370
+#keyon 0 0 60 128 128
+#wipe8 UM5370.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\07015.VAB;1
+#keyon 0 0 60 128 128
+#keyon 0 3 65 128 128
+$
+The darkness parted
+Suddenly, a single beam of light
+illuminated the area.
+It came from upstream, near the 
+source of the current
+　
+*5380
+$
+It was no great light, yet to 
+Riichi's eyes--long accustomed to 
+the pitch black--it was blindingly
+bright.
+Shielding his face with an open 
+palm, he squinted into the glare.
+　
+#keyoff 0 3 65
+*5390
+#g_fo
+#pic UM5390.BS
+#g_fi
+$
+The girl was standing there
+There stood the girl, a flashlight
+in her left hand and a handgun in 
+her right
+　
+#keyoff 0 0 60
+*5400
+$
+"Kou Kaori...
+The hem of her skirt rippled softly 
+in the water.
+Two large Boston bags bobbed upon 
+the surface
+　
+*5410
+$
+Shoulders heaving for breath, the 
+girl leaned her body against the
+concrete wall
+Sweat poured down her pale face like
+a waterfall
+　
+*5420
+#g_fo
+#pic UM5420.BS
+#g_fi
+$
+That sweat was bright red, stained
+by the blood coating her face
+It looked as though blood were
+oozing from every pore of her skin.
+　
+*5430
+$
+Only then did Riichi finally notice 
+it.
+The object swaying eerily against 
+the girl's chest...
+That thing... no, it couldn't be... 
+wait... yes... isn't that--?!
+　
+*5440
+#g_fo
+#pic UM5440.BS
+#g_fi
+#key1 0 2 64 128 128
+$
+"That pendant...?
+Riichi muttered before he could stop
+himself
+The girl gently reached for the 
+dazzling, gleaming pendant.
+%1And then she slowly opened its lid.
+　
+#keyoff 0 2 64
+#sevabclose
+#seq_fo 2
+#seqclose
+*5450
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#ov_lap UM5450.BS
+*0014
+$
+A melody began to play.
+That melody..
+　
+*5460
+#ov_lap GATE.BS
+#seq_fo 2
+#seqclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter XIX
+　
+*5470
+#keyon 0 0 60 128 128
+#wipe8 UM5470.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\07015.VAB;1
+#keyon 0 1 62 128 128
+$
+The boys kept walking
+They pressed on through the raging
+rain, wind, and thunder, lips 
+pressed into tight lines as the 
+storm battered them
+　
+*5480
+$
+Just then, a sound drifted in from
+somewhere
+That melody..
+That strange melody played by the 
+pendant..
+　
+*5490
+#g_fo
+#pic UM5490.BS
+#g_fi
+#key1 0 5 69 128 128
+$
+First, Tigers Cap leaped into the 
+air as if jolted.
+%1Then he flung away his umbrella and 
+broke into a run.
+　
+#keyoff 0 5 69
+*5495
+#g_fo
+#pic UM5495.BS
+#g_fi
+#keyon 0 5 69 128 128
+#keyon 0 5 72 128 128
+$
+The other two threw down their
+umbrellas as well and scrambled 
+after him
+　
+#keyoff 0 5 72
+#keyoff 0 5 69
+*5500
+#g_fo
+#pic UM5500.BS
+#g_fi
+$
+Spinning round and round, the three 
+umbrellas were snatched up by the 
+wind and blown away
+　
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+#seqclose
+*5510
+#ov_lap GATE.BS
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Chapter 19 
+　
+*5520
+#keyon 0 0 60 128 128
+#wipe8 UM5450.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+$
+"This? Well, this..."
+the girl said, taking the pendant in
+her hand.
+　
+*5525
+#g_fo
+#pic UM5525.BS
+#g_fi
+$
+"I got this from the person you 
+killed.
+The girl smiled sweetly
+　
+*5530
+#g_fo
+#pic UM3320.BS
+#g_fi
+$
+N-no way... Remi gave it to Kou..
+Remi gave it to Kou... That's 
+impossible...
+Is Remi still alive
+"Stop spouting nonsense, Kou!
+Riichi shouted involuntarily.
+　
+*5540
+#g_fo
+#pic UM5540.BS
+#g_fi
+$
+"I'm not Kou.
+Her eyes were hollow, yet blazed
+with a piercing light
+　
+*5550
+#g_fo
+#pic UM5420.BS
+#g_fi
+$
+Just like those rats, they gleamed
+fiercely in the dark.
+　
+*5560
+#g_fo
+#pic UM5560.BS
+#g_fi
+$
+"You misread my name tag.
+My name is written with the 
+character for Kabuto--it's read 
+Kaori Kabuto.
+　
+*5570
+#g_fo
+#pic UM3320.BS
+#g_fi
+$
+All the strength drained from his 
+body.
+Riichi barely managed to keep 
+himself from collapsing
+"Kaori Kabuto..
+It can't be... From Tozai Bank...?"
+　
+*5580
+#g_fo
+#pic UM5580.BS
+#sevabon \UM\SND\SE\07020.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+The scene from back then came 
+rushing back into his mind in vivid 
+detail.
+%1The gunshot, the red dot on the suit
+spreading larger before his eyes...
+　
+#keyoff 0 0 60
+*5590
+#g_fo
+#pic UM5885.BS
+#g_fi
+$
+Kaori Kabuto broke into a wide smile
+and gave a deep nod
+Red teeth peeked out from between 
+her small lips.
+"That's right. Koji Kabuto is my
+Papa.
+The girl stated flatly.
+The melody echoed mournfully.
+　
+*5600
+#g_fo
+#pic UM4140.BS
+#g_fi
+$
+What a coincidence.
+What a coincidence.
+Was it revenge?
+Was all of this for revenge
+But..
+"But your leg... Wasn't your leg
+broken?
+　
+*5610
+#g_fo
+#pic UM2280.BS
+#g_fi
+$
+The girl smiled, looking all too
+pleased with herself.
+"I'm really good at swimming.
+Of course
+That's how she did it
+With the water this deep, she could 
+swim wherever she pleased
+　
+*5620
+#g_fo
+#pic UM5390.BS
+#g_fi
+$
+Her body trembling in tiny shivers, 
+the girl kept talking
+"Right after that, I came straight
+after you
+I swam. I had a flashlight, so it 
+was easy to find you.
+　
+*5630
+$
+"And then you killed Kikuo and took 
+the bag."
+"It was way easier than killing Non.
+He was knocked out cold, after all. 
+All I had to do was take a little 
+bite.
+　
+*5640
+#g_fo
+#pic UM5640.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+"My God..."
+Riichi groaned.
+%1He slumped down onto the flooded
+floor like a puppet with its strings
+cut
+　
+#keyoff 0 1 62
+*5650
+#g_fo
+#pic UM5525.BS
+#g_fi
+$
+"With Non, I had to sink my teeth in
+right while the rats were scurrying 
+away, so that was a whole lot 
+harder.
+　
+*5660
+#g_fo
+#pic UM5660.BS
+#g_fi
+$
+"Damn you! How dare you... How dare 
+you do that to Kikuo and Non!
+Before he even realized it, Riichi
+was sobbing uncontrollably.
+　
+*5670
+#g_fo
+#pic UM5670.BS
+#g_fi
+$
+"It's your fault! You're the ones 
+who--my Papa!
+Before long, the girl too was 
+sobbing uncontrollably.
+　
+*5680
+#g_fo
+#pic UM5450.BS
+#g_fi
+$
+The pendant kept repeating the same 
+melody as if driven mad
+"Give them back! Give them back to
+me.
+Non and Kikuo!"
+"Give him back, I said give him 
+back!
+My Papa!"
+　
+*5690
+$
+"Give it back! Give it back to me
+Our money!"
+"Send me home, I said send me home, 
+send me back home!"
+　
+*5700
+$
+The melody kept playing on.
+"Give it back! Give it back!"
+"Give it back, I said give it back!
+Inside the sewer, their two voices
+echoed back and forth atop the
+melody.
+　
+*5710
+#g_fo
+#pic UM5710.BS
+#g_fi
+$
+It reverberated deep into the 
+recesses of Riichi's mind
+...Into the past... back into the 
+past...
+　
+*5720
+#g_fo
+#pic UM5720.BS
+#g_fi
+$
+"Give it back, I said give it back!
+My pendant! That's my pendant!"
+Riichi was remembering what happened
+that day.
+　
+*5730
+$
+"Give it back, I said give it back!
+My pendant! That's my pendant!"
+The girl's voice echoed
+The voice of the girl they had
+abandoned--the girl who, after that 
+day, vanished without a trace..
+　
+*5740
+#g_fo
+#pic UM5740.BS
+#g_fi
+$
+It was not Kaori that Riichi was
+seeing.
+What he saw before him was the girl 
+from his memories... Remi
+　
+*5750
+#g_fo
+#pic UM5640.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+"I meant to tell someone.
+I really meant to tell them
+But I got scared...
+%1Riichi dropped to his knees in the
+filthy water.
+　
+#keyoff 0 1 62
+*5760
+#g_fo
+#pic UM5720.BS
+#g_fi
+$
+"Give it back, I said give it back!
+My pendant! That's my pendant!"
+Remi's voice rang loudly in the 
+depths of his heart
+　
+*5770
+#g_fo
+#pic UM5640.BS
+#g_fi
+$
+"I'm sorry. I'm so sorry.
+I only wanted to tease you a little
+I never meant for that to happen.
+I'm sorry. I'm so, so sorry!"
+　
+*5780
+$
+Riichi was wailing in tears
+The melody filled the sewer
+He was no longer looking at Kaori
+All he could see now was Remi
+"GIVE IT BACK!!
+The girl's shrill scream rang out
+　
+*5790
+#seq_fo 2
+#seqclose
+#g_fo
+#pic UM5790.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+The handgun's trigger was pulled.
+A dull report shook the air
+　
+#keyoff 0 0 60
+#sevabclose
+*5800
+#g_fo
+#pic UM5800.BS
+#g_fi
+$
+Yet the bullet grazed Riichi's
+temple and veered off to the side
+Blood trickled down his cheek
+　
+*5810
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+$
+"What on earth was I...
+Riichi was snapped out of his 
+reverie and back into reality
+Before he could even think, instinct
+took over and gave the order.
+　
+*5820
+#g_fo
+#pic UM5820.BS
+#g_fi
+$
+Kill her! Kill her! Kill this little
+brat!
+Riichi lunged at the girl
+　
+*5830
+#g_fo
+#pic UM5790.BS
+#sevabon \UM\SND\SE\07020.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Another gunshot
+Yet once again, the bullet went 
+wide.
+Sparks flew, and the sharp whine of 
+a ricochet echoed all around.
+　
+#keyoff 0 0 60
+*5840
+#g_fo
+#pic UM5840.BS
+#g_fi
+#keyon 0 2 64 128 128
+$
+At the very same instant, there came
+the sound of something hissing out
+violently..
+A foul stench began to drift through
+the air
+　
+#keyoff 0 2 64
+*5850
+#key1 0 1 62 128 128
+$
+Riichi slammed his body into her.
+%1He forced the girl down into the
+filthy water.
+The flashlight tumbled into the 
+sewage.
+Once again, the sewer was swallowed 
+by darkness
+　
+#keyoff 0 1 62
+*5860
+#g_fo
+#pic UM5820.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+Riichi straddled the girl, pinning
+her down.
+%1"Die! Die! Die! Die!"
+Pinning the handgun with his left 
+hand, he shoved the girl's face 
+under the filthy water with his 
+right
+%1"Die! Die! Die! Die!"
+%1Beneath the surface, the girl 
+　
+$
+thrashed desperately for air.
+　
+#keyoff 0 1 62
+#keyoff 0 1 62
+#keyoff 0 1 62
+*5870
+#g_fo
+#pic UM5870.BS
+#g_fi
+$
+The pendant drifted gently across 
+the water's surface
+　
+#seq_fo 2
+#seqclose
+*5880
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#keyon 0 3 65 128 128
+$
+Just then, he heard that sound.
+That same sound echoed loudly once
+more.
+The oncoming muddy torrent broke
+Riichi's focus for a split second
+　
+#keyoff 0 3 65
+*5885
+#g_fo
+#pic UM5885.BS
+#g_fi
+$
+In that instant, the girl's mouth 
+opened wide
+Blood-stained teeth showed from 
+within.
+　
+#seq_fo 2
+#seqclose
+*5890
+#g_fo
+#pic UM5890.BS
+#g_fi
+#keyon 0 8 74 128 128
+$
+"Gwaaah!"
+A chunk of flesh was torn right out 
+of Riichi's arm
+Riichi recoiled violently
+　
+#keyoff 0 8 74
+*5900
+#ov_lap UM5895.BS
+#ov_lap UM5900.BS
+#keyon 0 1 62 128 128
+$
+Summoning the last of her strength, 
+the girl rose up out of the water
+Fixing Riichi in an unwavering
+glare, she leveled the handgun
+straight at him
+　
+#keyoff 0 1 62
+*5910
+#g_fo
+#pic UM5885.BS
+#g_fi
+$
+A smile curved across her blood-
+soaked face as she gently rested her
+finger on the trigger
+　
+*5920
+#keyon 0 3 65 128 128
+$
+But at that moment, behind the girl,
+the raging muddy torrent came 
+swirling in..
+　
+#keyoff 0 3 65
+*5930
+#g_fo
+#pic UM5840.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+A gunshot rang out.
+A tiny shower of sparks burst from
+the muzzle.
+By then, the gas had already filled 
+the sewer completely...
+　
+#keyoff 0 0 60
+*5940
+#g_fo
+#pic UM5940.BS
+#g_fi
+#keyon 0 4 67 128 128
+#gakugaku 120
+$
+With a deafening roar, a furious
+wall of flame swept through,
+obliterating and blasting everything
+away.
+People, pendant, manhole cover... 
+and..
+　
+#keyoff 0 4 67
+*5950
+#ov_lap GATE.BS
+#sevabclose
+#sevabon \UM\SND\01051.VAB;1
+$
+
+
+
+Final Chapter
+　
+*5960
+#keyon 0 0 60 128 128
+#wipe8 UM5495.BS
+#keyoff 0 0 60
+#sevabclose
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\07020.VAB;1
+#keyon 0 5 69 128 128
+#keyon 0 6 71 128 128
+$
+Wind and rain lashed against their
+cheeks.
+Muddy water overflowing from the
+gutters had already soaked their
+shoes to mush
+　
+*5970
+$
+Yet Kikuo, whose pomade-slicked hair
+had been ruined by the rain, and
+Nosuke, wearing his soaked Giants 
+Cap, did not stop running
+　
+*5980
+#g_fo
+#pic UM5980.BS
+#g_fi
+$
+They simply chased relentlessly 
+after Riichi in his Tigers Cap.
+No--by chasing him, they were trying
+to forget the weeping face of the 
+girl's mother
+　
+#keyoff 0 6 71
+*5990
+#g_fo
+#pic UM5990.BS
+#g_fi
+#keyon 0 7 72 128 128
+#gakugaku 20
+$
+A dull thud sounded
+The ground trembled ever so 
+slightly.
+An earthquake?! Ahead of them,
+Riichi rounded the corner
+To the left
+Kikuo and Nosuke hurried around the 
+corner after him.
+　
+#keyoff 0 7 72
+*6000
+#g_fo
+#pic UM6000.BS
+#g_fi
+$
+Here... just past that corner, the
+pedestrian overpass came into view.
+That pedestrian overpass...
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+But in that instant, Riichi had 
+vanished without a trace.
+　
+#keyoff 0 5 69
+#seq_fo 2
+#seqclose
+*6010
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 6 71 128 128
+$
+Riichi was in darkness.
+He had been running blindly, chasing
+that melody
+Then, all at once, the ground 
+vanished beneath his feet, his body 
+went weightless, and in the blink of
+an eye he was plummeting through the
+dark.
+　
+#keyoff 0 6 71
+#sevabclose
+*6020
+#sevabon \UM\SND\SE\07025.VAB;1
+#keyon 0 3 65 128 128
+$
+Flailing his arms frantically, he 
+grabbed desperately onto the first
+thing his hands touched
+If he didn't, he felt as though he
+would keep falling forever.
+　
+*6030
+$
+Beneath his feet lay an impenetrable
+abyss, and from its depths echoed a 
+sound--something between rushing
+water and a human cry
+　
+*6040
+$
+Wh-what is that...?
+Riichi tensed at the unfamiliar 
+sound
+The sound was growing louder and
+louder.
+It surged upward from below
+A strange sound, like some kind of
+groan..
+　
+*6050
+#keyoff 0 3 65
+#seqrev studioB 4
+#vabon \UM\SND\UM009
+#seqon \UM\SND\UM009.SEQ;1
+#ov_lap UM6050.BS
+#keyon 0 3 65 128 128
+$
+Just then, he heard someone calling 
+his name.
+Riichi looked up.
+There was a round hole gaping open
+above, framed by Kikuo's and
+Nosuke's faces.
+The two of them were peering down at
+him with worried looks.
+　
+*6060
+#g_fo
+#pic UM6060.BS
+#g_fi
+$
+"I'm here! Down here!
+Riichi shouted.
+He was finally beginning to grasp 
+what had happened
+He had fallen down an open manhole
+into the sewer.
+　
+*6070
+$
+Whether someone had forgotten to
+shut the cover, or opened it as a 
+prank, there was no way to know
+Running headlong through the rain,
+he had stepped straight into the
+hole and plunged toward the 
+bottom...
+　
+*6080
+$
+Realizing that what he was clinging 
+to was a ladder, Riichi carefully 
+found his footing on the rungs.
+The groaning from the darkness was
+drawing closer.
+　
+*6085
+#g_fo
+#pic UM6050.BS
+#g_fi
+$
+When he came to, light was shining
+down from overhead.
+A circular opening of light gaping
+above him
+　
+*6090
+$
+Rainwater was pouring through it
+like a waterfall.
+It seemed the manhole cover had 
+opened.
+He could escape
+　
+*6100
+#g_fo
+#pic UM2280.BS
+#g_fi
+$
+Riichi struggled to drag himself up 
+out of the filthy water
+A beast-like rasp escaped from his
+scorched throat
+Yet his body refused to move at all
+　
+*6110
+$
+"Riichi--
+"Rii-chan--
+Was it a hallucination?
+He heard Kikuo and Non's voices 
+calling his name.
+　
+*6120
+#g_fo
+#pic UM6120.BS
+#g_fi
+#key1 0 0 60 128 128
+$
+As if guided by those voices, Riichi
+summoned the last of his strength
+%1He forced his body--melted and
+deformed beyond recognition--to 
+stand
+　
+#keyoff 0 0 60
+*6130
+$
+He must have been burned from head
+to toe, yet he felt no pain at all.
+Aiming for the sound reaching him,
+he let out a groan and gripped the
+ladder with his blistered hands
+　
+*6140
+#g_fo
+#pic UM6140.BS
+#g_fi
+$
+"Ah!"
+Swept away by the rainwater, his
+Tigers cap was swallowed into the 
+darkness.
+Yet Riichi could not bring himself
+to climb back down to retrieve it
+　
+*6150
+$
+Because an uncanny, unearthly groan 
+was drawing closer and closer
+　
+*6160
+$
+Frozen with terror, his body refused
+to move as he willed it
+Even so, Kikuo and Nosuke's calls 
+urged Riichi on
+　
+*6165
+#g_fo
+#pic UM6050.BS
+#g_fi
+$
+"Just a little more, Riichi!"
+"Hang in there, Rii-chan!
+　
+*6170
+$
+Summoning all his strength, Riichi
+climbed up the ladder
+Higher and higher
+　
+*6175
+#g_fo
+#pic UM6175.BS
+#g_fi
+$
+And at last, both his hands reached 
+the surface..
+　
+*6180
+#g_fo
+#pic UM6060.BS
+#g_fi
+$
+Guided by the voices of friends who 
+should have been dead, Riichi 
+climbed the ladder rung by rung
+If Kikuo and Non had not called out 
+to him, he never could have moved
+　
+*6190
+#g_fo
+#pic UM6050.BS
+#g_fi
+$
+Their voices, and the light 
+overhead, spurred Riichi on
+At last, he could escape from the 
+darkness.
+That thought drove Riichi forward
+　
+*6200
+$
+He was almost at the surface.
+Only then did he realize it
+　
+*6205
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Something was above him
+Riichi wanted to be saved
+He wanted to be saved from the
+darkness.
+So he reached out his hand.
+　
+#keyoff 0 3 65
+#sevabclose
+#seq_fo 2
+#seqclose
+*6210
+#g_fo
+#pic UM6330.BS
+#seqrev studioB 4
+#vabon \UM\SND\SE\UM010
+#seqon \UM\SND\SE\UM010.SEQ;1
+#sevabon \UM\SND\SE\07025.VAB;1
+#g_fi
+#keyon 0 4 67 128 128
+$
+At the very moment Kikuo and Nosuke 
+caught Riichi's hands, his legs were
+seized.
+Something slimy and unrecognizable
+shrieked as it clutched both of his 
+legs.
+　
+#keyoff 0 4 67
+*6220
+$
+Riichi thought he was going to be 
+dragged back into the darkness.
+So he thrashed his legs wildly.
+Yet the slimy thing not only clung
+fast to Riichi, it began crawling 
+right up his back
+　
+*6230
+$
+Riichi twisted and writhed
+desperately, trying to shake it off
+The thing, refusing to be shaken
+loose, clung to Riichi with all its 
+might
+　
+#seq_fo 2
+#seqclose
+*6240
+#ov_lap BLACK.BS
+$
+At that moment, their eyes met.
+　
+*6250
+#g_fo
+#pic UM6250.BS
+#seqrev studioB 4
+#keyoff 0 3 65
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#keyon 0 3 65 128 128
+#g_fi
+$
+At that moment, Riichi stared in
+horror.
+At his young self, only just
+beginning to be tainted..
+　
+*6260
+#g_fo
+#pic UM6260.BS
+#g_fi
+$
+At that moment, Riichi stared in
+stunned silence
+At his tainted, ruined future 
+self...
+　
+#keyoff 0 3 65
+#sevabclose
+*6270
+*運命　分岐６
+#pic UM6260.BS
+#bunki #12 #13 #1-6
+$
+1. Older Riichi clung on with all 
+   his might. 
+2. Young Riichi instinctively let 
+   go.
+3. Young Riichi kicked older Riichi 
+   away.
+　
+*6280
+#1-6
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \UM\SND\UM009
+#seqon \UM\SND\UM009.SEQ;1
+#pic UM6290.BS
+#sevabon \UM\SND\SE\07025.VAB;1
+#g_fi
+#keyon 0 3 65 128 128
+$start
+"Help me! Get me out of here! Save
+me from the darkness!
+Riichi screamed as he fell.
+He fell, as if being sucked deep
+into the abyss of darkness.
+　
+*6290
+#g_fo
+#pic UM6290.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+A tiny, glittering object fluttered 
+down after Riichi
+　
+#keyoff 0 1 62
+*6300
+#ov_lap UM6050.BS
+$
+Once they finally hauled Riichi up, 
+Kikuo and Nosuke stared down into 
+the darkness at the bottom of the 
+hole, faces frozen in shock
+They had seen it too.
+THAT thing...
+Shivering uncontrollably, Riichi
+screamed.
+　
+*6310
+#ov_lap BLACK.BS
+$
+"Shut it! Shut the lid!
+　
+*6320
+#g_fo
+#pic UM6320.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+With a splash, Riichi sank once more
+into the darkness
+Lying flat on his back, he gazed
+upward.
+　
+#keyoff 0 0 60
+*6325
+#g_fo
+#pic UM6290.BS
+#g_fi
+$
+Then something small came falling 
+down.
+It fluttered down, sparkling and
+gleaming.
+　
+*6330
+#g_fo
+#pic UM6330.BS
+#g_fi
+$
+Riichi desperately stretched out
+something that could no longer be 
+called a hand
+　
+*6335
+#ov_lap UM6335.BS
+$
+And caught it
+　
+*6340
+#g_fo
+#pic UM6050.BS
+#g_fi
+$
+The round exit overhead, once like a
+full moon, narrowed into a half 
+moon, then a crescent moon, until 
+darkness swallowed everything once
+more.
+　
+*6345
+#ov_lap BLACK.BS
+#keyon 0 2 64 128 128
+$
+In the fading light, Riichi saw it.
+A tiny piece of metal he remembered 
+from long, long ago
+　
+#keyoff 0 2 64
+*6350
+#ov_lap UM6350.BS
+$
+A small lapel pin shaped into the 
+letters E and W
+Engraved on its back, in tiny,
+impossibly small letters, were the
+words: 
+　
+*6360
+$
+"THE BANK OF EAST AND WEST
+K.KABUTO"
+　
+#keyoff 0 3 65
+#seq_fo 2
+#seqclose
+*6370
+#ov_lap BLACK.BS
+$
+The exit sealed shut completely
+Everything was locked away in pitch-
+black darkness.
+　
+*6380
+#g_fo
+#pic UM5540.BS
+#seqrev studioB 4
+#vabon \UM\SND\UM007
+#seqon \UM\SND\UM007.SEQ;1
+#g_fi
+#keyon 0 3 65 128 128
+#keyon 0 2 64 128 128
+$
+That child slowly appeared.
+It was no phantom like before
+It was unmistakably Remi.
+The pendant, returned to her at 
+last, swayed faintly against her
+chest
+　
+#keyoff 0 2 64
+*6390
+$
+Remi had been here all along... 
+trapped inside the darkness the 
+entire time
+　
+*6400
+#g_fo
+#pic UM6400.BS
+#g_fi
+$
+Riichi finally understood
+Everything lay within the wheel of
+fate.
+Everything was trapped inside a 
+single, twisted circle.
+Koji Kabuto, Kaori, Non, Kikuo, 
+Riichi... all of them caught within 
+the wheel of fate..
+　
+*6410
+#g_fo
+#pic UM5560.BS
+#g_fi
+$
+...Because that had undeniably been 
+him
+　
+*6415
+#ov_lap UM5525.BS
+$
+Remi smiled
+　
+#keyoff 0 3 65
+#sevabclose
+#seq_fo 2
+#seqclose
+*6417
+#ov_lap UM6417.BS
+$
+And then the girl turned into a 
+skull
+　
+*6420
+#ov_lap UM0835.BS
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#keyon 0 9 76 128 128
+$
+Left behind, the pendant slowly 
+opened.
+Deep within the darkness, a quiet 
+melody began to echo.
+　
+#keyoff 0 9 76
+*6430
+#g_fo
+#pic UM1070.BS
+#g_fi
+$
+Slowly the lid opened wide, and the 
+bean-sized dolls popped out
+Spreading both arms out wide, they
+join hands happily in a ring.
+Dropping their tiny heads way down, 
+they gave a proper little bow
+　
+*6440
+$
+Now all they do is wait for the 
+melody.
+　
+*6450
+#g_fo
+#pic UM1085.BS
+#g_fi
+$
+Keeping time with the five of them, 
+the band plays boom-cha-cha
+Slowly they play out the melody
+Stiffly, haltingly, the dolls begin 
+to dance.
+Round and round they begin to spin.
+　
+*6460
+$
+But then the band gets carried away,
+and before long: boom-cha-cha, boom-
+boom-cha-cha, boom-cha-cha.
+Repeating the very same tune.
+A melody you almost think you've
+heard somewhere, sometime... or 
+maybe not
+　
+*6470
+$
+And then the dolls get carried away,
+and before long: boom-cha-cha, boom-
+boom-cha-cha, boom-cha-cha.
+Repeating the very same dance
+With steps you almost think you've
+seen somewhere, sometime... or maybe
+not
+　
+*6480
+#g_fo
+#pic UM1110.BS
+#g_fi
+$
+All together, on and on: boom-cha-
+cha, boom-boom-cha-cha, boom-cha- 
+cha
+To the ends of the earth: boom-cha- 
+cha, boom-boom-cha-cha, boom-cha- 
+cha
+　
+*6490
+#g_fo
+#pic UM1130.BS
+#g_fi
+$
+Round and round and round they spin:
+boom-cha-cha, boom-boom-cha-cha,
+boom-cha-cha.
+Around the skull they spin: boom- 
+cha-cha, boom-boom-cha-cha, boom- 
+cha-cha
+　
+*6500
+#ov_lap BLACK.BS
+#g_fi
+$
+Riichi slowly closed his eyes
+　
+*6510
+#g_fo
+#pic UM5450.BS
+#g_fi
+#key1 0 8 74 128 128
+$
+Quietly, quietly, the lid of the
+pendant closes.
+%1
+　
+*6515
+#ov_lap UM5440.BS
+$
+The melody stopped.
+　
+#keyoff 0 8 74
+#sevabclose
+#seq_fo 2
+#seqclose
+*6520
+$
+The Door of Fate was closed
+　
+*6530
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#pic UM0830.BS
+*0017
+#g_fi
+$
+Standing in the pouring rain, the 
+boys kept staring endlessly at the
+closed manhole.
+　
+*6540
+#g_fo
+#pic UM6540.BS
+#g_fi
+$
+What on earth had that been
+Somehow, it seemed something
+terribly filthy
+And yet, it seemed something
+achingly familiar
+　
+*6550
+#g_fo
+#pic UM6550.BS
+#g_fi
+$
+What had become of that melody?
+That had unmistakably been the
+melody of Remi's pendant.
+It was the melody played by that
+gleaming Golden Pendant
+　
+*6560
+#g_fo
+#pic UM6560.BS
+#g_fi
+$
+The boys did not yet understand--
+that they had been trapped inside a 
+ring of fate, twisted like a Mobius 
+strip
+　
+*6570
+#seq_fo 2
+#seqclose
+#g_fo
+#pic UM0550.BS
+#sevabon \UM\SND\01061.VAB;1
+#g_fi
+#g_flash 1 240 240 240
+#key1 0 0 60 128 128
+$
+The sky flashed
+%1Thunder rumbled somewhere in the
+distance.
+The curtain of night was about to 
+fall.
+Darkness was about to claim the 
+world
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*6580
+#g_fo
+#pic UM5440.BS
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#g_fi
+$
+Let none with wicked hearts open the
+door.
+Once the door is opened, fate turns 
+like a Round Dance.
+Fate turns endlessly on and on.
+Trapping fate inside the ring
+　
+*6590
+#ov_lap UM5450.BS 80
+$
+The door has only just opened
+　
+*6600
+#g_fo
+#pic UMNAME.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#pic UMEMD.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+*6610
+#2
+#g_fo
+#pic BLACK.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\SE\04010.VAB;1
+#g_fi
+#keyon 0 2 64 128 128
+$start
+"Somebody call an ambulance! Hurry!
+Riichi shouted at the top of his
+lungs
+　
+#g_fo
+#pic UM1530.BS
+#g_fi
+$
+The ambulance siren is wailing.
+Out on the main avenue, cars were 
+lined up bumper to bumper
+Still, the blaring siren forced the 
+column of traffic apart
+　
+*6620
+#g_fo
+#pic UM1980.BS
+#g_fi
+$
+Ahead of them glowed red lights that
+looked like a police checkpoint
+　
+*6630
+#g_fo
+#pic UM6630.BS
+#g_fi
+$
+Inside the ambulance, Non gripped 
+the hand of the girl lying on the 
+stretcher
+At Non's feet lay two men stripped
+down to their underwear, gagged and 
+bound hand and foot..
+　
+#keyoff 0 2 64
+*6640
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Gripping the steering wheel, Kikuo
+adjusted his helmet
+A patrol car parked across the road 
+to block the way was drawing closer
+　
+*6650
+$
+Several police officers were out in 
+the roadway directing traffic
+Sitting in the passenger seat,
+Riichi tightened his grip on the
+handgun beneath his white coat.
+　
+*6660
+#g_fo
+#pic UM6660.BS
+#g_fi
+$
+Beyond the windshield, one of the 
+officers signaled for them to slow
+down.
+Kikuo slowed the vehicle down
+The officer came running over
+　
+*6670
+#keyon 0 6 71 128 128
+$
+Riichi rolled down the window,
+leaned out, and shouted
+"It's an emergency patient! Let us
+through!"
+　
+#keyoff 0 6 71
+#sevabclose
+*6680
+#g_fo
+#pic UM6680.BS
+#g_fi
+$
+The officer walked right up beside
+the door.
+Then, with a look of relief, he 
+spoke to Riichi
+"Talk about good timing
+Take the injured person with you.
+"What?"
+　
+*6690
+$
+"A truck and a passenger car had a
+head-on collision right up ahead. 
+So...
+　
+#seq_fo 2
+#seqclose
+*6700
+#g_fo
+#pic UM1530.BS
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#g_fi
+$
+Riichi and Kikuo were no longer 
+listening
+This traffic jam wasn't a 
+checkpoint.
+They were just directing traffic
+around an ordinary car accident
+　
+*6705
+#g_fo
+#pic UM6680.BS
+#g_fi
+$
+"...Wait just a second, they're 
+bringing them over now. After that, 
+a patrol car will escort you to the 
+hospital. ...Look, there they come.
+　
+*6710
+$
+From beyond the patrol car, two 
+other officers were carrying an 
+injured person between them
+　
+#seq_fo 2
+#seqclose
+*6720
+#g_fo
+#pic BLACK.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\02030.VAB;1
+#g_fi_change 200 0 0
+#keyon 0 0 60 128 128
+$
+Panicking, Kikuo suddenly threw the 
+ambulance into reverse.
+With a jolt, the ambulance slammed
+to a stop
+Non and the girl tumbled across the 
+back.
+　
+#keyoff 0 0 60
+*6730
+$
+Traffic behind them was packed
+bumper to bumper.
+The officer from before stared at 
+Riichi and Kikuo in shock
+　
+*6740
+#g_fo
+#pic UM6740.BS
+#g_fi
+$
+"You idiot!
+Riichi drew his handgun and swung 
+the barrel forward.
+　
+*6750
+#keyon 0 0 60 128 128
+$
+"Forward! Go forward!
+"I know that, dammit!
+Kikuo jammed it back into drive and 
+floored the accelerator
+　
+#keyoff 0 0 60
+*6760
+#g_fo
+#pic UM6700.BS
+#g_fi
+#keyon 0 2 64 128 128
+#key1 0 3 65 128 128
+#key2 0 3 66 128 128
+$
+With a roar, the ambulance hurtled
+straight toward the patrol car.
+%1Finally catching on, the officers 
+drew their guns and opened fire all 
+at once
+%2Riichi returned fire as well.
+　
+#keyoff 0 3 66
+#keyoff 0 3 65
+#keyoff 0 2 64
+*6770
+#keyon 0 4 67 128 128
+$
+Battered by a hail of bullets, the
+ambulance rammed straight into the
+patrol car, siren blaring
+　
+#keyoff 0 4 67
+*6780
+#gakugaku 60
+$
+The ambulance sent the patrol car 
+flying.
+"We got 'em! Take that, you 
+bastards!
+"Yeeaaah!
+　
+*6785
+#ov_lap BLACK.BS
+$
+Just beyond the patrol car, however,
+lay the mangled wrecks of a truck 
+and a sedan..
+...
+　
+*6790
+#key1 0 5 69 128 128
+$
+"The brakes! Hit the brakes!"
+Riichi screamed
+%1Kikuo slammed on the brakes
+The tires let out a shrill screech.
+But it was already too late
+　
+#keyoff 0 5 69
+#seq_fo 2
+#seqclose
+*6800
+#g_fo
+#pic UM6800.BS
+#g_fi
+#gakugaku 80
+#keyon 0 6 71 128 128
+$
+In an instant, the ambulance
+crumpled into a twisted mass of 
+steel, then erupted in a thunderous 
+explosion, engulfed in flames
+　
+#keyoff 0 6 71
+#sevabclose
+*6805
+#g_fo
+#pic END.BS
+#wait 120
+#g_fi
+#mov \MOVIE\END23.STR;1 77
+#end
+*6810
+#3
+#g_fo
+#pic UM1350.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#g_fi
+$start
+"This girl is going to be all 
+right."
+Riichi laid the girl down on the
+sidewalk and moved to leap back into
+the car
+"Hold on.
+Just as Riichi went to jump into the
+car, a boy stepped in front of him, 
+blocking his path
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+*6820
+$
+The boy, wearing a Tigers cap,
+glared hard at Riichi
+As if shoving aside something 
+loathsome, Riichi roughly pushed the
+boy out of the way.
+　
+*6830
+$
+The boy tumbled to the ground
+Even after falling, the boy clung to
+Riichi's leg.
+Riichi kicked the boy away and
+scrambled into the car, as though 
+spooked by something.
+　
+*6840
+#g_fo
+#pic UM6840.BS
+#g_fi
+$
+"Drive!
+Riichi shouted.
+Yet the car didn't budge.
+"What are you doing? Move the car!"
+　
+*6850
+$
+Non and Kikuo sat frozen stiff, 
+unable to move.
+"What are you doing? The car--"
+　
+*6860
+#ov_lap UM6860.BS
+$
+When Riichi looked ahead, standing
+beyond the windshield were a boy
+wearing a Giants cap and a boy with 
+pomade-slicked hair
+　
+*6870
+$
+Hands planted on the hood as if to
+pin the car in place, they glared 
+straight at Kikuo and Non
+　
+*6880
+$
+Kikuo and Non were trembling
+violently, as if they had seen a
+ghost
+Of course, they were all completely 
+different people.
+Yet the resemblance was far too 
+uncanny
+　
+*6890
+#g_fo
+#pic UM6890.BS
+#sevabon \UM\SND\02035.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+"Get out! Get out!"
+Before they knew it, the boy in the 
+Tigers cap had vaulted onto the hood
+and was pounding the windshield with
+all his strength.
+　
+#keyoff 0 0 60
+*6900
+#keyon 0 1 62 128 128
+$
+As if keeping rhythm with him, the
+boy in the Giants cap and the boy 
+with pomade-slicked hair hammered 
+their fists against the hood again
+and again, screaming.
+　
+#keyoff 0 1 62
+*6910
+#keyon 0 1 62 128 128
+$
+"Get out! Get out!"
+The pounding on the car and the 
+boys' cries filled the cabin.
+　
+#keyoff 0 1 62
+*6920
+#g_fo
+#pic UM6920.BS
+#g_fi
+#keyon 0 1 62 128 128
+$
+"Shut up. Shut up. Shut up.
+Shut up!"
+The boys kept pounding on the car
+"Get out! Get out! Get out! Get 
+out!"
+　
+#keyoff 0 1 62
+*6930
+#keyon 0 1 62 128 128
+$
+"Stop it, please stop
+Stop it, please stop!
+　
+#keyoff 0 1 62
+*6940
+#keyon 0 2 64 128 128
+$
+The wail of police sirens reached 
+their ears.
+By then, however, a dense crowd of
+onlookers had swarmed around the
+car
+　
+*6950
+$
+The car was completely hemmed in, 
+unable to move an inch.
+The sound of the sirens grew
+steadily louder
+　
+#keyoff 0 2 64
+#sevabclose
+*6955
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END07.STR;1 135
+#end
+*6970
+#4
+#g_fo
+#pic UM2230.BS
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\SE\05010.VAB;1
+#g_fi
+#key1 0 7 72 128 128
+$start
+"The gun--give me the gun!"
+Kikuo reached out blindly in the
+dark toward Riichi.
+　
+$
+"The gun? You want the gun?
+%1Riichi yanked the handgun from his
+belt and handed it to Kikuo
+　
+#keyoff 0 7 72
+*6980
+#g_fo
+#pic UM5790.BS
+#g_fi
+#key2 0 8 74 128 128
+#key1 0 10 77 128 128
+$
+%1Kikuo cocked the hammer and began 
+firing wildly into the dark
+%2"Die! Die, you bastards!"
+　
+#keyoff 0 10 77
+*6990
+#keyon 0 2 64 128 128
+$
+Several shots must have found their 
+mark, for the rats let out squeals
+almost like human screams
+Yet they didn't flinch.
+Kikuo kept pulling the trigger.
+Bullets ricocheted off the concrete 
+walls
+And one of those ricocheting
+bullets..
+　
+#keyoff 0 2 64
+*7000
+#g_fo
+#pic UM2230.BS
+#g_fi_chabge 180 120 120
+#keyon 0 1 62 128 128
+$
+"Ngh...!"
+The splash of something collapsing
+into the filthy water
+Immediately after, the sound of 
+something bursting open
+Followed by the roar of water 
+gushing out
+　
+*7005
+#g_fo
+#pic UM7005.BS
+#g_fi
+$
+A bullet had struck a water pipe.
+　
+*7010
+#keyon 0 2 64 128 128
+$
+A torrent of water blasted out, 
+pouring furiously over the rats
+The rats scattered in a frenzy.
+　
+#keyoff 0 2 64
+*7020
+#seq_fo 2
+#g_fo
+#pic UM5790.BS
+#g_fi
+$
+Still, Kikuo kept pulling the 
+trigger
+The sharp crack of bullets
+ricocheting again and again through 
+the sewer
+And then, another heavy splash as 
+something else collapsed into the 
+filthy water.
+　
+#keyoff 0 8 74
+#keyoff 0 1 62
+#seqclose
+#g_fo
+#pic UM7090.BS
+#g_fi
+#keyon 0 1 62 128 128
+*7030
+#keyon 0 2 64 128 128
+$
+The rats scurried around in panic 
+before finally fleeing deep into the
+recesses of the sewer
+　
+#keyoff 0 2 64
+*7040
+#ov_lap BLACK.BS 50
+$
+"I did it! I got 'em!
+Soaked from head to toe, Kikuo let
+out an exultant cry
+"I did it! Riichi, Non!
+Yet out of the darkness, no answer
+came.
+　
+*7050
+#keyoff 0 1 62
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#keyon 0 1 62 128 128
+$
+"Hey, what's wrong...
+I got 'em, the rats are gone... Come
+on, answer me..
+　
+*7060
+$
+Hey, kid!... No... Ko-Kaori--Kaori- 
+chan, I got the rats... Come on,
+please... Somebody answer me...
+　
+*7070
+#g_fo
+#pic UM2280.BS
+#g_fi
+#keyon 0 12 81 128 128
+$
+Frantically, Kikuo plunged his hands
+into the filthy water
+He swept the bottom over and over 
+until he finally found the
+flashlight...
+　
+#keyoff 0 12 81
+*7080
+#g_fo
+#pic UM7080.BS
+#g_fi
+$
+The beam of the flashlight
+illuminated his surroundings.
+Water was gushing violently from a
+water pipe.
+It poured down into the surface of
+the filthy water.
+Yet that surface was not the color
+of sewage--it was not black
+　
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+#seqclose
+*7090
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM005
+#seqon \UM\UM005.SEQ;1
+#sevabon \UM\SND\SE\05010.VAB;1
+#pic UM7090.BS
+#keyon 0 1 62 128 128
+#g_fi
+#keyon 0 11 79 128 128
+$
+It was solid crimson from wall to 
+wall.
+　
+*7100
+$
+And floating there were three lumps 
+of different sizes.
+Each of them had several small holes
+punched through it.
+Their bodies had been riddled with
+bullets
+　
+*7110
+#ov_lap BLACK.BS
+$
+Kikuo dropped the flashlight.
+Once again, the sewer was swallowed 
+in darkness
+All he could hear was the gushing 
+water slapping against the surface.
+　
+*7115
+#g_fo
+#pic UM7115.BS
+#g_fi
+$
+Kikuo shoved the handgun into his 
+own mouth
+　
+*7120
+#keyon 0 10 77 128 128
+$
+And he hooked his finger around the 
+trigger..
+　
+#keyoff 0 10 77
+#seq_fo 2
+*7130
+$
+A gunshot rang out in the darkness.
+　
+#keyoff 0 11 79
+#keyoff 0 1 62
+#sevabclose
+#seqclose
+*7135
+#g_fo
+#pic END.BS
+#wait 120
+#g_fi
+#mov \MOVIE\END03.STR;1 45
+#end
+*7140
+#5
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#sevabon \UM\SND\SE\05015.VAB;1
+$start
+"A cat--give me a cat!"
+Non reached blindly into the
+darkness, groping with his arm.
+　
+$start
+"A cat... give me a cat..."
+As Non reached desperately into the 
+dark, thick fur began to sprout 
+across his arms
+The fur was white, black, and brown
+　
+*7145
+#ov_lap UM7145.BS
+$
+Little by little, the fur spread to 
+cover his entire body
+　
+*7150
+$
+Non's mouth split wide from ear to
+ear, and three whiskers sprouted on 
+either side of his nose
+And finally, when his fingertips
+rounded out and sharp claws grew in,
+Non had become a huge calico cat.
+　
+*7160
+#g_fo
+#pic UM7160.BS
+#g_fi
+#key1 0 1 62 128 128
+#key2 0 1 62 128 128
+$
+%1Opening its mouth wide and letting
+out a yowl, the cat began devouring 
+the rats one after another, chomping
+them down greedily, one right after 
+the next.
+%2"Meow! Meow-meow! Meow!
+Of course, there was no way a human 
+could ever turn into a cat.
+　
+#keyoff 0 1 62
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+#seqclose
+*7170
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#sevabon \UM\SND\SE\05015.VAB;1
+#pic UM7170.BS
+#g_fi
+$
+He had fallen unconscious
+Everything had been nothing but a 
+dream
+　
+*7180
+$
+Already, the other three lay
+collapsed in the filthy water,
+bleeding.
+Still convinced he was a cat, Non 
+felt the rats at his throat..
+　
+*7190
+#ov_lap BLACK.BS
+$
+"Aaaargh!
+Non's final cry echoed through the
+darkness.
+　
+#sevabclose
+*7195
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END14.STR;1 25
+#end
+*7210
+#6
+#seq_fo 2
+#seqclose
+#ov_lap BLACK.BS
+$start
+This time, Kikuo shouted.
+"Left! Go left!
+　
+#sevabon \UM\SND\SE\06010.VAB;1
+#keyon 0 4 67 128 128
+#ov_lap UM7210.BS
+$
+The splashing footsteps of the three
+echoed as they ran through the
+water
+They ran and ran through the sewer, 
+fighting against the current.
+　
+*7220
+$
+"We've come this far... we should be
+safe now.
+Slowing his pace, Kikuo gasped for
+breath as he spoke.
+　
+#keyoff 0 4 67
+*7230
+$
+"Yeah. We should be fine now.
+We've run quite a ways.
+Riichi was breathing heavily as 
+well.
+　
+*7240
+$
+"How many years has it been since I 
+ran like this
+Heh-heh. Right, Non?"
+Kikuo called out to Non
+Yet Non gave no answer, staring 
+straight into the depths of the 
+darkness ahead.
+　
+*7250
+#g_fo
+#pic BLACK.BS
+#g_fi
+#key1 0 1 62 128 128
+$
+"What's wrong, Non?
+"Hey, don't you hear something?
+"Hear something? What do you...
+%1Before Kikuo could even finish
+speaking, a sound came from deep
+within the dark
+That sound... It's coming!!
+　
+*7260
+#g_fo
+#pic UM3300.BS
+#g_fi
+$
+"Aaaaah!"
+The girl let out a shriek
+　
+*7270
+#keyoff 0 1 62
+#seqrev studioB 4
+#vabon \UM\SND\SE\UM010
+#seqon \UM\SND\SE\UM010.SEQ;1
+#keyon 0 1 62 128 128
+#ov_lap UM2760.BS
+$
+Hundreds, thousands of rats' eyes 
+floating in the darkness were 
+closing in on them.
+Glittering, glaring eyes flooded the
+sewer
+　
+*7280
+$
+Were the rats marching in swarms
+down this sewer tunnel too?
+　
+*7290
+$
+Why were there rats this way too...
+Why--why were there so many rats...
+By the time Riichi and the others 
+turned frantically back the way they
+had come, they were already 
+completely surrounded..
+　
+#keyoff 0 1 62
+#sevabclose
+*7295
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END18.STR;1 120
+#end
+*7300
+#7
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#pic UM3280.BS
+#sevabon \UM\SND\SE\06010.VAB;1
+#g_fi
+#keyon 0 4 67 128 128
+$start
+Non shouted, his voice trembling.
+"Turn back! We have to go back!
+　
+$
+In his sudden confusion, Non
+staggered back and bolted headlong
+down the path they had just come
+from.
+　
+*7310
+#keyon 0 1 62 128 128
+$
+"Wait! The rats are that way--"
+Riichi and Kikuo hurried after him.
+"Waaaah!"
+　
+*7320
+$
+Lumbering forward with his heavy
+frame, Non ran faster and faster.
+He was running straight toward the
+scurrying footsteps and squeaks of
+the rats.
+　
+*7330
+$
+"Wait, stop! Non!
+Riichi's hand was just inches from
+grabbing Non's shoulder
+　
+#keyoff 0 1 62
+#keyoff 0 4 67
+#seq_fo 2
+#seqclose
+#keyon 0 1 62 128 128
+*7340
+#g_fo
+#pic UM7340.BS
+#g_fi
+#keyon 0 9 76 128 128
+$
+At that moment, however, the girl 
+was thrown off Non's back
+She plunged into the filthy water 
+with a splash
+　
+#keyoff 0 9 76
+*7350
+#g_fo
+#pic UM7350.BS
+#g_fi
+$
+Because of that, Riichi and Kikuo's 
+path was blocked.
+"Son of a bitch!"
+Kikuo yelled.
+　
+*7360
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+Non vanished into the depths of the 
+darkness.
+Right after, his scream..
+　
+#g_fo
+#pic UM7360.BS
+#g_fi
+$
+"Aaaargh!
+"Non! Nooon!"
+Riichi cried out at the top of his
+lungs
+　
+#keyoff 0 1 62
+*7370
+#seqrev studioB 4
+#vabon \UM\SND\SE\UM010
+#seqon \UM\SND\SE\UM010.SEQ;1
+#keyon 0 1 62 128 128
+$
+But his voice was drowned out by the
+snarling of the rats.
+　
+*7380
+#g_fo
+#pic UM2840.BS
+#g_fi_change 90 90 90
+$
+Hundreds, thousands of glaring, 
+glittering eyes emerged in an 
+unbroken tide
+Those eyes steadily filled the
+entire sewer.
+Kikuo panicked and bolted
+Riichi scooped the girl up in his 
+arms and chased after him
+　
+*7390
+$
+But in an instant, their bodies 
+were... buried beneath the rats
+　
+#keyoff 0 1 62
+#sevabclose
+*7395
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END08.STR;1 150
+#end
+*7400
+#8
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \UM\SND\UM009
+#seqon \UM\SND\UM009.SEQ;1
+#pic UM7400.BS
+#sevabon \UM\SND\SE\09010.VAB;1
+#g_fi
+#keyon 0 0 60 70 70
+$start
+It was the rats
+The rats did it
+Still, how could rats have gotten at
+the bags...
+　
+$start
+That's it
+I've got it! The rats must have 
+swarmed onto the bags in a pack
+And chewed right through them
+　
+*7410
+$
+Most likely, the rats left behind in
+the rush had instinctively clung to 
+the bags amid the muddy torrent
+　
+*7420
+$
+And in sheer panic, the creatures 
+sank their teeth into everything in 
+reach..
+Gaping holes tore open in the bags, 
+and the bundles of bills were swept 
+away in the muddy torrent..
+　
+*7430
+#g_fo
+#pic UM7430.BS
+#g_fi
+$
+Tossed about by the water, Kikuo
+desperately tried to swat the rats
+away.
+A frenzied rat sank its teeth into
+the side of Kikuo's neck...
+　
+#seq_fo 2
+*7440
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Damn it. Damn those filthy rats.
+Damn every last one of those rats."
+Before he knew it, silence had
+settled over the sewer.
+　
+*7450
+#g_fo
+#pic UM4635.BS
+#g_fi
+$
+"Damn rats. Damn those filthy rats.
+Why... why did this have to 
+happen...
+...
+Riichi broke down sobbing
+　
+*7460
+#keyoff 0 0 60
+#g_fo
+#sevabclose
+#seqclose
+#seqrev studioB 4
+#vabon \UM\UM001
+#seqon \UM\UM001.SEQ;1
+#pic UM3280.BS
+#sevabon \UM\SND\SE\09010.VAB;1
+#g_fi
+#keyon 0 0 60 70 70
+$
+Just then, something moved deep 
+within the darkness
+"Wh-what is that?! Another rat?
+　
+#keyoff 0 0 60
+*7470
+#keyon 0 2 64 128 128
+$
+Something made a noise.
+It was far too loud to be a rat
+Startled, Riichi scrambled to his 
+feet, groped blindly for the ladder,
+and set his foot on a rung.
+"Stay back... stay back... STAY 
+BACK!
+　
+*7480
+#g_fo
+#pic UM7480.BS
+#g_fi
+#gakugaku 30
+$
+The foul water rippled.
+No sooner did the pitch-black sewage
+stir in small waves than its surface
+swelled upward.
+A massive splash erupted.
+　
+*7485
+#ov_lap UM7485.BS
+$
+Something lunged out from beneath 
+it.
+　
+*7490
+#g_fo
+#pic UM7490.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+"You--?!"
+By the time Riichi realized what it 
+was, it had already sunk sharp teeth
+into his throat
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+"Gyaaaah!
+Riichi's death shriek echoed through
+the darkness.
+　
+#keyoff 0 4 67
+#keyoff 0 2 64
+#sevabclose
+*7500
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END06.STR;1 150
+#end
+*7510
+#9
+#seq_fo 2
+#seqclose
+#g_fo
+#pic UM3280.BS
+#seqrev studioB 4
+#vabon \UM\SND\UM009
+#seqon \UM\SND\UM009.SEQ;1
+#sevabon \UM\SND\SE\09010.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+$start
+It was Non.
+Non did it.
+Wait--wasn't Non supposed to be 
+dead...
+　
+$
+Through the darkness, the girl's
+mournful singing drifted.
+　
+*7520
+#g_fo
+#pic UM7520.BS
+#g_fi
+$
+Non appeared right before Riichi's
+eyes, wearing a broad smile
+He was bathed in a pale, bluish 
+glow.
+　
+*7530
+$
+Non parted his lips slightly.
+"Rii-chan..."
+　
+*7535
+#g_fo
+#pic UM4140.BS
+#g_fi
+$
+"Non, you... You really were
+alive... Was it you who took the
+bags? Was it you...?"
+　
+*7540
+#g_fo
+#pic UM7520.BS
+#g_fi
+$
+"What are you talking about? Kiku-
+chan's the one with the money, isn't
+he?
+　
+*7550
+$
+"Kikuo? Kikuo's dead.
+Something got his neck...
+"What are you talking about, Riichi
+I'm right here.
+Riichi whipped around in a panic.
+　
+*7560
+#g_fo
+#pic UM7560.BS
+#g_fi
+$
+Standing there was Kikuo, clutching 
+both of the huge bags in his arms
+He, too, was bathed in that pale, 
+bluish glow
+　
+*7570
+$
+"You're alive too...?
+Riichi muttered blankly
+"We died.
+And then we came back to life."
+　
+*7580
+#g_fo
+#pic UM7580.BS
+#g_fi
+$
+"That's right, Rii-chan. We died. 
+And then we came back to life."
+Both Kikuo and Non were smiling
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+*7590
+#g_fo
+#seqrev studioB 4
+#vabon \UM\SND\SE\UM010
+#seqon \UM\SND\SE\UM010.SEQ;1
+#pic UM7590.BS
+#sevabon \UM\SND\SE\09010.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+$
+Riichi's mouth hung slackly open.
+Drool trickled down his chin.
+"I see. You guys came back to life. 
+I see."
+　
+*7600
+$
+With that, Riichi began letting out 
+a muffled, hollow laugh
+"Hehehe. Then I guess I'm up next...
+Hehehehe...
+　
+*7610
+#g_fo
+#pic UM7580.BS
+#g_fi
+$
+"That's right, Rii-chan
+You have to die once first.
+"That's right, Riichi
+Then you come back to life.
+"Yeah, you're right
+I have to die once too.
+　
+*7620
+#g_fo
+#pic UM7620.BS
+#g_fi
+#keyon 0 3 65 128 128
+$
+He slammed his head against the 
+wall.
+His forehead split open, and blood
+poured down across his face
+Again and again, he smashed his head
+into the wall
+　
+#keyoff 0 3 65
+*7630
+#g_fo
+#pic UM7630.BS
+#g_fi
+$
+"Ow. That hurts... Dying sure is
+harder than I thought."
+　
+*7640
+$
+He slammed his head against the wall
+once more
+Again and again, he smashed his head
+into the wall
+His skull caved in, and brains
+spilled out
+Even then, he kept smashing his head
+against the wall.
+　
+#keyoff 0 0 60
+#sevabclose
+*7645
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END27.STR;1 120
+#end
+*7690
+#10
+#g_fo
+#seqrev studioB 4
+#vabon \UM\SND\UM008
+#seqon \UM\SND\UM008.SEQ;1
+#pic UM7690.BS
+#g_fi
+$start
+Tell the truth.
+　
+$
+"I'm sorry... I'm sorry
+The truth is, we...
+Tigers Cap told the girl's mother
+Weeping, he told her everything
+　
+*7700
+$
+Whenever his story jumped around or 
+his memory grew hazy, Pomade and
+Giants Cap filled in the gaps
+　
+*7710
+#g_fo
+#pic UM7710.BS
+#g_fi
+$
+How they had teased the girl on the 
+way home from school yesterday.
+How they had snatched the pendant 
+she treasured
+How they had dropped that pendant 
+from the pedestrian overpass.
+　
+*7720
+#g_fo
+#pic UM7720.BS
+#g_fi
+$
+And how the girl had darted out onto
+the pavement and been struck by a 
+car..
+　
+*7725
+#g_fo
+#pic UM7725.BS
+#g_fi
+$
+Tigers Cap held out the collar
+badge
+Light peeked through a break in the 
+clouds.
+　
+*7730
+$
+By speaking the truth, the boys were
+freed from the curse... released
+from the ring
+　
+*7735
+#g_fo
+#pic UM7735.BS
+#g_fi
+$
+The dolls stopped their round dance
+They could no longer dance in a 
+ring.
+The melody broke into dissonance and
+slowly ground to a halt
+　
+#seq_fo 2
+#seqclose
+*7740
+#g_fo
+#pic UM7740.BS
+#g_fi
+#sevabon \UM\SND\SE\10010.VAB;1
+#keyon 0 0 60 128 128
+#gakusta
+$
+The world began to pitch and
+shudder
+And then, with a creaking groan...
+it shattered.
+　
+#gakuend
+#keyoff 0 0 60
+#sevabclose
+*7745
+#g_fo
+#pic END.BS
+#wait 120
+#g_fi
+#mov \MOVIE\END01.STR;1 150
+#end
+*7750
+#11
+#g_fo
+#pic UM5280.BS
+#sevabon \UM\SND\SE\08010.VAB;1
+#g_fi
+#keyon 0 5 69 128 128
+$start
+"What do we do?
+"What do you mean, 'what do we do?' 
+What are you going to do...?"
+　
+*5285
+$
+When Pomade asked in a hushed voice,
+Tigers Cap answered carefully
+Giants Cap looked ready to burst
+into tears at any moment.
+　
+*7760
+#g_fo
+#pic UM5220.BS
+#g_fi
+$
+In the light rain, the mother kept
+her head bowed.
+The boys' hearts were pounding.
+　
+*7765
+#g_fo
+#pic UM1880.BS
+#g_fi
+$
+What will you do?
+What will you do?
+What will you do?
+　
+*7770
+$
+Their heartbeats drummed loud and 
+frantic
+If you are going to speak, it is now
+or never.
+Only now.
+If you are going to speak, it is now
+or never.
+Only now.
+　
+#keyoff 0 5 69
+#sevabclose
+*7780
+*運命　分岐５
+#pic UM1880.BS
+#bunki #10 #11 #1-5
+$
+1. Tell the truth.
+2. What will you do?
+3. Keep quiet.
+　
+*7810
+#12
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM006
+#seqon \UM\UM006.SEQ;1
+#pic UM7810.BS
+#sevabon \UM\SND\SE\07030.VAB;1
+#keyon 0 1 62 128 128
+#keyon 0 2 64 128 128
+#g_fi
+$start
+Riichi clung on with every ounce of 
+strength he had
+　
+$
+At last, the world above ground 
+began to come into view
+Riichi, together with Riichi, had 
+finally escaped the world of
+darkness.
+Kikuo was there, having pulled them 
+up; Nosuke was there too.
+　
+*7820
+#g_fo
+#pic UM7820.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Riichi tried to move his body
+Yet what had once been Riichi's body
+was already dissolving into sludge.
+Even so, Riichi tried to tell his 
+friends thank you--thank you for
+rescuing him from the darkness.
+　
+#keyoff 0 0 60
+*7830
+$
+Kikuo and Nosuke stared at that 
+thing
+Riichi appeared to be unconscious
+For some reason, Kikuo and Nosuke 
+felt a deep sense of closeness to 
+that thing.
+　
+*7840
+$
+They felt a strange warmth, as
+though they had met it somewhere
+before.
+　
+*7850
+#g_fo
+#pic UM7850.BS
+#g_fi
+#keyon 0 4 67 128 128
+$
+Turning toward the two of them, the 
+thing opened what looked like a 
+mouth
+Then, gurgling and spewing out a
+murky black fluid, it began to
+groan
+　
+*7860
+$
+At that moment, a violent revulsion 
+seized them at the seething 
+hideousness of the thing.
+Its sheer ugliness became 
+unbearable.
+　
+#keyoff 0 4 67
+*7870
+#g_fo
+#pic UM7870.BS
+#g_fi
+#keyon 0 5 69 128 128
+$
+So they crushed that thing
+underfoot
+Both of them, over and over, with 
+their feet...
+The wind and rain washed what 
+remained of the thing back down into
+the manhole
+　
+#keyoff 0 5 69
+*7880
+#keyoff 0 1 62
+#keyoff 0 2 64
+#sevabclose
+#seq_fo 2
+#seqclose
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#seqvol 100 100
+#sevabon \UM\SND\SE\07030.VAB;1
+#keyon 0 1 62 128 128
+#keyon 0 2 64 128 128
+$
+Then, from the depths of the
+darkness, that melody began to drift
+up.
+In the pouring rain, the two
+exchanged a look and frantically
+began sliding the lid shut.
+　
+*7890
+$
+They did not know what had happened 
+--they could not possibly have
+known
+Yet they believed that if they shut 
+the lid, if they buried everything
+in the dark, it would all simply
+vanish.
+　
+#keyoff 0 2 64
+#keyoff 0 1 62
+#sevabclose
+#seq_fo 2
+*7895
+#ov_lap BLACK.BS
+$
+The manhole cover slid shut
+The melody faded back into the
+darkness.
+　
+*7910
+#g_fo
+#pic UM7910.BS
+#seq_fi 2
+#seqvol 128 128
+#g_fi
+$
+Let those with wicked hearts never
+open the door
+Once the door opens, fate turns like
+a round dance
+Fate spins on and on, relentless.
+Sealing fate within the ring.
+　
+*7920
+$
+The mystery remained buried in the
+dark...
+　
+*7925
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END15.STR;1 40
+#end
+*7930
+#13
+#seq_fo 2
+#seqclose
+#g_fo
+#seqrev studioB 4
+#vabon \UM\SND\SE\UM010
+#seqon \UM\SND\SE\UM010.SEQ;1
+#pic UM7930.BS
+#sevabon \UM\SND\SE\07030.VAB;1
+#g_fi
+#keyon 0 6 71 128 128
+$start
+Instinctively, Riichi lost his grip
+　
+$
+Riichi plummeted toward the depths
+of the darkness
+Along with the thing clinging to
+him..
+　
+#keyoff 0 6 71
+*7940
+#keyon 0 7 72 128 128
+$
+With a great splash, he sank into 
+the filthy water.
+At the very same instant, a 
+sickening squelch sounded beneath 
+Riichi's body
+　
+#keyoff 0 7 72
+*7945
+#g_fo
+#pic UM7945.BS
+#g_fi
+$
+When Riichi shifted his weight and
+looked, there lay something crushed 
+flat.
+　
+*7950
+#key1 0 5 69 128 128
+$
+It had crumbled into thick sludge
+%1Riichi vomited.
+Everything in his stomach spilled 
+out of his mouth.
+　
+#keyoff 0 5 69
+*7960
+#keyon 0 1 62 128 128
+$
+What could that have been
+What on earth was this...
+...
+Somehow, it felt terribly close to
+him
+And yet, for some reason, it felt 
+like something impossibly far away.
+　
+*7970
+#g_fo
+#pic UM7970.BS
+#g_fi
+#keyon 0 7 72 128 128
+$
+Waves of foul water lapped against
+Riichi's feet
+Something bumped against his foot
+Riichi turned his gaze toward this
+new thing
+　
+#keyoff 0 7 72
+#keyoff 0 1 62
+*7980
+#g_fo
+#pic UM7980.BS
+#g_fi
+$
+Light poured down from the manhole
+opening in the ceiling.
+Inside that wide ring of light, the 
+new thing drifted into view
+　
+#sevabclose
+#seq_fo 2
+#seqclose
+*7990
+#g_fo
+#pic UM7990.BS
+#seqrev studioB 4
+#vabon \UM\SND\UM009
+#seqon \UM\SND\UM009.SEQ;1
+#sevabon \UM\SND\SE\07030.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+It was smaller than the thing from
+before.
+%1However, just like the thing before,
+its skin and flesh had broken down
+into an oozing ruin, burned 
+completely raw.
+　
+*8000
+$
+Because of that, it was impossible
+to tell at a glance what this thing 
+was
+Yet long black hair still barely
+remained on it...
+A melody came drifting out of the 
+darkness.
+　
+#keyon 0 3 65 128 128
+*8010
+#g_fo
+#keyoff 0 0 60
+#pic UM7810.BS
+#g_fi
+#keyoff 0 3 65
+$
+Once they climbed the ladder and
+finally returned above ground,
+Riichi immediately commanded Kikuo
+and Nosuke, who looked desperate to 
+speak and ask: say nothing.
+Ask nothing
+And tell no one a word of this.
+　
+*8020
+$
+Then he told them to close the
+manhole cover
+From the bottom of the hole, the
+melody faintly leaked out
+Riichi himself had no idea what had 
+happened.
+　
+*8030
+#ov_lap UM8030.BS
+$
+And he did not know what that thing 
+had been.
+Nor who that burned, blistered girl 
+had been...
+　
+*8040
+#g_fo
+#pic UM8040.BS
+#g_fi
+$
+Riichi shook his head, as if trying 
+to shake off something foul
+What did it matter?
+What had happened, what that thing
+was, whether that girl was Reimi--
+none of it mattered
+　
+*8050
+$
+As long as they kept silent,
+everything stayed in the dark
+Everything would fade away into the 
+darkness...
+A driving rain drenched the boys.
+The manhole cover was shut.
+The melody vanished into the
+darkness.
+　
+#sevabclose
+#seq_fo 2
+#seqclose
+*8060
+#g_fo
+#seqrev studioB 4
+#vabon \UM\UM003
+#seqon \UM\UM003.SEQ;1
+#pic UM7910.BS
+#g_fi
+$
+Let none with wicked hearts open the
+door.
+Should the door open, fate turns, 
+like a round dance.
+Fate turns on endlessly
+Sealing fate within the ring.
+　
+*8070
+$
+The mystery was left behind in the
+darkness...
+　
+*8080
+#g_fo
+#pic END.BS
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fi
+#mov \MOVIE\END24.STR;1 75
+#end
+

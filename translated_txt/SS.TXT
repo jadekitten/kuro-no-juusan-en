@@ -1,0 +1,3187 @@
+#g_fo
+#pic SS0005.BS
+#g_fi
+#wait 120
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS001
+#seqon \SS\SND\SS001.SEQ;1
+#pic SS0010.BS
+#g_fi
+$start
+As Yoichi tallied his household 
+account book, he felt the blood 
+drain from his face
+What on earth is happening to me?
+　
+#g_fo
+#pic SS0020.BS
+#g_fi
+$
+Since entering university, up until 
+two months ago, his monthly food
+expenses had rarely exceeded 40,000 
+yen
+Even on that, he had been able to 
+eat a perfectly normal diet
+　
+#g_fo
+#pic SS0030.BS
+#g_fi
+$
+Yet for some inexplicable reason, 
+last month it was 60,000 yen.
+And this month, it had finally hit
+75,000 yen.
+Subtracting his 25,000 yen rent from
+his 100,000 yen monthly allowance,
+he had spent every last yen left on 
+food.
+　
+#g_fo
+#pic SS0040.BS
+#g_fi
+$
+What in the world did I eat this
+month to spend so much...
+　
+$
+Eating out had been the same as 
+always--just twice a week, on his 
+club's regular meeting days
+　
+$
+On other days, aside from 
+occasionally going out drinking with
+friends, he mostly cooked for 
+himself at his boarding apartment
+He skipped breakfast and ate lunch
+at the campus cafeteria
+There was no way he was spending
+that much money anywhere.
+　
+#g_fo
+#pic SS0060.BS
+#sevabon \SS\SND\SE\SSS010.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Or had he indulged in something 
+outrageously extravagant?
+He hurriedly rifled through his 
+stack of receipts, but found no sign
+of anything like that
+　
+#keyoff 0 0 60
+$
+In fact, he didn't even need to 
+check--Yoichi himself had no memory 
+of gorging on sushi or steak.
+　
+$
+On the contrary, staring at the 
+receipts made him wonder how he had 
+ever managed to live so cheaply 
+until two months ago.
+Unfortunately, he hadn't kept the 
+old receipts, so he couldn't compare
+them with the current ones.
+　
+#g_fo
+#pic SS0090.BS
+#g_fi
+$
+Was he drinking too much beer
+Even that was at most one bottle
+every two days.
+In the end, unbelievable as the 
+conclusion seemed, he had no choice 
+but to assume he was simply eating
+that much more.
+　
+#g_fo
+#pic SS0100.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Whenever Yoichi went shopping, his
+routine was to peek into the
+refrigerator beforehand and restock 
+whatever ingredients he lacked for
+that day's cooking.
+　
+#keyoff 0 1 60
+$
+Looking through the receipts, from
+the thirteenth to the twenty-fifth
+of this month, he had bought six
+eggs almost every single day.
+　
+#g_fo
+#pic SS0120.BS
+#g_fi
+$
+Which meant he had been eating six
+eggs every day.
+No matter how you looked at it, that
+was way too much.
+Just counting eggs alone, his total 
+purchases for the month came to one 
+hundred and fifty-six
+　
+$
+Still, was it even possible to eat
+that massive amount of food without 
+noticing?
+It's terrifying..
+　
+#seq_fo 2
+#ov_lap SS0140.BS 30
+#keyon 0 2 60 128 128
+$
+Suddenly, his stomach began to ache
+I must be sick.
+I'm eating unconsciously.
+Am I just going to keep eating and
+gorging myself until my stomach 
+gives out and I die
+　
+#keyoff 0 2 60
+#sevabclose
+#seqclose
+*0001
+#g_fo
+#pic SS0150.BS
+#seqrev studioA 6
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+#g_fi
+$
+Yoichi reached out and pulled a 
+small hand mirror toward himself.
+Peering into it, he saw a healthy-
+looking face staring back
+Neither too thin nor too heavy.
+　
+$
+Yet would this face, too, eventually
+bloat and decay into something
+hideous like a drowned corpse
+I have to do something while there's
+still time.
+　
+#g_fo
+#pic SS0060.BS
+#sevabon \SS\SND\SE\SSS010.VAB;1
+#g_fi
+$
+The simple solution would have been 
+to cut back on meals, yet Yoichi
+couldn't bring himself to take the
+plunge.
+Because he couldn't possibly believe
+he was eating too much as things
+stood
+　
+$
+If he cut back any further, he might
+end up malnourished
+Going by the receipts, he was 
+clearly overeating, yet he simply 
+couldn't feel that he was eating
+that much day to day.
+　
+#sevabclose
+#g_fo
+#pic SS0040.BS
+#g_fi
+*0010
+*節制　分岐１
+#pic SS0040.BS
+#bunki #3 #1-1 #2
+$
+Letting out a sigh, Yoichi... 
+1. picked up the newspaper and read 
+   it.
+2. grabbed the TV remote and turned 
+   it on. 
+3. took milk from the fridge and
+   drank it.
+　
+#1-1
+#g_fo
+#pic SS0200.BS
+#seqrev studioA 6
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+#g_fi
+$start
+Yoichi picked up the TV remote and
+pressed the power button.
+　
+#sevabon \SS\SND\SE\SSS020.VAB;1
+#keyon 0 0 60 128 128
+$
+It was right around the time for the
+evening news.
+For the past few days, every
+broadcast had been dominated by 
+coverage of the major earthquake
+that struck about a week ago.
+　
+#keyoff 0 0 60
+$
+Some people lost everything they
+owned in that quake
+Complaining that I'm broke from 
+eating too much makes me spoiled
+enough to deserve divine punishment
+　
+$
+Thinking that, Yoichi decided not to
+dwell on it too much.
+Just then, something the reporter 
+shouted happened to catch his ear 
+with strange intensity.
+　
+#g_fo
+#pic SS0230.BS
+#g_fi
+$
+"Among those in the disaster zone,
+there are people who haven't eaten
+anything other than cup ramen for an
+entire week now
+At any rate, as soon as possible...
+　
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic SS0240.BS
+#seqrev studioA 6
+#vabon \SS\SND\SS004
+#seqon \SS\SND\SS004.SEQ;1
+#sevabon \SS\SND\SE\SSS020.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Nothing but cup ramen for a whole 
+week...
+Those words piqued Yoichi's 
+interest.
+The fact that the survivors shown on
+television didn't look all that 
+unhealthy also gave Yoichi
+encouragement
+　
+#keyoff 0 1 60
+#sevabclose
+$
+People who'd eaten nothing but cup
+ramen for a week still looked this
+lively.
+I should be able to cut back my own 
+food intake far, far more than this
+　
+#ov_lap SS0260.BS
+#sevabon \SS\SND\SE\SSS030.VAB;1
+#keyon 0 0 60 100 100
+$
+All of a sudden, Yoichi felt his
+spirits lift.
+He felt as though every last one of 
+his worries had been solved
+　
+#keyoff 0 0 60
+#sevabclose
+$
+For starters, he'd take the quick 
+route and try living on cup ramen 
+alone
+If he did that, his monthly food
+costs would surely stay in the
+20,000-yen range.
+　
+$
+Still, it was also true that he felt
+a bit uneasy about nutrition.
+No, even that wasn't any big deal
+　
+#g_fo
+#pic SS0200.BS
+#g_fi
+$
+He just had to pretend he'd been hit
+by an earthquake himself.
+He'd convince himself there was no
+helping it if cup ramen was all he
+could eat
+　
+$
+At the very least, he'd treat it as 
+penance for having lived so 
+extravagantly until now
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic SS0310.BS
+#seqrev room 8
+#vabon \SS\SND\SS003
+#seqon \SS\SND\SS003.SEQ;1
+#sevabon \SS\SND\SE\SSS040.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+$
+The next day, Yoichi met a girl from
+the same club
+He vaguely recalled hearing 
+somewhere that she was studying to
+become a licensed nutritionist.
+　
+$
+For the time being, he wanted to ask
+her how long it was safe to stay on 
+a diet of nothing but cup ramen
+　
+#g_fo
+#pic SS0330.BS
+#g_fi
+$
+When she heard how much he'd spent
+on food last month, her eyes went 
+wide.
+"Did you seriously eat that much all
+by yourself?"
+"Yeah, looks like it somehow.
+"Then yeah, you're definitely eating
+too much.
+　
+$
+"You do see guys with huge appetites
+sometimes, though usually they just 
+go to cheap places and load up.
+"I guess so. Still, I don't even
+remember what I ate."
+She stared at Yoichi in disbelief
+　
+$
+"Didn't you at least think, 'Hey, 
+I'm spending a lot this month'?
+"Not at all."
+　
+#ov_lap SS0310.BS 40
+$
+With a look that said she couldn't
+deal with him anymore, she walked 
+off
+He had forgotten to ask the most
+important question: whether he could
+get enough nutrition from cup ramen 
+alone
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic SS0370.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS001
+#seqon \SS\SND\SS001.SEQ;1
+#g_fi
+$
+That night, he stir-fried only what 
+was left in the refrigerator and ate
+it.
+It had to be less food than usual,
+yet he felt no particular 
+dissatisfaction
+Or was even this still too much
+　
+$
+At any rate, that cleared out the 
+refrigerator.
+Starting tomorrow, a life of nothing
+but cup ramen awaited
+For some reason, Yoichi felt his
+pulse quicken with strange
+anticipation.
+　
+#g_fo
+#pic SS0390.BS
+#sevabon \SS\SND\SE\SSS040.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Come to think of it, I haven't had
+cup ramen in a while.
+Having cup ramen again after so long
+sounded delicious
+　
+$
+Even though he had just finished
+dinner, he felt an urge to run
+straight to a convenience store and 
+buy some ramen.
+　
+$
+No, no, I mustn't
+Doing things like that is how food
+expenses pile up before you know it
+　
+$
+Still, come to think of it, even cup
+ramen is technically food, so it
+must have some nutrition.
+It'll be fine
+Yoichi told himself
+　
+#g_fo
+#keyoff 0 1 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic SS0430.BS
+#sevabon \SS\SND\SE\SSS040.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+$
+The next day, there was a regular 
+club meeting.
+Normally, he would head to a nearby 
+coffee shop with the other members
+afterward
+Today, however, Yoichi's head was 
+full of thoughts of eating cup ramen
+after so long
+　
+$
+"Sorry about today, I've got
+something to take care of, so I'm 
+heading home early.
+With that, he quickly parted ways 
+with his friends.
+　
+#keyoff 0 0 60
+#sevabclose
+*0002
+#g_fo
+#pic SS0450.BS
+#seqrev studioA 6
+#vabon \SS\SND\SS004
+#seqon \SS\SND\SS004.SEQ;1
+#g_fi
+$
+Now, at last, it was time to buy the
+cup ramen
+Eating an inexpensive meal alone was
+far healthier than chatting with
+friends over overpriced food like 
+usual
+For some reason, he genuinely 
+believed that
+　
+#g_fo
+#pic SS0460.BS
+#g_fi
+$
+On the way home, he took a slight 
+detour and stopped by a supermarket 
+a little ways from his boarding 
+apartment
+An insert flyer in the morning paper
+had advertised a sale today
+　
+#g_fo
+#pic SS0470.BS
+#g_fi
+$
+However, once he stood before the 
+shelves lined with cup ramen, Yoichi
+felt a little unsettled
+　
+#sevabon \SS\SND\SE\SSS050.VAB;1
+#keyon 0 0 60 128 128
+$
+What is with this garish packaging?
+Could something like this really be 
+called food
+On top of that, the sheer variety 
+left him indecisive
+For now, I'll take my time trying 
+out different kinds
+　
+#keyoff 0 0 60
+#sevabclose
+*0020
+*節制　分岐２
+#pic SS0470.BS
+#bunki #4 #1-2 #5
+$
+In the end, after agonizing over it,
+Yoichi... 
+1. Bought nothing that day. 
+2. Decided which ramen to buy.
+3. Bought a bento instead of cup
+   ramen. 
+　
+#1-2
+#g_fo
+#pic SS0500.BS
+#seqrev studioA 6
+#vabon \SS\SND\SS004
+#seqon \SS\SND\SS004.SEQ;1
+#g_fi
+$start
+Yoichi decided which ramen to buy
+He chose one each of the cups 
+labeled Vegetable Ramen, Tonkotsu 
+Ramen, and Corn Ramen
+After all, he figured a varied diet 
+was healthier
+　
+#g_fo
+#pic SS0510.BS
+#sevabon \SS\SND\SE\SSS055.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+The total came to 462 yen
+That was his entire dinner budget 
+for the next three days, starting 
+today
+He was thrilled by how absurdly 
+cheap it was.
+His hands actually trembled as he 
+handed over the money at the
+register.
+　
+#keyoff 0 0 60
+#g_fo
+#pic SS0520.BS
+#g_fi
+#keyon 0 1 60 60 60
+$
+Back at his boarding apartment, he
+immediately put a kettle of water on
+to boil
+In about five minutes the water came
+to a boil, and three minutes after
+pouring it into the cup, dinner was 
+ready
+　
+#keyoff 0 1 60
+$
+How effortless.
+It seemed careless that he hadn't 
+been eating something so easy and 
+cheap all along
+　
+#g_fo
+#pic SS0540.BS
+#g_fi
+#key1 0 2 60 128 128
+$
+%1Less than thirty minutes after being
+lifted from the store shelf into
+Yoichi's hands, the cup of tonkotsu 
+ramen sat inside his stomach.
+Hey, this is actually pretty good
+That was his verdict.
+　
+#keyoff 0 2 60
+#sevabclose
+$
+I could easily eat this every day
+If he felt full, he was probably
+getting plenty of calories, too
+Earthquake survivors had already
+proven that it had enough nutrition 
+to get by
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS0560.BS
+#sevabon \SS\SND\SE\SSS030.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Once again, Yoichi felt a refreshing
+breeze sweep through his mind
+He felt as though he had solved the 
+food crisis for all of humanity
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic SS0570.BS
+#seqrev studioC 6
+#vabon \SS\SND\SS001
+#seqon \SS\SND\SS001.SEQ;1
+#sevabon \SS\SND\SE\SSS055.VAB;1
+#g_fi
+#keyon 0 3 60 128 128
+$
+The next morning, he woke up and
+peered into the mirror.
+Just fine
+His face didn't look particularly 
+unhealthy
+　
+#keyoff 0 3 60
+#sevabclose
+$
+Normally he left for school without 
+breakfast, but today he actually
+felt an appetite.
+He found himself craving cup ramen
+again
+　
+#g_fo
+#pic SS0520.BS
+#sevabon \SS\SND\SE\SSS060.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Setting the kettle on the stove,
+Yoichi compared the Vegetable Ramen 
+and the Corn Ramen.
+He wanted something healthy with
+vegetables for the morning, though
+having corn ramen instead of
+cornflakes had a certain charm to 
+it.
+　
+#keyoff 0 0 60
+#g_fo
+#pic SS0600.BS
+#g_fi
+$
+Cornflakes...
+Come to think of it, when he had
+first moved into the boarding 
+apartment, he ate nothing but 
+cornflakes for breakfast.
+　
+#g_fo
+#pic SS0610.BS
+#g_fi
+$
+Then, as autumn turned chilly,
+pouring cold milk over them in the
+morning became unpleasant, and he 
+stopped eating breakfast altogether
+　
+$
+If he remembered right, a box of
+cornflakes cost less than three 
+hundred yen
+And that lasted roughly four days
+Which meant cornflakes were by far
+cheaper than cup ramen.
+Though when you thought about it, 
+that was obvious.
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS0520.BS
+#g_fi
+#keyon 0 1 60 128 128
+$
+Yoichi turned off the gas burner.
+I'll skip breakfast today
+Wherever I can save, I have to cut
+back as much as possible.
+　
+#keyoff 0 1 60
+#g_fo
+#pic SS0640.BS
+#seqrev room 8
+#vabon \SS\SND\SS003
+#seqon \SS\SND\SS003.SEQ;1
+#g_fi
+#keyon 0 2 60 80 80
+$
+At noon that day, while his friends 
+wolfed down their lunches beside
+him, Yoichi sat alone nibbling on a 
+sweet bun
+Even the cost of lunch at the campus
+cafeteria had begun to seem 
+strangely expensive
+Frugality first in all things
+　
+$
+Food expenses are an absolute 
+necessity for staying alive, yet at 
+the same time, the emptiest expense 
+of all.
+　
+$
+No matter how much money you spend
+on it, nothing remains anywhere 
+except in memory.
+For the same reason, Yoichi rarely
+went to the movies either
+　
+$
+Expensive and delicious versus cheap
+and awful is a classic dilemma.
+As he was now, Yoichi would choose
+the latter without hesitation
+　
+$
+As long as he got his nutrition, it 
+didn't matter what form it took 
+going into his mouth.
+　
+#keyoff 0 2 60
+#g_fo
+#pic SS0690.BS
+#g_fi
+#keyon 0 3 60 128 128
+$
+Tonight's dinner is Corn Ramen.
+Little by little, Yoichi began to 
+enjoy it.
+At five hundred yen a day for food, 
+a whole month only came to fifteen
+thousand yen.
+And whatever was left over, I was 
+free to spend however I liked
+　
+#g_fo
+#keyoff 0 3 60
+#pic SS0540.BS
+#g_fi
+$
+Today's ramen was delicious too
+Yoichi was satisfied.
+It tasted this good, and it saved 
+money too
+Could anything really be this good?
+　
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic SS0040.BS
+#seqrev studioB 4
+#vabon \SS\SND\SS004
+#seqon \SS\SND\SS004.SEQ;1
+#sevabon \SS\SND\SE\SSS060.VAB;1
+#g_fi
+#key1 0 3 60 128 128
+$
+After that, Yoichi's everyday 
+routine didn't change much.
+His diet, however, became something 
+unrecognizable from before.
+With earnest devotion, he kept
+eating nothing but cup ramen, day 
+after day
+%1
+　
+$
+He had to be saving a considerable
+amount of money
+Besides, with so many varieties to
+choose from, he never got tired of
+it.
+And he felt great
+　
+#keyoff 0 3 60
+#sevabclose
+#g_fo
+#pic SS0330.BS
+#sevabon \SS\SND\SE\SSS070.VAB;1
+#g_fi
+#keyon 0 2 60 80 80
+$
+Just the other day, he happened to
+run into that girl who was studying 
+to be a nutritionist.
+At the time, he mentioned to her
+that he had been eating nothing but 
+cup ramen lately.
+　
+$
+"Your diet's going to be totally
+unbalanced.
+She wore a look of genuine concern.
+Yoichi, on the other hand, wasn't 
+bothered at all
+"People always warn you about an
+unbalanced diet, but I've been doing
+this for half a month now and I feel
+completely fine."
+　
+$
+"Besides, what kind of symptoms are 
+even supposed to show up? Do you
+gain weight? Lose weight?
+As far as Yoichi was concerned, he
+felt like recommending his diet to
+other people.
+He couldn't quite understand why she
+reacted so negatively
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS0760.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+#g_fi
+$
+Still, despite what he had told her,
+what sort of symptoms actually came 
+from an "unbalanced diet"
+　
+$
+If you kept taking in nothing but 
+empty calories, you'd probably get
+fat
+Back in high school, the guys he
+knew with terrible eating habits
+were almost always overweight
+　
+$
+Then again, on just one cup ramen a 
+night, there didn't seem to be much 
+room to put on weight
+Did that mean you lost weight, then
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS0010.BS
+#g_fi
+*0030
+*節制　分岐３
+#pic SS0010.BS
+#bunki #1-3 #7 #6
+$
+Back in his room, Yoichi... 
+1. peered into the mirror.
+2. stepped onto the scale.
+3. looked down at his arm.
+　
+#1-3
+#g_fo
+#pic SS0150.BS
+#sevabon \SS\SND\SE\SSS070.VAB;1
+#g_fi
+$start
+Yoichi peered into the mirror
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Then, without thinking, he dropped
+it onto the floor
+　
+#g_fo
+#keyoff 0 0 60
+#pic SS0850.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+In every scattered shard lay the
+reflection of his own face, cheeks
+hollowed and gaunt.
+　
+#keyoff 0 1 60
+#sevabclose
+$
+What the hell..
+Why hadn't anyone stared at me in 
+shock
+When my face had changed this 
+much...
+　
+#g_fo
+#pic SS0820.BS
+#g_fi
+$
+Yoichi picked up one of the larger
+shards from the fragments strewn
+across the floor.
+　
+#ov_lap SS0830.BS
+$
+Slowly, he peered into it once more
+And nearly dropped it all over
+again
+　
+#seq_fo 2
+#seqclose
+#seqrev studioB 7
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+$
+Staring back at him from the other
+side of the glass was his own 
+familiar face
+What did this mean?
+　
+$
+Just a moment ago, there had
+definitely been an unnaturally
+emaciated face staring out of it.
+Yet now it was back to his normal 
+face.
+Which one was the hallucination--the
+face he was seeing now, or the one
+he had seen before?
+　
+$
+Or had the mirror been slightly 
+convex before it broke?
+Was that why he had looked so thin?
+No, that couldn't have been it.
+　
+$
+Yet no matter how many times he 
+looked now, only his ordinary face
+stared back
+Even turning his head to the side or
+tilting it downward to check from 
+different angles, he didn't look all
+that thin
+In the end, what he had seen earlier
+must have been a hallucination.
+　
+$
+He felt a little relieved
+　
+#g_fo
+#pic SS0310.BS
+#sevabon \SS\SND\SE\SSS070.VAB;1
+#g_fi
+#keyon 0 2 60 80 80
+$
+After that incident, it was a friend
+who first noticed something was 
+wrong
+"Hey, haven't you lost a lot of 
+weight lately?"
+One day, the question came out of 
+nowhere
+　
+$
+Yoichi's heart skipped a beat
+It had been nearly a month since he 
+started living solely on cup ramen.
+Lately, he had admittedly begun to
+notice his stamina slipping a 
+little.
+　
+$
+Still, had he really gotten that
+thin?
+He hadn't really been aware of it 
+himself
+Yoichi looked down at his arm
+　
+#keyoff 0 2 60
+#g_fo
+#pic SS0910.BS
+#g_fi
+$
+Looking closely, sure enough, the 
+flesh had wasted away before he even
+realized it
+Veins stood out eerily, the skin
+sinking into the hollows between
+them.
+Now that someone had pointed it out,
+he really was in terrible shape
+　
+$
+Because he had been wasting away bit
+by bit every single day, he hadn't
+paid much attention to it
+　
+#g_fo
+#pic SS0310.BS
+#g_fi
+#keyon 0 2 60 80 80
+$
+"Wait, are you still eating nothing 
+but ramen?"
+Another friend asked.
+Put like that, it really did start
+to sound like an absurd way to live
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic SS0690.BS
+#g_fi
+$
+Even so, Yoichi kept devouring cup
+ramen just as greedily as ever.
+　
+$
+No matter how much he ate, it seemed
+he would never grow tired of it
+Lately, he had even stopped worrying
+about nutrition
+　
+$
+He had only started doing it to 
+pinch pennies, yet lately he had
+come to genuinely love cup ramen.
+Whenever evening rolled around and
+hunger set in, he naturally craved
+cup ramen
+　
+#g_fo
+#pic SS0910.BS
+#g_fi
+$
+Still, seeing how much flesh had
+been carved away from his arms made 
+unease creep in
+What's going to happen to me?
+Am I going to spend the rest of my
+life living like this
+　
+$
+At this rate, the flesh would keep
+falling away from his body until
+only veins bulged against the skin
+as if ready to burst through, 
+turning him into an anatomical
+specimen of bone and blood vessels.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic SS0990.BS
+#sevabon \SS\SND\SE\SSS075.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+$
+Something heavy and cold spread deep
+in the pit of his stomach
+Still, he had brought all of this on
+himself
+All he had to do was stop being an
+idiot and start eating proper meals 
+tomorrow.
+　
+#keyoff 0 1 60
+$
+Well, isn't that simple enough.
+　
+#g_fo
+#pic SS0060.BS
+#seqrev studioB 7
+#vabon \SS\SND\SS001
+#seqon \SS\SND\SS001.SEQ;1
+#g_fi
+#keyon 0 2 60 128 128
+$
+Returning to his boarding apartment 
+that day, Yoichi immediately opened 
+his household account book and
+pulled out the stack of receipts he 
+had been saving in a small box.
+He was going to tally up last 
+month's income and expenses
+As long as he had managed to save 
+some money, he would put an end to
+　
+$
+this foolishness for good
+　
+#keyoff 0 2 60
+#sevabclose
+#g_fo
+#pic SS0040.BS
+#g_fi
+$
+Looking around his room anew, he saw
+it was in a rather dreadful state
+　
+$
+It was a six-tatami one-room
+apartment
+Did chaotic eating habits bleed into
+the rest of a person's life
+The room was messier than it had
+ever been
+He needed to clean it up soon
+　
+#g_fo
+#pic SS1020.BS
+#g_fi
+$
+In the kitchen sat a single kettle
+on the gas stove, and in the sink,
+ramen cups piled high in a mound.
+A stench of rot drifted from the
+heap, sharp enough to sting his 
+nose.
+　
+$
+There was a good reason he had been 
+keeping the empty cups.
+If strange numbers turned up again
+when he updated his household 
+account book, he wanted to be able
+to recount the cups
+　
+#g_fo
+#pic SS1060.BS
+#g_fi
+$
+No matter how he looked at it, last 
+month's food expenses were
+undeniably bizarre.
+After eating nothing but cup ramen
+for a full month, that fact was 
+finally starting to sink in
+　
+$
+Getting by on cup ramen alone hadn't
+left him with any money to spare.
+Which made him wonder if maybe last 
+month's food costs hadn't actually
+been all that high after all.
+　
+#seq_fo 2
+#seqclose
+$
+Could that hunch be called right on 
+the mark?
+Or should he say it missed the mark 
+completely?
+　
+#sevabon \SS\SND\SE\SSS075.VAB;1
+#keyon 0 3 60 128 128
+$
+When he added up the figures on the 
+receipts one by one, the total
+reached a staggering 69,000 yen-- 
+barely any less than last month
+What on earth was going on?
+　
+#keyoff 0 3 60
+#sevabclose
+#seqrev room 7
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+$
+To spend that much on cup ramen 
+alone, you would have to eat around 
+ten of them a day
+There hadn't been a single day he'd 
+eaten anywhere near that many
+　
+#g_fo
+#pic SS1020.BS
+#sevabon \SS\SND\SE\SSS075.VAB;1
+#g_fi
+#keyon 0 4 60 128 128
+$
+Yoichi stood up and decided to count
+the cups stacked in the sink.
+The stench was overpowering, but he 
+had no choice
+　
+#keyoff 0 4 60
+#sevabclose
+#g_fo
+#pic SS1120.BS
+#sevabon \SS\SND\SE\SSS080.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Gathering them up in a rustling 
+armful, he spread them out across 
+newspapers laid on the floor.
+He had started saving the cups
+roughly half a month ago.
+Even so, they made quite a heap
+Yoichi felt a faint stir of unease.
+　
+#keyoff 0 0 60
+$
+Before long, that unease became 
+reality
+Over those two weeks, he had
+occasionally eaten two cups of ramen
+in a day, but he had no memory of 
+ever eating three or more
+In other words, there ought to be 
+between fifteen and thirty cups 
+here.
+　
+$
+And yet, as he counted, the tally 
+easily passed a hundred
+Yoichi's mind reeled in utter 
+confusion
+　
+$
+How could something so absurd even
+be possible
+Why was the physical evidence 
+sitting right here when nothing 
+remained in his memory?
+Was this some kind of conspiracy?
+　
+#g_fo
+#pic SS1160.BS
+#g_fi
+$
+Yoichi checked the contents of his
+wallet.
+The remaining cash showed that
+reality, not his memory, was the one
+telling the truth
+　
+#sevabclose
+#seq_fo 2
+#seqclose
+*0022
+#g_fo
+#pic SS1170.BS
+#seqrev studioB 4
+#vabon \SS\UM005
+#seqon \SS\UM005.SEQ;1
+#sevabon \SS\SND\SE\SSS080.VAB;1
+#g_fi
+#keyon 0 1 60 128 128
+#key1 0 2 60 128 128
+$
+Yoichi lunged for the phone and 
+punched in the number of a girl he
+knew who was studying to be a 
+nutritionist.
+%1She answered right away
+　
+#keyoff 0 1 60
+#keyoff 0 2 60
+#g_fo
+#pic SS1180.BS
+#g_fi
+$
+"What's wrong?"
+"Hey, do you know any meal that's 
+cheaper than cup ramen, with about
+the same nutrition?
+He heard her let out an exasperated 
+sigh.
+　
+$
+"I mean, as far as nutrition goes..
+cup ramen might be cheap, sure, but 
+there's barely any nutrition in it. 
+Wait, Yoichi, are you still eating
+that stuff every day? Keep that up
+and you'll waste away to skin and 
+bones."
+　
+#g_fo
+#pic SS1200.BS
+#g_fi
+$
+He was already skin and bones
+Under the fluorescent light, his
+arms looked even paler than before.
+Even bluer veins traced their paths 
+beneath the surface
+He hadn't gotten much useful
+information out of her.
+　
+$
+It couldn't be helped
+Few people had ever been trapped in 
+a situation this baffling
+　
+#g_fo
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic SS0010.BS
+#seqrev room 7
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#sevabon \SS\SND\SE\SSS080.VAB;1
+#g_fi
+#ss ss1220
+#keyon 0 3 60 128 128
+#key1 0 4 60 128 128
+$
+Just as he set the receiver down, 
+Yoichi suddenly caught a flicker of 
+movement out of the corner of his 
+eye
+%1"It" was a black shadow
+At first, absurdly enough, he 
+thought a flying squirrel was 
+gliding through the room.
+It was roughly that size.
+　
+#keyoff 0 4 60
+#keyoff 0 3 60
+#keyon 0 5 60 128 128
+$
+From ceiling to wall, from wall to
+window, the shadow darted 
+erratically around the cramped six- 
+tatami room
+Yet only the shadow was visible;
+there was no solid form anywhere to 
+be seen
+　
+#keyoff 0 5 60
+#sevabclose
+#ss ssend
+#g_fo
+#pic SS1240.BS
+#g_fi
+#ss ss1240
+$
+Suddenly, the shadow swept over the 
+fluorescent lamp, plunging the room 
+into darkness for an instant.
+Silhouetted against the bulb, its 
+shape really did bring a flying 
+squirrel to mind.
+Not that he had ever seen a real
+flying squirrel
+　
+*0040
+#seq_fo 2
+#seqclose
+#ss ssend
+*節制　分岐４
+#pic SS1240.BS
+#bunki #9 #1-4 #8
+$
+Yoichi... 
+1. fled from the room.
+2. stared blankly at it.
+3. caught the shadow. 
+　
+#1-4
+#g_fo
+#pic SS1060.BS
+#g_fi
+#ss ss1260
+$start
+Yoichi stared blankly at it
+After flitting around the room for a
+while, the shadow gradually slowed
+down.
+It drifted slowly around the wallet 
+lying beside his household account
+book, and then vanished
+　
+#ss ssend
+#g_fo
+#pic BLACK.BS
+#seqrev studioC 7
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+#g_fi
+$
+What on earth was that...
+Was this what people called a 
+paranormal phenomenon
+　
+#g_fo
+#pic SS1160.BS
+#g_fi
+$
+Yoichi reached out and timidly
+touched his wallet.
+Somehow, he had the feeling the 
+shadow had slipped inside it.
+　
+$
+Needless to say, he had never 
+experienced anything like this
+before.
+　
+*0100
+$
+It seemed as though the money inside
+his wallet had dwindled slightly--
+and yet, at the same time, perhaps
+it hadn't
+Were his eyes playing tricks on him,
+or had the world itself gone mad?
+　
+#g_fo
+#pic SS1300.BS
+#g_fi
+$
+Well, either way didn't matter.
+In a state this close to
+malnutrition, seeing a hallucination
+or two was hardly surprising.
+　
+$
+Come to think of it, things felt
+kind of weird the last time I looked
+in the mirror, too.
+　
+$
+Yeah, that's it--I kept looking fat,
+then thin
+Wait, what am I even talking about?
+I just looked thinner--I never
+gained any weight
+　
+$
+Hmph. Looks like my mind's gone a 
+little haywire, too
+Well, whatever.
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS1340.BS
+#seqrev studioB 4
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#g_fi
+$
+From the next day on, Yoichi stopped
+eating altogether. It wasn't just 
+about pinching pennies.
+He simply couldn't see the point of 
+eating anymore.
+　
+$
+Why the hell do we have to have 
+three so-called meals every single
+day
+We only bathe once.
+Between eating and all the prep, it 
+wastes hours out of every day
+　
+$
+Seriously
+I sure as hell don't live just to 
+eat
+　
+#g_fo
+#pic SS1370.BS
+#g_fi
+$
+Once he gave up eating altogether,
+not only his body, but even his mind
+seemed to feel lighter.
+I should've quit eating a long time 
+ago
+　
+$
+One day passed, then two, without 
+the slightest stir of appetite.
+His body felt sluggish, sure, but 
+nothing that caused any real
+trouble
+　
+#g_fo
+#pic SS1390.BS
+#g_fi
+$
+His arms had visibly wasted away.
+Bones, veins, muscles--every part of
+him stood out beneath his skin like 
+an anatomical specimen.
+　
+$
+Still, it was a familiar sight by 
+now
+It didn't inspire any particular
+dread
+If anything, he felt an almost game-
+like thrill in watching himself 
+waste away further and further.
+　
+$
+Once the flesh is all gone, will my 
+bones start shrinking next?
+Okay, that's a pretty ridiculous
+thought
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS0310.BS
+#seqrev studioB 4
+#vabon \SS\UM005
+#seqon \SS\UM005.SEQ;1
+#sevabon \SS\SND\SE\SSS090.VAB;1
+#g_fi
+#keyon 0 0 60 80 80
+$
+He kept attending university classes
+as usual.
+His friends looked like they might
+be worried--or maybe they were just 
+creeped out
+　
+$
+"Hey man, you really oughta eat 
+something."
+His friend from Kansai kept nagging 
+him
+It was unbearably annoying.
+　
+$
+Whose fault was all of this, anyway
+I couldn't really tell.
+Right--it was because food was
+costing so much
+But why had it been so steep?
+It had never been like that before.
+　
+#g_fo
+#pic SS0430.BS
+#g_fi
+$
+Soon, even showing up to his club 
+became too much of a bother for 
+Yoichi.
+Whenever he snapped back to himself,
+his mind was always running in the
+exact same circles.
+And at the heart of it, it always 
+came back to food. Was this really
+okay?
+　
+$
+This was completely insane.
+　
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic SS1740.BS
+*0110
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#sevabon \SS\SND\SE\SSS100.VAB;1
+#g_fi
+#ss ss1470
+#keyon 0 0 60 128 128
+$
+While spacing out in his room, that 
+shadow would appear from time to
+time.
+Guess this makes about four times 
+now
+The thought drifted vaguely through 
+his mind.
+　
+#keyoff 0 0 60
+$
+Today it's sticking around longer 
+than usual.
+Drifting lazily around--whatever
+kind of shadow it is, it sure has 
+some nerve roaming freely through 
+somebody else's place like this
+　
+$
+A sudden surge of anger washed over 
+Yoichi.
+He grabbed an empty beer can lying
+nearby and hurled it straight at the
+shadow.
+　
+#ss ssend
+#1495
+#g_fo
+#pic SS0010.BS
+#keyon 0 1 60 128 128
+#key1 0 2 60 128 128
+#g_fi
+$
+A solid impact.
+%1The shadow dropped from the ceiling 
+to the floor and vanished. What it
+actually was remained a mystery
+　
+#keyoff 0 1 60
+#keyoff 0 2 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#pic SS1510.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+#g_fi
+#ss ss1510
+$
+After that, the shadow began
+appearing more and more frequently
+with each passing day
+　
+$
+And without fail, it always 
+disappeared somewhere near his
+wallet or the refrigerator.
+Not in a sudden flash, either--it 
+looked as if it were slithering 
+smoothly inside them.
+　
+$
+Could this have something to do with
+why my food bills have been so
+absurdly high lately?
+Some days the shadow appeared 
+several days in a row; other times
+it wouldn't show up at all for a
+while
+　
+#ss ssend
+#g_fo
+#pic SS1160.BS
+#g_fi
+$
+Watching closely, he noticed that 
+whenever the shadow slipped into his
+wallet, a little more money was gone
+afterward
+Yoichi himself barely spent a yen 
+anymore, seeing as he neither ate 
+nor went out.
+　
+$
+Occasionally, a flicker of appetite 
+would return.
+Yet Yoichi no longer had the energy 
+to prepare a meal
+Even stepping outside felt like too 
+much trouble, so he didn't eat out
+either.
+　
+#g_fo
+#pic SS1390.BS
+#g_fi
+$
+His arms grew thinner and thinner
+And of course, it wasn't just his 
+arms.
+　
+#g_fo
+#pic SS1565.BS
+#g_fi
+$
+What shocked him most was seeing the
+bones protrude even through his 
+thighs.
+He could wrap one hand all the way
+around his thigh.
+　
+$
+He even found a kind of masochistic 
+pleasure in it.
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS1580.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS006
+#seqon \SS\SND\SS006.SEQ;1
+#g_fi
+$
+Looking in the mirror, a total
+stranger stared back compared to two
+months ago.
+If I took this face over to the 
+medical school, they'd probably 
+treasure me as a walking specimen
+Heh heh heh... not a bad idea,
+actually.
+　
+$
+Wait--what good would being prized
+like that do me
+Would they at least feed me
+Not that I need food anyway
+　
+#g_fo
+#pic SS1600.BS
+#g_fi
+$
+Judging by how his arms had wasted
+away, it seemed bones could shrink
+too
+Yoichi had always been rather big-
+boned
+That was why he'd never broken a
+bone in his life.
+　
+$
+Even when his bones first started 
+showing beneath his skin, he had
+looked at them with pride, thinking 
+how sturdy they seemed.
+Lately, though, they had thinned
+until they looked like they would 
+snap if you merely pinched them 
+between your fingertips
+　
+$
+For some reason, however, his veins 
+never shrank.
+　
+#g_fo
+#pic SS1630.BS
+#g_fi
+$
+So rather than a skeleton on
+display, Yoichi resembled an
+anatomical model of blood vessels
+Over bones that were practically
+bare, lumpy veins writhed and 
+twisted like earthworms
+　
+$
+What's going to happen if I keep
+wasting away like this?
+Will my body just vanish?
+If body weight keeps decreasing 
+monotonically, what lies at the end 
+of that curve is zero--or a number
+infinitely close to it.
+　
+$
+Zero weight means vanishing from
+this world altogether
+　
+$
+Once the physical body ceases to
+exist, where does the mind go
+Or perhaps only the weight of that
+mind remains, lingering as a number 
+infinitely close to zero...
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS1670.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#g_fi
+$
+As the days went by, the bones
+throughout his body grew thinner and
+thinner
+At last, his ribs were the first
+thing to vanish
+One morning, while sleeping face
+down, he suddenly woke to the 
+sensation of the skin on his back 
+being pulled taut
+　
+$
+Something isn't right
+　
+$
+My body feels strangely sunken in
+When he forced his sluggish body up,
+his chest had deformed into an
+unfamiliar shape.
+Could I have broken a bone?
+　
+#g_fo
+#sevabon \SS\SND\SE\SSS110.VAB;1
+#pic SS1700.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+Pulling off his shirt, Yoichi gently
+pressed against his chest
+His fingers sank softly straight
+into the flesh.
+His heart lurched at the sensation, 
+as if he were touching the organ
+directly.
+　
+$
+Yet to his astonishment, even when
+he felt around for bone fragments,
+he found none
+He ran his hands all over his chest,
+only to feel mushy softness where 
+the firm, solid resistance he 
+expected should have been
+　
+#keyoff 0 0 60
+#sevabclose
+$
+So they really did vanish
+Dissolved into nothing, then.
+　
+#g_fo
+#seq_fo 2
+#seqclose
+*0005
+#pic SS1730.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+#g_fi
+$
+Before long, other parts of Yoichi's
+body began disappearing one by one.
+Even he couldn't help being shocked 
+when his arms disappeared
+　
+$
+A few days earlier, they had already
+withered down to thin threads, yet
+somehow they still retained their 
+strength.
+Because of that, he had been taking 
+it easy, assuming they wouldn't go
+away so easily--until one morning he
+woke up and his arms were gone.
+　
+$
+Even when he tried to tense them, 
+there was no sensation of his hands 
+at all.
+That was when he realized they
+hadn't simply grown too thin to see 
+--they must have vanished 
+completely.
+　
+#g_fo
+#pic SS1760.BS
+#g_fi
+$
+As parts of his body kept 
+disappearing like this one after
+another, which part would be the
+last to remain?
+　
+$
+It was an ordinary question, yet an 
+intensely compelling one.
+Wouldn't the very last part left
+behind be the true core of his
+identity?
+Or so he thought.
+　
+#g_fo
+#pic SS1780.BS
+#g_fi
+$
+As it turned out, in Yoichi's case, 
+the last thing left was his eyes.
+Arms, legs, stomach, chest, neck--
+all vanished in turn, followed by 
+his jaw, nose, and the back of his
+head, until only his eyes remained.
+　
+*0050
+*節制　分岐５
+#pic SS1780.BS
+#bunki #11 #10 #1-5
+$
+Yoichi... 
+1. went to buy eyedrops.
+2. tried going to the hospital. 
+3. calmly observed it all.
+　
+#1-5
+#seqrev studioB 8
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+$start
+Yoichi calmly observed it all
+Roughly one part disappeared every
+two days.
+　
+$
+Yoichi was fully aware that his body
+was gradually vanishing
+Aware wasn't even the word for it
+He watched with almost detached 
+curiosity, wondering which part 
+would go next
+　
+$
+Perhaps his eyes lingered until the 
+end simply because he kept using
+them the whole time
+When his eyes finally vanished, 
+Yoichi's physical body ceased to
+exist in this world altogether.
+　
+#seq_fo 2
+#seqclose
+#g_fo
+#pic BLACK.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS006
+#seqon \SS\SND\SS006.SEQ;1
+#g_fi
+$
+What made no sense was that, even 
+then, Yoichi's mind lived on.
+Yoichi was keenly aware that his
+physical body was gone.
+Yet he felt no particular 
+inconvenience without a body.
+　
+#g_fo
+#pic SS0450.BS
+#g_fi
+$
+He could stroll through town with 
+the same carefree ease as when he 
+had lived an ordinary life.
+It felt as though he had become an
+invisible man
+　
+#g_fo
+#pic SS1850.BS
+*0120
+#g_fi
+$
+An invisible man.
+No phrase described Yoichi's current
+state more fittingly.
+Even he couldn't see his own body,
+yet he knew the exact position of 
+his point of view
+　
+#g_fo
+#pic SS0010.BS
+#g_fi
+$
+Moreover, he could still handle 
+everyday tasks like opening doors or
+holding chopsticks just as easily as
+before.
+Still, his day-to-day life was, 
+unsurprisingly, very different from 
+how it used to be
+　
+#g_fo
+#pic SS1700.BS
+#g_fi
+$
+For one thing, perhaps because he 
+had no physical body, he could slip 
+into the tiniest gap.
+　
+#g_fo
+#pic SS1880.BS
+#g_fi
+$
+That went for walking around town,
+of course, and for where he slept as
+well.
+On a whim, he even slipped inside a 
+matchbox at a coffee shop and slept 
+there
+　
+$
+Ever since losing his physical body,
+the very concept of sleeping comfort
+had become obsolete
+As long as he simply imagined lying 
+down, he could fall fast asleep
+　
+#g_fo
+#pic SS1760.BS
+#g_fi
+$
+Yoichi recalled the movie "Ghost"
+Even after dying, the protagonist of
+"Ghost" remained in this world, 
+though no one could see him
+　
+$
+Yoichi wasn't sure whether he had 
+actually died or not.
+One thing was certain, though:
+despite having vanished, he still 
+existed in this world
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS1920.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#sevabon \SS\SND\SE\SSS120.VAB;1
+#g_fi
+#keyon 0 0 60 90 90
+#ss ss2090
+$
+Strangely enough, whenever Yoichi 
+walked through the streets, his 
+shadow still fell upon the ground
+Could a mind have some kind of
+optical presence after all?
+　
+$
+The shadow was a soft, drifting 
+circle, calling to mind a paper 
+balloon floating in midair.
+　
+$
+Yet this frail shadow was now the 
+sole thing asserting Yoichi's 
+existence in this world
+Maybe that mysterious shadow that 
+kept appearing in my boarding 
+apartment was really someone's soul,
+too
+　
+#ss ssend
+#keyoff 0 0 60
+#g_fo
+#pic SS0010.BS
+#g_fi
+#key1 0 1 60 128 128
+$
+Ironically enough, once his physical
+body had vanished completely, 
+Yoichi's appetite somehow came
+roaring back.
+%1Whether he lay listlessly in his
+boarding apartment or wandered
+through town, he was unbearably 
+hungry.
+　
+#keyoff 0 1 60
+#g_fo
+#pic SS1960.BS
+#g_fi
+#keyon 0 2 60 128 128
+$
+Before long, he couldn't stand it 
+anymore, went over to the 
+refrigerator, and opened the door
+Unfortunately, since he had stopped 
+eating, he'd barely used the
+refrigerator, and there was no
+decent food left inside
+　
+#keyoff 0 2 60
+#sevabclose
+$
+Margarine, mayonnaise, rotten eggs, 
+a wilted, crumbling cabbage--I'm
+dead anyway
+Might as well make do with something
+rotten.
+　
+#seq_fo 2
+#seqclose
+*0060
+*節制　分岐６
+#pic SS1960.BS
+#bunki #13 #1-6 #12
+$
+Yoichi... 
+1. peeked into the freezer while he 
+   was at it. 
+2. thought better of it, however. 
+3. ate the egg. 
+　
+#1-6
+#seqrev studioB 8
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+$start
+Yoichi thought better of it,
+however
+Since when am I dead?
+No, I'm not dead at all
+I still have a shadow, don't I?
+If I went and got food poisoning on 
+top of this, I'd be in real trouble
+　
+#g_fo
+#pic SS0040.BS
+#g_fi
+$
+He decided to go out and do some
+proper grocery shopping
+Then again, this would be his first 
+time shopping since losing his
+physical body
+How am I even supposed to do this
+For now, he picked up his wallet and
+stepped outside
+　
+#g_fo
+#pic SS0450.BS
+#g_fi
+$
+Passersby would surely be startled
+if they noticed a wallet floating 
+through the air
+Or rather, before it even came to 
+that, they might just ignore it,
+refusing to believe something so
+absurd could be real.
+　
+#g_fo
+#pic SS0460.BS
+#g_fi
+$
+Perhaps because it had grown quite
+dark out, no one seemed to notice 
+anything suspicious on the way to 
+the supermarket
+Here, though, was where the real
+problem began
+Carrying items to the register was
+easy enough, but how was I supposed 
+to pay for them
+　
+#sevabon \SS\SND\SE\SSS130.VAB;1
+#key1 0 0 60 128 128
+$
+Yoichi stood at the supermarket 
+entrance, clutching his wallet
+tightly, at a loss for what to do
+It was right then
+%1
+　
+#seq_fo 2
+#keyoff 0 0 60
+#g_fo
+#sevabclose
+#seqclose
+#seqrev studioB 8
+#vabon \SS\SND\SS006
+#seqon \SS\SND\SS006.SEQ;1
+#pic BLACK.BS
+#g_fi
+$
+To his astonishment, another wallet 
+drifted past him through the air.
+　
+#g_fo
+#pic SS2040.BS
+#sevabon \SS\SND\SE\SSS130.VAB;1
+#g_fi
+#ss ss2040
+#keyon 0 1 60 80 80
+$
+It floated at roughly the exact same
+height as the wallet Yoichi was 
+holding
+It was a sight he had never seen
+before.
+　
+$
+On the ground beneath the wallet
+fell a shadow clearly much larger 
+than the wallet itself.
+　
+#keyoff 0 1 60
+#sevabclose
+$
+Which meant..
+Could someone else in the same
+predicament as him be holding that
+wallet?
+　
+$
+It was hard to believe, yet it was
+the only explanation that made any
+sense
+　
+#ss ssend
+#seq_fo 2
+#seqclose
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#ss ss2110
+$
+Summoning his nerve, Yoichi tried 
+calling out
+Even after losing his physical body,
+he could somehow still speak without
+any trouble
+　
+#ss ssend
+#ss ss2040
+$
+"Um, excuse me.
+The wallet stopped moving
+Whoever was there seemed just as
+startled by the sight of him.
+　
+$
+Beyond that, however, he had no idea
+what to say next.
+　
+$
+He had never imagined running into
+someone else like him in a place
+like this, so the words simply
+wouldn't come
+　
+#ss ssend
+#g_fo
+#pic SS1920.BS
+#g_fi
+#ss ss2090
+$
+Do people really still leave a
+shadow behind even after they die
+No--I'm not dead. I couldn't be
+　
+$
+What could have turned this other 
+person into a shadow?
+Maybe I should ask about that first
+　
+#ss ssend
+#g_fo
+#pic SS2040.BS
+#sevabon \SS\SND\SE\SSS130.VAB;1
+#g_fi
+#ss ss2040
+#keyon 0 2 60 128 128
+$
+While he stood there hesitating, the
+other presence spoke first instead.
+"Yoichi-san, is that you?
+It was a woman's voice.
+　
+#keyoff 0 2 60
+#ss ssend
+#sevabclose
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS2040.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+#g_fi
+#ss ss2110
+$
+Naturally, Yoichi froze in shock.
+"How do you know my name...?"
+　
+$
+Without answering Yoichi's question,
+the shadow went on, sounding
+bashful
+　
+#ss ssend
+*0140
+#ss ss2040
+$
+"I'm so sorry you ended up like this
+because of me."
+　
+$
+"..."
+Yoichi had no idea what she was 
+talking about
+　
+#ss ssend
+#ss ss2040
+$
+"Because of me,
+she--or at least, he assumed it was 
+a she--had said
+　
+$
+What could possibly be her fault?
+And what did she mean by "like
+this"
+　
+$
+The shadow continued.
+"I'm the one who was taking food
+from your refrigerator and eating 
+it.
+　
+$
+Yoichi thought about it for a moment
+before the meaning finally sank in.
+　
+#ss ssend
+#g_fo
+#pic SS1920.BS
+#g_fi
+#ss ss2090
+$
+I see
+So that's how it was...
+　
+$
+All that food vanishing when he had 
+no memory of eating it--every bit of
+it had been this "shadow's" doing
+　
+$
+Calling herself Kazumi, the woman's 
+shadow explained the whole story to 
+him in detail
+　
+#ss ssend
+#g_fo
+#pic SS2170.BS
+#g_fi_change 120 120 120
+$
+According to her, one day her food
+expenses had suddenly begun to
+climb, so she started eating less to
+save money.
+Before long, she began wasting away
+　
+$
+Even then, she couldn't stop her
+food costs from rising, and though
+baffled by it, she eventually gave
+up eating altogether.
+　
+$
+Soon after, her physical body 
+vanished completely; like Yoichi, 
+her appetite came roaring back, and 
+she took to sneaking into other 
+people's homes to raid their
+refrigerators
+There were several reasons she had
+been forced to raid strangers'
+fridges
+　
+$
+First, she no longer had any income 
+of her own.
+As a rule, once your physical body
+disappears, you might as well have
+vanished from the world, so any 
+monthly allowance from your parents 
+gets cut off.
+That was exactly what happened to 
+her, leaving her with no money to go
+　
+$
+shopping.
+　
+#g_fo
+#pic SS0100.BS
+*0150
+#g_fi
+$
+Yet living off stolen scraps from 
+other people's refrigerators proved 
+hollow and miserable.
+Eventually, you start wanting to buy
+something for yourself.
+So she mustered her courage and 
+began going out to shop on her own.
+　
+#g_fo
+#pic SS2220.BS
+#g_fi
+$
+Shopping, however, required 
+ingenuity
+Being effectively invisible, she
+wouldn't have had to worry about
+getting caught even if she had
+shoplifted.
+　
+$
+Having once worked part-time at a 
+supermarket herself, though, she
+couldn't bring herself to cause 
+trouble for the store
+　
+#g_fo
+#pic SS2240.BS
+#g_fi
+$
+Then how did she manage to shop when
+the clerks couldn't even see her?
+That, more than anything else, was
+what Yoichi wanted to know.
+　
+$
+There was no doubt she had been 
+using Yoichi's money for her
+shopping.
+That was why receipts he had no 
+memory of had been turning up in his
+possession.
+　
+$
+Most everyday items could be bought 
+from vending machines
+Those, however, didn't spit out 
+receipts.
+Despite being invisible, she had
+undeniably been going through the 
+checkout line like everyone else.
+　
+#g_fo
+#pic SS2040.BS
+#g_fi
+$
+"It's a bit of a hassle,"
+she answered in reply to Yoichi's 
+question.
+　
+#g_fo
+#pic SS2280.BS
+#g_fi
+$
+According to her explanation, the 
+hardest part of shopping without a
+visible body was, naturally enough, 
+getting through the checkout.
+　
+$
+If a shopping basket just came
+floating through the air and landed 
+on the counter, the clerk would only
+freak out instead of ringing
+anything up
+　
+#g_fo
+#pic SS2240.BS
+#g_fi
+$
+Her solution was simple
+She made use of the customer
+standing right in front of her in 
+line.
+She would set her own basket down 
+right alongside that customer's 
+basket.
+　
+$
+The clerk would then assume the 
+customer in front had brought two 
+baskets and ring both of them up
+together.
+After all, no one would ever think a
+basket on the counter didn't belong 
+to anyone
+　
+$
+Yoichi wondered if a trick like that
+could really work, yet as long as 
+she lined up behind someone 
+absentminded, it apparently 
+succeeded surprisingly often.
+　
+#g_fo
+#pic SS2040.BS
+#g_fi
+#ss ss2040
+$
+"I was always right behind you. I 
+followed you around everywhere, 
+waiting for a chance to go
+shopping.
+　
+#ss ssend
+#seq_fo 2
+#seqclose
+#g_fo
+#pic SS2340.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS009
+#seqon \SS\SND\SS009.SEQ;1
+#sevabon \SS\SND\SE\SSS140.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+Kazumi's words hit Yoichi like a
+sledgehammer to the skull
+Was I really that oblivious
+At the same time, though, every 
+lingering mystery up until now
+suddenly fell into place.
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic SS2280.BS
+#g_fi
+$
+At first she had queued behind
+random shoppers, until eventually 
+Kazumi singled out Yoichi as the
+most spaced-out man in the
+supermarket
+　
+$
+And figuring this was convenient, 
+she began trailing Yoichi 
+everywhere, not just when he went 
+shopping.
+　
+$
+It was the same for Yoichi now, too 
+--for some reason, one had a bigger 
+appetite after losing one's physical
+body.
+In other words, at some point he had
+been stuck paying for roughly three 
+people's worth of food.
+　
+#g_fo
+#pic SS2040.BS
+#g_fi
+#ss ss2040
+$
+"Lately you've stopped eating meals,
+Yoichi, so I've started to latch
+onto someone else, though."
+　
+$
+"Still, it's hard to find anyone
+quite as spacey as you are.
+Kazumi said, fluttering the wallet
+in the air.
+　
+#ss ssend
+#g_fo
+#pic SS2040.BS
+#g_fi
+#ss ss2110
+$
+"Well, sorry about that."
+　
+$
+"Wait--doesn't that mean someone
+must have latched onto you too, for 
+you to end up like this?"
+　
+#ss ssend
+#ss ss2040
+$
+"Maybe so."
+　
+#ss ssend
+#g_fo
+#pic SS2040.BS
+#g_fi
+$
+Kazumi claimed she had no idea what 
+sort of poverty spirit had latched
+onto her.
+Apparently, she hadn't even realized
+anyone had latched onto her until 
+after she latched onto Yoichi 
+herself
+　
+#g_fo
+#pic SS2040.BS
+#g_fi
+#ss ss2110
+$
+"Do you think I'll end up latching
+onto someone too?
+Yoichi couldn't bring himself to
+take it lightly
+　
+#ss ssend
+#g_fo
+#pic SS2040.BS
+#g_fi
+#ss ss2040
+$
+"I suppose you won't have much
+choice. After all, we aren't
+actually dead
+As long as we're alive, we still
+have to eat."
+　
+$
+"And for us to eat, someone else has
+to bear the cost.
+That's just the way it works.
+　
+#ss ssend
+#ss ss2110
+$
+So all that desperate penny-pinching
+Yoichi had done had really just been
+for her sake?
+It was absurd
+　
+#ss ssend
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS2040.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+#g_fi
+#ss ss2040
+$
+"By the way, where did you get that 
+wallet?
+"Oh, I just borrowed it from
+someone. Without asking, of course.
+　
+#ss ssend
+#g_fo
+#pic SS2040.BS
+#g_fi
+$
+Whoever owned it was surely going to
+become her second victim.
+　
+$
+And whoever had once latched onto 
+her was probably sinking their teeth
+into their next victim by now
+　
+#g_fo
+#pic SS2280.BS
+#g_fi
+$
+Just then, she pointed the wallet 
+toward a lone man standing in front 
+of the cup ramen shelf.
+"Look, that man over there.
+　
+*0999
+#g_fo
+#seq_fo 2
+#seqclose
+#pic SS2490.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#sevabon \SS\SND\SE\SSS150.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Right--someday he'd become nothing
+more than a shadow too.
+And before long, he'd start hunting 
+for a new victim of his own
+%1A chill ran down Yoichi's spine
+　
+#g_fo
+#pic SSNAME.BS
+#g_fi
+#wait 120
+#g_fo
+#keyoff 0 0 60
+#sevabclose
+#seq_fo 2
+#seqclose
+#pic SSEND.BS
+#g_fi
+#wait 120
+#g_fo
+#g_end
+#2
+#g_fo
+#pic BLACK.BS
+#seqrev studioA 6
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+#sevabon \SS\SND\SE\SSS160.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+Yoichi took the milk out of the 
+refrigerator and drank it
+　
+#keyoff 0 0 60
+#g_fo
+#pic SS2530.BS
+#g_fi
+$
+He drained a glassful and stared
+down at the empty glass
+Calves grow up drinking nothing but 
+milk.
+　
+$
+Which meant milk had to be the
+ultimate complete food.
+A liter a day ought to be enough.
+That way, food would only cost two
+hundred yen a day
+So cheap.
+From now on, that's what I'll do.
+　
+#seq_fo 2
+#seq_close
+#g_col_change 210 69 7
+#keyon 0 1 60 128 128
+$
+One week later, Yoichi died of
+diarrhea.
+　
+#keyoff 0 1 60
+#sevabclose
+#seqclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END04.STR;1 45
+#end
+#3
+#g_fo
+#seqrev studioA 6
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+#pic SS2570.BS
+#sevabon \SS\SND\SE\SSS170.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$start
+Yoichi picked up the newspaper and
+read it
+As usual, the front-page headline 
+was a follow-up on the major
+earthquake from a week ago.
+Turning to the home section, today's
+recipe was "Braised Spareribs in
+Orange Juice.
+　
+#keyoff 0 0 60
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+That sounded delicious.
+　
+#g_fo
+#pic SS0450.BS
+#g_fi
+$
+Yoichi headed out shopping right
+away.
+Yoichi's life didn't change a bit 
+after that; his food bills kept 
+climbing as ever, and before long he
+went bankrupt
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#sevabclose
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END25.STR;1 40
+#end
+#4
+#g_fo
+#pic BLACK.BS
+#seqrev studioB 8
+#vabon \SS\SND\SS004
+#seqon \SS\SND\SS004.SEQ;1
+#sevabon \SS\SND\SE\SSS180.VAB;1
+#g_fi
+$start
+Yoichi went home without buying 
+anything that day
+　
+#g_fo
+#pic SS0370.BS
+#g_fi
+$
+Once he got back to his boarding
+apartment, though, he realized there
+was nothing left inside the 
+refrigerator.
+　
+$
+Oh well
+If there's nothing in there, I just 
+won't eat
+　
+#seq_fo 2
+#seqclose
+#key1 0 0 60 128 128
+$
+One week later, Yoichi starved to 
+death
+%1
+　
+#g_fo
+#keyoff 0 0 60
+#seqclose
+#pic BLACK.BS
+#g_fi
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#sevabclose
+#mov \MOVIE\END15.STR;1 40
+#end
+#5
+#g_fo
+#seqrev studioA 6
+#vabon \SS\SND\SS004
+#seqon \SS\SND\SS004.SEQ;1
+#pic SS2630.BS
+#sevabon \SS\SND\SE\SSS190.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$start
+Yoichi passed on the cup ramen and
+bought a bento instead.
+%1The bento cost four hundred and 
+eighty yen.
+Another pricey purchase..
+　
+#keyoff 0 0 60
+$
+At this rate, it wasn't much
+different from going out to eat with
+everyone else
+　
+#seq_fo 2
+#g_fo
+#pic BLACK.BS
+#g_fi
+#key1 0 1 60 128 128
+#key2 0 1 55 128 128
+$
+Yoichi sank into self-loathing and
+came down with an upset stomach
+%1One week later, Yoichi died of
+diarrhea.
+%2
+　
+#g_fo
+#pic END.BS
+#keyoff 0 1 60
+#keyoff 0 1 55
+#sevabclose
+#g_fi
+#wait 120
+#seqclose
+#g_fo
+#mov \MOVIE\END22.STR;1 78
+#end
+#6
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+#pic SS2650.BS
+#g_fi
+$start
+Yoichi looked down at his arm
+Then he noticed his wristwatch had
+stopped
+I could've sworn I just changed the 
+battery the other day
+Why did it stop already
+　
+#g_fo
+#pic SS2660.BS
+#g_fi
+$
+Yoichi went to the neighborhood 
+watch shop, but it was closed
+With no other choice, he'd have to
+go to a watch shop farther away
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic BLACK.BS
+#sevabon \SS\SND\SE\SSS200.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+$
+On the way to the distant watch shop
+by bicycle, Yoichi was killed in a
+traffic accident.
+　
+#keyoff 0 0 60
+#sevabclose
+#seqclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END17.STR;1 76
+#end
+#7
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS002
+#seqon \SS\SND\SS002.SEQ;1
+#pic SS2690.BS
+#g_fi
+$start
+Yoichi stepped onto the scale
+However, the scale was broken
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic BLACK.BS
+#sevabon \SS\SND\SE\SSS210.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+No helping it
+Guess I'll go to the public bath.
+At the public bath, Yoichi stepped
+on a bar of soap, slipped, and was
+hospitalized.
+%1
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#keyoff 0 0 60
+#sevabclose
+#seqclose
+#g_fo
+#mov \MOVIE\END12.STR;1 80
+#end
+#8
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#pic SS2710.BS
+#g_fi
+$start
+Yoichi caught the shadow.
+Or rather, he tried to catch it
+However, all he felt was a smooth,
+slippery sensation, and he couldn't 
+get a proper grip on it
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic BLACK.BS
+#sevabon \SS\SND\SE\SSS220.VAB;1
+#g_fi
+#keyon 0 0 60 128 128
+#key1 0 1 60 128 128
+$
+In that instant, the shadow lunged
+at Yoichi and landed a devastating
+uppercut.
+%1Yoichi blacked out.
+　
+#keyoff 0 0 60
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END21.STR;1 150
+#end
+#9
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#sevabon \SS\SND\SE\SSS230.VAB;1
+#key1 0 0 60 128 128
+$start
+Yoichi fled from his room
+Still, he had nowhere to go
+　
+#g_fi
+#pic BLACK.BS
+#g_fo
+$
+%1Yoichi was completely at a loss
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#seq_fo 2
+#seqclose
+#mov \MOVIE\END28.STR;1 65
+#end
+#10
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+#pic SS2770.BS
+#g_fi
+$start
+Yoichi tried going to the hospital.
+He wanted to ask if there was still 
+any way to get his normal body back
+However, nobody noticed that only 
+eyeballs had entered the hospital
+　
+#g_fo
+#seq_fo 2
+#seqclose
+#pic BLACK.BS
+#sevabon \SS\SND\SE\SSS240.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$
+Just then, a nurse shut the door.
+%1Yoichi got caught in the door and 
+was crushed
+　
+#keyoff 0 0 60
+#sevabclose
+#seqclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END08.STR;1 150
+#end
+#11
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS007
+#seqon \SS\SND\SS007.SEQ;1
+#pic SS2800.BS
+#g_fi
+$start
+Yoichi went out to buy eyedrops
+After all, he had to take care of at
+least the one part of him that was
+left.
+However, even after he entered the
+pharmacy, no one noticed him.
+　
+#g_col_change 220 0 0
+#seq_fo 2
+#seqclose
+$
+Yoichi developed bloodshot eyes
+　
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END13.STR;1 103
+#end
+#12
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#pic SS0120.BS
+#sevabon \SS\SND\SE\SSS250.VAB;1
+#g_fi
+#key1 0 0 60 128 128
+$start
+Yoichi ate the egg.
+　
+#g_fo
+#pic BLACK.BS
+#g_fi
+$
+%1And he died of food poisoning
+　
+#keyoff 0 0 60
+#sevabclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#seq_fo 2
+#seqclose
+#g_fo
+#mov \MOVIE\END01.STR;1 150
+#end
+#13
+#g_fo
+#seqrev studioB 8
+#vabon \SS\SND\SS005
+#seqon \SS\SND\SS005.SEQ;1
+#sevabon \SS\SND\SE\SSS010.VAB;1
+#pic SS2850.BS
+#g_fi
+#keyon 0 1 60 128 128
+$start
+While he was at it, Yoichi also 
+peered into the freezer
+Inside were some sherbet and mixed
+vegetables that had been sitting
+there for who knows how long.
+Yoichi ate the sherbet.
+　
+#keyoff 0 1 60
+#sevabclose
+#g_fo
+#seq_fo 2
+#seqclose
+#sevabon \SS\SND\SE\SSS260.VAB;1
+#pic BLACK.BS
+#g_fi
+#keyon 0 0 60 128 128
+$
+And he got an upset stomach
+　
+#keyoff 0 0 60
+#sevabclose
+#seqclose
+#g_fo
+#pic END.BS
+#g_fi
+#wait 120
+#g_fo
+#mov \MOVIE\END11.STR;1 96
+#end
+
