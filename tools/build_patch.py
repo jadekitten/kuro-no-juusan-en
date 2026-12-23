@@ -354,6 +354,15 @@ UI_TRANSLATIONS = {
     "危機": "Crisis",
 }
 
+# Story select screen: right-hand titles start at column 11 and only 8 cells
+# (16 characters) fit before the screen edge, so longer titles need a short form
+# there. Everywhere else (sound test etc.) keeps the full title.
+SELECT_RIGHT_COLUMN = 11
+SELECT_RIGHT_MAX_CHARS = 16
+SELECT_SHORT_TITLES = {
+    "Crying in the Rain": "Crying in Rain",
+}
+
 # Floating-letter cutscene overrides (exact call-site PC -> 2-byte ASCII pair!)
 # Line 1 (15 pairs): "Please cure Mother's illness. "
 FLOATING_LINE1 = "Please cure Mother's illness. "
@@ -609,6 +618,16 @@ def patch_exe(orig_exe: bytes) -> bytes:
     patched_ui_calls = 0
     untranslated = set()
 
+    def draw_column(idx):
+        """Column argument (a2) of the draw call at word idx, or None if not a constant."""
+        for k in range(idx + 1, max(0, idx - 30), -1):  # idx + 1 = delay slot
+            w = r32(BASE + k * 4)
+            if (w & 0xFFFF0000) == 0x34060000:          # ori a2, zero, imm
+                return w & 0xFFFF
+            if k < idx and (w >> 26) == 3:              # reached the previous call
+                return None
+        return None
+
     for idx in range(nwords):
         if r32(BASE + idx * 4) != jal_draw:
             continue
@@ -650,6 +669,9 @@ def patch_exe(orig_exe: bytes) -> bytes:
             en = float_overrides[lo_pc]
         elif jp in UI_TRANSLATIONS:
             en = UI_TRANSLATIONS[jp]
+            if draw_column(idx) == SELECT_RIGHT_COLUMN:
+                en = SELECT_SHORT_TITLES.get(en, en)
+                assert len(en) <= SELECT_RIGHT_MAX_CHARS, f"Too long for the right column: {en!r}"
         else:
             untranslated.add(jp)
             continue

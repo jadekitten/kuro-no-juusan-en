@@ -1,4 +1,4 @@
-# Black Thirteen (*Kuro no Juusan* / 黒ノ十三) — English Translation (v1.0)
+# Black Thirteen (*Kuro no Juusan* / 黒ノ十三) — English Translation (v1.1)
 
 English fan translation of **Kuro no Juusan** (黒ノ十三 / *Black Thirteen*), Tonkin House / System Sacom, PlayStation (PS1), 1996 (`SLPS-00505`).
 
@@ -15,8 +15,16 @@ English fan translation of **Kuro no Juusan** (黒ノ十三 / *Black Thirteen*),
   - `STROLL.STR` — All 21 ending staff credit cards translated (preserving all split-screen horror artwork untouched via MDEC macroblock partial replacement).
   - `HO/SND2/DEAD.DUS` — All 16 Japanese title and credit cards in the secret System Sacom dev-team easter egg video translated (preserving all staff photos and flash transitions).
 
+### Known Limitations
+- The title logo and the title card shown at the start of each story are images and are still in Japanese.
+- In DuckStation, old text can show through pure-black areas of a picture. The original Japanese disc does the same.
+
+## Changes in v1.1
+- Fixed "Crying in the Rain" running off the edge of the story select screen (now "Crying in Rain" on that screen only).
+- Corrected the build command in this README.
+
 ## Applying the Patch
-Download `Kuro_no_Juusan_EN_v1.0.xdelta` (and optionally `Kuro no Juusan (English).cue`) from the [Releases](https://github.com/jadekitten/kuro-no-juusan-en/releases) page.
+Download `Kuro_no_Juusan_EN_v1.1.xdelta` (and optionally `Kuro no Juusan (English).cue`) from the [Releases](https://github.com/jadekitten/kuro-no-juusan-en/releases) page.
 
 You need this exact original Redump `.bin` image:
 
@@ -30,7 +38,7 @@ You need this exact original Redump `.bin` image:
 Apply the patch with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or `xdelta3`:
 
 ```sh
-xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.0.xdelta "Kuro no Juusan (English).bin"
+xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.1.xdelta "Kuro no Juusan (English).bin"
 ```
 
 Expected patched output (`Kuro no Juusan (English).bin`):
@@ -38,8 +46,8 @@ Expected patched output (`Kuro no Juusan (English).bin`):
 | | |
 |---|---|
 | Size | `430,594,752` bytes |
-| MD5 | `e7403083332f7c1b2f1f7f368205cf93` |
-| SHA-1 | `e326c971adaaf863e7ae7b364b6366ee6d44d4f8` |
+| MD5 | `fc868d514f4d443ef37053274c945d91` |
+| SHA-1 | `558321c9fe4944a28ff6fa203cec03c5c0fd7818` |
 
 Place `Kuro no Juusan (English).cue` next to `Kuro no Juusan (English).bin` to load it directly in DuckStation or burn/convert it.
 
@@ -48,7 +56,7 @@ Extract the `.bin`/`.cue` with `chdman`, apply the xdelta patch, then optionally
 
 ```sh
 chdman extractcd -i "Kuro no Juusan (Japan).chd" -o "Kuro no Juusan (Japan).cue" -ob "Kuro no Juusan (Japan).bin"
-xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.0.xdelta "Kuro no Juusan (English).bin"
+xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.1.xdelta "Kuro no Juusan (English).bin"
 chdman createcd -i "Kuro no Juusan (English).cue" -o "Kuro no Juusan (English).chd"
 ```
 
@@ -69,7 +77,7 @@ Then delete DuckStation's `cache/gamedb.cache` and `cache/gamelist.cache` so Duc
 
 ## Building from Source
 1. Place your extracted disc files under `extracted/` and your Japanese BIN/CUE as `kuro.bin` / `kuro.cue`.
-2. Run `python tools/build_patch.py` to compile the fonts, MIPS patch, executable strings, opening crawl, and all 13 translated story scripts (`translated_txt/`) into the disc image.
+2. Run `python tools/build_patch.py --stories` to compile the fonts, MIPS patch, executable strings, opening crawl, and all 13 translated story scripts (`translated_txt/`) into the disc image (`kuro_en.bin`). Without `--stories` the stories are left in Japanese and the output is `kuro_en_test.bin`.
 3. To re-encode the 3 subtitled/translated FMVs (`OP01.STR`, `STROLL.STR`, `HO/SND2/DEAD.DUS`), extract their frames with [jPSXdec](https://github.com/m35/jpsxdec) into `video_frames/{OP01,STROLL,DEAD_DUS}/`, run `python tools/subtitle_videos.py`, and apply the generated XMLs via `jpsxdec -replaceframes`.
 
 This repository contains no copyrighted game data; you must supply your own legally obtained copy of *Kuro no Juusan*.
