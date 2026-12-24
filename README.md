@@ -46,6 +46,15 @@ The Japanese disc and v1.1 can show the same menu with this GameShark code. It a
 8008A168 281D
 ```
 
+## Secret Staff Video
+The original game hides a joke video starring the System Sacom developers. Its captions are translated in this patch.
+
+1. Finish all 13 stories and let the ending play until it stops on "The Beginning".
+2. Hold **L1 + L2 + R1 + R2 + Circle + Cross + Square** for about 20 seconds. Do not touch Triangle, Start or the D-pad.
+3. Let go when the video starts. It plays again if the buttons are still held when it ends.
+
+The screen stays black after the video, so reset the console to play again.
+
 ## Changes in v1.2
 - Redrew the title logo in English on the title screen and in the opening, book-opening and ending movies.
 - Redrew the 12 Japanese story title cards in English (*RUNNER* was already in English).
@@ -106,7 +115,7 @@ SLPS-00505:
 Then delete DuckStation's `cache/gamedb.cache` and `cache/gamelist.cache` so DuckStation rebuilds them on next launch.
 
 ## Tested On
-- **DuckStation** (`0.1-13173`, D3D11 HW, fastboot & full boot) — verified through opening crawl, `OP01.STR` and `OP02.STR` logo, title screen, all 12 redrawn title cards, menus, story text, choices, and sound test.
+- **DuckStation** (`0.1-13173`, D3D11 HW, fastboot & full boot) — verified through opening crawl, `OP01.STR` and `OP02.STR` logo, title screen, all 12 redrawn title cards, staff roll, ending movie, secret staff video, menus, story text, choices, and sound test.
 - Real PlayStation hardware has not yet been tested.
 
 ## Building from Source
