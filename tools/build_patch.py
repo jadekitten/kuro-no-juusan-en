@@ -383,6 +383,7 @@ FLOATING_PC2 = [
 # 4. MIPS ASSEMBLER HELPERS & SLPS_005.05 PATCHER
 # ============================================================================
 def mips_j(addr): return 0x08000000 | ((addr & 0x0FFFFFFF) >> 2)
+def mips_jal(addr): return 0x0C000000 | ((addr & 0x0FFFFFFF) >> 2)
 def mips_lui(rt, imm): return 0x3C000000 | (rt << 16) | (imm & 0xFFFF)
 def mips_addiu(rt, rs, simm): return 0x24000000 | (rs << 21) | (rt << 16) | (simm & 0xFFFF)
 def mips_ori(rt, rs, imm): return 0x34000000 | (rs << 21) | (rt << 16) | (imm & 0xFFFF)
@@ -396,6 +397,7 @@ def mips_sw(rt, rs, simm): return 0xAC000000 | (rs << 21) | (rt << 16) | (simm &
 def mips_lhu(rt, rs, simm): return 0x94000000 | (rs << 21) | (rt << 16) | (simm & 0xFFFF)
 def mips_bne(rs, rt, pc, target): return 0x14000000 | (rs << 21) | (rt << 16) | (((target - (pc + 4)) >> 2) & 0xFFFF)
 def mips_beq(rs, rt, pc, target): return 0x10000000 | (rs << 21) | (rt << 16) | (((target - (pc + 4)) >> 2) & 0xFFFF)
+def mips_slt(rd, rs, rt): return (rs << 21) | (rt << 16) | (rd << 11) | 0x2A
 def mips_jr(rs): return (rs << 21) | 8
 
 R_ZERO, R_AT, R_V0, R_V1 = 0, 1, 2, 3
@@ -683,6 +685,71 @@ def patch_exe(orig_exe: bytes) -> bytes:
         w32(hi_pc, (w_hi & 0xFFFF0000) | (nhi & 0xFFFF))
         w32(lo_pc, (w_lo & 0xFFFF0000) | (nlo & 0xFFFF))
         patched_ui_calls += 1
+
+    # ------------------------------------------------------------------
+    # F. Developers' debug menu: hold L1+R1 while a story shows "Now Loading"
+    # ------------------------------------------------------------------
+    # The menu at 0x800a76f8 (Debug/Off, then Branch 1-6) is complete, but nothing calls it.
+    # It takes the script position and returns the position to start from.
+    DEBUG_CAVE = 0x800c481c      # unused movie function, 62 words up to 0x800c4914
+    DEBUG_CAVE_END = 0x800c4914
+    DEBUG_MENU, READ_PAD, WAIT_RELEASE = 0x800a76f8, 0x800db998, 0x8008add0
+    BUTTONS = 0x000c             # L1 (4) + R1 (8)
+    assert r32(DEBUG_CAVE) == 0x27bdffd0 and r32(DEBUG_CAVE_END) == 0x27bdffe8
+    assert [r32(a) for a in (0x8008a064, 0x8008a068, 0x8008a06c, 0x8008a168)] == [0x0802281d, 0, 0x0802285c, 0x08022819]
+    assert r32(0x800a75fc) == mips_j(0x800a753c) and r32(0x800a7600) == 0
+
+    menu_len, search_len = 27, 12
+    LIMIT = DEBUG_CAVE + (menu_len + search_len) * 4   # end of script for the label search
+    SEARCH = DEBUG_CAVE + menu_len * 4
+    lim_hi, lim_lo = split_hi_lo(LIMIT)
+    menu = [
+        mips_addiu(R_SP, R_SP, -0x20),
+        mips_sw(R_RA, R_SP, 0x1c),
+        mips_sw(R_A0, R_SP, 0x18),
+        mips_jal(READ_PAD), mips_ori(R_A0, R_ZERO, 1),
+        mips_andi(R_V0, R_V0, BUTTONS),
+        mips_ori(R_V1, R_ZERO, BUTTONS),
+        mips_bne(R_V0, R_V1, DEBUG_CAVE + 7 * 4, DEBUG_CAVE + 21 * 4), 0,
+        mips_jal(WAIT_RELEASE), 0,
+        mips_lw(R_V0, R_FP, 0x14),          # script size (the loader's local)
+        mips_lui(R_AT, lim_hi),
+        mips_sw(R_V0, R_AT, lim_lo),
+        mips_sw(R_ZERO, R_SP, 0x14 - 0xe0), # the menu never sets this draw option (0 = white text)
+        mips_jal(DEBUG_MENU), mips_lw(R_A0, R_SP, 0x18),
+        mips_sw(R_V0, R_SP, 0x18),
+        mips_lui(R_V1, 0x7fff),             # no limit again for normal bookmarks
+        mips_lui(R_AT, lim_hi),
+        mips_sw(R_V1, R_AT, lim_lo),
+        mips_lw(R_V0, R_SP, 0x18),          # exit
+        mips_lw(R_RA, R_SP, 0x1c),
+        mips_addiu(R_SP, R_SP, 0x20),
+        mips_jr(R_RA), 0,
+        0,
+    ]
+    # The label search never stopped if the story has no such branch, which froze the game.
+    # Past the end of the script, return the position the search started from instead.
+    search = [
+        mips_lw(R_V0, R_FP, 0x3c),
+        mips_lui(R_V1, lim_hi),
+        mips_lw(R_V1, R_V1, lim_lo),
+        0,
+        mips_slt(R_V0, R_V0, R_V1),
+        mips_beq(R_V0, R_ZERO, SEARCH + 5 * 4, SEARCH + 9 * 4), 0,
+        mips_j(0x800a753c), 0,
+        mips_lw(R_V0, R_FP, 0x64),          # caller's start position
+        mips_j(0x800a76e0), 0,
+    ]
+    assert len(menu) == menu_len and len(search) == search_len
+    assert LIMIT + 4 <= DEBUG_CAVE_END
+    for i, w in enumerate(menu + search + [0x7fff0000]):
+        w32(DEBUG_CAVE + i * 4, w)
+    w32(0x8008a064, mips_jal(DEBUG_CAVE))
+    w32(0x8008a068, mips_lw(R_A0, R_FP, 0x18))
+    w32(0x8008a06c, mips_sw(R_V0, R_FP, 0x18))
+    w32(0x8008a168, mips_j(0x8008a074))     # keep the script loop from re-entering the hook
+    w32(0x800a75fc, mips_j(SEARCH))
+    print("Enabled the debug menu (hold L1+R1 while a story loads).")
 
     print(f"Patched {patched_ui_calls} UI string call sites ({len(interned)} unique English strings, pool #{pool_idx} ptr=0x{pool_ptr:08x}).")
     if untranslated:
