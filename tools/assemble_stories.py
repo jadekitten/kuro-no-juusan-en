@@ -114,7 +114,7 @@ def assemble_all():
             continue
 
         orig_raw = open(os.path.join(EXT, code, f"{code}.TXT"), "rb").read()
-        new_raw = sc.build_translated_txt(tokens, tmap)
+        new_raw = sc.build_translated_txt(tokens, tmap, code)
         max_pl = validate_story_txt(code, orig_raw, new_raw)
 
         out_path = os.path.join(TRANS_TXT_DIR, f"{code}.TXT")

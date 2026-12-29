@@ -1251,9 +1251,9 @@ The man who introduced himself as
 Kajino pointed toward the three 
 coworkers standing off to the side--
 two men and a woman
-They were all young, around my own
 　
 $
+They were all young, around my own
 age
 　
 *1090
@@ -6646,10 +6646,10 @@ engulfing me.
 The flames seared the membranes of
 my eyes, mouth, and nose in an
 instant
-I collapsed on the spot, writhing in
-total darkness as I gasped for light
 　
 $
+I collapsed on the spot, writhing in
+total darkness as I gasped for light
 and air
 　
 #keyoff 0 1 60 128 128

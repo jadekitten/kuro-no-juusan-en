@@ -46,6 +46,25 @@ PAUSE_ENCODE = {
     "'": 0x07,
 }
 
+# Four short pages in the original scripts have no "$" line in front of them. The game shows them
+# all the same, so they need a translation too. Keyed by story, then by the Japanese paragraph.
+LOOSE_TEXT = {
+    "UM": {
+        "少年たちは、お互いに顔を見合わせた。": "The boys exchanged glances.",
+        "校長がゆっくりとうなずいた。": "The principal nodded slowly.",
+        "少女の母親は、ウサギのように真っ赤にはらした目に涙をいっぱい浮かべていた。":
+            "The girl's mother had tears brimming in her eyes, which were swollen and as red as a rabbit's.",
+        "「くそぉ」": "\"Dammit!\"",
+        "リイチは、痛む体をかがめると、水の中に手を突っ込んだ。":
+            "Riichi bent his aching body down and plunged his hands into the water.",
+        "「キクオォー」": "\"Kikuooo!\"",
+        "リイチは叫んでいた。": "Riichi was screaming.",
+    },
+    "HO": {
+        "絶叫が、あたしの喉を切り裂いた。": "A scream tore through my throat.",
+    },
+}
+
 def sanitize_english(s: str) -> str:
     """Normalize smart typography and stray unicode into crisp ASCII."""
     rep = {
@@ -207,6 +226,18 @@ def parse_script(raw: bytes):
                 # Don't accidentally carry prev_was_bunki across unrelated commands
                 if ln_s.startswith("#"):
                     prev_was_bunki = False
+            if ln_s and not ln_s.startswith(("#", "*", "\x1a", "\u3000")):
+                # Text page without a "$" line (see LOOSE_TEXT)
+                paras, cur = [], ""
+                while raw_lines[i] != b"\x81\x40\r\n":
+                    cur += raw_lines[i].decode("cp932").rstrip("\r\n")
+                    if cur[-1] in PAUSE_JP:
+                        paras.append(cur)
+                        cur = ""
+                    i += 1
+                assert not cur, f"Loose page without a final pause: {cur}"
+                tokens.append({"kind": "loose", "paras": paras})
+                continue
             tokens.append({"kind": "raw", "raw_hex": ln_b.hex(), "text": ln_s})
             i += 1
 
@@ -231,11 +262,8 @@ def encode_text_line(text: str, pause: bool) -> bytes:
             if last_ch in PAUSE_ENCODE:
                 b[-1] = PAUSE_ENCODE[last_ch]
             else:
-                # Append space + pause-space (0x20, 0x06) if even and non-punct
-                if len(b) <= 34:
-                    b.extend(b" \x06")
-                else:
-                    b[-1] = 0x01
+                # Even length, no punctuation: append space + pause-space (both invisible)
+                b.extend(b" \x06")
         else:
             # Odd length -> append pause-space (0x06) to make it EVEN and trigger pause!
             b.append(0x06)
@@ -261,7 +289,27 @@ def wrap_paragraph(text: str, width: int = 36, first_prefix: str = "", cont_pref
     )
     return wrapped if wrapped else [first_prefix]
 
-def build_translated_txt(tokens: list, translations: dict) -> bytes:
+MAX_LINES = 9
+
+def split_page(paras: list) -> list:
+    """
+    Split a page into pages of <= MAX_LINES lines. paras is a list of paragraphs (lists of str/bytes
+    lines), each ending in a pause.
+
+    Every page MUST end with a pause line. When a button is pressed while text is still appearing,
+    the game runs ahead to the next pause. If it meets the end of the page first, it does not notice
+    that the page is over: it prints the following script commands as text and then freezes.
+    """
+    pages = []
+    for para in paras:
+        if pages and len(pages[-1]) + len(para) <= MAX_LINES:
+            pages[-1] = pages[-1] + para
+        else:
+            assert len(para) <= MAX_LINES, f"Paragraph longer than a page: {para}"
+            pages.append(list(para))
+    return pages
+
+def build_translated_txt(tokens: list, translations: dict, story: str = "") -> bytes:
     """
     Serialize tokens + translated entries back into a PS1 .TXT file.
     translations maps f"{page_id}:{entry_idx}" -> English string.
@@ -271,6 +319,12 @@ def build_translated_txt(tokens: list, translations: dict) -> bytes:
         if tok["kind"] == "raw":
             out.extend(bytes.fromhex(tok["raw_hex"]))
             continue
+        if tok["kind"] == "loose":
+            for jp in tok["paras"]:
+                wlines = wrap_paragraph(LOOSE_TEXT[story][jp], width=36)
+                for li, wl in enumerate(wlines):
+                    out.extend(encode_text_line(wl, pause=(li == len(wlines) - 1)))
+            continue  # its page terminator follows as a raw line
 
         pid = tok["id"]
         dollar_b = bytes.fromhex(tok["dollar_hex"])
@@ -305,9 +359,8 @@ def build_translated_txt(tokens: list, translations: dict) -> bytes:
             if has_term:
                 out.extend(b"\x81\x40\r\n")
         else:
-            # Regular story page: render all entries into lines, and auto-split across
-            # multiple pages (each <= 9 lines) if English expands beyond 9 lines!
-            # Wait: never split an inline %N cue away from its intended page unless unavoidable.
+            # Regular story page: render all entries into lines, then split across
+            # multiple pages (each <= 9 lines) if English expands beyond 9 lines.
             rendered_lines = []  # list of bytes
             for eidx, ent in enumerate(entries):
                 etype = ent["type"]
@@ -335,24 +388,28 @@ def build_translated_txt(tokens: list, translations: dict) -> bytes:
                             lb = cue.encode("ascii") + lb
                         rendered_lines.append(lb)
 
-            # Split into subpages of <= 9 lines if needed
-            MAX_LINES = 9
+            # Split into subpages if needed, only ever after a pause
             if len(rendered_lines) <= MAX_LINES:
-                out.extend(dollar_b)
-                for lb in rendered_lines:
-                    out.extend(lb)
-                if has_term:
-                    out.extend(b"\x81\x40\r\n")
+                pages = [rendered_lines]
             else:
-                # Split cleanly into chunks of <= 9 lines
-                for start in range(0, len(rendered_lines), MAX_LINES):
-                    sub = rendered_lines[start : start + MAX_LINES]
-                    out.extend(dollar_b if start == 0 else b"$\r\n")
-                    for lb in sub:
-                        out.extend(lb)
-                    # Add page terminator on every subpage (except if original had no term on very last)
-                    if start + MAX_LINES < len(rendered_lines) or has_term:
-                        out.extend(b"\x81\x40\r\n")
+                paras, cur = [], []
+                for lb in rendered_lines:
+                    if lb.rstrip(b"\r\n")[-1:] < b"\x08" and lb != b"\r\n":
+                        paras.append(cur + [lb])
+                        cur = []
+                    elif not cur and paras and re.fullmatch(rb"(%[0-9A-Za-z])?\r\n", lb):
+                        paras[-1].append(lb)     # cue or blank line after a pause stays with it
+                    else:
+                        cur.append(lb)
+                assert not cur, f"Page {pid} does not end in a pause: {cur}"
+                pages = split_page(paras)
+            for n, sub in enumerate(pages):
+                out.extend(dollar_b if n == 0 else b"$\r\n")
+                for lb in sub:
+                    out.extend(lb)
+                # Page terminator on every subpage (except if original had no term on very last)
+                if n < len(pages) - 1 or has_term:
+                    out.extend(b"\x81\x40\r\n")
 
     return bytes(out)
 

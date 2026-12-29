@@ -5070,7 +5070,7 @@ why you called me, isn't it?"
 #sevabon \HO\SND\SE\HOS130.VAB;1
 #g_fi
 #keyon 0 1 60 128 128
-â‹©‚ªA‚ ‚½‚µ‚ÌA‚ğØ‚è—ô‚¢‚½B
+A scream tore through my throat
 @
 #keyoff 0 1 60
 #sevabclose

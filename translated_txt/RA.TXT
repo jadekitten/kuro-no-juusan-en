@@ -641,10 +641,10 @@ Lady Lamia, Lady Lamia...
 She started in a quiet murmur, but
 little by little her voice grew 
 louder.
-When she pictured her mother in that
-hospital room, it happened without
 Å@
 $
+When she pictured her mother in that
+hospital room, it happened without
 her even realizing it
 Å@
 #seq_fo 2

@@ -1103,10 +1103,10 @@ pulled out the stack of receipts he
 had been saving in a small box.
 He was going to tally up last 
 month's income and expenses
-As long as he had managed to save 
-some money, he would put an end to
 　
 $
+As long as he had managed to save 
+some money, he would put an end to
 this foolishness for good
 　
 #keyoff 0 2 60
@@ -2392,10 +2392,10 @@ disappears, you might as well have
 vanished from the world, so any 
 monthly allowance from your parents 
 gets cut off.
-That was exactly what happened to 
-her, leaving her with no money to go
 　
 $
+That was exactly what happened to 
+her, leaving her with no money to go
 shopping.
 　
 #g_fo

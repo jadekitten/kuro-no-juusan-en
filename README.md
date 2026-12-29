@@ -1,4 +1,4 @@
-# Black Thirteen (*Kuro no Juusan* / 黒ノ十三) — English Translation (v1.2)
+# Black Thirteen (*Kuro no Juusan* / 黒ノ十三) — English Translation (v1.3)
 
 English fan translation of **Kuro no Juusan** (黒ノ十三 / *Black Thirteen*), Tonkin House / System Sacom, PlayStation (PS1), 1996 (`SLPS-00505`).
 
@@ -55,6 +55,12 @@ The original game hides a joke video starring the System Sacom developers. Its c
 
 The screen stays black after the video, so reset the console to play again.
 
+## Changes in v1.3
+- Fixed a freeze in *The Mask* on the walk to the school at night. Pressing a button while the text was still appearing could print script commands on screen and lock the game.
+- Fixed the same fault on 17 more pages in *Door of Fate*, *Lamia*, *Misogynist*, *The Hitman*, *Her Library*, *Temperance* and *Snow in Darkness*.
+- Translated four short passages that were still in Japanese (three in *Door of Fate*, one in *Sound of Wings*).
+- Added `tools/check_scripts.py`, which checks all 13 scripts for this kind of fault.
+
 ## Changes in v1.2
 - Redrew the title logo in English on the title screen and in the opening, book-opening and ending movies.
 - Redrew the 12 Japanese story title cards in English (*RUNNER* was already in English).
@@ -67,7 +73,7 @@ The screen stays black after the video, so reset the console to play again.
 - Corrected the build command in this README.
 
 ## Applying the Patch
-Download `Kuro_no_Juusan_EN_v1.2.xdelta` (and optionally `Kuro no Juusan (English).cue`) from the [Releases](https://github.com/jadekitten/kuro-no-juusan-en/releases) page.
+Download `Kuro_no_Juusan_EN_v1.3.xdelta` (and optionally `Kuro no Juusan (English).cue`) from the [Releases](https://github.com/jadekitten/kuro-no-juusan-en/releases) page.
 
 You need this exact original Redump `.bin` image:
 
@@ -81,7 +87,7 @@ You need this exact original Redump `.bin` image:
 Apply the patch with [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or `xdelta3`:
 
 ```sh
-xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.2.xdelta "Kuro no Juusan (English).bin"
+xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.3.xdelta "Kuro no Juusan (English).bin"
 ```
 
 Expected patched output (`Kuro no Juusan (English).bin`):
@@ -89,8 +95,8 @@ Expected patched output (`Kuro no Juusan (English).bin`):
 | | |
 |---|---|
 | Size | `430,594,752` bytes |
-| MD5 | `537666db05e59e6990294294eb257cb4` |
-| SHA-1 | `1d9967e90deab3ca4545ff61ff8562695963cd88` |
+| MD5 | `b2a6fef914cae31674450ad94ad2952f` |
+| SHA-1 | `093465eb1b6384bf64584aa52c6d2e6ffab6fe93` |
 
 Place `Kuro no Juusan (English).cue` next to `Kuro no Juusan (English).bin` to load it directly in DuckStation or burn/convert it.
 
@@ -99,7 +105,7 @@ Extract the `.bin`/`.cue` with `chdman`, apply the xdelta patch, then optionally
 
 ```sh
 chdman extractcd -i "Kuro no Juusan (Japan).chd" -o "Kuro no Juusan (Japan).cue" -ob "Kuro no Juusan (Japan).bin"
-xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.2.xdelta "Kuro no Juusan (English).bin"
+xdelta3 -d -s "Kuro no Juusan (Japan).bin" Kuro_no_Juusan_EN_v1.3.xdelta "Kuro no Juusan (English).bin"
 chdman createcd -i "Kuro no Juusan (English).cue" -o "Kuro no Juusan (English).chd"
 ```
 
@@ -122,6 +128,7 @@ Then delete DuckStation's `cache/gamedb.cache` and `cache/gamelist.cache` so Duc
 1. Place your extracted disc files under `extracted/` and your Japanese BIN/CUE as `kuro.bin` / `kuro.cue`.
 2. Run `python tools/build_patch.py --stories` to compile the fonts, MIPS patch, executable strings, opening crawl, and all 13 translated story scripts (`translated_txt/`) into the disc image (`kuro_en.bin`). Without `--stories` the stories are left in Japanese and the output is `kuro_en_test.bin`.
 3. To re-encode the 3 subtitled/translated FMVs (`OP01.STR`, `STROLL.STR`, `HO/SND2/DEAD.DUS`), extract their frames with [jPSXdec](https://github.com/m35/jpsxdec) into `video_frames/{OP01,STROLL,DEAD_DUS}/`, run `python tools/subtitle_videos.py`, and apply the generated XMLs via `jpsxdec -replaceframes`.
-4. Run `python tools/build_titles.py kuro.bin kuro_en.bin` last. It redraws the title screen, story title cards and the logo in `OP01.STR`, `OP02.STR` and `ED.STR` (replacing the `OP01.STR` subtitle from step 3). It needs `numpy`, `opencv-python` and `Pillow`, plus the fonts named in `tools/title_art.py`.
+4. Run `python tools/check_scripts.py` after any change to the story text. It must end with `ALL SCRIPTS OK`.
+5. Run `python tools/build_titles.py kuro.bin kuro_en.bin` last. It redraws the title screen, story title cards and the logo in `OP01.STR`, `OP02.STR` and `ED.STR` (replacing the `OP01.STR` subtitle from step 3). It needs `numpy`, `opencv-python` and `Pillow`, plus the fonts named in `tools/title_art.py`.
 
 This repository contains no copyrighted game data; you must supply your own legally obtained copy of *Kuro no Juusan*.

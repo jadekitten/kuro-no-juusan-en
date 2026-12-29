@@ -2951,9 +2951,9 @@ silent.
 you?"
 Breathing faintly against his ear,
 the girl whispered.
-Non shook his head hard from side to
 　
 $
+Non shook his head hard from side to
 side.
 　
 *2540
@@ -3757,7 +3757,7 @@ of their bodies
 $
 Yet the teacher did not call the
 girl's name
-Instead, the teacher told the class
+Instead, the teacher told the class: 
 "Well, it seems she'll be out sick
 from school for a while."
 　
@@ -5113,8 +5113,8 @@ since yesterday."
 #g_fo
 #pic UM4365.BS
 #g_fi
-少年たちは、お互いに顔を見合わせた。
-校長がゆっくりとうなずいた。
+The boys exchanged glances.
+The principal nodded slowly
 　
 *4370
 #g_fo
@@ -5129,9 +5129,9 @@ she went.
 #g_fo
 #pic UM4375.BS
 #g_fi
-少女の母親は、ウサギのように真っ赤
-にはらした目に涙をいっぱい浮かべて
-いた。
+The girl's mother had tears brimming
+in her eyes, which were swollen and 
+as red as a rabbit's.
 　
 *4380
 $
@@ -5399,9 +5399,9 @@ Still, there was no answer.
 #g_fo
 #pic UM4635.BS
 #g_fi
-「くそぉ」
-リイチは、痛む体をかがめると、水の
-中に手を突っ込んだ。
+"Dammit!"
+Riichi bent his aching body down and
+plunged his hands into the water.
 　
 *4640
 $
@@ -5664,8 +5664,8 @@ were ears
 　
 *4875
 #ov_lap UM4875.BS
-「キクオォー」
-リイチは叫んでいた。
+"Kikuooo!
+Riichi was screaming.
 　
 #keyoff 0 0 60
 #sevabclose
@@ -6794,9 +6794,9 @@ hand, he shoved the girl's face
 under the filthy water with his 
 right
 %1"Die! Die! Die! Die!"
-%1Beneath the surface, the girl 
 　
 $
+%1Beneath the surface, the girl 
 thrashed desperately for air.
 　
 #keyoff 0 1 62
